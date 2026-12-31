@@ -255,20 +255,22 @@
   let plan = [];
   const scene = s => s.rep.find(d => d.kind === 'scene' && d.q === 0) || s.rep.find(d => d.kind === 'scene');
   const vraiTexte = s => s.paras.map(nu).filter(t => t.trim());
-  function ecrireResume(s, resume) {
+  // Écrit des informations sur une scène (résumé, objectif, étape, fils…) dans son repère.
+  function ecrireScene(s, champs) {
     const d = scene(s);
-    if (d) { d.resume = resume; A.modifier(d.id, { resume }); return; }
-    const id = M.nouvelId('S'), n = { kind: 'scene', livre: A.livre, chap: s.chap, p: s.de, ancre: nu(s.paras[0]).slice(0, TETE), resume };
+    if (d) { Object.assign(d, champs); A.modifier(d.id, champs); return; }
+    const id = M.nouvelId('S'), n = { kind: 'scene', livre: A.livre, chap: s.chap, p: s.de, ancre: nu(s.paras[0]).slice(0, TETE), resume: '', ...champs };
     M.mettre(id, n); s.rep.push({ ...n, id, q: 0 });
   }
+  const lirePlan = () => A.chapitres().map(c => ({ c, scenes: decouper({ ...M.lire(c.id), id: c.id }) }));
   function peindrePlan() {
-    plan = A.chapitres().map(c => ({ c, scenes: decouper(M.lire(c.id) && { ...M.lire(c.id), id: c.id }) }));
+    plan = lirePlan();
     $('cartes').replaceChildren(...plan.flatMap(({ c, scenes }) => {
       const pile = el('div', { className: 'pile' }); pile.dataset.chap = c.id;
       pile.append(...scenes.map(s => {
         const V = vraiTexte(s), n = V.reduce((k, t) => k + Typo.mots(t), 0);
         const t = el('textarea', { rows: 2, value: scene(s)?.resume || '', placeholder: 'Que se passe-t-il ici ?' }); t.setAttribute('aria-label', 'Résumé de la scène');
-        t.oninput = () => ecrireResume(s, t.value);
+        t.oninput = () => ecrireScene(s, { resume: t.value });
         const g = el('button', { type: 'button', className: 'poignee', textContent: '⠿', title: 'Déplacer', ariaLabel: 'Déplacer la scène, flèches du clavier possibles' });
         const k = el('article', { className: 'carte' }, el('div', {}, g, el('small', { textContent: n ? pl(n, 'mot') : 'à écrire' })), t,
           el('button', { type: 'button', className: 'debut', textContent: V[0] ? V[0].slice(0, 90) + (V[0].length > 90 ? '…' : '') : 'Aller écrire cette scène', onclick: () => { $('dlgPlan').close(); A.texteDevant(); allerA(c.id, s.de); } }));
@@ -304,7 +306,7 @@
     apresPlan();
     toast('Scène déplacée', 'Annuler', () => { for (const [id, d] of avant) M.mettre(id, d); apresPlan(); });
   }
-  function tirer(g, k) {
+  function glisser(g, k, { zone, pile, fin: lacher, abandon }) {
     let dep = null, img = 0, x = 0, y = 0;
     const poser = () => {
       k.style.transform = ''; const r = k.getBoundingClientRect();
@@ -312,9 +314,10 @@
     };
     const suivreDoigt = () => {
       if (!dep) return;
-      const Z = $('cartes'), z = Z.getBoundingClientRect();
+      const Z = zone, z = Z.getBoundingClientRect();
       if (y < z.top + 50) Z.scrollTop -= 9; else if (y > z.bottom - 50) Z.scrollTop += 9;
-      const sous = document.elementFromPoint(x, y), c = sous?.closest('.carte'), p = sous?.closest('.pile');
+      if (x < z.left + 40) Z.scrollLeft -= 9; else if (x > z.right - 40) Z.scrollLeft += 9;
+      const sous = document.elementFromPoint(x, y), c = sous?.closest(pile + '>*'), p = sous?.closest(pile);
       if (c && c !== k) {
         const r = c.getBoundingClientRect(), seul = getComputedStyle(c.parentNode).gridTemplateColumns.split(' ').length < 2;
         const apres = seul ? y > r.top + r.height / 2 : x > r.left + r.width / 2;
@@ -333,10 +336,13 @@
         if (ev.pointerId !== e.pointerId) return;
         removeEventListener('pointermove', bouge); removeEventListener('pointerup', fin); removeEventListener('pointercancel', fin);
         cancelAnimationFrame(img); dep = null; k.classList.remove('tire'); k.style.transform = '';
-        if (ev.type === 'pointercancel') peindrePlan(); else appliquerPlan();
+        if (ev.type === 'pointercancel') abandon(); else lacher();
       };
       addEventListener('pointermove', bouge); addEventListener('pointerup', fin); addEventListener('pointercancel', fin);
     };
+  }
+  function tirer(g, k) {
+    glisser(g, k, { zone: $('cartes'), pile: '.pile', fin: appliquerPlan, abandon: peindrePlan });
     g.onkeydown = e => {
       const s = { ArrowLeft: -1, ArrowUp: -1, ArrowRight: 1, ArrowDown: 1 }[e.key]; if (!s) return;
       e.preventDefault(); const T = [...$('cartes').querySelectorAll('.pile')], p = k.parentNode, i = T.indexOf(p);
@@ -357,11 +363,13 @@
       const s = await A.claude;
       const r = await s.json(`${A.cadre()}\nRésume chaque scène en une phrase de 15 mots au plus, au présent : qui fait quoi, et ce que cela change. Pas de commentaire.\n${S.map((x, i) => `<scene n="${i}">\n${vraiTexte(x).join('\n').slice(0, 4000)}\n</scene>`).join('\n')}\nRéponds seulement par un tableau JSON : [{"n":0,"resume":"…"}]`);
       let k = 0;
-      for (const x of Array.isArray(r) ? r : []) { const c = S[x?.n]; if (c && typeof x.resume === 'string' && x.resume.trim() && !(scene(c)?.resume || '').trim()) { ecrireResume(c, x.resume.trim()); k++; } }
+      for (const x of Array.isArray(r) ? r : []) { const c = S[x?.n]; if (c && typeof x.resume === 'string' && x.resume.trim() && !(scene(c)?.resume || '').trim()) { ecrireScene(c, { resume: x.resume.trim() }); k++; } }
       peindrePlan(); msg.textContent = `${pl(k, 'résumé')} ajouté${k > 1 ? 's' : ''}. Corrige-les librement.`;
     } catch (e) { msg.textContent = A.panne(e); }
     b.disabled = false;
   };
+
+  Object.assign(A, { lirePlan, scene, vraiTexte, ecrireScene, glisser, allerA });
 
   /* ---------- branchements ---------- */
   let minM;

@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Atelier de roman</title>
-<meta name="claude:search" content="Atelier d’écriture en français pour romans et nouvelles. On y écrit par chapitres, les tirets de dialogue, guillemets et espaces se placent tout seuls, un mot touché donne ses synonymes, et Claude relit selon une fiche de style. Export Word en mise en page roman ou manuscrit. Page blanche au centre, chapitres à gauche et outils à droite qui se rangent, dictée, pense-bête en marge, plan en cartes par scène, aperçu livre. Traitement de texte, logiciel d’écriture façon Scrivener.">
+<meta name="claude:search" content="Atelier d’écriture en français pour romans et nouvelles. On y écrit par chapitres, les tirets de dialogue, guillemets et espaces se placent tout seuls, un mot touché donne ses synonymes, et Claude relit selon une fiche de style. Export Word en mise en page roman ou manuscrit. Page blanche au centre, chapitres à gauche et outils à droite qui se rangent, dictée, pense-bête en marge, plan en cartes, structure de l’histoire, aperçu livre. Traitement de texte, logiciel d’écriture façon Scrivener.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Instrument+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
@@ -31,6 +31,7 @@
     <div class="haut"><h2>Chapitres</h2><button type="button" data-range="gauche">Ranger</button></div>
     <ol id="listeCh"></ol>
     <button id="ajoutCh" type="button" class="plein">Ajouter un chapitre</button>
+    <button id="ouvrirStruct" type="button">Structure de l’histoire</button>
     <button id="ouvrirPlan" type="button">Plan en cartes</button>
     <button id="ouvrirApercu" type="button">Aperçu livre</button>
     <button id="importer" type="button">Importer un fichier Word</button>
@@ -160,6 +161,13 @@
   <p id="msgPlan" class="note" role="status">Une carte par scène. Attrape une carte par sa poignée pour la déplacer : le texte suit.</p>
   <div id="cartes"></div></dialog>
 
+<dialog id="dlgStruct" class="grand" aria-label="Structure de l’histoire">
+  <div class="haut"><h2>Structure</h2><button type="button" id="avis" class="ia">Avis de Claude</button><button type="button" data-ferme>Fermer</button></div>
+  <nav id="etages" aria-label="Étages"><button type="button" data-e="coeur">Le cœur</button><button type="button" data-e="charpente">La charpente</button><button type="button" data-e="scenes">Les scènes</button><button type="button" data-e="fils">Les fils</button></nav>
+  <div id="avisClaude" hidden></div>
+  <p id="msgStruct" class="note" role="status"></p>
+  <div id="etage"></div></dialog>
+
 <script src="typo.js"></script>
 <script src="docx.js"></script>
 <script src="synonymes.js"></script>
@@ -167,5 +175,6 @@
 <script src="editeur.js"></script>
 <script src="app.js"></script>
 <script src="confort.js"></script>
+<script src="structure.js"></script>
 </body>
 </html>

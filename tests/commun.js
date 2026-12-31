@@ -14,6 +14,10 @@ function faux() {
     onSnapshot(f) { cb = f; setTimeout(() => f(snap(Object.keys(base).map(k => [k, 'added']))), 50); } };
   const sample = async (p, o) => { window.__demandes.push(p); const t = 'Phrases et rythme\n- Phrases courtes : « Il pleuvait. »'; o.onText?.({ text: t.slice(0, 20), delta: '' }); return { text: t, truncated: false }; };
   sample.json = async p => { window.__demandes.push(p);
+    if (p.includes('pose 3 questions')) return [{ question: 'Pourquoi Paul cache-t-il la lettre ?' }];
+    if (p.includes('bon dramaturge')) return [{ ou: 'Chapitre 1', constat: 'Au salon, rien ne bouge.', question: 'Que perd Paul ?' }];
+    if (p.includes('la tension ressentie')) return [0, 1, 2, 3].map(n => ({ n, resume: n ? 'Scène ' + n : 'Paul cache une lettre', objectif: 'Se taire', obstacle: null, change: n ? 'Marie sait' : null, tension: n + 1 }));
+    if (p.includes('fils narratifs')) return [{ nom: 'La lettre', genre: 'Mystère', pourquoi: 'On attend de la lire.', scenes: [{ n: 0, role: 'pose' }, { n: 3, role: 'resout' }, { n: 99, role: 'suit' }] }];
     if (p.includes('Résume chaque scène')) return [{ n: 0, resume: 'Paul attend le train.' }];
     if (p.includes('trois façons')) return ['Il pleuvait à verse.', 'La pluie tombait.', '<b>Pluie</b>'];
     if (p.includes('8 remplacements')) return [{ mot: 'immense', nuance: 'plus fort' }];
