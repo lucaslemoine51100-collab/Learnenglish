@@ -1,0 +1,63 @@
+zakouski|Nom:hâtier,amuse-bouche,entrée,tapas,entrées,smorrebrod,frappas
+zapper|?:pitonner
+zapping|?:pitonnage,clouage
+zazou|Adjectif Nom:élégant
+zèbre|Nom Verbe:hémione,onagre
+zébré|Verbe:bigarré,marbré,rayé,taché,tigré,veiné,vergeté
+zébrer|Verbe:hachurer,entailler,rayer,hacher
+zébrure|Nom:hachure,entaille,raie,rayure,trait,sillon,griffure,strie,striure,marbrure,ligne,bande
+zébu|Nom:aurochs,bison,ure
+zélateur|Adjectif:adepte,apôtre,disciple,émule,panégyriste,propagandiste,partisan,prosélyte,séide
+zélatrice|Adjectif Nom:adepte,apôtre,disciple,émule,panégyriste,propagandiste,partisane,prosélyte,séide
+zèle|Nom:acharnement,entêtement,obstination,ténacité,persévérance,insistance,ardeur,fureur,rage,cruauté,assiduité,régularité,ponctualité,constance,exactitude,continuité,adulation,attention,dévotion,ferveur,attachement,soin,dévouement,adoration,vénération,piété,culte,mysticisme,abnégation,sacrifice,désintéressement,détachement,fidélité,conscience,loyauté,amour,générosité,empressement,avidité,presse
+zélé|Adjectif:agissant,actif,énergique,efficace,opérant,fort,influent,attentif,vigilant,concentré,absorbé,appliqué,préoccupé,observateur,curieux,assidu,circonspect,dévoué,empressé,consciencieux,scrupuleux,fidèle,altruiste,généreux,aimable,diligent,prompt,rapide,expéditif,soigneux,prévoyant,attentionné,complaisant,prévenant,fayot,haricot,flageolet,mangetout,godillot,hyperactif
+zélée|Adjectif Nom:hyperactive,remuante,pétulante
+zen|Adjectif Nom:bouddhisme,lamaïsme,tantrisme
+zénith|Nom:apogée,summum,sommet,faîte,comble,ciel,firmament,voûte,calotte,dôme,nues,éther,culmination,agonie,maximum,pinacle
+zéphyr|Nom:vent
+zeppelin|Nom:aéronef,ballon,aérodyne,aérostat,montgolfière,dirigeable
+zéro|Determinant Nom:négatif,rien,cliché,contretype,nullité,caducité,non-valeur,futilité,ânerie,absence,néant,vide
+zeste|Interjection Nom Verbe:écorce,enveloppe,croûte,peau,derme,épiderme,tégument,cuir,couenne,pelage,pelure,peu,rognure
+zestes|Nom Verbe:peaux,dermes,épidermes,téguments,cuirs,couennes,pelages,pelures
+zézaiement|Nom:blèsement,blésité,zozotement,chuintement,sifflement
+zézayer|Verbe:bléser,chuinter
+zidovudine|?:azt
+zieuter|Verbe:bigler
+zig|Nom:zigoto
+ziggourat|Nom:temple,fanum,loge,église
+zigoto|Nom:mariolle,malin,olibrius,original,phénomène,hâbleur,zig
+zigouiller|Verbe:liquider,trucider,tuer
+zigue|Nom:gonze,homme,individu,type,personne
+zigzag|Nom:détour,boucle,courbe,angle,coude,tournant,circonvolution,crochet,déviation,lacet,dédale,labyrinthe,raccourci,écart,sinuosité,biais,digression,circonlocution,diversion,périphrase,ruse,subterfuge,subtilité,slalom,virage
+zigzagant|Adjectif:titubant,chancelant
+zigzagante|?:tortueuse,sinueuse,courbe,gauche,ondoyante,ondulante,tordue
+zigzaguer|Verbe:serpenter,glisser,onduler,sinuer,louvoyer,slalomer,chanceler,tituber,vaciller
+zinc|Nom:avion,aéroplane,appareil,jet,supersonique,bombardier,chasseur,comptoir
+zingage|Nom:galvanisation
+zingaro|Nom:bohémien,rom,romanichel,nomade,tsigane,gitan,manouche
+zinguer|Verbe:piaculaire,zinzin,zizanie,zodiacal,zodiacaux,zoïde,zoïle,zombi,zone,zoné,galvaniser
+zinzin|Adjectif Nom:piaculaire,zinguer,zizanie,zodiacal,zodiacaux,zoïde,zoïle,zombi,zone,zoné,truc
+zizanie|Nom:brouillerie,fâcherie,querelle,brouille,discorde,désaccord,dissension,division,désunion,dispute,piaculaire,zinguer,zinzin,zodiacal,zodiacaux,zoïde,zoïle,zombi,zone,zoné,mésentente
+zodiacal|Adjectif:piaculaire,zinguer,zinzin,zizanie,zodiacaux,zoïde,zoïle,zombi,zone,zoné,astral
+zodiacaux|Adjectif:piaculaire,zinguer,zinzin,zizanie,zodiacal,zoïde,zoïle,zombi,zone,zoné,astraux
+zoïde|?:piaculaire,zinguer,zinzin,zizanie,zodiacal,zodiacaux,zoïle,zombi,zone,zoné,zoospore
+zoïle|Nom:piaculaire,zinguer,zinzin,zizanie,zodiacal,zodiacaux,zoïde,zombi,zone,zoné
+zombi|Nom:piaculaire,zinguer,zinzin,zizanie,zodiacal,zodiacaux,zoïde,zoïle,zone,zoné,revenant,lémure,fantôme
+zombie|Nom:ectoplasme,fantôme
+zone|Nom Verbe:localité,ville,lieu,coin,emplacement,endroit,contrée,secteur,parage,voisinage,site,piaculaire,zinguer,zinzin,zizanie,zodiacal,zodiacaux,zoïde,zoïle,zombi,zoné,région,pays,province,territoire,terroir,sphère,boule,domaine,milieu,champ,bande,ceinture,espace,division,rayon,bidonville
+zoné|Adjectif Verbe:piaculaire,zinguer,zinzin,zizanie,zodiacal,zodiacaux,zoïde,zoïle,zombi,zone,bariolé,sectorisé
+zonier|Adjectif Nom:frontalier
+zonière|Adjectif Nom:frontalière
+zoo|Nom:ménagerie,animalerie
+zoologiste|Nom:biologiste,naturaliste,empailleur,réaliste
+zoologue|Nom:zoologiste,biologiste,naturaliste,éthologue,empailleur
+zoophyte|Nom:phytozoaire
+zooplancton|Nom:krill
+zoospore|Nom:zoïde
+zootaxie|Nom:classification,hiérarchie,taxinomie,classement
+zoroastrien|Adjectif:guèbre,parsi
+zoroastrienne|Adjectif Nom:guèbre,parsie
+zoroastrisme|Nom:parsisme,mazdéisme,manichéisme
+zouave|Nom:clown,auguste,bouffon,pitre,paillasse
+zozotement|?:blèsement,blésité,zézaiement,chuintement,sifflement
+zythum|Nom:bière,cervoise

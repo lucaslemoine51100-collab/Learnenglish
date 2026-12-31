@@ -1,0 +1,1578 @@
+fabacée|?:légumineuse
+fable|Nom:affabulation,invention,narration,allégation,affirmation,assertion,dire,déclaration,imputation,proposition,prétexte,calomnie,allégorie,symbole,allusion,métaphore,apologue,image,fiction,mythe,parabole,emblème,anecdote,histoire,écho,fait,événement,récit,conte,affbulation,élucubration,vaticination,divagation,enseignement,précepte,fabliau,moralité,légende,saga,fantaisie
+fabliau|Nom:fable,apologue,parabole,allégorie,moralité,conte,légende,saga,fiction,fantaisie,invention,utopie,anecdote
+fabricant|Adjectif Nom:constructeur,fondateur,positif,architecte,bâtisseur,entrepreneur,ingénieur,promoteur,artisan,confectionneur,façonnier,faiseur,forgeur,industriel,réalisateur,facteur,préposé,postier,accordeur,luthier
+fabricante|Nom:industrielle,entrepreneuse,manufacturière
+fabricateur|Nom:constructeur,falsificateur,faussaire,contrefacteur,escroc,faux-monnayeur
+fabrication|Nom:confection,façon,préparation,élaboration,accomplissement,conception,exécution,réalisation,agencement,création,façonnage,facture,montage,production,implémentation,adaptation,produit,œuvre,ouvrage,écrit,résultat,marchandise,apparition
+fabricien|Nom:marguillier
+fabrique|Nom Verbe:établissement,maison,entreprise,usine,firme,institution,manufacture,industrie,magasin,comptoir,banque,école,société,atelier,aciérie,forge,fonderie,distillerie,raffinerie,centrale
+fabriqué|Verbe:artificiel,simulé,feint,factice,faux,imité,contrefait,inventé,truqué,affecté,controuvé,apocryphe,mensongé,inauthentique,inexact,erroné,fictif,mensonger,falsifié,imaginaire,irréel,chimérique,utopique,mental,mythique,fabuleux,légendaire,fantastique,imaginé,créé,forgé,littéraire,contraint
+fabriquée|Verbe:bâtie,construite
+fabriquer|Verbe:confectionner,faire,produire,manufacturer,usiner,élaborer,réaliser,fabuler,affabuler,arranger,broder,feindre,forger,insinuer,mentir,façonner,modeler,bâtir,former,œuvrer,préparer,créer,exécuter,accomplir,effectuer,façon,manière,style,technique,fausser,déformer,dénaturer,altérer,falsifier,farder,maquiller,contrefaire,truquer,travestir,pervertir
+fabulateur|Adjectif:mythomane,hâbleur,menteur
+fabulation|Nom:affabulation,fable,mythomanie,mensonge
+fabuler|Verbe:affabuler,arranger,broder,fabriquer,feindre,forger,insinuer,mentir
+fabuleuse|Adjectif:fictive,inventée,imaginaire,allégorique,fausse,supposée,irréelle,chimérique,inexistante,vaine,fantastique,illusoire
+fabuleusement|Adverbe:beaucoup,abondamment,amplement,copieusement,profusément,à foison,considérablement,largement,énormément,plantureusement,en masse
+fabuleux|Adjectif:allégorique,symbolique,parabolique,allusif,fictif,métaphorique,mythique,emblématique,typique,étonnant,surprenant,ahurissant,singulier,prodigieux,curieux,étrange,insolite,rare,bizarre,incroyable,magique,inouï,fantasmagorique,fantastique,féerique,formidable,remarquable,faramineux,légendaire,mythologique,chimérique,imaginaire,irréel,extraordinaire,inventé,faux,supposé,utopique,mental,feint
+fac|Nom:faculté,université
+façade|Nom:devanture,étalage,montre,vitrine,étal,éventaire,avant,devant,endroit,entrée,face,front,fronton,apparence,extérieur,frontispice,figure,côté,union,parvis,place,esplanade,magistrale,artifice
+face|Nom Verbe:avers,façade,devanture,avant,devant,endroit,entrée,front,fronton,apparence,extérieur,frontispice,figure,côté,facette,faciès,visage,tête,frimousse,physionomie,effigie,traits,portrait,minois,mine,image,paraît,dessine,versant,pente,raillère,ubac,adret
+face à|?:devant,vis-à-vis,avant
+face-à-face|?:débat,rencontre
+face-à-main|?:binocle,besicles,pince-nez,lorgnon,lunette,monocle,lorgnette,télescope,microscope,jumelle,longue-vue
+facétie|Nom:astuce,bouffe,bouffonnerie,galéjade,niche,farce,plaisanterie,blague,canular,mystification,boutade,clownerie,pitrerie,lazzi,raillerie,humour,malice
+facétieusement|Adverbe:gaiement,joyeusement,jovialement,plaisamment
+facétieux|Adjectif Nom:spirituel,farceur,bouffon,goguenard,gouailleur,loustic,narquois,plaisantin,blagueur,gondolant,cocasse,comique,amusant,plaisant,gai,ondulant,travaillant,jouant,moqueur,ironique,caustique,persifleur,narquoise,railleur,malicieux,pince-sans-rire,frondeur,sardonique,pitre,clown,humoriste
+facette|Nom Verbe:face
+fâché|Adjectif Verbe:excédé,fatigué,navré,désolé,vexé,irrité,affligé,marri,triste,mécontent,contrarié,grognon,insatisfait
+fâcher|Verbe:exaspérer,agacer,excéder,dépasser,irriter,affliger,indigner,choquer
+fâcherie|Nom:bouderie,brouille,dépit,désaccord,différend,discorde,dispute,humeur,malentendu,moue,querelle,trouble,brouillerie,mésentente,désunion,contestation,dissension,zizanie
+fâcheuse|Adjectif Nom:disgracieuse,déplaisante,désagréable,discourtoise,grossière,empoisonneuse,gêneuse,importune,indiscrète,curieuse,intruse,voyeuse
+fâcheusement|Adverbe:malheureusement,inopportunément,mal à propos
+fâcheux|Adjectif Nom:accrocheur,combatif,tenace,collant,contrariant,agaçant,ennuyeux,disgracieux,déplaisant,désagréable,discourtois,grossier,empoisonneur,casse-pieds,enquiquineur,gêneur,importun,raseur,regrettable,blessant,pénible,mauvais,douloureux,gênant,indiscret,incommodant,incommode,inconfortable,embarrassant,encombrant,envahissant,intrus,fatigant,obsédant,excédent,embêtant,inopportun,curieux,voyeur,déplacé
+faciès|Nom:face,visage,figure,tête,frimousse,physionomie,effigie,traits,portrait,minois,mine
+facile|Adverbe Adjectif:aisé,fortuné,complaisant,serviable,aimable,obligeant,empressé,prévenant,arrangeant,commode,poli,indulgent,bienveillant,conciliant,conciliateur,accommodant,apaisant,possible,enfantin,élémentaire,simple,praticable,réalisable,exécutable,abordable,accessible,faisable,familier,intime,domestique,connu,habituel,coutumier,ordinaire,normal,quotidien,amical,usuel,intelligible,compréhensible
+facilement|Adverbe:agréablement,plaisamment,gaiement,aimablement,gentiment,aisément,simplement,commodément,naturellement,couramment,volontiers,communément,généralement,ordinairement,habituellement,bénévolement,gracieusement
+faciles|Adjectif:bonhommes,aimables,altruistes,bons,bonasses,braves,débonnaires,gentils,obligeants,serviables,simples
+facilitation|Nom:aide,frayage
+facilité|Nom Verbe:aise,naturel,désinvolture,souplesse,grâce,toilettes,cabinet,latrines,content,heureux,banalité,cliché,évidence,poncif,platitude,stéréotype,truisme,médiocrité,insignifiance,vulgarité,bonhomie,amabilité,bonté,douceur,familiarité,gentillesse,simplicité,brio,panache,adresse,entrain,fougue,talent,aisance,pétulance,maestria,virtuosité,commodité,confort,avantage
+faciliter|Verbe:aplanir,égaliser,niveler,dégauchir,raboter,planer,polir,aider,favoriser,permettre,seconder,assister,servir,soutenir,collaborer,coopérer,secourir,appuyer
+façon|Nom:confection,fabrication,préparation,agencement,création,exécution,façonnage,facture,montage,production,réalisation,manière,faire,créer,fabriquer,exécuter,produire,accomplir,effectuer,style,technique,fashion,chic,smart,usage,pratique,fla-fla,ostentation,étalage,flafla,forme,configuration,contour,apparence,aspect,disposition,extérieur,figure,allure,arrangement
+faconde|Nom:bagout,volubilité,bavardage,boniment,verbiage,parlote,loquacité,élocution,diction,articulation,débit,parole,style,énonciation,prononciation,éloquence,verve,atticisme,rhétorique,exubérance,abondance,surabondance,débordement,luxuriance,plénitude,épanouissement,fécondité,richesse,opulence,exagération,prolixité,emportement,logorrhée
+façonnage|?:binage,ameublissement,bêchage,grattage,sarclage,serfouissage,emboutissage,fabrication,agencement,confection,création,exécution,façon,facture,montage,préparation,production,réalisation,manière,façonnement,éducation,labour,labourage,champ,terre,modelage
+façonné|Verbe:habitué,coutumier,accoutumé,acclimaté,entraîné,familiarisé,endurci,abonné,client,dressé,formé,initié,apprivoisé,plié,adapté
+façonnement|?:façonnage,éducation
+façonner|Verbe:charpenter,construire,équilibrer,bâtir,configurer,former,éduquer,cultiver,élever,enseigner,guider,développer,dresser,faire,fabriquer,confectionner,modeler,élaborer,œuvrer,préparer,forger,aménager,arranger,assembler,composer,conformer,constituer,mouler,pétrir,sculpter,habituer,accoutumer,initier,apprendre,apprivoiser,plier,adapter,familiariser,acclimater,labourer
+façonnier|Adjectif:artisan,ouvrier,artiste,compagnon,fabricant,confectionneur,faiseur,forgeur,industriel,réalisateur,travailleur,salarié,manœuvre
+fac-similé|Nom:copie,double,reproduction,duplicata,transcription,calque,contretype,décalque,épreuve,carbone,réplique,imitation,photocopie
+facteur|Nom:coefficient,pourcentage,commissionnaire,intermédiaire,messager,médiateur,entremetteur,délégué,envoyé,porteur,émissaire,estafette,député,légat,coursier,préposé,postier,accordeur,fabricant,luthier
+factice|Adjectif Nom:artificiel,simulé,fabriqué,feint,faux,imité,contrefait,inventé,truqué,affecté,contraint,forcé,outré,embarrassé,postiche,inexact,erroné,fictif,apocryphe,mensonger,falsifié,insincère,hypocrite,littéraire
+facticité|Nom:artificialité,contingence
+factieuse|Adjectif Nom:émeutière,excitatrice,animatrice,agitatrice,instigatrice,ligueuse,conjurée,partisane,séditieuse
+factieux|Adjectif Nom:conspirateur,comploteur,conjurateur,conjuré,instigateur,intrigant,séditieux,émeutier,excitateur,animateur,agitateur,fomentateur,stimulateur,rebelle,insurgé,trublion,mutin,révolté,ligueur,partisan,indocile,insoumis,indiscipliné,insubordonné,indomptable,rétif,récalcitrant,désobéissant,résistant,contestataire,frondeur
+faction|Nom:cabale,coalition,clique,conjuration,complot,coterie,conspiration,ligue,parti,attentat,intrigue,menée,ruse,sédition,trame,agitation,garde,surveillance,gardien,secte,clan,chapelle
+factionnaire|Nom:sentinelle,soldat,guetteur,veilleur,permanencier,de service,garde,vedette,vigie,guet,gardien,surveillant,acteur,canot,épieur,vigile
+factitif|Adjectif:causatif
+factorerie|Nom:agence,comptoir
+factoring|?:affacturage
+factotum|Nom:homme à tout faire,intendant
+factuel|Adjectif:attesté,observable,réel,véritable
+factum|Nom:diatribe,satire,pamphlet,libelle,attaque,critique,mémoire,brochure,épigramme,invective,diffamation,écrit,placard,pasquinade
+facture|Nom Verbe:addition,augmentation,bordereau,relevé,état,liste,note,justificatif,mémoire,compte,détail,récapitulation,calcul,règlement,somme,montant,paie,inventaire,fabrication,agencement,confection,création,exécution,façon,façonnage,montage,préparation,production,réalisation,style,manière,addition
+facturé|Verbe:compté,noté
+facturer|Verbe:compter,calculer,chiffrer,dénombrer,inventorier,recenser,supputer
+factures|Nom Verbe:bordereaux,relevés,états,listes,notes,justificatifs,mémoires,comptes,détails,récapitulations
+facturette|?:facture,reçu
+facturier|Nom:comptable,caissier,receveur,trésorier,garant,responsable
+facultatif|Adjectif:optionnel,éventuel
+facultative|Adjectif:optionnelle,éventuelle
+facultativement|Adverbe:optionnellement
+faculté|Nom:entendement,conception,intellection,compréhension,discernement,raison,intelligence,intellect,esprit,cerveau,jugement,fac,université,collège,institut,possibilité,institution,établissement,fondation,école,organisme,société,latitude,permission,liberté,facilité,moyen,méthode,capacités,ressources,éventualité,potentialité,alternative,cas,occasion,chance,virtualité,vraisemblance,capacité,droit
+facultés|Nom:pouvoirs,droits,possibilités,aptitudes,maîtrises,valeurs,capacités,libertés,latitudes
+fadaise|Nom:baliverne,sornette,niaiserie,sottise,faribole,billevesée,futilité,bourde,calembredaine,puérilité,bagatelle,boniment,bruit,battage,bluff,verbiage,platitude,ineptie
+fadasse|Adjectif Verbe:terne,morne,fade
+fadasserie|Nom:banalité,platitude
+fade|Adjectif Nom Verbe:écœurant,nauséabond,nauséeux,fétide,répugnant,infect,dégoûtant,puant,rebutant,sale,malpropre,immoral,ennuyeuse,fastidieuse,monotone,rébarbative,lassante,insipide,soporifique,pénible,somnifère,endormante,contrariante,inopportune,ennuyeux,accablant,fastidieux,rébarbatif,lassant,endormant,contrariant,inopportun,fadasse,terne,morne,douceâtre,inodore,neutre,imperceptible,sirupeux
+fadé|Adjectif Verbe:gratiné,extraordinaire,rissolé,caramélisé,cramé
+fadement|Adverbe:platement
+fadeur|Nom:insipidité
+fading|Nom:évanouissement
+fagot|Nom:javelle,falourde,fascine,fagotin,ligot,bourrée,cotret,margotin,faisceau,bouquet,brassée
+fagotage|Nom:affublement,déguisement,harnachement,attifement,défroque,oripeau,nippe,fripe,guenille
+fagoté|Verbe:accoutré,vêtu,harnaché,affublé,ficelé,habillé,chic,élégant
+fagoter|Verbe:accoutrer,vêtir,harnacher,attifer,apprêter,affubler,ficeler,fringuer,déguiser,nipper
+fagotin|Nom:fagot,javelle,falourde,fascine,ligot,bourrée,cotret,margotin
+faiblard|Adjectif:faible
+faible|Adjectif Nom:asthmatique,essoufflé,suffoqué,attaquable,critiquable,discutable,réfutable,vulnérable,condamnable,bonasse,bon,mou,simple,chancelant,branlant,hésitant,incertain,oscillant,trébuchant,vacillant,chétif,débile,malingre,rabougri,maigre,piteux,chiche,convalescent,faiblard,fragile,déficient,délicat,frêle,fluet,gringalet,freluquet,criquet,désarmé,impuissant,fatigué
+faiblement|Adverbe:mollement,nonchalamment,paresseusement,piètrement,médiocrement,pauvrement,silencieusement,en silence,vaguement,confusément
+faiblesse|Nom:adynamie,asthénie,neurasthénie,anorexie,inappétence,bonasserie,bonhomie,mollesse,lymphatisme,évanouissement,collapsus,coma,défaillance,éclampsie,pâmoison,syncope,vertige,apathie,erreur,faille,fente,fatigue,lassitude,épuisement,accablement,anéantissement,surmenage,alanguissement,essoufflement,fragilité,tendreté,délicatesse,débilité,vulnérabilité,impossibilité,inaptitude,incapacité,impuissance,inanition,faim
+faiblir|Verbe:affaiblir,amollir,ramollir,amoindrir,décliner,baisser,dépérir,débiliter,dégénérer,fatiguer,descendre,abaisser,diminuer,pencher,incliner,courber,rabattre,décroître,céder,fléchir,mollir,plier,ployer,flancher,reculer,abandonner
+faïence|Nom Verbe:céramique,assiette
+faïencier|Adjectif Nom:potier,tourneur,céramiste,porcelainier
+faille|Nom Verbe:crevasse,fente,lézarde,fissure,cassure,craquelure,anfractuosité,entaille,fondrière,engelure,gerçure,faiblesse,fêlure,coupure,rainure,strie,estafilade,incision,déchirure
+failli|Adjectif Nom Verbe:manqué,raté,avorté,perdu,offensé
+faillir|Verbe:manquer,pécher,chuter,tomber,offenser
+faillite|Nom:banqueroute,krach,échec,ruine,déconfiture,culbute,cabriole,galipette,roulade,dégringolade,chute,débâcle,liquidation,crise,fiasco,insolvabilité,insuccès,aléa,déconvenue,défaite,four,revers,effondrement,catastrophe,vente,suppression,marasme,apathie
+faim|Nom:appétit,appétence,besoin,désir,goût,avidité,attrait,soif,boulimie,fringale,creux,disette,famine,inanition,épuisement,faiblesse,abattement,malnutrition,dénutrition,altération,envie,tentation,curiosité
+fainéant|Adjectif:paresseux,vaurien,indolent,nonchalant,oisif,inactif,feignant,mou,négligent,traînard,simulant,flemmard,désœuvré,inerte,inoccupé,immobile,végétatif,léthargique,stagnant,chômant,retraité,croupissant
+fainéante|Adjectif Nom Verbe:inactive,désœuvrée,oisive,inerte,inoccupée,immobile,végétative,léthargique,stagnante,paresseuse,retraitée,croupissante,indolente
+fainéanter|Verbe:paresser
+fainéantise|Nom:nonchalance,flemme,paresse,torpeur,oisiveté,désœuvrement,inaction,loisir
+faire|Nom Verbe:affaisser,faire fléchir,boursicoteur,plier(se),tasser(se),conduire,employer,agissant,agir,entreprendre,procéder,exécuter,prendre,commettre,constituer,former,créer,instaurer,établir,composer,bâtir,organiser,édifier,construire,arranger,tuer,fabriquer,produire,manufacturer,usiner,confectionner,élaborer,réaliser,façonner,modeler,œuvrer,préparer,accomplir,effectuer,façon
+faire concurrence|?:concurrencer,concourir
+faire des bêtises|?:polissonner,badiner
+faire fléchir|?:affaisser,boursicoteur,plier(se),faire,tasser(se),conduire,employer,agissant
+faire marcher|Verbe:mystifier,abuser,berner,duper,leurrer,posséder,tromper
+faire-part|Nom:communiqué,avis,préavis,avertissement,annonce,note,bulletin,renseignement,inoculé,publié
+faire payer|?:monnayer,vendre,convertir
+faire-valoir|Nom:repoussoir
+fair-play|Adjectif:loyauté,franc-jeu,loyal,régulier,francs-jeux,réguliers,sportivité
+faisable|Adjectif:réalisable,facile,jouable,imaginable,possible,éventuel,envisageable,concevable,probable,contingent,permis,admissible,acceptable,supportable
+faisan|Nom:gallinacé,coq,poule,perdrix,pintade
+faisandé|Adjectif Verbe:avancé,corrompu,douteux,malsain,pourri,avarié,détérioré,décomposé,abîmé,talé,gâté,putréfié,putride
+faisandeau|Nom:faisanneau,pouillard
+faisander|Verbe:corrompre,altérer,avarier,putréfier,gâter,pourrir,décomposer,infecter,souiller,moisir,vicier,empoisonner,infester,détériorer,aigrir,rancir,croupir,désagréger,contaminer
+faisanneau|?:faisandeau,pouillard
+faisant|Verbe:exécutant,instrumentiste,musicien,choriste,chanteur,interprète
+faisant marcher|?:mystifiant,abusant,bernant,dupant,leurant,possédant,trompant
+faisceau|Nom:fagot,bouquet,brassée,javelle,pinceau,brosse,blaireau,touffe
+faisceaux|Nom:pinceaux,brosses,blaireaux,touffes
+faiseur|Nom:fabricant,artisan,confectionneur,façonnier,forgeur,industriel,réalisateur,réalisateur
+faisselle|Nom:égouttoir,clayon,clisse,hérisson,jonchée,amas
+fait|Adjectif Nom Verbe:acte,document,anecdote,histoire,écho,événement,récit,conte,fable,évènement,incident,accident,aventure,coïncidence,catastrophe,cataclysme,circonstance,péripétie,mésaventure,actualité,crise,vicissitude,réalisé,créé,bâti,construit,fondé,mûr,phénomène,rareté,réalité,réel,matérialité,nature,vérité,exactitude,évidence,existence
+faîtage|Nom:enfaîtement,arête,charpente,comble,ferme,faîte,poutre,pignon,faîtière,sablière,lambourde,chevêtre,madrier,solive,poutrelle,longeron
+faîte|Nom:apogée,zénith,summum,sommet,comble,cime,arête,faîtage,charpente,ferme,poutre,haut,élevé,grand,dominant,culminant,supérieur,éminent,crête,pointe,tête,éminence,flèche,hauteur,altitude,élévation,surélévation,tertre,bosse,mamelon,pinacle,maximum
+faîtière|Adjectif Nom:enfaîteau,tuile faîtière,lucarne,imposte,œil-de-bœuf,tabatière,ouverture,fenêtre,vasistas,poutre,sablière,lambourde,faîtage,charpente,ferme,chevêtre,madrier,solive,poutrelle,longeron
+faîtières|?:enfaîteaux,tuiles faîtières
+faitout|Nom:marmite,cocotte
+faix|Nom:fardeau,poids,charge,colis,surcharge,responsabilité
+fakir|Nom:ascète,anachorète,stylite,cénobite,ermite,yogi,flagellant,gymnosophiste,derviche,mage,contemplatif,sage
+falaise|Nom:écore,escarpement,muraille,mur,paroi,promontoire,cap,éminence,hauteur,avancée,saillie,pointe
+falbala|Nom:volant,fanfreluche,babiole
+fallacieuse|Adjectif:insidieuse,sournoise,captieuse,trompeuse,rusée
+fallacieux|Adjectif:biaisé,déformé,trompeur,insidieux,mensonger,fourbe,perfide,hypocrite,faux,spécieux,sournois,captieux,rusé,apparent,sincère
+falloir|Verbe:devoir,nécessiter
+falot|Adjectif Nom:effacé,modeste,insignifiant,ignoré,discret,humble,terne,quelconque,anodin,fanal,lanterne,feu,flambeau,phare,balise
+falots|Adjectif Nom:fanaux,lanternes,feux,flambeaux,phares
+falourde|Nom:fagot,javelle,fascine,fagotin,ligot,bourrée,cotret,margotin
+falsificateur|Nom:fabricateur,constructeur,contrefacteur,faussaire,escroc,faux-monnayeur,tricheur,fraudeur,filou,trompeur,menteur
+falsification|Nom:adultération,altération,déformation,trucage,dénaturation,tromperie,inauthenticité,mystification,supercherie,fourberie,fraude,attrape,imposture,duperie,mensonge,artifice,blague,farce,feinte,leurre,niche,tour,tricherie
+falsificatrice|Nom:tricheuse,fraudeuse,trompeuse,faussaire,menteuse
+falsifié|Verbe:contrefait,difforme,feint,faux,inexact,erroné,inventé,fictif,apocryphe,mensonger,factice,artificiel,fabriqué,imité,frauduleux,malhonnête,frelaté,impur,altéré,gâté,trafiqué,sophistiqué,pourri,truqué,maquillé
+falsifier|Verbe:controuver,inventer,forger,mentir,altérer,fausser,maquiller,dénaturer,travestir,défigurer,corrompre,truquer,déformer,farder,fabriquer,contrefaire,pervertir,frauder,tromper,frustrer,grimer,déguiser,tricher,camoufler,sophistiquer,dissimuler,abuser,berner,baratiner
+faluche|Nom:béret,calot,coiffure,toque
+falun|Nom:lumachelle
+falzar|Nom:futal,grimpant,pantalon
+famélique|Adjectif:affamé,avide,étique,miséreux,pauvre
+fameuse|Adjectif:glorieuse,célèbre,illustre
+fameusement|Adverbe:glorieusement,brillamment,splendidement
+fameux|Adjectif:éminent,distingué,insigne,renommé,réputé,important,émérite,remarquable,célèbre,illustre,glorieux,mémorable,historique,marquant,extraordinaire,inoubliable,frappant,grandiose,saillant,supérieur,magistral,excellent,incomparable,transcendant
+familial|Adjectif:domestique,parental,patriarcal,ancestral
+familiarisé|Verbe:habitué,coutumier,accoutumé,acclimaté,entraîné,endurci,abonné,client,dressé,façonné,formé,initié,apprivoisé,plié,adapté
+familiariser|Verbe:acclimater,accoutumer,adapter,apprivoiser,habituer,apaiser,calmer,dresser,dompter,charmer,séduire,domestiquer,amadouer,soumettre,éduquer,façonner,former,initier,apprendre,plier
+familiarité|Nom:bonhomie,amabilité,bonté,douceur,facilité,gentillesse,simplicité,camaraderie,intimité,amitié,fréquentation,désinvolture,liberté,effronterie,contact,pratique,assiduité,usage,voisinage,entourage,connaissance,accointances,relation,rapport,liaison,union,secret,privé,privauté,sans-gêne,caresse,promiscuité,proximité,mélange,confusion,mitoyenneté
+familier|Adjectif Nom:intime,domestique,connu,habituel,coutumier,ordinaire,normal,quotidien,simple,amical,usuel,facile,aisé,machinal,traditionnel,rituel,courant,consacré,commun,accoutumé,personnel,profond,intérieur,caché,secret,privé,particulier,liant,sociable,affable,proche,voisin,contigu,touchant,adjacent,attenant,jouxtant,limitrophe,près,rapproché
+familière|Adjectif Nom:habituelle,coutumière,ordinaire,quotidienne,normale,machinale,traditionnelle,rituelle,courante,consacrée,usuelle,commune,accoutumée,classique,usitée,orthodoxe,usée
+familistère|Nom:coopérative
+famille|Nom:foyer,maison,ménage,sang,dynastie,lignage,descendance,progéniture,généalogie,souche,parentèle,lignée,filiation,extraction,ascendance,origine,race,pedigree,groupe,association,union,réunion,attroupement,essaim,grappe,paquet,peloton,collectif,tribu,communauté,collège,parenté,postérité,maisonnée,nettoyage,règle,couple,analogie,rejetons,avenir
+famine|Nom:disette,pénurie,rareté,besoin,absence,indigence,faim,appétit,boulimie,fringale,creux,malnutrition,dénutrition
+fan|Nom:aficionado,amateur,passionné,admirateur,groupie,tifosi,fanatique,supporter
+fana|Adjectif Nom Verbe:fanatique,passionné
+fanal|Nom:lanterne,falot,feu,flambeau,phare,bougie,candélabre,chandelier,cierge,lampe,lumière,torche,balise
+fanatique|Adjectif Nom:adulateur,flatteur,louangeur,adorateur,complimenteur,courtisan,flagorneur,admirateur,idolâtre,amoureux,fana,passionné,intolérant,sectaire,exalté,énergumène,séide,autoritaire,doctrinaire,dogmatique,intransigeant,rigide,sévère,systématique,tranchant,mordu,fou,passionné
+fanatiser|Verbe:endoctriner,catéchiser,influencer,circonvenir,persuader,inspirer,conseiller,prêcher,sermonner,haranguer,exciter,échauffer,déchaîner,allumer,exalter,aiguiser,attiser,exacerber,stimuler
+fanatisme|Nom:chauvinisme,xénophobie,emballement,délire,exaltation,ferveur,flamme,fièvre,feu,frénésie,fureur,passion,intolérance,intransigeance
+fanaux|Nom:lanternes,falots,feux,flambeaux,phares
+fané|Adjectif Verbe:étiolé,affaibli,atrophié,abîmé,altéré,décati,décoloré,défraîchi,délavé,flétri,pâli,terni,vieilli,usagé
+faner|Verbe:éclore,naître,fleurir,flétrir,étioler,débiliter,altérer,décolorer,défraîchir,gâter,rider,sécher,ternir,défleurir,froisser,dessécher,tarir,racornir,déshydrater,assécher,étancher,dépérir,languir,éponger
+faneur|Nom:faucheur,faucardeur,moissonneur
+fanfare|Nom:clairon,clique,trompette,cuivres,harmonie,orchestre,orphéon,trompes,ensemble,formation,groupe,trio,quatuor,quintette,sextuor
+fanfaron|Adjectif Nom:bravache,matamore,fier-à-bras,rodomont,épateur,bluffeur,bonimenteur,crâneur,paradeur,poseur,prétentieux,frimeur,hâbleur,fat,suffisant,faraud,blagueur,brodeur,charlatan,esbroufeur,menteur,mythomane,vantard,vaniteux,avantageux,snob,bellâtre,pédant
+fanfaronnade|Nom:bravade,défi,crânerie,courage,forfanterie,hâblerie,rodomontade,exagération,galéjade,jactance,vantardise,charlatanisme,gasconnade,blague,bluff,esbroufe
+fanfaronne|Adjectif Nom Verbe:frime,esbroufe,tromperie,vantardise,bluffe,bonimente,crâne,parade,hâbleuse,blagueuse,bluffeuse,bonimenteuse,bravache,brodeuse,esbroufeuse,vantarde,menteuse,mythomane
+fanfaronner|Verbe:plastronner,hâbler,pavaner,frimer,bluffer,bonimenter,crâner,esbroufer,parader,affabuler,exagérer,inventer,mentir
+fanfreluche|Nom:babiole,jouet,amusette,gadget,broutille,frivolité,futilité,vétille,affiquet,bagatelle,bibelot,breloque,brimborion,falbala,volant
+fange|Nom:bauge,souille,boue,saleté,gadoue,bourbe,vase,limon,dépôt,tourbe,sédiment,bourbier,marais,marécage,cloaque,fondrière,ornière,décharge,ordure,détritus,immondice,excrément,déjection,vidange,débris,déchet,balayure,rebut
+fangeuse|Adjectif:boueuse,bourbeuse,crottée,marécageuse,limoneuse,vaseuse
+fangeux|Adjectif:boueux,bourbeux,crotté,marécageux,limoneux,vaseux,sale,malpropre,dégoûtant,répugnant,immonde,souillé,crasseux,maculé,encrassé
+fanion|Nom:bannière,banderole,couleurs,drapeau,enseigne,étendard,flamme,guidon,gonfanon,oriflamme,gonfalon
+fantaisie|Adjectif Nom:amourette,aventure,flirt,bluette,caprice,passade,tocade,liaison,badinage,fleurette,bizarrerie,anomalie,cocasserie,étrangeté,excentricité,boutade,mot,trait,saillie,plaisanterie,paradoxe,colifichet,babiole,bagatelle,bibelot,frivolité,futilité,gadget,imagination,humour,initiative,originalité,esprit,fantasmagorie,phantasme,fable,apologue,parabole,allégorie,fabliau
+fantaisiste|Adjectif Nom:artiste,acteur,créateur,interprète,comédien,peintre,dessinateur,sculpteur,vedette,virtuose,bohème,indépendant,insouciant,sans-souci,original,irrégulier,capricieux,amateur,dilettante,fantasque,lunatique,changeant,indécis,bizarre,follet,extravagant,inconséquent,instable,variable,farfadet,fumiste,farceur,mystificateur,plaisantin,humoriste,amuseur,caricaturiste,comique,ironiste,moqueur
+fantasmagorie|Nom:phantasme,fantaisie,féerie,attraction,divertissement,exhibition,fantastique,magie,merveille,spectacle,revue,sorcellerie,divination,géomancie,occultisme,spiritisme,thaumaturgie,théurgie,charme,enchantement,ensorcellement,envoûtement
+fantasmagorique|Adjectif:fantastique,féerique,fabuleux,prodigieux,magique,mystérieux,beau,onirique,rêvé,imaginaire,irréel,chimérique
+fantasmatique|Adjectif:hallucinatoire,hallucinogène
+fantasme|Nom Verbe:imagination,vision,divagation,élucubration,extravagance,chimère,hantise,obsession,illusion,erreur,leurre,aberration,apparence,mirage,rêve,songe,utopie,duperie,fantôme,phantasme,fantaisie,imaginaire,rêverie,songerie,cauchemar
+fantasmer|Verbe:imaginer,rêver,rêvasser,songer,aspirer,ambitionner,désirer,souhaiter,rechercher,spéculer,méditer,projeter
+fantasque|Adjectif:fantaisiste,original,bohème,irrégulier,capricieux,amateur,dilettante,lunatique,changeant,indécis,bizarre
+fantassin|Nom:bersaglier,bidasse,troufion,soldat,biffin,chiffonnier,piéton,marcheur
+fantassins|Nom:infanterie,piétons,chasseurs,tirailleurs,fusiliers
+fantastique|Adjectif Nom:abracadabrant,extravagant,saugrenu,bizarre,farfelu,extraordinaire,étonnant,cocasse,incroyable,invraisemblable,chimérique,imaginaire,irréel,utopique,illusoire,impossible,fou,faux,fantasmagorique,féerique,fabuleux,formidable,remarquable,légendaire,mythologique,mythique,fictif,prodigieux,féerie,attraction,divertissement,exhibition,fantasmagorie,magie,merveille,spectacle,revue,magique,mystérieux,beau
+fantastiquement|Adverbe:admirablement,étonnamment,remarquablement,magnifiquement,merveilleusement
+fantastiques|Adjectif:géniaux,excellents,ingénieux
+fantoche|Adjectif:marionnette,pantin,polichinelle,mannequin
+fantomatique|Adjectif:spectral,imaginaire
+fantôme|Adjectif:ectoplasme,zombie,épouvantail,spectre,croquemitaine,ogre,apparition,esprit,revenant,ombre,vision,vampire,farfadet,elfe,chimère,simulacre,phantasme,apparence,illusion,erreur,leurre,aberration,mirage,rêve,songe,utopie,duperie,fantasme,mensonge,semblant,frime,simulation,imitation,zombi,lémure
+fantômes|Adjectif:mânes,esprits,lares
+fanum|Nom:temple,ziggourat,loge,église
+fanzine|Nom:bande dessinée,bd
+faquin|Nom:coquin,gredin,fripon,bélître,maraud,vaurien,pendard,gueux,garnement,canaille,scélérat,voleur,fripouille,sacripant,chenapan,goujat,grossier,rebut,racaille,salopard
+far|Nom:flan,gâteau,crème,quiche,dariole
+faramineux|Adjectif:astronomique,incommensurable,énorme,exorbitant,colossal,démesuré,étonnant,fabuleux
+farandole|Nom Verbe:cavalcade,danse,sarabande
+faraud|Adjectif Nom:fanfaron,fiérot,prétentieux,orgueilleux
+farce|Adjectif Nom:attrape,blague,bateau,leurre,malice,piège,ruse,mystification,duperie,tromperie,bouffonnerie,joyeuseté,plaisanterie,drôlerie,arlequinade,clownerie,rigolade,batelage,comédie,spectacle,parodie,sottie,pièce,vaudeville,proverbe,saynète,sketch,burlesque,hachis,facétie,astuce,bouffe,galéjade,niche,boulette,croquette,quenelle,canular,imposture,supercherie
+farceur|Adjectif:boute-en-train,amuseur,bouffon,facétieux,goguenard,gouailleur,loustic,narquois,plaisantin,blagueur,fumiste,mystificateur,fantaisiste,amateur,humoriste,caricaturiste,comique,ironiste,moqueur,railleur,rieur,ironique,caustique,persifleur,taquin,espiègle,pitre,clown
+farceuse|Adjectif Nom:blagueuse,gouailleuse
+farci|Adjectif Nom Verbe:bourré,plein,empli,rempli,truffé,garni,chargé,complet,débordant,bondé,saturé,peuplé,occupé,repu,rassasié
+farcie|Adjectif Verbe:pleine,remplie,garnie,chargée,complète,débordante,bondée,saturée,peuplée,occupée,repue,rassasiée
+farcir|Verbe:emplir,remplir,garnir,combler,bourrer,saturer,truffer,encombrer,tasser,fourrer,entrelarder,boucher,gaver
+fard|Nom:barbouillage,artifice,grimage,maquillage,escroquerie,fraude,trafic,rimmel,mascara,kohol
+fard à joues|?:blush
+fardant|Verbe:colorant,tinctorial,couleur,coloriant,teintant,teignant
+fardé|Adjectif Verbe:maquillé,grimé
+fardeau|Nom:charge,embarras,fonction,caricature,assaut,empile,colis,bagage,paquet,envoi,marchandise,sac,valise,ballot,caisse,malle,faix,poids,surcharge,responsabilité
+farder|Verbe:maquiller,grimer,fausser,déformer,dénaturer,altérer,falsifier,fabriquer,contrefaire,truquer,travestir,pervertir,déguiser,tricher,camoufler,masquer,dissimuler,voiler,cacher,recouvrir,pomponner,bichonner,bouchonner,astiquer,toiletter,soigner,poudrer,saupoudrer,enfariner
+fardier|Nom:triqueballe,voiture,véhicule,attelage,camion,carriole,chariot,charrette,berline,cabriolet,coupé,fourgon,wagon,train
+fardoches|Nom:broussailles
+farfadet|Nom:elfe,génie,lutin,djinn,gnome,follet,fantôme,apparition,spectre,esprit,revenant,ombre,vision,vampire,chimère,simulacre,phantasme,apparence,changeant,extravagant,fantaisiste,inconséquent,instable,lunatique,variable
+farfelu|Adjectif Nom:abracadabrant,extravagant,saugrenu,bizarre,fantastique,extraordinaire,étonnant,cocasse,incroyable,invraisemblable,byzantin,raffiné,subtil,compliqué,entortillé,futile,oiseux,pédant,tarabiscoté
+farfouiller|Verbe:fureter,trifouiller,fourrager,fouiller,tripatouiller,tripoter,bouleverser
+faribole|Nom Verbe:baliverne,sornette,niaiserie,sottise,billevesée,futilité,bourde,calembredaine,fadaise,puérilité,bagatelle
+farigoule|Nom:thym,serpolet
+farinacé|Adjectif:farineux,féculent
+farine|Nom:fécule,maïzena,recoupette
+fariner|Verbe:saupoudrer,poudrer
+farineux|Adjectif Nom:farinacé,féculent
+farlouse|Nom:pipit
+farniente|Nom Verbe:oisiveté
+farouche|Adjectif:exclusif,spécial,spécifique,propre,personnel,particulier,unique,jaloux,égoïste,entier,buté,étroit,exclusive,spéciale,personnelle,particulière,jalouse,entière,étroite,sauvage,indompté,ombrageux,fier,timide,asocial,misanthrope,dur,torve,tenace,ferme,intraitable,désagréable,intransigeant,raide,revêche,acariâtre,inébranlable,fauve,craintif,brut
+farouchement|Adverbe:âprement,rudement,durement,brutalement,sauvagement
+farsi|?:iranien,persan
+fascia|Nom:aponévrose
+fascicule|Nom:brochure,cahier,libelle,livraison,livre,livret,opuscule,plaquette,publication,écrit,ouvrage,œuvre,imprimé,édition,volume,album
+fascinant|Adjectif Verbe:attachant,captivant,prenant,intéressant,attirant,séduisant,attrayant,touchant,curieux,reliant,charmant,plaisant,enchanteur,agréable,ravissant,gracieux,piquant,ensorcelant,prestigieux,glorieux,prodigieux,admirable,renommé,renversant,extraordinaire,éblouissant
+fascinateur|Adjectif Nom:charmeur
+fascination|Nom:attirance,attrait,attraction,appétit,tentation,envie,penchant,propension,désir,préférence,éblouissement,étonnement,émerveillement,surprise,inspiration,compréhension,hypnose,hypnotisme,magie,magnétisme,aimantation
+fascine|Nom Verbe:fagot,javelle,falourde,fagotin,ligot,bourrée,cotret,margotin
+fasciné|Verbe:ébahi,abasourdi,ahuri,déconcerté,décontenancé,ébaubi,éberlué,ébouriffé,émerveillé,étonné,interdit,médusé,pétrifié
+fasciner|Verbe:charmer,enchanter,ensorceler,attirer,ravir,séduire,captiver,plaire,enivrer,griser,ébahir,abasourdir,étonner,méduser,stupéfier,surprendre,interloquer,émerveiller,éblouir,magnétiser,aimanter,hypnotiser,satisfaire,agréer,contenter,convenir,amuser,intéresser,réjouir,sourire
+fascisme|Nom:monocratie,dictature,absolutisme,monarchie
+faseiller|Verbe:faseyer,ralinguer
+faseyer|Verbe:faseiller,ralinguer
+fashion|?:chic,smart,usage,pratique,manière,façon
+faste|Adjectif Nom:apparat,pompe,étalage,éclat,cérémonial,ostentation,solennité,luxe,cortège,favorable,opulence,magnificence,splendeur,somptuosité
+fast-food|Nom:restovite,prêt à manger,snack-bar,cafétéria,snack
+fastidieuse|Adjectif:ennuyeuse,monotone,rébarbative,lassante,insipide,soporifique,fade,pénible,somnifère,endormante,contrariante,inopportune
+fastidieusement|Adverbe:ennuyeusement,péniblement
+fastidieux|Adjectif:assommant,embêtant,casse-pieds,fatigant,ennuyeux,accablant,tuant,désagréable,cognant,abasourdissant,monotone,rébarbatif,lassant,insipide,soporifique,fade,pénible,somnifère,endormant,contrariant,inopportun,laborieux,lancinant,piquant
+fastoche|?:aisé,commode,possible,enfantin,élémentaire,simple
+fastueuse|Adjectif:luxueuse,opulente,magnifique,splendide,princière,royale,somptueuse,éclatante,riche,abondante,confortable
+fastueusement|Adverbe:largement,amplement,copieusement,abondamment,suffisamment,beaucoup,généreusement,richement,luxueusement,magnifiquement,somptueusement,princièrement
+fastueux|Adjectif:éclatant,étincelant,éblouissant,flamboyant,brillant,rutilant,rayonnant,illustre,magnifique,glorieux,luxueux,riche,coloré,somptueux,beau,splendide,ostentatoire,pompeux,opulent,princier,royal,abondant,confortable,aisé,prospère,nanti,fortuné,florissant,souverain,régalien,sardanapalesque,luxurieux,majestueux,superbe
+fat|Adjectif Nom:bellâtre,hâbleur,fanfaron,matamore,prétentieux,suffisant,sot,vaniteux,avantageux,vain,poseur,snob,niais,imbu,infatué,pénétré,orgueilleux,outrecuidant,présomptueux,audacieux,affecté,fier,arrogant,pédant,satisfait
+fatal|Adjectif:inévitable,funeste,fatidique,forcé,inéluctable,obligé,mortel,meurtrier,sinistre,catastrophique,navrant,tragique,malheureux,affligeant,calamiteux,nocif,néfaste,nuisible,obligatoire,immanquable,assuré,indispensable,infaillible,irrémédiable,irréparable,incurable,perdu,létal,mortifère,lugubre,absolu,complet
+fatalement|Adverbe:forcément,certainement,inéluctablement,inévitablement
+fatalisme|Nom:déterminisme,causalité,abandon,acceptation,passivité,renoncement,résignation
+fataliste|Adjectif Nom:déterministe,résigné,insouciant,insoucieux,indifférent,oublieux,imprévoyant,négligent,indolent,frivole,étourdi,léger,insoucieuse,insouciante,indifférente,oublieuse,imprévoyante,négligente,indolente,étourdie,légère
+fatalité|Nom:adversité,malheur,accident,obstacle,infortune,épreuve,malchance,misère,détresse,contrariété,destin,destinée,sort,fatum,malédiction,prédestination,hasard,fortune,coïncidence,aléa,risque,chance,danger,veine,aubaine,occasion,occurrence,dessein,calamité,catastrophe,désastre,drame,peine,revers,chagrin,affliction
+fatidique|Adjectif:fatal,forcé,inéluctable,obligé
+fatigant|Adjectif:assommant,embêtant,casse-pieds,ennuyeux,fastidieux,accablant,tuant,désagréable,cognant,abasourdissant,pénible,laborieux,lassant,harassant,épuisant,exténuant,écrasant,éreintant,excédant,rude,ennuyant,importun,fâcheux,gêneur,intrus,indiscret,embarrassant,encombrant,envahissant,agaçant,obsédant,excédent,inopportun,suant,crevant,vannant,abrutissant,déprimant,énervant,usant
+fatiguant|Verbe:esquintant,éreintant,abîmant,crevant,surmenant,lassant,ennuyant,épuisant
+fatigue|Nom Verbe:abattement,accablement,exonération,apathie,prostration,asthénie,adynamie,courbature,lassitude,ankylose,crampe,ennui,mélancolie,désœuvrement,dégoût,tristesse,morosité,tracas,souci,contrariété,embarras,tourment,éreintement,critique,épuisement,anéantissement,surmenage,faiblesse,alanguissement,essoufflement,harassement,peine,chagrin,attriste,besogne
+fatigué|Adjectif Verbe:anémié,épuisé,pâle,étiolé,asthénique,apathique,adynamique,blasé,lassé,rassasié,dégoûté,désabusé,insensible,indifférent,sceptique,blindé,cuirassé,courbatu,courbaturé,éreinté,échiné
+fatiguer|Verbe:affaiblir,amollir,ramollir,amoindrir,décliner,baisser,faiblir,dépérir,débiliter,dégénérer,ahaner,essouffler,peiner,souffler,alanguir,endormir,relâcher,blaser,dégoûter,désabuser,lasser,rassasier,soûler,courbaturer,ankyloser,embêter,ennuyer,déranger,contrarier,agacer,importuner,assommer,barber,éreinter,accabler,briser,épuiser,exténuer,harasser,esquinter
+fatras|Nom:bric-à-brac,attirail,bagage,bazar,barda,fourbi,chaos,bouleversement,confusion,désordre,tohu-bohu,trouble,cataclysme,incohérence,mêlée,cohue,amas,fouillis,monceau,tas,amoncellement
+fatuité|Nom:autosatisfaction,infatuation,suffisance,orgueil,vanité,prétention,jactance,gloriole,morgue,ostentation,dédain,arrogance,fierté,outrecuidance,présomption,importance,audace,aplomb,impertinence,effronterie
+fatum|Nom:fatalité,destin,destinée,sort,malédiction,prédestination
+faubourg|Nom:arrondissement,quartier,district,secteur,banlieue,environs,périphérie,alentours,ceinture
+faucard|Nom:faux
+faucardeur|Nom:faucheur,faneur,moissonneur
+fauchage|Nom:fauchaison,fenaison,moisson
+fauchaison|Nom:fauchage,fenaison,moisson
+faucher|Verbe:couper,coucher,prendre,filouter,chaparder,escroquer,tricher,voler,moissonner,récolter,amasser
+fauchet|Nom:râteau,rouable
+faucheur|Nom:faneur,faucardeur,moissonneur
+faucheuse|Nom:lieuse,botteleuse
+faucheux|Nom:arachnide,araignée,scorpion,acarien,argyronète,épeire,lycose,mygale,tarentule,tégénaire
+fauchon|Nom:faucille,faux,serpe
+faucille|Nom:croissant,graduel,grandissant,progressif,poussant,faux,serpe,fauchon,hachette,serpette,vouge,ébranchoir
+faucon|Nom:épervier,filet,crécerelle,gerfaut,rapace,émouchet,émerillon,hobereau,lanier
+fauconnerie|Nom:affaitement,volerie
+faufil|Nom:bâti
+faufiler|Verbe:coudre,bâtir,monter,ourler,raccommoder,rapiécer,ravauder,repriser,surfiler,surjeter
+faune|Nom:animal,bestial,brutal,grossier,instinctif,bête,bestiole,créature,bétail,gibier,égipan,bêtes,venaison,satyre,chèvre-pied,sylvain
+faussaire|Nom:contrefacteur,falsificateur,escroc,fabricateur,faux-monnayeur,tricheur,fraudeur,filou,trompeur,menteur,tricheuse,fraudeuse,falsificatrice,trompeuse,menteuse
+fausse|Adjectif Verbe:feinte,fictive,imaginaire,simulée,ruse,berne,dupe,trompe,inventée,allégorique,fabuleuse,supposée,irréelle,chimérique,inexistante,vaine,fantastique,illusoire
+faussé|Verbe:disloqué,déboîté,désarticulé,démantibulé,démis,démanché,luxé,désossé,démoli,brisé,cassé
+fausse couche|?:avortement
+faussement|Adverbe Nom:artificiellement,arbitrairement,erronément,à tort,indûment,inexactement,mensongèrement,fictivement,absurdement,irréellement,incorrectement,trompeusement,perfidement
+fausse note|?:couac
+fausse oronge|?:tue-mouche,insecticide
+fausser|Verbe:bosseler,abîmer,bossuer,cabosser,déformer,marteler,disloquer,déboîter,désarticuler,démantibuler,démettre,démancher,luxer,désosser,démolir,briser,casser,falsifier,altérer,maquiller,dénaturer,travestir,défigurer,corrompre,truquer,farder,fabriquer,contrefaire,pervertir,grimer,déguiser,tricher,camoufler
+fausse-renoncule|?:ficaire,éclairette
+fausseté|Nom:erreur,méprise,égarement,fourvoiement,errements,faute,lapsus,étourderie,gaffe,inadvertance,illusion,coquille,bévue,duplicité,fourberie,hypocrisie,escobarderie,sournoiserie,tromperie,artifice,mensonge,escroquerie,trahison,traîtrise,ruse,déloyauté,dissimulation,tartuferie,imposture,pharisaïsme,simagrée,mascarade,feinte,comédie,inexactitude,contresens,imperfection,impropriété,paralogisme
+fausse teigne des ruches|?:gallérie
+fautant|Verbe:peccable,péchant
+faute|Nom Verbe:barbarisme,impropriété,incorrection,solécisme,vulgarisme,bévue,bêtise,erreur,étourderie,méprise,gaffe,impair,maladresse,sottise,boulette,stupidité,inadvertance,distraction,crime,forfait,délit,infraction,mal,assassinat,péché,monstruosité,infamie,atrocité,homicide,meurtre,culpabilité,responsabilité,égarement,fourvoiement,errements,fausseté,lapsus,illusion,coquille,manque
+fauter|Verbe:pécher
+fautes|Nom Verbe:errata,erreurs
+fauteuil|Nom:bergère,pâtre,siège,canapé,causeuse,cabriolet,berceuse,chaire,trône,rocking-chair
+fauteur|Nom:boutefeu,agitateur,meneur,excitateur,incitateur,instigateur,complice,provocateur
+fautif|Adjectif Nom:contrevenant,coupable,transgresseur,transgressant,désobéissant,blâmable,délinquant,condamnable,délictueux,répréhensible,punissable,erroné,faux,inexact,incorrect,pécheur
+fautive|Adjectif Nom:pécheresse,coupable
+fauve|Adjectif Nom:carnassier,félidé,félin,léopard,lion,panthère,tigre,kaki,brun,chamois,grège,marron,verdâtre,plaquemine,roussâtre,roux,sauvage,farouche,indompté,craintif,brut,âpre,abandonné,inhabité,désert,solitaire
+fauvette|Nom:passerinette,phragmite,rousserolle,traîne-buisson
+fauvette des marais|?:rousserolle,fauvette des roseaux
+fauvette des roseaux|?:rousserolle,fauvette des marais
+faux|Adverbe Adjectif Nom Verbe:apocryphe,inauthentique,suspect,supposé,artificiel,simulé,fabriqué,feint,factice,imité,contrefait,inventé,truqué,affecté,chimérique,imaginaire,irréel,utopique,illusoire,invraisemblable,impossible,fou,fantastique,contraint,forcé,outré,embarrassé,erroné,inexact,fautif,incorrect,postiche,fallacieux,trompeur,insidieux,mensonger,fourbe,perfide,hypocrite,spécieux
+faux acacia|?:robinier
+faux anis|?:aneth,fenouil bâtard,fenouil jaune
+faux ébénier|?:cytise
+faux-filet|Nom:contre-filet
+faux-fuyant|Nom:atermoiement,ajournement,délai,remise,retard,hésitation,tergiversation,échappatoire,excuse,fuite,pirouette,prétexte
+faux jumeau|?:bivitellin,dizygote
+faux liseron|?:renouée,sarrasin
+faux-monnayeur|Nom:faussaire,contrefacteur,escroc,fabricateur,falsificateur
+faux pistachier|?:staphylier
+faux platane|?:érable,sycomore
+faux-semblant|Nom:chichi,recherche,pose,mièvrerie,hypocrisie,comédie,simulation,affectation
+faux séné|?:baguenaudier,baguenaude,mâcheur
+faux soleil|?:parhélie,parélie
+favela|Nom:bidonville,baraquement
+faveur|Nom:aumône,don,offrande,obole,charité,bienfait,libéralité,assistance,auspice,égide,patronage,tutelle,influence,direction,férule,protection,bénédiction,grâce,abondance,chance,bonheur,prospérité,succès,bénéfice,gain,profit,boni,revenu,rapport,excédent,avantage,privilège,récompense,cadeau,largesse,secours,bonté,munificence,présent,service
+faveurs|Nom:bienveillance,indulgence,mansuétude,humanité,complaisance,débonnaireté,obligeance,amabilité,affabilité,cordialité,grâce,altruisme,douceur,bonté
+favorable|Adjectif:approbateur,approbatif,consentant,affirmatif,bénéfique,avantageux,bienfaisant,heureux,salutaire,bienveillant,accueillant,affable,aimable,amical,brave,bon,débonnaire,compréhensif,gentil,indulgent,ouvert,prévenant,disposé,prêt,faste,propice,convenable,opportun,clément,indiqué,utile,expédient
+favorablement|Adverbe:avantageusement,positivement,heureusement,bien
+favori|Adjectif:chouchou,préféré,rouflaquette,privilégié,élu,choisi,attitré,accroche-cœur,patte
+favorisé|Nom Verbe:souri,ri,plaisanté,plu,agréé,amusé,moqué
+favoriser|Verbe:avantager,privilégier,aider,gratifier,doter,faciliter,permettre,protéger,encourager,pousser,servir,soutenir,allouer,accorder,récompenser,douer,nantir,pourvoir,honorer,préférer,distinguer,choisir,estimer,élire,pencher,incliner,adopter,chérir,seconder,assister,collaborer,coopérer,secourir,appuyer,donner,débiter,présenter
+favorite|Adjectif Nom:préférée,gâtée,privilégiée,chouchou,élue,choisie,mignonne
+favoritisme|Nom:partialité,népotisme,injustice,préférence,clientélisme,faveur,prédilection,privilège,attirance,choix,option,élection,acceptation
+fax|?:télécopie,télécopieur,téléfax
+faxer|?:télécopier
+fayard|Nom:hêtre
+fayot|Nom:haricot,flageolet,mangetout,zélé,godillot
+fazenda|Nom:estancia,hacienda,latifundium
+fazendas|?:latifundia
+féal|Adjectif Nom:dévoué,fidèle,loyal,partisan
+fébrifuge|Adjectif Nom:antipyrétique
+fébrile|Adjectif:anxieux,inquiet,angoissé,soucieux,fiévreux,énervé,nerveux,agité,excité,tourmenté,passionné
+fébrilement|Adverbe:fiévreusement
+fébrilité|Nom:anxiété,angoisse,inquiétude,préoccupation,souci,tourment,précipitation,agitation,énervement,empressement,nervosité
+fécal|Adjectif:excrémentiel
+fèces|Nom:excrément,excrétion,déchet,résidu,déjections,selle,ordure,excréments
+fécond|Adjectif:prolifique,créateur,inventif,imaginatif,productif,généreux,fertile,fructueux,fructifiant,abondant,riche,avantageux,rentable,profitable,lucratif,utile,gras,épais,gros,dodu,bouffi,corpulent,charnu,étoffé,fort,obèse,plantureux,replet,rond,ventru,huileux,visqueux,poisseux,gluant,obscène,licencieux,graveleux,graisse,créatif,ingénieux
+fécondable|Adjectif:fertilisable
+fécondant|Adjectif Verbe:fécondateur,productif
+fécondateur|Adjectif:fécondant,productif
+fécondation|Nom:allogamie,pollinisation,conception,création,grossesse,génération,insémination,reproduction
+féconde|Adjectif Verbe:inventive,créative,ingénieuse,fertile,industrieuse
+féconder|Verbe:engrosser,engendrer,fertiliser,amender,germer,pousser
+fécondité|Nom:exubérance,abondance,surabondance,débordement,luxuriance,plénitude,épanouissement,richesse,opulence,faconde,volubilité,exagération,prolixité,fertilité,prolificité,générosité,prodigalité,productivité,rendement,inventivité,créativité,imagination
+fécule|Nom Verbe:amidon,apprêt,pois,colle,farine,maïzena,recoupette,sagou,tapioca
+féculent|Adjectif Nom Verbe:farineux,farinacé
+fédéral|Adjectif Nom:confédéral,communautaire
+fédérateur|Adjectif:unificateur,réunificateur,intégrateur,fédératif
+fédératif|Adjectif:communautaire,collectif,unificateur,fédérateur
+fédération|Nom:confédération,union,alliance,ligue,association,coalition,société,syndicat
+fédéré|Adjectif Nom Verbe:allié,communard
+fédérer|Verbe:affilier,allier,assembler,associer,coaliser,confédérer,liguer,rassembler,réunir,unir,fusionner,marier,annexer,apparier,coupler,souder,enchaîner
+fée|Nom:enchanteresse,magicienne,devineresse,sibylle,sirène
+feed-back|?:bouclage,fermeture,autorégulation,contre-réaction,rétroaction,contrecoup,réaction
+feeling|?:flair,clairvoyance,perspicacité,intuition,instinct
+féerie|Nom:attraction,divertissement,exhibition,fantasmagorie,fantastique,magie,merveille,spectacle,revue
+féerique|Adjectif:bel,adorable,admirable,brillant,charmant,céleste,délicat,divin,délicieux,élégant,éclatant,enchanteur,exquis,belle,brillante,charmante,délicate,divine,délicieuse,éblouissante,élégante,éclatante,exquise,dionysiaque,bacchanale,dionysies,enthousiasmant,fantasmagorique,fantastique,fabuleux,légendaire,mythologique,mythique,chimérique,imaginaire,irréel,fictif,prodigieux,incroyable,extraordinaire
+fée verte|?:absinthe,armoise
+feignant|Adjectif Nom Verbe:mou,oisif,fainéant,indolent,négligent,nonchalant,traînard,simulant
+feindre|Verbe:contrefaire,imiter,fabuler,affabuler,arranger,broder,fabriquer,forger,insinuer,mentir,simuler,mystifier,abuser,tromper,inventer,blaguer,calomnier,affecter,jouer,prétexter,paraître
+feint|Adjectif Verbe:artificiel,simulé,fabriqué,factice,faux,imité,contrefait,inventé,truqué,affecté,difforme,falsifié,fictif,imaginaire,irréel,chimérique,utopique,mental,mythique,fabuleux,légendaire,fantastique,littéraire,contraint
+feinte|Adjectif Nom Verbe:dissimulation,ruse,hypocrisie,déguisement,sournoiserie,esquive,évitement,fausse,fictive,imaginaire,simulée,berne,dupe,trompe,duplicité,fausseté,fourberie,tartuferie,imposture,pharisaïsme,simagrée,mensonge,tromperie,mascarade,comédie,astuce,artifice,rouerie,matoiserie,malice,finasserie,manœuvre,stratagème,habileté,simulation,fiction,duperie,falsification,attrape,mystification
+feinter|Verbe:berner,duper,tromper,piéger,prendre,attraper,posséder,saisir,coincer,leurrer,entortiller
+fêlé|Adjectif Nom Verbe:fou
+fêler|Verbe:fendre,couper,disjoindre,craqueler,fendiller,fissurer,lézarder,crevasser,gercer,cliver,diviser,entrouvrir,tailler
+félibre|Nom:écrivain,auteur,romancier,historien,grammairien,librettiste,biographe,pamphlétaire,commentateur,exégète,glossateur,scoliaste,journaliste,poète,aède,rhapsode,versificateur,chantre,chansonnier,barde,chanteur,troubadour,trouvère,ménestrel,jongleur
+félicitation|Nom:compliment,louange,panégyrique,encensement,approbation,discours,éloge,apologie,dithyrambe,glorification,congratulations,applaudissement,flatterie,oraison,encens
+félicitations|Nom:congratulations,bravos,compliments
+félicité|Nom Verbe:béatitude,extase,bonheur,euphorie,contentement,bien-être,quiétude,satisfaction,chance,aise,ravissement,joie,plaisir,assouvissement,vision,transport,contemplation,exaltation,émerveillement,loué,cédé
+féliciter|Verbe:complimenter,applaudir,approuver,congratuler,flatter,glorifier,louer,vanter,célébrer,exalter,rehausser,préconiser,prôner,prêcher
+félidé|Nom:fauve,carnassier,félin,léopard,lion,panthère,tigre
+félin|Adjectif Nom:chat,matou,minet,fauve,carnassier,félidé,léopard,lion,panthère,tigre
+fellah|Nom:paysan
+félon|Adjectif:traître,infidèle,déloyal,parjure,renégat,scélérat,perfide,coquin,bandit,fripon,délateur,trompeur,fourbe
+félonie|Nom:forfaiture,trahison,traîtrise,infidélité
+félonne|Adjectif Nom:traîtresse,renégate,délatrice,infidèle,trompeuse,fourbe,perfide,déloyale
+fêlure|Nom:fente,fissure,coupure,lézarde,rainure,strie,gerçure,craquelure,faille,estafilade,entaille,incision,déchirure,fracture,bris,cassure,rupture,blessure,lésion,plaie
+femelle|Adjectif Nom:efféminé,féminin
+féminin|Adjectif:femelle
+féminisant|Adjectif Verbe:dévirilisant
+féminiser|Verbe:déviriliser,efféminer,châtrer,émasculer
+féminité|Nom:féminitude
+féminitude|Nom:féminité
+femme|Nom:compagne,camarade,amie,créature,homme,personne,épouse,conjoint,dame,mère,sœur,demoiselle,fille,matrone,ménagère,héroïne,sirène,déesse,nymphe,égérie,lady,accoucheuse,régulière,légitime
+femme de chambre|?:chambrière,camérière,camériste,servante,domestique,soubrette
+femme de lettres|?:gendelettre,homme de lettres,écrivain
+fémoral|Adjectif:crural
+fémur|Nom:hanche,croupe,flanc,reins
+fenaison|Nom:fauchaison,fauchage,moisson
+fendage|Nom:clivage,division,sciage
+fendillé|Adjectif Verbe:craquelé,crevassé,desséché,fendu,fissuré,gercé,lézardé,ouvert
+fendillement|Nom:craquelage,craquèlement,craquelure,fissure,gerçure,lézarde,crevasse,féralies,fendiller,fendre,fendu,fenêtre,fenil,fennec,fenouil,fente,fenugrec,fissuration
+fendiller|Verbe:craqueler,crevasser,fendre,fissurer,gercer,lézarder,fêler,couper,disjoindre,cliver,diviser,entrouvrir,tailler,féralies,fendillement,fendu,fenêtre,fenil,fennec,fenouil,fente,fenugrec
+fendre|Verbe:cliver,séparer,diviser,crevasser,craqueler,fendiller,fissurer,gercer,lézarder,fêler,couper,disjoindre,entrouvrir,tailler,féralies,fendillement,fendu,fenêtre,fenil,fennec,fenouil,fente,fenugrec,scier,débiter,découper,refendre,tronçonner
+fendu|Adjectif Nom Verbe:bifide,partagé,craquelé,crevassé,desséché,fendillé,fissuré,gercé,lézardé,ouvert,féralies,fendillement,fendiller,fendre,fenêtre,fenil,fennec,fenouil,fente,fenugrec
+fenêtre|Nom Verbe:jour,ouverture,baie,croisée,lucarne,vasistas,tabatière,lunette,soupirail,judas,guichet,hublot,sabord,féralies,fendillement,fendiller,fendre,fendu,fenil,fennec,fenouil,fente,fenugrec,imposte,œil-de-bœuf,faîtière
+fenil|Nom:grange,grenier,féralies,fendillement,fendiller,fendre,fendu,fenêtre,fennec,fenouil,fente,fenugrec,bâtiment,hangar,magasin,pailler,remise,resserre,silo,comble,mansarde,galetas,entrepôt,dock,hall,abri
+fennec|Nom:renard des sables,féralies,fendillement,fendiller,fendre,fendu,fenêtre,fenil,fenouil,fente,fenugrec,renard,goupil
+fenouil|Nom:anis,pastis,criste-marine,crithme,perce-pierre,salicorne,aneth,féralies,fendillement,fendiller,fendre,fendu,fenêtre,fenil,fennec,fente,fenugrec
+fenouil bâtard|?:aneth,faux anis,fenouil jaune
+fenouil jaune|?:aneth,fenouil bâtard,faux anis
+fente|Nom:commissure,jonction,joint,ouverture,pli,repli,crevasse,lézarde,fissure,cassure,craquelure,anfractuosité,entaille,faille,fondrière,engelure,gerçure,encoche,coupure,échancrure,rainure,rayure,raie,sillon,brèche,incision,blessure,balafre,marque,entrebâillement,entrouverture,excavation,antre,aven,caverne,cavité,concavité,vide,trou,évidement
+fenugrec|Nom:féralies,fendillement,fendiller,fendre,fendu,fenêtre,fenil,fennec,fenouil,fente,trigonelle,mélilot
+féodal|Adjectif Nom:archaïque,moyenâgeux,seigneurial
+féodalité|Nom:chevalerie,noblesse,Moyen Âge,abus
+fer|Nom:acier,fonte,métal,forceps,lame,lamelle
+féra|Nom:corégone,palée
+féralies|Nom:fendillement,fendiller,fendre,fendu,fenêtre,fenil,fennec,fenouil,fente,fenugrec,toussaint
+ferblanterie|Nom:quincaillerie,monnaie
+ferblantier|Nom:quincaillier
+férié|Adjectif:chômé
+férir|Verbe:frapper
+ferler|Verbe:replier
+fermage|Nom:bail,contrat,convention,location,amodiation,commandite,affermage,louage,loyer,métayage,redevance,terme,cession,leasing,réservation,métairie
+fermail|Nom:agrafe,attache,fibule,broche,fermoir,fermeture,crampon,accroche,épingle,boucle,crochet,loquet,serrure,verrou
+fermant|Adjectif Verbe:finissant,terminal,occlusif,obstructif
+fermante|Adjectif:obstructive,occlusive
+fermaux|Nom:agrafes
+ferme|Adverbe Adjectif Nom Verbe:affirmatif,catégorique,positif,barre,tige,baguette,barreau,tringle,levier,axe,épar,traverse,bâton,borderie,métairie,closerie,domaine,consistant,solide,épais,cohérent,dur,copieux,coriace,plantureux,endurant,résistant,infatigable,patient,éprouvé,stoïque,résigné,persévérant,énergique,actif,décidé,résolu,courageux,déterminé,volontaire
+fermé|Adjectif Nom Verbe:boutonné,attaché,fixé,assuré,enfermé,serré,emprisonné,obstrué,bouché,comblé,engorgé,operculé,couvert
+fermement|Adverbe:solidement,strictement,fortement,vigoureusement,très,inflexiblement,rigoureusement
+ferment|Nom Verbe:levain,levure,moisissure,bacille,enzyme,champignon,pourriture
+fermentable|Adjectif:biodégradable,fermentescible
+fermentant|Adjectif Verbe:levant,orient,est,élevant
+fermentation|Nom:bouillonnement,ébullition,effervescence,échauffement,travail,vinification,cuvage,cuvaison
+fermenté|Adjectif Verbe:levé,haussé,dressé,élevé
+fermenter|Verbe:bouillir,chauffer,lever,travailler,gonfler,mijoter,élever
+fermentescible|Adjectif:fermentable,biodégradable
+fermer|Verbe:barrer,rayer,barricader,arrêter,bloquer,boucher,clore,clôturer,colmater,obstruer,retenir,terminer,entourer
+fermeté|Nom:airain,bronze,consistance,dureté,solidité,stabilité,courage,bravoure,résolution,cran,sang-froid,énergie,vaillance,valeur,crânerie,hardiesse,héroïsme,intrépidité,témérité,entaille,détermination,décision,limitation,volonté,caractérisation,définition,spécification,ténacité,endurance,patience,résistance,invulnérabilité,rénitence,trempe,force,assurance,constance,impassibilité,autorité,inflexibilité
+fermette|Nom:ferme,métairie,mas,maisonnette
+fermeture|Nom:agrafage,accrochage,fixation,agrafe,attache,fibule,broche,fermoir,fermail,crampon,accroche,épingle,barrage,barrière,obstacle,obstruction,digue,écran,empêchement,clôture,palissade,haie,borne,mur,fossé,séparation,grille,parapet,balustrade,bouchage,obturation,occultation,bouchon,tampon,cabochon,bonde,bouclage,feed-back,boutonnage,enceinte
+fermier|Adjectif Nom:agriculteur,cultivateur,éleveur,planteur,horticulteur,maraîcher,arboriculteur,laboureur,paysan,métayer,closier,colon,colonisateur,pionnier,exploitant,cultivant,locataire,preneur,campagnard,rural,tenancier,gérant,patron
+fermière|Adjectif Nom:exploitante,cultivatrice,métayère,tenancière,gérante,patronne
+fermoir|Nom:agrafe,attache,fibule,broche,fermail,fermeture,crampon,accroche,épingle,boucle,crochet,loquet,serrure,verrou
+féroce|Adjectif:cruel,barbare,dur,méchant,cruelle,dure,méchante,impitoyable,inhumain,sanguinaire,sauvage,cannibale,implacable,atroce,monstrueux,insensible,inexorable,inflexible,terrible,rigoureux,acharné,intraitable,endurci,accablant,irrésistible,abominable,affreux,bestial,diabolique,immonde,infernal,mauvais,odieux,inhumaine,affreuse,bestiale,infernale,mauvaise,odieuse,monstrueuse
+férocement|Adverbe:brutalement,cruellement,violemment,affreusement,atrocement,durement,méchamment,rudement,inhumainement,monstrueusement,sauvagement
+férocité|Nom:barbarie,atrocité,bestialité,brutalité,cruauté,sauvagerie,brusquerie,grossièreté,inhumanité,violence,dureté,sadisme,monstruosité,tyrannie,insensibilité,lubricité,luxure,perversion
+ferrade|Nom:marquage
+ferrage|Nom:ferrement,ferrure,penture,charnière,ferronnerie,serrure
+ferraille|Nom Verbe:brocante,antiquités,friperie,chine,fripes,occasions,vieilleries,mitraille,argent,projectile
+ferrailler|Verbe:escrimer,batailler,combattre,brétailler
+ferrailleur|Nom:bretteur,escrimeur,brocanteur,antiquaire,fripier,chineur,camelot,chiffonnier,casseur,épéiste,fleurettiste,sabreur,spadassin,duelliste
+ferré|Adjectif Verbe:bardé,paré,protégé,broché,pêché,attrapé,appâté,amorcé
+ferrement|Nom:ferrage,ferrure,penture,charnière,ferronnerie,serrure
+ferrer|Verbe:brocher,capturer,pêcher,attraper,appâter,amorcer
+ferret|Nom:hématite,limonite
+ferrite|Nom:austénite
+ferronnerie|Nom:chaudronnerie,serrurerie,ferrure,charnière,penture,serrure,ferrement,ferrage
+ferronnier|Nom:chaudronnier,forgeron,serrurier
+ferroutage|Nom:railroute
+ferrure|Nom:ferrage,ferrement,penture,charnière,ferronnerie,serrure
+ferry|Nom:car-ferry,ferry-boat
+ferry-boat|Nom:bac,car-ferry,transbordeur,traversier,ferry
+ferté|?:bastide,forteresse,redoute
+fertile|Adjectif:arable,cultivable,labourable,fécond,prolifique,créateur,inventif,imaginatif,productif,généreux,fructueux,fructifiant,abondant,riche,gras,épais,gros,dodu,bouffi,corpulent,charnu,étoffé,fort,obèse,plantureux,replet,rond,ventru,huileux,visqueux,poisseux,gluant,obscène,licencieux,graveleux,graisse,créatif,ingénieux,industrieux,inventive
+fertilisable|Adjectif:fécondable
+fertilisant|Adjectif Nom Verbe:engrais,amendement,apport,compost,fertilisation,fumier,fumure,guano,limon,marne,poudrette,purin,terreau
+fertilisation|Nom:engrais,amendement,apport,compost,fertilisant,fumier,fumure,guano,limon,marne,poudrette,purin,terreau,bonification,engraissement,enrichissement,marnage,limonage,pollinisation
+fertiliser|Verbe:amender,féconder,terreauter
+fertilité|Nom:fécondité,prolificité,abondance,générosité,prodigalité,productivité,rendement,richesse
+féru|Adjectif:enthousiaste,engoué,passionné,chaud
+férule|Nom:auspice,égide,patronage,tutelle,influence,direction,protection,faveur,bâton,trique,gourdin,matraque,pieu,canne,béquille,piolet,manche,hampe,verge,règle,sceptre,baguette
+fervent|Adjectif Nom:ardent,brûlant,enflammé,embrasé,flamboyant,incandescent,lumineux,exalté,amoureux,passionné,chaleureux,amical,empressé,enthousiaste,pressant,vif,véhément,dévot,pieux,religieux,mystique,bigot,emporté,transporté,ravi,excité,épris,fanatique,avide
+fervente|Adjectif Nom:dévotieuse,pieuse,religieuse,mystique,bigote
+ferveur|Nom:adoration,culte,vénération,dévotion,piété,respect,admiration,amour,passion,extase,penchant,sentiment,affection,béguin,ardeur,flamme,tendresse,chaleur,enthousiasme,exaltation,vitalité,emportement,empressement,emballement,violence,courage,attachement,zèle,soin,dévouement,mysticisme,fanatisme,délire,fièvre,feu,frénésie,fureur,élan,enchantement,communion
+fesse|Nom Verbe:fessier,derrière,fondement,postérieur,séant,siège
+fessée|Nom Verbe:correction,fustigation
+fesse-mathieu|?:avare
+fesser|Verbe:corriger,cravacher,étriller,flageller,fouetter,fustiger
+fesses|Nom Verbe:arrière-train,postérieur,derrière,cul,croupe,fondement,fond,base,culot,fessiers
+fessier|Adjectif Nom:fesse,derrière,fondement,postérieur,séant,siège,bienséant,convenable,conforme
+fessiers|Adjectif Nom:fesses
+fessu|Adjectif:callipyge,charnu,rebondi,rembourré
+festif|Adjectif:convivial,ergonomique
+festin|Nom:agape,banquet,bombance,ripaille,fête,bamboche,noce,beuverie,solennité,réjouissances,cérémonie,vacance,congé,commémoration,jubilé,anniversaire,kermesse,festival,gala,foire,frairie,régal,plaisir,réjouissance,divertissement,distraction,liesse,jubilation,joie,ribote,souper,manger,repas,agapes
+festival|Adjectif:festivité,fête,gala,solennité,réjouissances,cérémonie,vacance,congé,commémoration,jubilé,anniversaire,kermesse,festin,foire
+festivité|Nom:festival,fête,gala
+feston|Nom:broderie,damas,dentelle,filet,guipure,orfroi,bordure,frange,garniture,guirlande,ornement,passementerie,torsade,enroulement,enlacement,rinceau,décor
+festoyer|Verbe:banqueter,bambocher,ripailler,nocer,régaler,fêter,célébrer,accueillir,arroser,commémorer,honorer,consacrer,gueuletonner
+fêtard|Nom:bambocheur,noceur,débauché,viveur,noctambule,couche-tard,nocturne
+fêtarde|Nom:bambocheuse,noceuse
+fête|Nom:anniversaire,jubilé,centenaire,biguine,danse,bringue,commémoration,célébration,cérémonie,mémento,congé,permission,congédiement,vacance,détente,relâche,inactivité,festin,agape,banquet,bombance,ripaille,bamboche,noce,beuverie,festival,festivité,gala,solennité,réjouissances,kermesse,foire,fiesta,bamboula,réception,gueuleton,mariage,repas,java,pagne
+fêter|Verbe:accueillir,recevoir,héberger,réceptionner,admettre,agréer,recueillir,chômer,être sans travail,célébrer,arroser,commémorer,honorer,consacrer,festoyer,solenniser,pontifier
+fétiche|Adjectif Nom:amulette,gri-gri,mascotte,porte-bonheur,talisman,idole,sacré,tabou,grigri,dieu,relique,restes,ossement,cendres,trésor,souvenir,totem,symbole,marque,représentation
+fétichiser|?:idéaliser,érotiser
+fétichisme|Nom:animisme,idolâtrie,totémisme,adoration,superstition,crédulité,naïveté
+fétichiste|Adjectif:païen,idolâtre,superstitieux,crédule,naïf
+fétide|Adjectif:écœurant,nauséabond,nauséeux,fade,répugnant,infect,dégoûtant,puant,rebutant,sale,malpropre,immoral,malodorant,croupissant,empesté,malsain,repoussant,immonde,pestilentiel,pernicieux,corrupteur,putride,vicié,empuanti,méphitique,miasmatique,suffocant
+fétidité|Nom:infection,puanteur,remugle,pestilence
+fétu|Nom:brin,bout,grain,peu,filament,morceau,brindille
+feu|Nom:lumière,flamme,lanterne,fanal,flambeau,phare,flammes,flambée,flammèche,éblouissement,éclat,étincelle,embrasement,lueur,lumière,clarté,rayon,scintillement,éclair,illumination,fulgurance,luisance,phosphorescence,falot|Nom:passion,ardeur,fanatisme,emballement,délire,exaltation,ferveur,fièvre,frénésie,fureur|Nom:âtre,foyer,cheminée,réchaud,fourneau,chaufferette,brasero,chauffe-plat,tison,brasier,fournaise,chauffage,haut-fourneau|Nom:douleur,brûlure,aigreur,ampoule,cloque,inflammation,irradiation,irritation,insolation,ulcération,rougeur,enfer,souffrance|Nom:destruction,combustion,calcination,incendie,incinération,oxydation,déflagration,flamboiement,ignition,sinistre|Nom:signal,drapeau,balise,déclencheur,déclic,signalement,alarme,alerte|Nom:guerre,combat,bombardement,canonnade,mitraillage,pilonnage,rif,bagarre,tir,salve,coup|Adjectif:disparu,mort,décédé,trépassé,défunt,tué,passé,oublié
+feudataire|Adjectif Nom:vassal,sujet
+feu de détresse|?:warning,avertissement
+feue|Adjectif:morte,décédée,défunte,disparue,passée,trépassée,tuée,inanimée
+feu follet|?:flammerole,fumerolle,mofette,solfatare,furole,fumerole
+feuil|Nom:film,pellicule
+feuillage|Nom:feuille,frondaison,feuillaison,ombrage,couvert,abri,ombre,protection,verdure,herbe,végétation
+feuillaison|Nom:foliation,frondaison,feuillage
+feuille|Nom:feuillage,pousse,limbe,pétale,sépale,domestique,palme,décoration,pampre,grappe,verdure,frondaison,herbe,végétation|Nom:page,feuillet,cahier,folio,planche,pli,journal,publication,périodique,gazette,revue,bulletin,quotidien,hebdomadaire,magazine,illustré,papier,texte,titre|Nom:décoration,corolle,plaque,crapaudine,écriteau,colle
+feuillé|Adjectif Nom Verbe:feuillu,ombragé,touffu,folié
+feuillée|Adjectif Nom Verbe:ombragée,touffue,feuillue,ramée,ramure
+feuilles|Nom Verbe:journaux,publications,périodiques,gazettes,revues,bulletins,quotidiens,hebdomadaires,magazines,illustrés
+feuillet|Nom:estomac,bonnet,caillette,gésier,jabot,panse,tripe,feuille,cahier,folio,page,planche,pli
+feuilleté|Adjectif Nom Verbe:gâteau,galette,pâtisserie,bavaroise,brioche,croissant,chou,meringue,madeleine,tarte,gaufre,plaisir,savarin,lu,parcouru,compulsé,consulté,dévoré,relu,déchiffré,épelé,deviné,découvert,discerné
+feuilleter|Verbe:parcourir,survoler,compulser,traverser
+feuilleton|Nom:série,dramatique,histoire,rubrique,article,critique,roman,film,soap-opéra
+feuilletoniste|Nom:gazetier,journaliste
+feuillette|Nom Verbe:baril,barrique,foudre,fût,futaille,muid,quartaut,tonne,tonneau,tonnelet
+feuillu|Adjectif Nom:feuillé,ombragé,touffu
+feuillue|Adjectif:feuillée,ombragée,touffue
+feulement|Nom:rauquement,cri
+feuler|Verbe:rauquer,crier
+feutre|Nom Verbe:bourre,duvet,jarre,poil,chapeau,coiffure,galure,melon,canotier,panama,coiffe,couvre-chef,blanchet,feutrine,filtre,écran,épurateur,passoire,percolateur,purificateur,galurin
+feutré|Adjectif Verbe:cotonneux,duveté,moutonneux,assourdi,discret,réservé,secret,délicat,retenu,modéré,modeste,sobre,distingué,poli,silencieux,invisible,prudent,ouaté,amorti,étouffé
+feutrée|Adjectif Verbe:discrète,réservée,secrète,délicate,retenue,modérée,modeste,sobre,distinguée,polie,silencieuse,invisible,prudente
+feutrer|Verbe:garnir,ouater,rembourrer,molletonner
+feutrine|Nom:feutre
+feux|Nom:fanaux,lanternes,falots,flambeaux,phares
+fève|Nom:féverole,haricot
+féverole|Nom:fève,haricot
+fez|Nom:chéchia
+fi|Interjection:pouah
+fiabiliser|?:sécuriser,améliorer
+fiabilité|Nom:confiance,foi,crédit,créance,sûreté,assurance,espérance,crédulité,constance,persévérance,résolution,assiduité,obstination,énergie,volonté,régularité,opiniâtreté,fidélité,permanence,stabilité,durabilité,crédibilité
+fiable|Adjectif:crédible,sûr
+fiacre|Nom:voiture
+fiançailles|Nom:accordailles,promesses
+fiancé|Adjectif Nom Verbe:épouseur,prétendant,futur,promis,parti,groupe,avantage,décision,garanti,prédit,prévu,juré,assuré,certifié,affirmé,dit,espéré,compté,présagé
+fiancer|Verbe:allier,unir
+fiasco|Nom:échec,revers,défaite,insuccès,déboires,naufrage,faillite,banqueroute,krach,déconfiture,débâcle,culbute,ruine,liquidation,chute,crise,défaillance,aléa,déconvenue,four
+fiasque|Nom:bonbonne,bouteille,dame-jeanne,litre,flacon,fiole,magnum,carafe,fillette,canette,gourde,tourie,calebasse
+fibre|Nom Verbe:fibrille,fil,filament,ligament,linéament,tissu,sentiment,sensation,perception,connaissance,impression,pressentiment,conscience,instinct,sens,émotion
+fibreux|Adjectif:dur,filandreux,nerveux,coriace
+fibrille|?:fibre,fil,filament,ligament,linéament,tissu
+fibrinolyse|Nom:plasmine
+fibrome|Nom:tumeur,léiomyome,tuméfaction,enflure,excroissance,tubérosité,ampoule,loupe,kyste,abcès,furoncle,orgelet,cancer
+fibroscope|Nom:endoscope
+fibroscopie|?:endoscopie
+fibule|Nom:agrafe,attache,broche,fermoir,fermail,fermeture,crampon,accroche,épingle,clip,drapière,pince,fichoir,boucle,crochet,loquet,serrure,verrou
+fic|Nom:verrue,tumeur,excroissance,protubérance,chancre
+ficaire|Nom:laïus,éclairette,fausse-renoncule,renoncule,grenouillette
+ficelage|Nom:liage,bottelage
+ficelé|Adjectif Verbe:fagoté,affublé,attaché,lié,ligoté,saucissonné,boudiné
+ficeler|Verbe:encorder,lier,entourer,clore,envelopper,ceinturer,ceindre,border,enserrer,enclaver,cerner,fagoter,accoutrer,affubler,attacher
+ficelle|Nom Verbe:corde,cordelette,cordon,cordelière,lacet,laisse,lien,longe,tendeur,cordage,fil,cordeau,tranchant,attache,entrave,ligature,chaîne,ruban,bride,licol,procédé,façon,moyen,méthode,formule,recette,secret,combine,artifice,procédure,pratique,conduite,comportement
+ficelles|Nom Verbe:fils,rejeton,fiston,garçon,petit,liens
+fiche|Nom Verbe:carte,aiguille,jeton,fixe,jack
+ficher|Verbe:enfoncer,enfouir,introduire,défoncer,planter,enliser,enterrer,plonger,briser,abattre,déprimer,renverser,battre,fixer,répertorier
+fichier|Nom:casier,classeur,dossier,meuble,registre,documentation
+fichiste|Adjectif Nom:documentaliste
+fichoir|Nom:épingle,attache,agrafe,broche,clip,drapière,fibule,pince
+fichtre|Interjection:bigre,diable,fouchtra
+fichtrement|Adverbe:bigrement,diablement
+fichu|Adjectif Nom Verbe:châle,pointe,écharpe,gâché,perdu,condamné,mantille,coiffure,carré,foulard,voile
+fictif|Adjectif:allégorique,symbolique,parabolique,allusif,fabuleux,métaphorique,mythique,emblématique,typique,légendaire,mythologique,chimérique,imaginaire,irréel,féerique,fantastique,prodigieux,incroyable,extraordinaire,étonnant,faux,inexact,erroné,inventé,apocryphe,mensonger,factice,artificiel,fabriqué,imité,contrefait,falsifié,feint,simulé,supposé,utopique,mental
+fiction|Nom:allégorie,symbole,allusion,métaphore,apologue,image,fable,mythe,parabole,emblème,conte,histoire,récit,nouvelle,légende,roman,fabliau,moralité,saga,fantaisie,invention,utopie,anecdote,imagination,songe,chimère,convention,rêve,phantasme,illusion,création,divagation,mythomanie,découverte,trouvaille,nouveauté,simulation,dissimulation,artifice,déguisement
+fictive|Adjectif:feinte,fausse,imaginaire,simulée,ruse,berne,dupe,trompe,inventée,allégorique,fabuleuse,supposée
+fictivement|Adverbe:allégoriquement,symboliquement,métaphoriquement,faussement,indûment,à tort,inexactement,mensongèrement,artificiellement,absurdement,irréellement
+fidéjusseur|Nom:caution,garant
+fidéjussion|Nom:caution
+fidèle|Adjectif Nom:adepte,partisan,affilié,adhérent,disciple,sectateur,séide,affidé,camarade,élève,chrétien,baptisé,catholique,orthodoxe,protestant,ouaille,paroissien,client,acheteur,habitué,consommateur,pratique,chaland,prospect,croyant,convaincu,pieux,religieux,mystique,supposant,admettant,dévoué,empressé,zélé,consciencieux,scrupuleux,altruiste,généreux,attentif,aimable
+fidèlement|Adverbe:exactement,scrupuleusement,littéralement,à la lettre,précisément,strictement,vertueusement,chastement,vraiment,certainement,réellement,effectivement,véritablement,sérieusement,sûrement,assurément,franchement
+fidèles|Adjectif Nom:loyaux,corrects,probes,honnêtes,droits,pieux,croyants,religieux
+fidéliser|Verbe:attacher,lier,obliger
+fidélité|Nom:constance,persévérance,résolution,assiduité,obstination,énergie,volonté,régularité,opiniâtreté,permanence,stabilité,durabilité,fiabilité,dévouement,abnégation,sacrifice,désintéressement,détachement,conscience,loyauté,zèle,soin,amour,culte,dévotion,vénération,générosité,exactitude,loyalisme,indéfectibilité,indissolubilité,littéralité,droiture,patience,ténacité,persistance,insistance,fermeté,courage,ponctualité
+fief|Nom:dépendance,domaine,seigneurie,suzeraineté
+fieffé|Adjectif Verbe:parfait
+fiel|Nom:amer,acide,âpre,âcre,sur,astringent,saumâtre,vert,acariâtre,acrimonieux,amertume,bile,dégoût,rancœur,écœurement,chagrin,découragement,tristesse,mélancolie,dépit,glaire,humeur
+fielleusement|?:haineusement,méchamment
+fielleux|Adjectif:acrimonieux,acerbe,aigre,âcre,acide,âpre,irritant,mordant,acariâtre,enfiellé,haineux,amer,venimeux,sournois,hypocrite,méchant,malveillant,agressif
+fiente|Nom Verbe:bouse,excrément,colombin
+fier|Adjectif Verbe:altier,hautain,orgueilleux,dédaigneux,arrogant,audacieux,hardi,courageux,brave,bêcheur,distant,méprisant,prétentieux,snob,vaniteux,digne,honnête,méritant,respectable,sérieux,noble,juste,louable,honorable,vertueux,méritoire,grave,farouche,sauvage,indompté,ombrageux,timide,asocial,misanthrope,dur,torve,tenace,ferme,indépendant,majestueux
+fier-à-bras|?:bravache,fanfaron,matamore,rodomont,vantard,hâbleur
+fière|Adjectif:orgueilleuse,arrogante,insolente,infatuée,hautaine,prétentieuse
+fièrement|Adverbe:arrogamment,présomptueusement,audacieusement,crânement,courageusement,hardiment,bravement,dignement,orgueilleusement
+fiérot|Adjectif Nom:prétentieux,orgueilleux,faraud
+fierté|Nom:amour-propre,dignité,ambition,orgueil,arrogance,insolence,mépris,dédain,morgue,suffisance,supériorité,distinction,élégance,classe,panache,tenue,éclat,éducation,décence,honneur,gloriole,ostentation,infatuation,fatuité,outrecuidance,présomption,importance,estime,respect,gloire,réputation,joie,allégresse,jubilation,exultation,ravissement,délice,enchantement,exaltation,ivresse
+fiesta|Nom:bamboula,bringue,fête,noce
+fièvre|Nom:animation,activité,vie,affairement,passage,excitation,ardeur,fougue,vivacité,exaltation,éréthisme,colère,courroux,énervement,tension,violence,fanatisme,emballement,délire,ferveur,flamme,feu,frénésie,fureur,passion,hyperthermie,température,malaria,paludisme,émotion,agitation,furie,déchaînement,folie,enthousiasme,débordement,impatience,agacement,précipitation,empressement
+fiévreusement|Adverbe:fébrilement
+fiévreux|Adjectif Nom:fébrile,énervé,nerveux,agité,excité,inquiet,tourmenté,passionné,moite,mouillé,humide,suintant,halitueux,patraque,malade,indisposé,faible,abattu,souffrant,souffreteux
+fifre|Nom Verbe:pipeau,flûte,flageolet,chalumeau,mirliton,flûteau,piccolo,galoubet,flûtiau
+fifrelin|Nom:rien,vétille
+fifty-fifty|Adverbe:moitié moitié,donnant donnant
+figaro|Nom:coiffeur
+figé|Adjectif Verbe:contraint,glacé,immobile,paralysé,pétrifié,raide,sclérosé,statufié,stéréotypé,transi,hiératique,sacré,solennel,fixe,immuable,constant,continu,invariable,inaltérable,durable,arrêté,ferme,stationnaire
+figement|Nom:coagulation,congélation,gel,immobilisation,solidification
+figer|Verbe:coaguler,cailler,solidifier,grumeler,congeler,estourbir,cogner,boxer,abattre,accabler,abasourdir,stupéfier,anéantir,épaissir,condenser,raidir,roidir,tendre,contracter,ankyloser,scléroser,ossifier,pétrifier
+fignolage|Nom:arrangement,enjolivement,finition,polissage,raffinement,soin,finissage,fin,perfectionnement
+fignoler|Verbe:finir,parachever,parfaire,raffiner,polir,enjoliver,peaufiner,soigner,choyer,dorloter,gâter,cultiver,élever,entretenir,lécher
+fignoleur|Adjectif Nom:perfectionniste,appliqué
+figuier|Nom:banian
+figuline|Adjectif Nom:tanagra,statuette
+figurant|Nom Verbe:acteur,comédien,interprète,vedette,star,protagoniste,baladin,histrion,artiste,comparse,tragédien,complice,doublure,représentant,paraissant,dessinant
+figuratif|Adjectif:idéographique,pictographique,réaliste
+figuration|Nom:carte,copie,dessin,image,plan,représentation,reproduction,schéma,symbole
+figurative|Adjectif Nom:pictographique,réaliste
+figure|Nom Verbe:configuration,forme,conformation,tournure,aspect,effigie,image,portrait,représentation,emblème,armes,armoiries,bannière,blason,cocarde,devise,drapeau,écu,écusson,étendard,insigne,expression,locution,terme,mot,tour,formule,euphémisme,idiotisme,trait,pointe,métaphore,symbole,face,façade,côté,faciès,visage,tête,frimousse
+figuré|Adjectif Nom Verbe:imagé,métaphorique,paru,dessiné,coloré,orné,allégorique,personnifié,symbolisé,évoqué,incarné,matérialisé,représenté,schématique,ébauché,simplifié
+figurer|Verbe:paraître,dessiner,personnifier,symboliser,évoquer,incarner,matérialiser,représenter,sculpter,buriner,ciseler,façonner,former,graver,modeler,tailler,signifier,notifier,désigner,expliquer,exposer,manifester,préciser,signaler,spécifier,aviser,styliser,épurer,schématiser,silhouetter,simplifier
+figurine|Nom:bibelot,babiole,bagatelle,futilité,gadget,statuette,saxe,biscuit,chinoiserie,statue,chine,sèvres,tanagra
+fil|Nom:cordeau,corde,fibre,fibrille,filament,ligament,linéament,tissu,ficelle,cordelette,lien,tranchant,attache,entrave,ligature,chaîne,cordon,ruban,bride,licol,laisse,lacet,suite,effet,conséquence,résultat,déroulement,enchaînement
+filament|Nom:brin,bout,fétu,grain,peu,morceau,fibre,fibrille,fil,ligament,linéament,tissu
+filandière|Adjectif Nom:fileuse
+filandreux|Adjectif:diffus,délayé,détaillé,redondant,prolixe,répété,vague,brumeux,verbeux,fibreux,dur,nerveux,coriace
+filant|Adjectif Verbe:filiforme,allongé,délié,effilé,fin,grêle,longiligne,maigre,mince
+filanzane|Nom:palanquin,chaise à porteurs
+filariose|Nom:éléphantiasis,onchocercose
+filasse|Adjectif Nom Verbe:chanvre,chènevière,abaca,jute,étoupe,calfatage
+filature|Nom:poursuite,pistage,guet,espionnage,surveillance,traque,battue,chasse
+fildefériste|?:funambule,acrobate,équilibriste,saltimbanque,bateleur
+file|Nom Verbe:cordée,suite,rangée,procession,défilé,queue,colonne,caravane,ligne,enfilade,chapelet,appendice,traîne,bout
+filé|Adjectif Nom Verbe:fui,délogé,déguerpi,éloigné,enfui,échappé,esquivé,éclipsé,évadé,envolé,décampé,détalé
+filer|Verbe:courir,galoper,trotter,bondir,décamper,détaler,poursuivre,pourchasser,disparaître,périr,mourir,montrer,manifester,expirer,quitter,cesser,perdre,finir,supprimer,effacer,enfuir,déloger,déguerpir,éloigner,échapper,esquiver,éclipser,évader,épier,espionner,guetter,surveiller,pister,foncer,charger,attaquer,assaillir,fuir,glisser,couler
+filet|Nom:aiguillette,cordon,amarre,bifteck,chateaubriand,grillade,rumsteck,broderie,damas,dentelle,feston,guipure,orfroi,entrelacement,entrelacs,réseau,entrecroisement,lacis,chaîne,nœud,épervier,faucon,rets,cabas,listel,cordonnet,nasse,piège,casier,ruche,nervure,pliure,moulure,orle,bordure,porte-bagages,galerie,tissu,résille,coiffure
+filetage|Nom:braconnage,chasse,piégeage,tréfilage
+fileter|Verbe:nervurer,moulurer,plier,tréfiler
+filets|Nom:embûche,piège,traquenard,embuscade,machination
+fileur|Adjectif Nom:pisteur,suiveur,guetteur,surveillant
+fileuse|Adjectif Nom:filandière
+filiale|Adjectif Nom:succursale,annexe,agence,dépôt,comptoir,dépendance
+filiation|Nom:enfance,provenance,source,genèse,ascendance,souche,fondement,début,création,étymologie,cognation,parenté,généalogie,lignée,famille,extraction,descendance,origine,race,pedigree,lignage,sang,dynastie,postérité,cause,rejetons,progéniture,avenir,succession,héritage,hérédité,patrimoine,legs,série,suite,enchaînement,défilé
+filière|Nom:canal,réseau,hiérarchie,échelle,trépan,drille,vilebrequin,mèche,foret,foreuse
+filiforme|Adjectif:filant,allongé,délié,effilé,fin,grêle,longiligne,maigre,mince,limite,terme,terminaison,terminus,queue,mort,aboutissement,issue,épilogue,conclusion,dénouement,délicat,joli,plaisant,ravissant,élancé,émincé,étroit,svelte,fuselé,fusiforme,fluet,menu,gracile,fragile,sec
+filin|Nom:amarre,cordage,câble,corde,grelin,lusin,ralingue,trélingage,merlin
+filipendule|Nom:reine-des-prés,spirée
+fille|Adjectif Nom:femme,dame,épouse,mère,sœur,demoiselle,matrone,ménagère,héroïne,sirène,déesse,nymphe,égérie,fillette,demi-bouteille,progéniture,descendance,postérité,rejeton,enfant,famille,fils,produit,béguine,novice,religieuse
+fille de joie|?:gavroche,gamin,titi,poulbot
+fillette|Nom:bouteille,litre,flacon,fiole,magnum,carafe,canette,gourde,bonbonne,dame-jeanne,fiasque,tourie,calebasse,fille,demi-bouteille
+film|Nom:cinéma,cinématographe,écran,projection,spectacle,cinémascope,cinérama,ciné-club,cinémathèque,feuil,pellicule,feuilleton,série,dramatique,histoire,rubrique,article,critique,roman,bande
+filmage|Nom:tournage
+filmer|Verbe:cinématographier,tourner,enregistrer,virevolter,braquer,éviter,changer
+filmique|Adjectif:cinématographique
+filocher|Verbe:suivre,espionner
+filon|Nom:atout,chance,aubaine,avantage,possibilité,circonstance,veine,mine,couche,strate,gisement,bassin,gîte,placer,trésor,magot,modèle,artère
+filoselle|Nom:lassis
+filou|Adjectif Nom:bandit,brigand,cambrioleur,canaille,chenapan,coupe-jarret,crapule,crocheteur,écorcheur,écumeur,escarpe,escroc,forban,chapardeur,escamoteur,voleur,aigrefin,pirate,fripon,coquin,gredin,pendard,gueux,resquilleur,fraudeur,tricheur,écornifleur,falsificateur,trompeur,faussaire,menteur
+filouter|Verbe:chaparder,escroquer,faucher,tricher,voler,tromper,abuser,mystifier,duper,berner,leurrer,truquer,attraper,enjôler,jouer,déjouer,égarer
+filouterie|Nom:escroquerie,friponnerie,vol,malversation,tromperie,prévarication,larcin,tricherie
+fils|Nom:rejeton,fiston,garçon,petit,ficelles,liens,gars,garçonnet,jouvenceau,adolescent,célibataire,gosse,jeune,juvénile,récent,junior,cadet,novice,nouveau,frais,inexpérimenté,puîné,progéniture,descendance,postérité,enfant,famille,fille,produit
+filtrable|Adjectif:filtrant,sélectionnable
+filtrage|Nom:épuration,purification,clarification,assainissement,filtration,dépuration
+filtrant|Adjectif Verbe:filtrable,sélectionnable
+filtration|Nom:épuration,purification,clarification,assainissement,filtrage,dépuration,raffinage
+filtre|Nom Verbe:adoucisseur,amortisseur,polisseur,blanchet,candidose,écran,abri,cloison,éventail,panneau,paravent,portière,protection,rideau,séparation,store,tapisserie,tenture,épurateur,feutre,passoire,percolateur,purificateur,crible,tamis,chinois,égouttoir,écumoire,passette,passe-thé
+filtrer|Verbe:clarifier,épurer,décanter,purifier,éclaircir,élucider,couler,sourdre,jaillir,suinter,suer,pleuvoir,goutter,distiller,déborder,dégouliner,ruisseler,gicler,inonder,purger,raffiner,assainir,rectifier,passer,tamiser,sécréter,élaborer,épancher,exsuder,transsuder
+fin|Adverbe Adjectif Nom:aboutissement,issue,bout,terminaison,terme,résultat,conclusion,réussite,achèvement,finition,couronnement,clôture,adroit,habile,dégourdi,exercé,délié,preste,ingénieux,rusé,subtil,intelligent,agonie,mort,extrémité,glas,acmé,anéantissement,disparition,extinction,consommation,apocalypse,catastrophe,arachnéen,dentelé,ourlé,transparent,aérien,vaporeux,arrière-garde
+final|Adjectif Nom:extrême,terminal,ultime,excessif,suprême,comble,dernier
+finale|Adjectif Nom:fin,conclusion,dénouement
+finalement|Adverbe:enfin,bref,définitivement,en définitive,somme toute
+finaliser|?:mettre au point
+finalité|Nom:but,dessein,destination,fin,intention,motivation,orientation,téléologie,tendance
+finance|Nom Verbe:argent,affaires
+financé|Verbe:payé,acquitté,réglé,versé,rémunéré,soldé,déboursé,rétribué,appointé
+financement|Nom:commandite,paiement,placement,soutien,subvention,versement,investissement,participation,engagement
+financer|Verbe:commanditer,sponsoriser,payer,spéculer,acquitter,régler,verser,rémunérer,solder,débourser,rétribuer,appointer,parrainer
+finances|Nom Verbe:argent,monnaie,ressources,fonds,capital,richesse,pécule,viatique,caisse,recette,fisc,fiscalité,percepteur,trésor,trésorerie,paierie,liquide,liquidités,disponibilité
+financeur|?:commanditaire,parrain
+financier|Adjectif Nom:argentier,trésorier,caissier,payeur,banquier,cambiste,budgétaire,pécuniaire,boursier,capitaliste,gestionnaire,régisseur,bancaire,monétaire,mécène,parrain,protecteur,bienfaiteur,sponsor,payant,comptable
+financière|Adjectif Nom:banquière,trésorière,comptable,payeuse,caissière
+financièrement|Adverbe:matériellement,pécuniairement
+finasser|Verbe:ruser,tromper
+finasserie|Nom:attentisme,opportunisme,immobilisme,artifice,ruse,astuce,feinte,fourberie,tromperie,rouerie,matoiserie,malice,hypocrisie,manœuvre,stratagème,habileté
+finassier|Adjectif:rusé,finaud
+finaud|Adjectif:finassier,rusé,malin,astucieux,roublard,habile,dégourdi,déluré,débrouillard,futé,intelligent,roué,madré,malicieux,fripon,matois,hypocrite,sournois
+fine|Adjectif Nom:légère,aérienne,éthérée,impalpable,mince,menue,subtile,petite,liqueur,spiritueux,alcool,digestif,eau-de-vie,boisson,cassis,bénédictine,chartreuse,curaçao,marasquin,menthe,mirabelle
+fine fleur|?:élite
+finement|Adverbe:adroitement,astucieusement,délicatement,subtilement
+finesse|Nom:argutie,chicane,sophisme,subtilité,paradoxe,atticisme,élégance de style,raffinement,urbanité,clairvoyance,lucidité,discernement,flair,acuité,pénétration,sagacité,compréhension,légèreté,grâce,beauté,distinction,élégance,charme,douceur,gracilité,minceur,apesanteur,agilité,souplesse,facilité,aisance,délicatesse,recherche,étude,perspicacité,jugement,sagesse,adresse,préciosité,complication
+fini|Adjectif Nom Verbe:accompli,achevé,réalisé,révolu,passé,consommé,terminé,parfait,idéal,effectué,exécuté,complet,aguerri,expérimenté,assez,suffisamment,convenablement,raisonnablement,pouce,stop,entier,intégral,total,rempli,exhaustif,in extenso,radical,borné,défini,limité,interrompu,rompu,arrêté,coupé,brisé,cassé,suspendu,cessé,réglé,régulier
+finie|Adjectif Verbe:consommée,admirable,parfaite,sublime,perpétrée,mangée
+finir|Verbe:aboutir,terminer,conclure,parvenir,réussir,achever,parachever,parfaire,compléter,consommer,couronner,clore,accomplir,arrêter,fixer,disparaître,périr,mourir,montrer,manifester,expirer,quitter,cesser,perdre,filer,supprimer,effacer,fignoler,raffiner,polir,enjoliver,interrompre,rompre,couper,briser,casser,suspendre
+finish|Nom:au finir
+finissage|Nom:fignolage,fin,finition,perfectionnement
+finissant|Adjectif Nom Verbe:échéant,produisant,survenant,fermant,terminal
+finisseur|Nom:sprinter
+finisseuse|Nom:couturière,modéliste,cousette,arpette,coupeuse,essayeuse,retoucheuse,confectionneuse
+finition|Nom:achèvement,fin,aboutissement,terminaison,couronnement,clôture,complétion,fignolage,arrangement,enjolivement,polissage,raffinement,soin,finissage,perfectionnement,accomplissement
+fiole|Nom:bouteille,litre,flacon,magnum,carafe,fillette,canette,gourde,bonbonne,dame-jeanne,fiasque,tourie,calebasse,ampoule,biberon
+fion|Nom:cachet,dernière main
+fioriture|Nom:enjolivement,accessoire,garniture,ornement,enjolivure,décoration,parure,embellissement
+fioritures|Nom:concetti,maniérismes
+fioul|?:fuel,mazout,pétrole,gazole,gasoil,huile
+firmament|Nom:azur,bleu,ciel,voûte,calotte,dôme,nues,éther,zénith,empyrée,paradis
+firme|Nom:établissement,maison,entreprise,usine,institution,fabrique,manufacture,industrie,magasin,comptoir,banque,école,société
+firmes|Nom:affaires,commerces,entreprises,industries,sociétés,usines
+firmware|Nom:micrologiciel,microprogramme
+fisc|Nom:finances,fiscalité,percepteur,trésor,impôt,charge,taxe,tribut,imposition,contribution,octroi,dîme,prestation,cens,taille,gabelle,redevance
+fiscaliser|Verbe:taxer,imposer
+fiscalité|Nom:fisc,finances,percepteur,trésor
+fish-eye|?:grand-angle
+fissible|Adjectif:fissile,scissile
+fissile|Adjectif:fissible,scissile
+fission|Nom:désintégration,division,séparation,partition,partage,démembrement
+fissuration|Nom:craquèlement,fendillement
+fissure|Nom Verbe:craquèlement,craquelure,fendillement,gerçure,lézarde,crevasse,fente,cassure,anfractuosité,entaille,faille,fondrière,engelure,diaclase,fêlure,coupure,rainure,strie,estafilade,incision,déchirure,pore,orifice,ouverture,trou,interstice,scissure,sillon,trace,tranchée,raie,sillage,pli,ride
+fissuré|Verbe:craquelé,crevassé,desséché,fendillé,fendu,gercé,lézardé,ouvert,poreux,perméable,spongieux
+fissurée|Verbe:poreuse,perméable,spongieuse,ouverte
+fissurer|Verbe:crevasser,craqueler,fendiller,fendre,gercer,lézarder,fêler,couper,disjoindre,cliver,diviser,entrouvrir,tailler
+fiston|Nom:fils,rejeton,garçon,petit,ficelles,liens
+fistulaire|Adjectif Nom:fistuleux,fistuleuse
+fistuleuse|Adjectif:fistulaire
+fistuleux|Adjectif:fistulaire
+fistuline|Nom:foie-de-bœuf,langue-de-bœuf
+fitness|?:gymnique
+fixage|Nom:cloutage,assemblage,clouage,montage,fixation,amarrage,ancrage,attache,crampon,implantation,scellement
+fixateur|Adjectif Nom:fixatif,vaporisateur,aérosol,inhalateur,pulvérisateur
+fixatif|Nom:fixateur
+fixation|Nom:agrafage,accrochage,fermeture,amarrage,ancrage,mouillage,immobilisation,embossage,blocage,arrimage,chargement,cloutage,assemblage,clouage,fixage,montage,consolidation,affermissement,scellement,stabilisation,attache,crampon,implantation,établissement,installation,réglementation,codification,règlement,aménagement,rivet,clou,piton,pointe,sédentarisation
+fixe|Interjection Adjectif Nom Verbe:boxe,pugilat,noble art,certifie,regarde,décide,donne,fiche,carte,aiguille,jeton,immobile,immuable,permanent,sédentaire,invariable,stable,ferme,définitif,irrévocable,constant,arrêté,assuré,régulier,figé,continu,inaltérable,durable,stationnaire,inébranlable,solide,robuste,égal,inchangé,décidé,formel,inadmissible,péremptoire,résolu,précis
+fixé|Adjectif Nom Verbe:accroché,pendu,suspendu,attaché,cloué,épinglé,agrafé,rivé,cramponné,agrippé,ancré,amarré,enraciné,implanté,assis,sis,posé,installé,placé,assuré,affermi,appuyé,fondé,consacré,évident,garanti,défendu,certifié,boutonné,fermé,enclavé,entouré,encloué,assujetti,immobilisé,chevillé,collé,lié,noué,scellé
+fixe-chaussette|Nom:support-chaussette
+fixement|Adverbe:intensément,activement,vivement,statiquement
+fixer|Verbe:accrocher,pendre,suspendre,attacher,clouer,épingler,agrafer,river,cramponner,agripper,affermir,raffermir,consolider,renforcer,soutenir,ratifier,conforter,corroborer,étayer,sceller,ancrer,mouiller,amarrer,enraciner,implanter,arrimer,asseoir,poser,installer,placer,mettre,assurer,appuyer,fonder,équilibrer,garantir,certifier,borner,limiter,marquer
+fixité|Nom:constance,fermeté,immobilité,invariabilité,permanence,persistance,stabilité,ankylose,calme,immuabilité,immobilisme,impassibilité,inactivité,inertie,stagnation,paralysie,repos,piétinement,solidité,aplomb,assiette,équilibre,compacité,consistance,homogénéité,statisme
+fjord|Nom:loch,nœud,ria,aber
+flac|Interjection:floc,flop,plouf
+flaccidité|Nom:ramollissement,avachissement
+flache|Adjectif Nom Verbe:flaque,mare,nappe
+flacon|Nom:bouteille,litre,fiole,magnum,carafe,fillette,canette,gourde,bonbonne,dame-jeanne,fiasque,tourie,calebasse,burette,ampoule,biberon
+flafla|?:ostentation,étalage,façon
+fla-fla|Nom:ostentation,étalage,façon,tralala,frime
+flagada|Adjectif:ramollo,raplapla,ramolli,harassé
+flagellant|Nom Verbe:ascète,anachorète,stylite,cénobite,ermite,fakir,yogi,gymnosophiste
+flagellation|Nom:fustigation,fouettement
+flageller|Verbe:blâmer,condamner,désapprouver,critiquer,anathématiser,accuser,attaquer,reprocher,réprouver,flétrir,stigmatiser,vitupérer,désavouer,fesser,corriger,cravacher,étriller,fouetter,fustiger,battre,fouailler,cingler
+flageolant|Adjectif Verbe:chancelant,vacillant
+flageolement|Nom:chancellement,vacillement
+flageoler|Verbe:chanceler,tituber,vaciller,branler,basculer,osciller
+flageolet|Nom:fayot,haricot,mangetout,zélé,godillot,fifre,pipeau,flûte,chalumeau,mirliton,flûteau,piccolo,galoubet,flûtiau
+flagorner|Verbe:aduler,encenser,flatter,louanger,louer,glorifier,courtiser,vanter,badiner,marivauder,exalter
+flagornerie|Nom:adulation,adoration,flatterie,courtisanerie,cajolerie,compliment,courbette,hypocrisie,pommade
+flagorneur|Adjectif Nom:adulateur,flatteur,louangeur,adorateur,complimenteur,courtisan,admirateur,idolâtre,fanatique,amoureux,encenseur,cajoleur,caudataire,frotte-manche,hypocrite,obséquieux,glorificateur,laudatif,loueur,thuriféraire,approbateur
+flagorneuse|Adjectif Nom:encenseuse,adulatrice,louangeuse,complimenteuse,courtisane,flatteuse,glorificatrice,laudative,loueuse,thuriféraire,admiratrice,approbatrice
+flagrance|Nom:évidence,visibilité
+flagrant|Adjectif:établi,vrai,avéré,sûr,assuré,réel,confirmé,incontestable,exact,indéniable,indiscutable,indubitable,inévitable,fondé,manifeste,décisif,apodictique,reconnu,prouvé,garanti,formel,inattaquable,irrécusable,officiel,notoire,certifié,placé,installé,certain,constaté,évident,patent,déclaration,proclamation,clair,obvie,repérable,visible
+flagrante|Adjectif:patente,évidente,claire,manifeste,obvie,autorisation,contribution,impôt
+flair|Nom:clairvoyance,lucidité,discernement,acuité,pénétration,sagacité,finesse,subtilité,compréhension,feeling,perspicacité,intuition,instinct,odorat,sentiment,inspiration,pressentiment,prémonition,divination,olfaction,pifomètre
+flairer|Verbe:humer,sentir,halener,aspirer,respirer,inspirer,préjuger,présager,conjecturer,pronostiquer,prédire,prévoir,prophétiser,augurer,préfigurer,pressentir,deviner,soupçonner,subodorer,entrevoir,appréhender,craindre,renifler,renâcler,percevoir,palper,détester,haïr
+flambant|Adjectif Nom Verbe:brûlant,ardent,embrasé,igné,incandescent,comburant,incendié,enflammé,flamboyant,crépitant,allumé,combustible
+flambeau|Nom:brandon,braise,charbon,escarbille,étincelle,tison,torche,chandelier,candélabre,bougeoir,applique,lustre,chandelle,bougie,cierge,fanal,lanterne,falot,feu,phare,lampe,lumière,luminaire,tube,suspension,lampadaire,réverbère,lampion,lumignon,quinquet,torchère
+flambeaux|Nom:fanaux,lanternes,falots,feux,phares
+flambée|Adjectif Nom Verbe:boom,explosion,scandale,feu,flammes,flammèche,étincelle,combustion,incendie,sinistre,embrasement,tison,brasier,fournaise,ardeur
+flamber|Verbe:brûler
+flamberge|Nom:épée
+flamboiement|Nom:étincelage,fulguration,éblouissement,éclat,embrasement,feu,ardeur
+flamboyant|Adjectif:ardent,brûlant,enflammé,embrasé,incandescent,lumineux,exalté,amoureux,passionné,fervent,brillant,étincelant,scintillant,coruscant,luisant,reluisant,miroitant,chatoyant,éblouissant,éclatant,rayonnant,radieux,igné,comburant,incendié,flambant,crépitant,allumé,combustible,rutilant,illustre,magnifique,glorieux,luxueux,riche,fastueux,coloré,clair,resplendissant,ensoleillé
+flamboyante|Adjectif:lumineuse,éblouissante,étincelante,éclatante,claire,chatoyante,resplendissante,brillante,rutilante,luisante,ensoleillée,fulgurante
+flamboyer|Verbe:briller,rayonner,luire,reluire,resplendir,étinceler,scintiller,chatoyer,miroiter,brasiller,papilloter,illuminer,éclairer,brûler,rutiler,éblouir,fulgurer
+flamiche|?:tourte,quiche
+flamme|Nom:amour,penchant,sentiment,affection,béguin,passion,ardeur,ferveur,adoration,tendresse,bannière,banderole,couleurs,drapeau,enseigne,étendard,fanion,guidon,gonfanon,oriflamme,éclair,fulguration,foudre,éclat,lueur,fanatisme,emballement,délire,exaltation,fièvre,feu,frénésie,fureur,flammèche,lumière,clarté,rayon,scintillement,étincelle,illumination
+flammèche|Nom:étincelle,escarbille,feu,flammes,flambée,combustion,incendie,sinistre,embrasement,tison,brasier,fournaise,ardeur,flamme
+flammerole|Nom:feu follet
+flammes|Nom Verbe:feu,flambée,flammèche,étincelle,combustion,incendie,sinistre,embrasement,tison,brasier,fournaise,ardeur
+flan|Nom:far,gâteau,crème,quiche,dariole
+flanc|Nom:côté,hanche,croupe,fémur,reins,pan,morceau,panneau,partie,surface,basque,travers,défaut
+flancher|Verbe:faiblir,reculer,mollir,abandonner
+flandricisme|Nom:belgicisme,wallonisme
+flandrin|Adjectif Nom:escogriffe,dadais,échalas
+flanelle|Nom:blazer,veste,veston
+flâner|Verbe:badauder,baguenauder,musarder,muser,errer,divaguer,rôder,traîner,vagabonder,vadrouiller,voyager,lambiner,lanterner,flemmarder,sommeiller,tarder,traînasser,traînailler,durer,languir,différer,balader,marcher,cheminer,avancer,trotter,trottiner,clopiner,précéder,suivre,défiler,venir,passer,glander,paresser
+flânerie|Nom:badauderie,baguenaude,baguenaudier,errance,aventure,égarement,instabilité,nomadisme,pérégrination,promenade,randonnée,vagabondage,voyage
+flâneur|Nom:badaud,spectateur,gobe-mouche,oisif,curieux,promeneur,marcheur,excursionniste,piéton,passant,musard,touriste,rôdeur,chemineau,vagabond
+flanquer|Verbe:jeter,lancer,envoyer,balancer,appliquer,administrer,asséner
+flapi|Adjectif Verbe:fatigué,brisé,épuisé,éreinté,exténué,courbaturé,courbatu,rompu,reclus,moulu,las,harassé,assommé
+flaque|Nom Verbe:flache,mare,nappe,étang,lagon,barbotière,canardière
+flash|Adjectif Nom:éclair,éblouissement,message,spot
+flash-back|Nom:retour en arrière,rétrospective,rétrospectif,récapitulatif
+flasher|Verbe:polariser
+flasque|Adjectif Nom:avachi,amolli,aplati,déformé,mou,mollasse,nonchalant,inconsistant,mollasson,apathique,cotonneux,spongieux
+flatté|Verbe:cultivé,érudit,instruit,soigné,honoré,estimé,honorable
+flatter|Verbe:aduler,encenser,flagorner,louanger,louer,glorifier,courtiser,vanter,amadouer,domestiquer,cajoler,enjôler,dresser,gagner,persuader,adoucir,caresser,chatouiller,titiller,picoter,agacer,exciter,complimenter,applaudir,approuver,congratuler,féliciter,badiner,marivauder,cultiver,soigner,enorgueillir,prévaloir,gonfler,enfler,avantager,exalter,ramper,séduire,circonvenir
+flatterie|Nom:adulation,adoration,flagornerie,courtisanerie,éloge,louange,compliment,apologie,panégyrique,dithyrambe,glorification,encensement,approbation,félicitation,congratulations,applaudissement,oraison,encens,cajolerie,courbette,hypocrisie,pommade
+flatteur|Adjectif:adulateur,louangeur,adorateur,complimenteur,courtisan,flagorneur,admirateur,idolâtre,fanatique,amoureux,amadoueur,cajoleur,persuasif,apologiste,exégète,panégyriste,caudataire,encenseur,frotte-manche,hypocrite,obséquieux,honorifique,honorable,laudatif,élogieux,glorificateur,loueur,thuriféraire,approbateur,servile,plat,courtisanesque,séduisant,attrayant,attirant,affriolant,aguichant,tentant,aimable,avenant
+flatteuse|Adjectif Nom:courtisane,hétaïre,mondaine
+flatteusement|Adverbe:élogieusement,obséquieusement,servilement,platement
+flatulence|Nom:ballonnement,enflure,flatuosité,gonflement,météorisme,ventosité,vent,pet,gaz,odeur
+flatulent|Adjectif:ballonné,distendu,enflé,gonflé,tendu,venteux
+flatuosité|Nom:ballonnement,enflure,flatulence,gonflement,météorisme,ventosité,vent,gargouillement,borborygme,gargouillis,pet,gaz,odeur
+flavescent|Adjectif:blond,blondin,blondinet,doré,lin,platiné
+flavine|Nom:riboflavine
+fléau|Nom:calamité,catastrophe,punition,châtiment,peine,condamnation,pénitence,sanction,correction,damnation,répression,vengeance,gage
+fléchage|Nom:balisage,marquage,signalisation,indication,signalement
+flèche|Nom Verbe:trait,javelot,dard,carreau,javeline,sagaie,aiguille,haut,élevé,grand,dominant,culminant,supérieur,éminent,cime,faîte,crête,pointe,tête,éminence,raillerie,saillie,égratignure,moquerie
+flécher|Verbe:baliser,indiquer,marquer,signaler,tracer
+fléchi|Verbe:incliné,penché,plié,courbé,baissé,transversal,latéral,horizontal,longitudinal,oblique
+fléchir|Verbe:faiblir,céder,mollir,plier,ployer,attendrir,incliner,pencher,courber,baisser,incurver,infléchir,diminuer,faiblir,obéir,accepter,admettre,acquiescer,suivre,assujettir,accoutumer,succomber,mourir
+fléchis|Verbe:transversaux,latéraux,horizontaux,longitudinaux,obliques
+fléchissement|Nom:baisse,courbure,diminution,flexion,abaissement,ploiement,pliement
+flegmatique|Adjectif Nom:placide,calme,froid,impassible,imperturbable,glacé,frisquet,glacial,distant,austère,insensible,sérieux,posé,réservé,sévère,froidure,froideur,fraîcheur,frais,ferme,inébranlable,indifférent,apathique,blasé,détaché,dédaigneux,étranger,passif,insoucieux,insouciant,indolent,lymphatique,mou,faible
+flegmatiquement|Adverbe:calmement
+flegme|Nom:équanimité,impassibilité,sérénité,calme,décontraction,détachement,maîtrise,placidité,frigidité,apathie,dureté,fermeté,froideur,immobilité,impavidité,impénétrabilité,imperturbabilité,indifférence,stoïcisme,désintéressement,dédain,désaffection,désinvolture,indolence,insensibilité,insouciance,sang-froid,modération,assurance,hardiesse,aplomb,confiance,sûreté,self-contrôle,contrôle
+flemmard|Adjectif:cossard,paresseux,mou,oisif,fainéant,indolent,négligent,nonchalant,traînard
+flemmarder|Verbe:sommeiller,traîner,flâner
+flemmardise|Nom:paresse
+flemme|Nom Verbe:fainéantise,nonchalance,paresse,torpeur,oisiveté
+flétan|Nom:elbot
+flétri|Adjectif Verbe:fané,abîmé,altéré,décati,décoloré,défraîchi,délavé,pâli,terni,vieilli,usagé,rabougri,menu,faible,difforme,rachitique,racorni,ratatiné,rétréci,ridé,replié,dépassé,décliné
+flétrir|Verbe:blâmer,condamner,désapprouver,critiquer,anathématiser,accuser,attaquer,reprocher,réprouver,stigmatiser,flageller,vitupérer,désavouer,éclore,naître,fleurir,faner,altérer,décolorer,défraîchir,froisser,gâter,rider,sécher,ternir,raviner,sillonner,plisser,marquer,ravager,dessécher,tarir,racornir,déshydrater,assécher,étancher,dépérir,languir,éponger
+flétrissant|Adjectif Verbe:infamant,déshonorant,honteux,avilissant
+flétrissement|Nom:flétrissure,ternissement,ternissure
+flétrissure|Nom:flétrissement,ternissement,ternissure,honte,déshonneur,opprobre,ignominie,indignité,bassesse,abjection,dégradation,humiliation,affront,remords,repentir,regret,souillure,tache,impureté,contamination,pollution,avilissement,corruption,ordure,péché
+fleur|Adjectif Nom:fleurette,fleuron,bouton,bouquet
+fleuraison|Nom:floraison,éclosion,efflorescence,épanouissement,estivation
+fleuré|Verbe:parfumé,aromatisé,exhalé,embaumé,répandu
+fleurer|Verbe:embaumer,exhaler,sentir,parfumer,aromatiser,répandre
+fleuret|Nom:épée,lame,sabre,glaive,rapière,cimeterre,yatagan,escrime,épéisme
+fleurette|Adjectif Nom Verbe:amourette,aventure,flirt,bluette,caprice,passade,tocade,fantaisie,liaison,badinage,fleur,fleuron,bouton,bouquet
+fleurettiste|Nom:escrimeur,bretteur,ferrailleur,épéiste,sabreur,escrimeuse,sabreuse
+fleuri|Adjectif Verbe:disert,éloquent,bavard,riant,orné,embelli,séduisant,élégant,choisi,coloré,frais,vif
+fleurir|Verbe:bourgeonner,boutonner,éclore,naître,faner,flétrir,effleurir,épanouir,développer,pigmenter,colorer,orner,tacheter,prospérer,enrichir,croître,avancer,progresser,étendre
+fleuriste|Adjectif Nom:horticulteur,jardinier,bouquetière,maraîcher,agriculteur,horticultrice,jardinière,maraîchère,agricultrice,arboriculteur,pépiniériste
+fleuron|Nom:fleur,fleurette,bouton,bouquet,ornement
+fleuve|Adjectif Nom:gave,rivière,ru,ruisseau,torrent,affluent,ravine
+flexibiliser|?:assouplir
+flexibilité|Nom:souplesse,ductilité,élasticité,extensibilité,malléabilité,plasticité,agilité,légèreté,sveltesse
+flexible|Adjectif:adaptable,aménageable,modulable,souple,élastique,extensible,étirable,compressible,caoutchouc,pliant,pliable,mou,plastique,malléable,docile,obéissant,ductile,mobile,forme,sculpture,modèle,dynamite,repliable,ployable,maniable,agile,décontracté,dégagé
+flexion|Nom:fléchissement,baisse,courbure,diminution,abaissement
+flexionnel|Adjectif:casuel
+flexueux|?:courbé,ondoyant,sinueux
+flexuosité|?:sinuosité
+flibuste|Nom Verbe:piratage,pillage,piraterie
+flibustier|Nom:aventurier,mercenaire,condottiere,intrigant,aventureux,boucanier,pirate,corsaire,forban
+flic|Nom:agent,gardien,inspecteur,commissaire
+flicage|?:espionnage,surveillance
+flipper|Nom Verbe:billard électrique,pinball machine
+flirt|Nom:amourette,aventure,bluette,caprice,passade,tocade,fantaisie,liaison,badinage,fleurette,cour,béguin,idylle,oaristys,pastorale
+flirter|Verbe:courtiser,sortir,fréquenter,marivauder,badiner,minauder,roucouler,batifoler,papillonner,chanter,caqueter,baratiner,aimer
+floc|Interjection:flac,flop,plouf,ploc
+floche|Adjectif Nom:flocon,touffe
+flocon|Nom:floche,touffe,grumeau,caillot
+flocons|Nom:grumeaux,caillots
+floculation|Nom:agglutination,précipitation
+floculer|Verbe:précipiter
+flop|Interjection Nom:floc,flac,plouf
+flopée|Nom:foule,quantité,tapée,paquet,ribambelle,tripotée,frappée
+floraison|Nom:éclosion,apparition,avènement,commencement,début,effloraison,épanouissement,manifestation,naissance,production,sortie,efflorescence,fleuraison,estivation
+flore|Nom Verbe:végétation,pousse,verdure
+florilège|Nom:anthologie,recueil,extraits,ana,chrestomathie,choix,spicilège,morceau,bout,part,portion,fragment
+florissant|Adjectif Verbe:prospère,riche,sain,heureux,brillant,fortuné,nanti,aisé,opulent,abondant,luxueux,fastueux,somptueux
+flot|Nom:affluence,afflux,presse,abondance,débordement,rassemblement,multitude,monde,foule,nombre,coulée,écoulement,courant,ordinaire,actuel,vent,eau,onde,liquide,pluie,nappe,source,vague,lame,flux,reflux,assemblée,assistance,public,masse,peuple,cohue,marée,mer,torrent,rivière,rapide,déluge,cataracte
+flots|Nom:eaux,ondes,pluies,sources,mer,large,océan,onde
+flottable|Adjectif:insubmersible
+flottage|Nom:drave
+flottant|Adjectif Nom Verbe:ambigu,équivoque,double,indécis,énigmatique,douteux,incertain,obscur,louche,inquiétant,changeant,variable,mobile,capricieux,transitoire,éphémère,versatile,volage,lunatique,cyclothymique,instable,coulant,liquide,limpide,liquoreux,fluctuant,insaisissable,jaillissant,suintant,suant,pleuvant,gouttant,débordant,dégoulinant,ruisselant,giclant,inondant,ambiguïté,quiproquo,inconstant
+flottante|Adjectif:ambiguë,équivoque,double,énigmatique,douteuse,obscure,inquiétante
+flotte|Nom Verbe:armada,flottille,escadre,armée,marine,escadrille
+flottement|Nom:balancement,alternance,bascule,dandinement,fluctuation,tangage,vacillation,hésitation,variation,variabilité,oscillation,changement,mobilité,incertitude,indécision,doute,embarras,atermoiement,tergiversation,errements,tâtonnement,réticence,scrupule,résistance
+flotter|Verbe:ondoyer,émerger,surnager,nager,hésiter,délibérer,douter,balancer,tergiverser,barguigner,atermoyer,attendre,osciller,baigner,naviguer,crawler,ramer
+flotteur|Nom:bouée,balise,draveur
+flottille|Nom:armada,flotte,escadre,armée,escadrille,marine
+flou|Adverbe Adjectif Nom:estompé,voilé,imprécis,vague,vaporeux,nébuleux,léger,inconsistant,effacé,fondu,brumeux,indistinct,incertain,indécis,coulé,moulé,dissous,dégradé,liquéfié,amalgamé,indéfini,imparfait,approximatif,confus,trouble,indéterminé,flottant,imprécision,approximation,indétermination,hésitant,perplexe,désorienté,embarrassé,vacillant,timoré,irrésolu,aboulique,ondoyant,faible
+flouer|Verbe:escroquer,voler,tromper,tricher,duper
+flouze|Nom:fric,monnaie,pièce,sou,pèze,pognon,argent
+fluctuant|Adjectif Verbe:aléatoire,incertain,hasardeux,douteux,problématique,hypothétique,conjectural,coulant,liquide,limpide,liquoreux,flottant,insaisissable,jaillissant,suintant,suant,pleuvant,gouttant,débordant,dégoulinant,ruisselant,giclant,inondant,instable,indécis,mobile,inconstant,indéterminé,fluide,influx,courant,onde,radiation,émanation,frivole,futile,léger,superficiel,insignifiant,puéril
+fluctuation|Nom:balancement,alternance,bascule,dandinement,flottement,tangage,vacillation,variation,variabilité,oscillation,changement,mobilité,incertitude
+fluctuer|Verbe:changer
+fluer|Verbe:exsuder,couler,suinter,transpirer,distiller,sécréter,émettre,exprimer
+fluet|Adjectif:faible,chétif,fragile,déficient,délicat,frêle,gringalet,freluquet,criquet,désarmé,impuissant,fatigué,menu,gracile,grêle,mince,maigre,filiforme,fin,élancé,sec,délié,ténu,squelettique,décharné,désossé,émacié,étique
+fluide|Adjectif Nom:aqueuse,humide,spongieuse,marécageuse,aqueux,spongieux,marécageux,électricité,tension,induction,circuit,charge,accumulation,condensation,électrisation,liquide,limpide,liquoreux,flottant,fluctuant,insaisissable,influx,courant,onde,radiation,émanation,gaz,vapeur,atmosphère,air,grisou,argent,vend
+fluidifiant|Adjectif Nom Verbe:expectorant
+fluidité|Nom:facilité,régularité
+fluor|Adjectif Nom:cryolithe
+fluorescence|Nom:bioluminescence,phosphorescence,luminescence,brillance
+fluorescent|Adjectif Verbe:luminescent,phosphorescent,photogène,brillant,étincelant,luisant
+fluorure|Nom Verbe:cryolithe
+flûte|Nom:fifre,pipeau,flageolet,haricot,chalumeau,mirliton,flûteau,piccolo,flûtiau,appeau
+flûté|Adjectif Verbe:aigu
+flûteau|Nom:flûte,fifre,pipeau,flageolet,chalumeau,mirliton,piccolo
+flûtes|Nom Verbe:pipeaux,appeaux
+flûtiau|Nom:chalumeau,paille,flûte,galoubet,flageolet,fifre
+fluviatile|Adjectif:aquatique,aquacole,lacustre,nautique
+flux|Nom:alternance,tour,ordre,rythme,succession,fréquence,cadence,période,variation,bascule,écoulement,épanchement,coulure,coulée,dégoulinade,déversement,débordement,ruissellement,fuite,évacuation,suintement,drainage,flot,onde,vague,lame,reflux,afflux,courant,eau,marée,mer
+fluxion|Nom:congestion,apoplexie,hyperémie,turgescence,tension,gonflement,dilatation,bouffissure,ballonnement,bombement,enflure,grossissement,intumescence,distension,météorisme,tuméfaction
+fluxion de poitrine|?:pneumonie
+foc|Nom:clinfoc,génois,trinquette,voile,rideau,cache
+focale|Nom:foyer,âtre,cheminée,feu,brasier,domicile
+focalisation|Nom:concentration,obnubilation,obsession,polarisation,attirance
+focaliser|Verbe:concentrer,mobiliser,enrôler,recruter,embrigader,polariser,attirer,recentrer,cadrer,centrer
+focus|?:foyer
+fœhn|Nom:sèche-cheveux,vent chaud
+foène|?:harpon
+foëne|?:fourche,bident,trident,fourchette
+fœtus|Nom:embryon,germe,graine,œuf
+foi|Nom:confession,aveu,confiance,crédit,créance,fiabilité,sûreté,assurance,espérance,crédulité,credo,loi,norme,principe,règle,croyance,opinion,conviction,certitude,aspiration,prévision,attente,espoir,désir,illusion,expectative,évangile,religion,culte,dévotion,dogme,doctrine,adoration,ferveur,mysticisme,spirituel,piété,serment,vœu,jurement
+foie-de-bœuf|?:fistuline,langue-de-bœuf
+foin|Nom:fourrage,herbe,végétation,verdure,gazon,herbette,regain,graminée,pelouse,pré,prairie,pâturage
+foirade|Nom:échec
+foirail|Nom:halle,marché,bazar,foire
+foire|Nom Verbe:braderie,kermesse,liquidation,marché,soldes,vente,fête,solennité,réjouissances,cérémonie,vacance,congé,commémoration,jubilé,anniversaire,festival,gala,festin,halle,foirail,bazar,salon,séjour,salle
+foirer|Verbe:louper,échouer,rater
+fois|Nom:coup,jour
+foison|Nom:abondance
+foisonnant|Adjectif Verbe:abondant,fourmillant,grouillant,prolifère,productif,engendrant,multiplicateur
+foisonnement|Nom:abondance,profusion,richesse,pléthore,déluge,opulence,affluence,exubérance,voltige,persécuter,continuer,poursuivre,adroit,délicat,acronyme,mot-valise,persévérer,pullulement,multitude,foule
+foisonner|Verbe:abonder,fourmiller,regorger,pulluler,grouiller,surabonder,proliférer,multiplier,générer,engendrer,procréer,produire
+folâtrant|Adjectif:papillonnant,batifolant,changeant
+folâtre|Adjectif Verbe:arbouse,badin,espiègle,gai,léger,mutin,enjoué,divertissant,aimable,détaché,folichon,drôle,réjouissant,guilleret,fringant,guillerette,fringante,gaie,joyeuse
+folâtrer|Verbe:badiner,jouer,plaisanter,batifoler,rigoler,marivauder,taquiner,gambader,lutiner,papillonner,ébattre,amuser,ébrouer,renifler,respirer,souffler,éparpiller,changer,voler,voltiger
+folâtrerie|Nom:badinerie
+foliation|Nom:feuillaison
+folichon|Adjectif:gai,badin,drôle,folâtre,réjouissant
+folie|Nom:aberration,absurdité,erreur,déraison,ignorance,irréflexion,égarement,perte,aveuglement,cécité,inconscience,obstination,partialité,divagation,énormité,écart,faute|Nom:démence,aliénation,trouble,déséquilibre,délire,névrose,psychose,phobie,manie,dérangement,vésanie|Nom:ardeur,frénésie,fièvre,agitation,exaltation,fureur,furie,déchaînement,enthousiasme,violence,débordement,dérèglement,extravagance,feu,amok,passion,affolement,frayeur,terreur,effroi,inquiétude,peur,panique,égarement,désarroi|Nom:vision,illusion,chimère,imagination,rêve,rêvasserie,songe,mirage,phantasme,utopie,obsession,hallucination,apparition,berlue,cauchemar,réalité,délire,divagation|Nom:extravagance,bizarrerie,excentricité,incartade,frasque,caprice,loufoquerie,dévergondage,inconduite,équipée,insensibilité,marotte,dada
+folié|Adjectif:feuillé
+folie des grandeurs|?:mégalomanie,orgueil,paranoïa
+folio|Nom:feuillet,feuille,cahier,page,planche,pli
+foliole|Nom:bractée,sépale
+foliotage|?:pagination,numérotation
+folioter|Verbe:paginer,numéroter,coter,immatriculer
+folk|Adjectif Nom:country
+folklore|Nom:ethnomusicologie,légende,tradition,habitude
+folklorique|Adjectif:populaire,traditionnel,pittoresque,typique,original,originalité,caractère,style,coloris
+folle|Adjectif Nom:excessive,exagérée,outrée,outrancière,abusive,déréglée,exorbitante,démesurée,surabondante,extrême,monstrueuse,effroyable,insupportable,aliénée,démente,insensée,irresponsable,forcenée,hallucinée,schizophrène,paranoïaque,inconsciente,possédée,déséquilibrée,détraquée,névrosée,irrationnelle,déraisonnable,machinale,instinctive,gratuite,automatique
+follement|Adverbe:absurdement,déraisonnablement,irrationnellement,stupidement,éperdument,complètement,extrêmement,excessivement,très,trop,passionnément,énormément,beaucoup,furieusement
+follet|Adjectif:elfe,génie,lutin,farfadet,djinn,gnome,changeant,extravagant,fantaisiste,inconséquent,instable,lunatique,variable
+follette|Adjectif Nom Verbe:capricieuse
+folliculaire|Adjectif:écrivaillon,écrivassier
+folliculine|Nom:œstrone
+folliculite|Nom:furoncle,sycosis
+fomentateur|Nom:excitateur,animateur,agitateur,instigateur,stimulateur,factieux,fomenteur
+fomentation|Nom:agitation,excitation,provocation
+fomenter|Verbe:susciter,éveiller,causer,soulever,exciter,occasionner
+fomenteur|Nom:fomentateur,agitateur,provocateur,fauteur,mutin,insurgé,contestataire,factieux,trublion
+foncé|Adjectif Verbe:basané,bistré,bronzé,brun,hâlé,sombre,obscur,profond,ténébreux,noir,triste,maussade,mélancolique,morne,morose
+foncer|Verbe:barouder,bagarrer,batailler,combattre,guerroyer,lutter,charger,courir,filer,poursuivre,attaquer,assaillir,fuser,bondir,fondre,glisser,pédaler,rouler,cavaler,galoper,tomber,choir,retomber,pleuvoir,aboutir,succomber,abandonner
+fonceur|Adjectif Nom:baroudeur,aventurier,bagarreur,batailleur,guerrier,battant,gagneur,courageux
+fonceuse|?:batailleuse,accrocheuse,agressive,active,ardente,bagarreuse,combative,lutteuse,querelleuse,gagneuse,battante
+foncier|Adjectif:agraire,agricole,agrarien,cultural,rural,paysan,naturel,congénital,infus,inné,cadastre,immeuble,impôt,fondamental,essentiel,principal,constitutif,vital,radical,absolu,total,complet,extrême,drastique
+foncière|Adjectif:terrienne,terrestre,humaine,paysanne
+foncièrement|Adverbe:absolument,sûrement,tout à fait,exactement,précisément,entièrement,totalement,pleinement,parfaitement,complètement,extrêmement,naturellement,fondamentalement,essentiellement
+fonction|Nom:activité,allant,entrain,ardeur,empressement,animation,occupation,emploi,exercice,place,charge,fardeau,embarras,caricature,assaut,empile,devoir,nécessiter,redevoir,obligation,responsabilité,vertu,tâche,rôle,travail,corvée,impératif,service,dette,usage,ministère,mission,office,état,grade,degré,échelon,promotion,diplôme,hiérarchie
+fonctionnaire|Nom:bailli,chevalier,employé,administrateur,commis,titulaire,intérimaire,suppléant,surnuméraire,dignitaire,magistrat,juge,procureur,substitut,maire,bourgmestre,prévôt,échevin,consul,proconsul,préposé,agent,facteur
+fonctionnel|Adjectif:commode,aisé,efficace,pragmatique,positif,rationnel,inorganique,minéral,raisonnable,sensé,logique,cartésien,cohérent,judicieux,juste,méthodique,déductif
+fonctionnellement|?:efficacement,rationnellement
+fonctionnement|Nom:marche,action,activité,manœuvre
+fonctionner|Verbe:marcher,aller,remuer,jouer,avancer
+fonction publique|?:administration,gestion
+fonctions|Nom:devoirs,obligations,tâches,prescriptions,impératifs,principes,charges,offices,travaux,services,rôles,dettes,épreuves
+fond|Nom Verbe:arrière-plan,arrière-fond,arrière,lointain,bas-fond,dépression,ravin,cul,derrière,postérieur,arrière-train,fesses,croupe,fondement,base,culot,toupet,bas,abysse,renfoncement,décor,dissout,amalgame,substance,matière,corps,élément,principe,objet,sujet,contenu,essence,substrat,support,enclin,porté,susceptible,point,propos,thème
+fondamental|Adjectif:basal,essentiel,basique,constituant,caractéristique,ingrédient,composant,formant,créant,instaurant,établissant,organisant,édifiant,construisant,constitutif,élémentaire,simple,primitif,primaire,indispensable,nécessaire,obligatoire,vital,capital,principal,radical,foncier,important,grave,considérable,sérieux,notable,grand,utile,crucial,majeur,dominant,absolu,total,complet
+fondamentale|Adjectif:essentielle,indispensable,nécessaire,obligatoire,vitale,capitale
+fondamentalement|Adverbe:essentiellement,principalement,foncièrement,totalement
+fondamentalisme|Nom:intégrisme,traditionalisme
+fondamentaliste|Adjectif Nom:intégriste
+fondamentaux|Adjectif:basaux,essentiels,basiques
+fondant|Adjectif Nom Verbe:bonbon,confiserie,friandise,sucrerie,douceur,dragée,praline,caramel,berlingot,sucre,moelleux,doux,tendre,douillet,soluble,dissoluble,décidable,résoluble
+fondateur|Adjectif Nom:auteur,créateur,concepteur,développeur,inventeur,promoteur,initiateur,artisan,bâtisseur,architecte,constructeur,maçon,entrepreneur,positif,fabricant,ingénieur,père,géniteur,inventif,innovant,novateur
+fondation|Nom:érection,construction,édification,élévation,établissement,institution,surrection,surgissement,soubassement,création,fondement,infrastructure,soutènement,base,instauration,constitution,organisation,collège,école,faculté,organisme,société,semelle,patin,assise,embasement,podium,socle,piédestal,stylobate
+fondatrice|Adjectif Nom:bâtisseuse,architecte,entrepreneuse,promotrice,constructrice,positive
+fondé|Adjectif Nom Verbe:appuyé,remarqué,soutenu,insistant,lourd,posé,pressé,assis,sis,installé,placé,fixé,assuré,affermi,consacré,emmanché,débuté,entrepris,entamé,attaqué,amorcé,préludé,parti,étrenné,esquissé,ébauché,démarré,engrené,déclenché,entonné,inauguré,maladroit,engagé,pris,présenté,établi,vrai,avéré,sûr,réel
+fondement|Nom:critère,épreuve,critérium,test,preuve,référence,signe,jauge,modèle,cul,derrière,postérieur,arrière-train,fesses,croupe,fond,base,culot,enfance,provenance,source,genèse,ascendance,filiation,souche,début,création,étymologie,fessier,fesse,séant,siège,fondation,origine,cause,soubassement,assise,embasement,podium,socle
+fonder|Verbe:appuyer,poser,presser,asseoir,installer,placer,mettre,fixer,assurer,affermir,équilibrer,bâtir,construire,édifier,élever,ériger,créer,échafauder,commencer,débuter,entreprendre,entamer,attaquer,amorcer,préluder,partir,étrenner,esquisser,ébaucher,démarrer,engrener,engendrer,composer,concevoir,former,inventer,produire,réaliser,imaginer,enfanter
+fonderie|Nom:aciérie,sidérurgie,usine,forge,métallurgie,maréchalerie,industrie,fabrique,manufacture,atelier,distillerie,raffinerie,centrale
+fondeur|Nom:métallurgiste,sidérurgiste,chaudronnier,métallo
+fondouk|Nom:caravansérail
+fondre|Verbe:craquer,claquer,crisser,dissoudre,amalgamer,assaillir,fuser,bondir,charger,foncer,glisser,fusionner,agréger,allier,apparier,assembler,associer,assortir,coupler,joindre,lier,mélanger,marier,liquéfier,condenser,maigrir,mincir,dépérir,mouler,couler,calligraphier,épouser,serrer,refondre,refaire
+fondrière|Nom:bourbier,marais,marécage,cloaque,fange,boue,ornière,décharge,crevasse,fente,lézarde,fissure,cassure,craquelure,anfractuosité,entaille,faille,engelure,gerçure,trou
+fonds|Nom Verbe:argent,monnaie,ressources,finances,capital,richesse,pécule,viatique,caisse,recette,propriété,somme,dissous,amalgames,assailles
+fondu|Adjectif Nom Verbe:flou,vague,vaporeux,nébuleux,léger,inconsistant,effacé,brumeux,indistinct,incertain,indécis,coulé,moulé,dissous,dégradé,liquéfié,amalgamé
+fondue|Adjectif Nom Verbe:liquéfiée,amalgamée,assaillie
+fongible|Adjectif:remplaçable,destructible
+fongicide|Adjectif Nom:antifongique,anticryptogamique,antimycosique,biocide,pesticide,herbicide,insecticide,raticide
+fongique|Adjectif:cryptogamique
+fongueux|Adjectif:spongieux
+fongus|Nom:abcès,anthrax,bouton,bubon,furoncle,lipome,panaris,phlegmon,champignon
+fontaine|Nom:source,lavabo,aiguière,lave-mains,puits,résurgence,filet,geyser
+fontainier|Nom:sourcier
+fonte|Nom:fer,acier,métal,fusion,liquidation
+fonts|Nom:baptistère
+football de table|?:baby-foot
+footing|Nom:jogging,cross,cross-country,survêtement
+for|?:conscience
+forage|Nom:recherche,sondage,gallup,enquête
+forain|Adjectif Nom:ambulant,nomade,errant,mobile,changeant,baladeur,étalagiste,camelot
+forban|Nom:bandit,brigand,cambrioleur,canaille,chenapan,coupe-jarret,crapule,crocheteur,écorcheur,écumeur,escarpe,escroc,filou,corsaire,pirate,flibustier,boucanier,pillard
+forçage|Nom:forcement,effraction
+forçat|Nom:bagnard,détenu,galérien,relégué,transporté
+force|Nom:puissance,énergie,attraction,gravitation,pénétration,portée,effet,ampleur,intensité,amplitude,étendue,immensité,importance,impact,efficacité|Nom:vigueur,sève,activité,sang,tonicité,tonus,punch,verdeur,jeunesse,élan,fougue,ressort,impétuosité,dynamisme,impulsivité,vitalité,ardeur,virulence,véhémence,exaltation|Nom:volonté,courage,audace,cran,détermination,constance,persévérance,résolution,ténacité,trempe,acharnement,persistance|Nom:résistance,endurance,dureté,fermeté,invulnérabilité,inflexibilité,solidité,robustesse,patience|Nom:pouvoir,autorité,grâce,grandeur,gloire,domination,présence,charisme,influence,ascendant,stature,assurance,impassibilité|Nom:violence,tyrannie,despotisme,contrainte,oppression|Nom:noblesse,sagesse,expérience,plénitude,profondeur,grandeur,élévation,excellence,mérite,valeur,maturité
+forcé|Adjectif Nom Verbe:contraint,outré,affecté,embarrassé,artificiel,faux,factice,étudié,calculé,soigné,recherché,apprêté,compassé,concerté,empesé,guindé,maniéré,fatidique,fatal,inéluctable,obligé,ouvert,abusé,inévitable,obligatoire,immanquable,assuré,indispensable,infaillible,involontaire,machinal,instinctif,irréfléchi,réflexe,automatique,spontané,exigé,nécessaire,essentiel,imposé
+force de la nature|Nom:hercule,colosse,titan,monstre
+forcement|Nom:effraction,vol,forçage
+forcément|Adverbe:fatalement,certainement,nécessairement,obligatoirement,inévitablement,automatiquement
+forcené|Adjectif:énergumène,agité,excité,exalté,emporté,furieux,fou,aliéné,dément,insensé,irresponsable,halluciné,schizophrène,paranoïaque,possédé,déséquilibré,détraqué,névrosé,anormal,furibond,enragé,acharné,déchaîné,violent,délirant,eu
+forcenée|Adjectif Nom Verbe:folle,aliénée,démente,insensée,irresponsable,hallucinée,schizophrène,paranoïaque,inconsciente,possédée,déséquilibrée,détraquée,névrosée
+forceps|Nom:fer
+forcer|Verbe:activer,presser,accélérer,dépêcher,expédier,pousser,avancer,hâter,brusquer,bousculer,assujettir,asservir,astreindre,attacher,maintenir,enchaîner,lier,immobiliser,imposer,contraindre,obliger,violenter,opprimer,crocheter,ouvrir,enfreindre,désobéir,contrevenir,violer,transgresser,exagérer,ajouter,broder,amplifier,grossir,bluffer,surestimer,enfler,abuser,outrer
+forcing|Nom:effort
+forcir|Verbe:empâter,augmenter,croître,gonfler,épaissir,engraisser,bedonner,enfler,grossir,remplumer
+forclore|Verbe:exclure,scotomiser,oublier
+forclos|Adjectif Verbe:exclu,évincé,forfait,radié,déchu
+forclusion|Nom:déchéance,exclusion,prescription,scotomisation
+foré|Verbe:approfondi,fouillé,creusé,cavé
+forer|Verbe:approfondir,fouiller,creuser,caver,excaver,miner,vider,tarauder,évider,curer,défoncer,trouer,chercher,percer,trépaner
+forestier|Adjectif Nom:sylvestre,sylvicole,sylviculteur
+foret|Nom:fraise,perçoir,taraud,vrille,vilebrequin,trépan,drille,mèche,foreuse,filière
+forêt|Nom:bois,bosquet,boqueteau,sylve,futaie,frondaison,bocage,fourré,buisson,chênaie,châtaigneraie,sapinière,pinède,vrille,attache
+foreur|Nom:perceur,taraudeur
+foreuse|Nom:perceuse,perforatrice,chignole,vilebrequin,taraud,trépan,drille,mèche,foret,filière,tunnelier
+forfaire|Verbe:forligner,déchoir,déroger
+forfait|Adjectif Nom Verbe:abonnement,carte,souscription,crime,délit,infraction,mal,faute,assassinat,péché,monstruosité,infamie,atrocité,homicide,meurtre,exclu,évincé,forclos,radié
+forfaiture|Nom:félonie,trahison,malhonnêteté,inconvenance,malversation,escroquerie,concussion,corruption,détournement,trafic,exaction,prévarication,vol
+forfanterie|Nom:charlatanisme,charlatanerie,tromperie,affabulation,invention,mensonge,fanfaronnade,hâblerie,rodomontade,exagération,galéjade,jactance,vantardise,défi,bravade,blague,bluff,crânerie,esbroufe,gasconnade
+forficule|Nom:perce-oreille,pince-oreille
+forge|Nom Verbe:fonderie,aciérie,métallurgie,sidérurgie,maréchalerie,usine,industrie,fabrique,manufacture,atelier,distillerie,raffinerie,centrale
+forgé|Adjectif Verbe:imaginé,créé,fabriqué,inventé
+forger|Verbe:controuver,inventer,falsifier,mentir,fabuler,affabuler,arranger,broder,fabriquer,feindre,insinuer,façonner,modeler,former,aménager,assembler,bâtir,composer,conformer,constituer,mouler,pétrir,sculpter
+forgeron|Nom:ferronnier,chaudronnier,serrurier,maréchal-ferrant,forgeur,créateur,inventeur
+forgeur|Nom:fabricant,artisan,confectionneur,façonnier,faiseur,industriel,réalisateur,forgeron,maréchal-ferrant,créateur,inventeur
+forligner|Verbe:forfaire,déchoir,déroger
+forlonger|Verbe:distancer
+formalisation|Nom:axiomatisation,théorisation
+formalisé|Adjectif Verbe:axiomatique,évident
+formaliser|Verbe:axiomatiser,théoriser
+formalisme|Nom:juridisme,légalisme,ritualisme,puseyisme
+formaliste|Adjectif Nom:administratif,officiel,réglementaire,bureaucratique,tatillon,cérémonieux,conventionnel,protocolaire,solennel,pointilleux,minutieux,difficile,maniaque,susceptible,exigeant
+formalité|Nom:convenance,démarche,forme,règle
+formant|Nom Verbe:constituant,caractéristique,essentiel,fondamental,ingrédient,composant,créant,instaurant,établissant,organisant,édifiant,construisant,phonogramme,sonagramme
+format|Nom:dimension,grandeur,grosseur,proportion,mesure,mensuration,largeur,longueur,hauteur,profondeur,épaisseur,importance,taille
+formaté|Adjectif:initialisé,engagé,débuté
+formater|Verbe:initialiser,engager,débuter
+formateur|Adjectif:culturel,didactique,documentaire,éducatif,instructif,pédagogique,scolaire,éducateur,instructeur,formatif,édifiant,utile,enrichissant,profitable,pédagogue,enseignant,professeur,maître,précepteur
+formatif|Adjectif:instructif,formateur
+formation|Nom:apprentissage,éducation,dégrossissage,instruction,initiation,brigade,équipe,escouade,groupe,peloton,quart,troupe,étymologie,évolution,origine,racine,source,composition,genèse,élaboration,naissance,œuvre,orchestre,ensemble,trio,quatuor,quintette,sextuor,fanfare,harmonie,pédagogie,enseignement,phalange,parti,groupement,section,puberté,nubilité,mue,adolescence
+formative|Adjectif:constructive,instructive,formatrice
+formatrice|Adjectif Nom:culturelle,didactique,documentaire,éducative,instructive,pédagogique,éducatrice,formative,constructive,édifiante,utile,enrichissante,profitable
+forme|Nom Verbe:configuration,conformation,figure,tournure,aspect,embauchoir,formalité,convenance,démarche,règle,contour,apparence,disposition,extérieur,allure,façon,manière,style,arrangement,gabarit,modèle,type,tonnage,dimension,volume,moule,matrice,moulure,plastique,malléable,souple,flexible,mou,sculpture,dynamite,pointure,taille,grandeur,schème,concept
+formé|Adjectif Verbe:adulte,majeur,accompli,mûr,responsable,sérieux,grande personne,exercé,adroit,aguerri,entraîné,expérimenté,expert,pratiqué,habitué,coutumier,accoutumé,acclimaté,familiarisé,endurci,abonné,client,dressé,façonné,initié,apprivoisé,plié,adapté,stylé,élégant
+formel|Adjectif:établi,vrai,avéré,sûr,assuré,réel,confirmé,incontestable,exact,indéniable,indiscutable,indubitable,inévitable,fondé,flagrant,manifeste,décisif,apodictique,reconnu,prouvé,garanti,inattaquable,irrécusable,officiel,notoire,certifié,placé,installé,exprès,explicite,impératif,net,positif,clair,précis,délibérément,intentionnellement,spécialement,volontairement,absolu
+formelle|Adjectif:expresse,explicite,impérative,nette,positive,claire,précise
+formellement|Adverbe:clairement,absolument,nettement,distinctement,franchement,platoniquement,spirituellement
+former|Verbe:civiliser,adoucir,policer,éduquer,polir,raffiner,corriger,configurer,façonner,constituer,créer,instaurer,établir,composer,faire,bâtir,organiser,édifier,construire,arranger,engendrer,concevoir,inventer,produire,réaliser,imaginer,enfanter,élaborer,fonder,instituer,développer,désenvelopper,déployer,accroître,montrer,étendre,expliquer,progresser,amplifier,élargir
+formication|Nom:fourmillement,démangeaison
+formidable|Adjectif:colossal,gigantesque,monumental,titanesque,immense,énorme,démesuré,extraordinaire,exagéré,herculéen,monstrueux,craquant,croustillant,bandant,émoustillant,épatant,admirable,étonnant,surprenant,remarquable,merveilleux,mirobolant,stupéfiant,fantastique,incroyable,fabuleux,effrayant,redoutable,terrible,épouvantable,considérable,imposant,pharamineux,phénoménal,prodigieux,pyramidal,sublime,génial,hallucinant,inouï
+formidablement|Adverbe:épatamment,admirablement,terriblement,très,immensément,extrêmement,remarquablement,étonnamment,supérieurement,brillamment,notablement,considérablement
+formol|Nom:aldéhyde,aldol
+formulable|Adjectif:énonçable,exprimable,nommable,prononçable
+formulaire|Adjectif Nom:codex,pharmacopée,questionnaire,enquête,sondage,test
+formulation|Nom:énonciation,énoncé,affirmation,articulation,communication,donnée,élocution,expression,proposition,stipulation,déclaration,présentation
+formule|Nom Verbe:devise,dicton,billet,change,pensée,slogan,adage,proverbe,sentence,parole,mot,maxime,aphorisme,apophtegme,précepte,réflexion,équation,relation,expression,locution,terme,tour,tournure,euphémisme,idiotisme,trait,pointe,figure,métaphore,symbole,énoncé,procédé,libellé,texte,écrit,méthode,logique,façon,théorie,art
+formulé|Verbe:explicite,exprimé,exprès,précis,net,clair,positif,catégorique,énoncé,intitulé
+formuler|Verbe:dire,parler,exprimer,relater,raconter,exposer,révéler,informer,notifier,communiquer,énoncer,émettre,annoncer,expliquer,préciser,avancer,affirmer,alléguer,déclarer,expliciter,prononcer
+fornication|Nom:coït,copulation,accouplement
+fors|Preposition:excepté,hormis,sauf,sinon,hors
+fort|Adverbe Adjectif Nom:agissant,actif,énergique,efficace,opérant,influent,zélé,alcoolisé,raide,tassé,balèze,costaud,baraqué,grand,puissant,râblé,efficient,souverain,compétent,enivrant,capiteux,entêtant,grisant,épais,dense,gros,solide,consistant,pâteux,gluant,visqueux,grossier,lourd,pesant,ramassé,dru,expérimenté,exercé,éprouvé,chevronné|Adverbe:très,beaucoup,bien,tout,trop,énormément,excessivement,parfaitement,généralement,fortement,hautement,infiniment,abusivement|Nom:fortification,blockhaus,fortin,forteresse,bunker,redoute,bastion,retranchement,casemate,batterie,poste,citadelle,château,bastille,donjon
+forte|Adverbe Adjectif Nom:épaisse,dense,grosse,solide,consistante,pâteuse,gluante,visqueuse,grossière,lourde,pesante,ramassée,drue,grasse,dodue,bouffie,corpulente,charnue,étoffée,obèse,plantureuse,replète,ronde,ventrue,herculéenne,colossale,impétueuse,ardente,fougueuse,déchaînée,violente,vive,volcanique,bouillante,endiablée,prompte,torrentueuse,véhémente,effrénée,vigoureuse
+fortement|Adverbe:fermement,vigoureusement,très,grandement,amplement,instamment,obstinément,profondément,extrêmement,vivement,puissamment,solidement,beaucoup,bien,fort,tout,trop,énormément,excessivement,parfaitement,généralement,hautement,infiniment,énergiquement,ardemment,prestement,promptement,rapidement,intensément,sensiblement
+forte-piano|Nom:pianoforte
+forteresse|Nom:alcazar,palais,blockhaus,fortin,fort,fortification,bunker,redoute,bastion,retranchement,casemate,batterie,poste,citadelle,château,bastille,donjon,ferté,bastide,vigoureux,robuste,puissant,herculéen,ferme,résistant,solide,dur,athlétique,trapu,énergique,trempé,capable,doué,habile,intelligent,invincible,abri,krak,oppidum,place
+fortifiant|Adjectif Nom Verbe:analeptique,stimulant,reconstituant,réconfortant,cordial,remontant,tonique,réconfort,consolation,secours,soulagement,aide,soutien,appui,aidant,montant,levant,roboratif,sirop,mélasse,tonifiant
+fortification|Nom:blockhaus,fortin,fort,forteresse,bunker,redoute,bastion,retranchement,casemate,batterie,poste,embastionnement,citadelle,abri,château,bastide,enceinte,mur,muret,murette,muraille,rempart,cloison,paroi
+fortifié|Verbe:armé,équipé,gréé,protégé,invétéré,endurci,impénitent,ancien,incorrigible,vieux,chronique,obstiné,ancré,déterminé
+fortifier|Verbe:arc-bouter,appuyer,soutenir,armer,renforcer,cuirasser,blinder,barder,hérisser,conforter,encourager,consoler,embastionner,consolider,raffermir,retremper,développer,ragaillardir,réconforter,tonifier,étayer,affermir,durcir,tremper,mouiller
+fortin|Nom:blockhaus,fort,forteresse,fortification,bunker,redoute,bastion,retranchement,casemate,batterie,poste,vigoureux,robuste,puissant,herculéen,ferme,résistant,solide,dur,athlétique,trapu,énergique,trempé,capable,doué,habile,intelligent,invincible,citadelle,abri,château,bastide,enceinte
+fortissimo|Adverbe Nom:très fort
+fortrait|Adjectif:épuisé
+fortuit|Adjectif:accidentel,casuel,inopiné,contingent,occasionnel,éventuel,incertain,conditionnel,imprévu,brusque,inattendu,exceptionnel,surprenant,hasardé,aléatoire,aventuré,exposé,hardi,hasardeux,imprudent,périlleux,risqué,téméraire,improvisé,impromptu,inespéré,subit,soudain,déconcertant,insoupçonné,inhabituel
+fortuite|Adjectif:occasionnelle,contingente,inhabituelle,exceptionnelle
+fortuitement|Adverbe:accidentellement,inopinément,involontairement,occasionnellement,éventuellement
+fortune|Nom:aubaine,chance,occasion,veine,hasard,avantage,bien,parfaitement,oui,convenablement,correctement,propriété,avoir,capital,richesse,patrimoine,possessions,possibilité,coïncidence,aléa,risque,danger,occurrence,dessein,sort,fatalité,pactole,trésor,magot,argent,or,ressources,abondance,possession,héritage,legs,succession,domaine,apanage,moyens
+fortuné|Adjectif:aisé,facile,riche,chanceux,heureux,prospère,florissant,nanti,opulent,abondant,luxueux,fastueux,somptueux
+forum|Nom:réunion,tribune,colloque,symposium,rassemblement,masse,multitude,manifestation,meeting,assemblée,ralliement,concentration,agglomération,attroupement,affluence,queue
+fosse|Nom:excavation,antre,aven,caverne,cavité,concavité,vide,trou,fente,évidement,puits,souterrain,grotte,fouille,tranchée,fossé,rigole,cherche,profondeur,creux,enfoncement,abysse,lointain,pénétration,force,hauteur,silo,magasin,grenier,réservoir
+fossé|Nom:barrière,clôture,fermeture,barrage,palissade,haie,borne,obstacle,mur,séparation,grille,parapet,balustrade,chenal,canal,passe,détroit,tube,tuyau,aqueduc,goulet,rigole,fouille,excavation,tranchée,fosse,cherche,cavité,trou,boyau,sape,fortification,chemin,coupée,décidée,hurlée
+fossile|Adjectif Nom:arriéré,vieux,suranné
+fossilisation|Nom:pétrification
+fossilisé|Adjectif Verbe:momifié,desséché,embaumé
+fossiliser|Verbe:pétrifier,momifier,embaumer,dessécher
+fossoir|Nom:houe,binette,bineuse,déchaussoir,tranche,bêche
+fossoyeur|Nom:ensevelisseur,croque-mort
+fossoyeuse|?:ensevelisseuse
+fou|Adjectif Nom:aberrant,absurde,erroné,agité,anormal,aliéné,cédé,égaré,chimérique,imaginaire,irréel,utopique,illusoire,invraisemblable,impossible,fantastique,faux,détraqué,déséquilibré,malade,obsédé,dérangé,dingo,dingue,cinglé,dément,marteau,insensé,endiablé,infernal,enragé,impétueux,fougueux,vif,acharné,furieux,violent,excessif,exagéré,outré
+fouace|Nom:brioche,bedaine,galette,miche,fougasse
+fouailler|Verbe:battre,fouetter,flageller,fustiger,cingler,cravacher,corriger,frapper
+foucade|Nom:caprice
+fouchtra|Interjection:fichtre
+foudre|Nom:baril,barrique,feuillette,fût,futaille,muid,quartaut,tonne,tonneau,tonnelet,éclair,fulguration,éclat,flamme,lueur,tonnerre,orage,tempête
+foudroiement|Nom:électrocution
+foudroyant|Adjectif Verbe:fulminant,soudain,fulgurant,éclatant,étincelant,instantané,tonitruant,vociférant,furibond,menaçant,grondant,irrésistible,impérieux,irrépressible,concluant,tyrannique,implacable,inéluctable,imbattable,invincible,envoûtant,tenace,persuasif,séduisant,brusque,prompt,rapide,subit,inattendu,inopiné
+foudroyé|Verbe:atterré,consterné,stupéfié,accablé,affligé,attristé,abattu,terrassé
+foudroyer|Verbe:atterrer,consterner,stupéfier,accabler,affliger,attrister,abattre,terrasser,électrocuter,stigmatiser,condamner,blâmer,fustiger
+fouet|Nom:batteur,percussionniste,étrivière,discipline,martinet,hirondelle,marteau,moussoir
+fouettard|Adjectif Nom:croque-mitaine,ogre,père fouettard,épouvantail,terreur,croquemitaine
+fouettement|Nom:fustigation,flagellation
+fouetter|Verbe:fesser,corriger,cravacher,étriller,flageller,fustiger,battre,fouailler,cingler,frapper,stimuler,aiguillonner,éperonner,doper,encourager
+fougasse|Nom:fouace
+fougère|Nom:adiante,capillaire
+fougère aquatique|?:osmonde
+fougue|Nom:animation,activité,vie,affairement,passage,excitation,ardeur,fièvre,vivacité,exaltation,brio,panache,adresse,entrain,talent,aisance,pétulance,facilité,maestria,virtuosité,emportement,emballement,élan,impétuosité,frénésie,transport,enthousiasme,inspiration,enivrement,extase,délire,lyrisme,chaleur,engouement,allant,zèle,ferveur,bouillonnement,déchaînement,déferlement
+fougueuse|Adjectif:explosive,volcanique,impétueuse,ardente,déchaînée,violente,vive,bouillante,endiablée,prompte,forte,torrentueuse,véhémente,effrénée,impulsive,emportée,irréfléchie,spontanée
+fougueusement|Adverbe:impétueusement,hardiment,furieusement,ardemment,frénétiquement,violemment,vivement
+fougueux|Adjectif:endiablé,infernal,enragé,impétueux,fou,vif,explosif,ardent,déchaîné,violent,volcanique,bouillant,détonateur,amorce,enthousiaste,pétulant,vaillant,emporté,indocile,enflammé,exubérant,effervescent,véhément,fringant,alerte,agile,animé,déluré,dispos,frétillant,gaillard,ingambe,leste,pimpant,primesautier,prompt,fort,torrentueux,effréné,impulsif
+fouille|Nom:excavation,tranchée,fossé,rigole,fosse,cherche,perquisition,visite,recherche,investigation,piochage,creusage,sondage,prospection,exploration,examen,auscultation
+fouillé|Adjectif Verbe:approfondi,creusé,cavé,foré,détaillé,poussé,ouvragé,travaillé,ciselé
+fouiller|Verbe:approfondir,creuser,caver,forer,excaver,miner,vider,tarauder,évider,curer,défoncer,trouer,chercher,étudier,apprendre,analyser,observer,considérer,travailler,rechercher,examiner,inspecter,estimer,évaluer,juger,disséquer,éplucher,scruter,voir,farfouiller,fureter,trifouiller,fourrager,sonder,fouiner,espionner,contrôler,surveiller,explorer,ouvrager
+fouilleur|Nom:fouineur,fureteur,espion,furet,studieux,accrocheur,appliqué,chercheur,laborieux,travailleur,zélé
+fouillis|Adjectif Nom:fatras,amas,monceau,tas,amoncellement,désordre,méli-mélo,confusion
+fouiner|Verbe:fouiller,fureter,espionner
+fouineur|Adjectif Nom:fouilleur,fureteur,espion,furet,curieux,chercheur,inquisiteur,indiscret
+fouir|Verbe:serfouir,biner,sarcler
+foulage|Nom:écrasement,pressage
+foulant|Adjectif Verbe:lassant,harassant,accablant,épuisant,exténuant,écrasant,pénible,éreintant,excédant,assommant,ennuyant
+foulard|Nom:bandana,carré,coiffure,chapeau,couvre-chef,bonnet,capuche,casque,casquette,cornette,turban,képi,écharpe,châle,cache-nez,madras,mantille,fichu,voile,tchador,tcharchaf
+foule|Nom:affluence,afflux,presse,flot,abondance,débordement,rassemblement,multitude,monde,nombre,cohue,mêlée,collection,recueil,assortiment,assemblage,amas,tas,accumulation,ensemble,réunion,groupement,quantité,flopée,assemblée,assistance,public,masse,peuple,foultitude,fourmilière,ruche,gens,hommes,individus,nation,personnes,univers,terre,planète
+foulé|Verbe:meurtri,blessé,écrasé,froissé,contusionné
+foulée|Nom Verbe:pas,enjambée,marche,trace,empreinte
+fouler|Verbe:écraser,aplatir,comprimer,presser,briser,broyer,piler,laminer,désagréger,luxer,déboîter,démettre,disloquer,piétiner,trépigner,piaffer
+fouloir|Nom:pressoir,maillotin,moulin,cellier,cave
+foultitude|Nom:foule,multitude
+foulure|Nom:entorse,luxation,lumbago,effort,déboîtement
+four|Nom:fournil,chaufour,fourneau,creuset,hypocauste,chaudière,étuve,fournaise,foyer,brasier,réchaud,insuccès,aléa,déconvenue,défaite,échec,faillite,fiasco,revers,ruine
+fourbe|Adjectif Nom Verbe:dissimulateur,hypocrite,sournois,dissimulatrice,sournoise,fallacieux,trompeur,insidieux,mensonger,perfide,faux,spécieux,sycophante,judas,grimacier,comédien,imposteur,dissimulé,traître,double,artificieux,menteur,mielleux,indélicat,malhonnête,machiavélique,démoniaque,diabolique,rusé,chafouin,matois,méfiant,retors,malin,félon,déloyal,trompeuse,félonne,déloyale
+fourberie|Nom:escobarderie,hypocrisie,duplicité,sournoiserie,fausseté,tromperie,artifice,mensonge,escroquerie,trahison,traîtrise,ruse,déloyauté,dissimulation,tartuferie,imposture,pharisaïsme,simagrée,mascarade,feinte,comédie,perfidie,astuce,rouerie,matoiserie,malice,finasserie,manœuvre,stratagème,habileté,roublardise,supercherie,fraude,attrape,falsification
+fourbi|Nom Verbe:bric-à-brac,attirail,bagage,bazar,barda,fatras,matériel,astiqué,frotté
+fourbir|Verbe:astiquer,nettoyer,frotter,polir,cirer,frictionner,masser,briquer,brosser,lustrer,essuyer,racler,râper,limer,décaper
+fourbissage|Nom:astiquage,nettoyage
+fourbisseur|Nom:armurier
+fourbu|Adjectif:éreinté,fatigué,harassé,recru,moulu,courbatu,épuisé
+fourbure|Nom:lassitude,harassement,surmenage,faiblesse,anéantissement,essoufflement,ahan,peine,abattement
+fourche|Nom Verbe:bifurcation,embranchement,croisement,carrefour,rond-point,nœud,bretelle,bident,trident,foëne,fourchette,couvert,gibet,potence,estrapade,intersection,coupure,croisée
+fourchette|Nom:fourche,bident,trident,foëne,couvert
+fourchu|Adjectif:bifide
+fourgon|Nom:wagon,pique-feu,tisonnier,pincettes,ringard,voiture,véhicule,attelage,camion,carriole,chariot,charrette,fardier,berline,cabriolet,coupé,train,plateau,wagonnet
+fourgonner|Verbe:tisonner
+fourgonnette|Nom:camionnette
+fouriérisme|Nom:associationnisme
+fouriériste|Adjectif Nom:phalanstérien
+fourmilier|Nom:tamanoir,tamandua
+fourmilière|Nom:foule,ruche
+fourmillant|Adjectif Verbe:abondant,nombreux,riche,copieux,luxuriant,foisonnant,grouillant,populeux,peuplé,dense
+fourmillement|Nom:formication,démangeaison,grouillement,picotement,chatouillement,prurit,impatience
+fourmiller|Verbe:abonder,regorger,pulluler,foisonner,grouiller,surabonder,remuer
+fournaise|Nom:feu,flammes,flambée,flammèche,étincelle,combustion,incendie,sinistre,embrasement,tison,brasier,ardeur,four,fournil,chaufour,fourneau,creuset,hypocauste,chaudière,étuve,foyer
+fourneau|Nom:barbecue,grill,rôtissoire,tournebroche,brûloir,crématoire,foyer,incinérateur,réchaud,torréfacteur,cuisinière,rôtisseuse,cordon bleu,chef,four,fournil,chaufour,creuset,hypocauste,chaudière,étuve,fournaise,poêle,poêlon,feu,chaufferette,brasero,chauffe-plat
+fournée|Nom:groupe
+fourni|Adjectif Verbe:aligné,rangé,arrangé,ordonné,tracé,enfilé,énuméré,présenté,buissonnant,broussailleux,buissonneux,approvisionné,armé,garni,livré,muni,nanti,pourvu,servi,peuplé,habité,fréquenté,populeux,surpeuplé,prêté,avancé,octroyé,alloué,attribué,consenti,imputé
+fournie|Adjectif Verbe:buissonneuse,broussailleuse,buissonnante
+fournier|Nom:boulanger,gindre
+fournil|Nom:four,chaufour,fourneau,creuset,hypocauste,chaudière,étuve,fournaise,foyer
+fourniment|Nom:bagage,équipage,train,paquetage,malle,valise,colis,coffre,ballot,caisse,cantine,attirail,sac,équipement,bastringue,panoplie,armure,armement,collection
+fournir|Verbe:adjuger,attribuer,concéder,accorder,décerner,allouer,donner,aligner,ranger,arranger,ordonner,tracer,enfiler,énumérer,présenter,approvisionner,ravitailler,nourrir,pourvoir,assigner,affecter,distribuer,octroyer,procurer,apporter,livrer,vendre,produire,servir,alimenter,lotir,partager,offrir,proposer,tendre,outiller,munir,équiper,peupler,remplir
+fournisseur|Nom:approvisionneur,avitailleur,pourvoyeur,ravitailleur,commerçant,négociant,marchand,détaillant,représentant,grossiste,importateur,concessionnaire,revendeur,distributeur,transitaire,consignataire,commissionnaire,boutiquier,munitionnaire,servant,commanditaire,prestataire,allocataire,contribuable
+fournit|Verbe:prête,impute
+fourniture|Nom:approvisionnement,provision,vivre,aliment,ravitaillement,subsistance,réserve,stock,prestation,marchandise,article,produit,denrée,fret,apport,aide,redevance,allocation,réapprovisionnement,réassortiment,repeuplement,repopulation,ensemencement,alevinage
+fourrage|Nom Verbe:foin,nourriture,herbe,végétation,verdure,gazon,herbette,regain,graminée,pelouse,pré,prairie,pâturage
+fourrage de disette|?:spergule
+fourrager|Adjectif Verbe:farfouiller,fureter,trifouiller,fouiller,tripatouiller,tripoter,bouleverser
+fourre|Nom Verbe:taie,housse,garnit,enfonce
+fourré|Adjectif Nom Verbe:bois,bosquet,boqueteau,sylve,futaie,frondaison,forêt,bocage,buisson,chênaie,châtaigneraie,sapinière,pinède,bouquet,taillis,broussaille,hallier,maquis,massif,breuil,haie,garni,enfoncé
+fourreau|Nom:enveloppe,contenant,étui,gaine,écrin,emballage,housse,cosse,gousse,bogue,écaille,carapace,gangue
+fourrer|Verbe:emplir,remplir,garnir,combler,bourrer,saturer,truffer,encombrer,tasser,farcir,entrelarder,boucher,gaver,enfoncer,introduire,conduire,engager,glisser,insérer,insinuer,injecter,inoculer,plonger,incorporer,intercaler,enfourner,molletonner,doubler
+fourrés|Adjectif Nom Verbe:boqueteaux,bosquets,bois,buissons,taillis
+fourre-tout|Nom:débarras,sac,mallette,valise,attaché-case
+fourreur|Nom:pelletier
+fourrier|Nom:avant-coureur
+fourrière|Nom:dépôt
+fourrure|Nom:astrakan,breitschwanz,caracul,poil,toison,pelage,pelleterie,peau,pelisse,manteau,étole,parement,manchon,hermine,laine,robe,houppelande,paletot,crin,duvet,cil,sourcil,moustache,cheveu,chevelure,vêtement,enveloppe,couleur,lainage
+fourrures|Nom:pelleterie
+fourvoiement|Nom:erreur,méprise,égarement,errements,fausseté,faute,lapsus,étourderie,gaffe,inadvertance,illusion,coquille,bévue
+fourvoyé|Verbe:égaré,dérouté,désorienté,perdu
+fourvoyer|Verbe:égarer
+foutaise|Nom:rigolade,divertissement
+fox|Nom:fox-terrier
+fox-terrier|Nom:fox
+foyer|Nom:âtre,cheminée,brûloir,crématoire,fourneau,incinérateur,réchaud,torréfacteur,chez-soi,maison,toit,épicentre,centre,famille,ménage,sang,dynastie,lignage,descendance,progéniture,généalogie,souche,parentèle,focus,four,fournil,chaufour,creuset,hypocauste,chaudière,étuve,fournaise,feu,brasier,domicile,focale,habitation,logis,demeure,logement
+frac|Nom:habit,queue de pie
+fracas|Nom:bruit,tapage,tintamarre,vacarme,chahut,tumulte,cacophonie,éclat,esclandre,désordre,scandale,clameur,confusion
+fracassant|Adjectif Verbe:assourdissant,bruyant,sensationnel
+fracassé|Verbe:cassé,brisé
+fracasser|Verbe:casser
+fraction|Nom:bout,morceau,part,section,segment,élément,division,fragment,quartier,portion,bouchée,tronçon,parcelle,partie,pièce,lot,quotité,contingent,tranche,prorata,subdivision,ramification,embranchement,case,compartiment
+fractionnaire|Adjectif:segmentaire,parcellaire
+fractionné|Adjectif Verbe:morcelé,fragmenté,partagé,divisé,découpé,loti
+fractionnement|Nom:atomisation,dispersion,pulvérisation,échelonnement,étalement,répartition,segmentation,morcellement,division,fragmentation,éparpillement,partage
+fractionner|Verbe:couper,diviser,sectionner,découper,morceler,trancher,débiter,tailler,tronçonner,scinder,partager,disséquer,écourter,fragmenter,lotir,segmenter,décomposer,disjoindre,déchirer,séparer,subdiviser,désunir,répartir
+fractionnisme|?:dissidence,séparatisme
+fracture|Nom Verbe:blessure,plaie,mal,lésion,coup,cassure,meurtrissure,contusion,écorchure,égratignure,griffure,entaille,entorse,bris,rupture,fêlure
+fracturé|Verbe:cassé,brisé,ouvert,rompu,violé
+fracturer|Verbe:casser,rompre,violer,ouvrir
+fragile|Adjectif:altérable,dégradable,corruptible,instable,faible,chétif,déficient,délicat,frêle,fluet,gringalet,freluquet,criquet,désarmé,impuissant,fatigué,vulnérable,précaire,périssable,mièvre,éphémère,passager,changeant,grêle,mince,maigre,filiforme,menu,fin,élancé,gracile,sec,capricieux,mouvant,errant,variable,fuyant,fugitif,fluctuant,flottant
+fragilisation|Nom:précarisation,ébranlement,instabilité
+fragiliser|Verbe:déstabiliser,affaiblir,précariser,ébranler
+fragilité|Nom:tendreté,faiblesse,délicatesse,débilité,vulnérabilité,précarité,instabilité,menace,danger,incertitude,ébranlement
+fragment|Nom:bout,morceau,part,section,segment,élément,division,fraction,quartier,portion,bouchée,tronçon,parcelle,bribe,chicot,croc,débris,dent,écaillure,écaille,ébréchure,écornure,épaufrure,partie,anthologie,florilège,pièce,particule,atome,corpuscule,neutron,ion,molécule
+fragmentaire|Adjectif:partiel,incomplet,imparfait,insuffisant,inachevé,dépareillé,incomplète,imparfaite,insuffisante,inachevée,dépareillée,sectoriel,relatif,divisé,sommaire,concis,laconique,lapidaire,rapide,superficiel,simple
+fragmentation|Nom:segmentation,morcellement,division,fractionnement,éparpillement,parcellisation,émiettement,partage,échelonnement
+fragmenté|Verbe:divisé,segmenté,séparé,morcelé,fractionné,partagé,découpé,loti
+fragmenter|Verbe:diviser,morceler,partager,fractionner,découper,lotir,parcelliser,scinder,sectionner,segmenter,décomposer,disjoindre,déchirer,séparer,couper
+fragments|Nom:analecta,morceaux choisis,analectes
+fragon|?:épine de rat,myrte épineux,petit houx
+fragrance|?:arôme,parfum,odeur,effluve,senteur,émanation,exhalaison,fumet,relent,remugle,puanteur
+fragrant|?:embaumant,odorant,parfumé
+frai|Nom:ponte,fretin
+fraîche|Adjectif Nom:aube,crépuscule,fraîcheur,frais,froid,humidité
+fraîchement|Adverbe:nouvellement,récemment,froidement,calmement,dernièrement
+fraîcheur|Nom:beauté,éclat,splendeur,vénusté,magnificence,joliesse,harmonie,perfection,agrément,charme,délicatesse,distinction,grâce,frais,froid,humidité,fraîche,glacé,frisquet,flegmatique,glacial,distant,austère,impassible,insensible,sérieux,posé,réservé,sévère,froidure,froideur,innocence,pureté,candeur,ingénuité,naïveté,simplicité,virginité,ignorance,jeunesse
+fraîchir|Verbe:rafraîchir,refroidir
+frairie|Nom:banquet,festin
+frais|Adjectif Nom:agio,intérêt,commission,charge,crédit,coût,montant,prix,somme,valeur,dispos,agile,alerte,allègre,découplé,délié,éveillé,ingambe,leste,vif,souple,ouvert,fleuri,riant,orné,embelli,séduisant,élégant,choisi,coloré,fraîcheur,froid,humidité,fraîche,rafraîchi,neuf,nouveau,récent,jeune,pur
+frais de scolarité|?:écolage
+fraise|Adjectif Nom Verbe:foret,perçoir,taraud,vrille,vilebrequin,molette,roulette,éperon,galet
+fraiser|Verbe:aléser,ajuster,usiner,percer,calibrer,rectifier,évaser,polir,pétrir,malaxer,brasser,presser,remuer,écraser,broyer,gâcher,manier,façonner,palper
+fraiseur|Nom:aléseur,ajusteur
+fraiseuse|Nom:évaser,usiner
+fraisure|Nom:évasement
+framée|Nom:javelot
+franc|Adverbe Adjectif Nom:direct,droit,abrupt,spontané,expansif,exubérant,démonstratif,communicatif,confiant,ouvert,débordant,loyal,sincère,honnête,cordial,carré,précis,net,clair,déclaré,naïf,ingénu,candide,niais,innocent,inexpérimenté,crédule,dupe,défini,fixe,juste,exact,mathématique,rigoureux,détaillé,explicite,évident,développé,ponctuel,vrai
+français|Adjectif Nom:gaulois,hexagonal,tricolore,métropolitain
+franc-comtois|Adjectif Nom:comtois
+franche|Adjectif:expansive,exubérante,démonstrative,communicative,confiante,ouverte,débordante,droite,loyale,directe,sincère,honnête,cordiale,spontanée,carrée,précise,nette,claire,déclarée
+franchement|Adverbe:bonnement,naïvement,réellement,simplement,sincèrement,directement,brutalement,ouvertement,clairement,nettement,évidemment,carrément,résolument,hardiment,vraiment,certainement,hautement,librement,innocemment,distinctement,formellement,nûment,crûment,nuement,rondement,prestement,promptement,obstinément,aisément,effectivement,véritablement,sérieusement,sûrement,fidèlement,assurément
+franchi|Verbe:traversé,croisé
+franchie|Verbe:traversée,trajet,navigation,transbordement,passage,voyage
+franchir|Verbe:enjamber,escalader,monter,passer,sauter,grimper,gravir,traverser,outrepasser,parcourir,éclater,croiser
+franchise|Nom Verbe:dispense,exemption,permission,exonération,immunité,faveur,distribue,distribution,décharge,privilège,dégrèvement,grâce,droiture,naïveté,ingénuité,candeur,crédulité,niaiserie,ignorance,netteté,propreté,transparence,précision,pureté,clarté,authenticité,limpidité,simplicité,naturel,aisance,modestie,bêtise,cordialité,sincérité,loyauté,véracité,ouverture,exactitude,vérité,spontanéité
+franchissable|Adjectif:guéable,traversable
+franchissement|Nom:escalade,saut,traversée,passage,passe,morceau
+franchit|Verbe:traverse,barre,passage,obstacle
+franciscain|Adjectif:cordelier
+francisque|Nom:hache,cognée,merlin,erminette,machette,tomahawk
+francité|Nom:francophonie
+franc-jeu|Nom:fair-play,loyauté,loyal,régulier
+franc-maçon|Adjectif Nom:compagnon,maître,frère,maçon,bâtisseur,trois-points
+franc-maçonnique|Adjectif:maçonnique
+franco|Adverbe:carrément,gratuitement,gratis,gracieusement,gratos
+francophonie|Nom:francité
+franc-parler|Nom:sincérité,liberté,naturel
+francs-jeux|Nom:fair-play,réguliers
+franc-tireur|Nom:guérillero,maquisard,partisan,résistant,sniper,tirailleur
+frange|Nom Verbe:feston,bordure,garniture,guirlande,ornement,passementerie,torsade,ruban,bord
+franger|Verbe:border,garnir,ourler,entourer
+frangin|Nom:frère,ami,frérot
+franquisme|Nom:phalangisme
+franquiste|Adjectif:phalangiste
+frappant|Adjectif Verbe:émouvant,touchant,attendrissant,impressionnant,bouleversant,poignant,troublant,saisissant,pathétique,éloquent,navrant,attachant,déchirant,étonnant,évident,éclatant,lumineux,saillant,confondant,déroutant,étourdissant,incroyable,inimaginable,renversant,surprenant,inoubliable,célèbre,fameux,glorieux,grandiose,historique,illustre,insigne,mémorable,notable,notabilité,personnalité,bourgeois,remarquable,important
+frappas|Verbe:tapas,entrées,smorrebrod,zakouski
+frappe|Nom Verbe:allonge,adjonction,allongement,marque,dactylographie,gouape,vaurien,tape,coup,gifle
+frappé|Adjectif Nom Verbe:atteint,abouti,touché,accédé,étonné,abasourdi,ahuri,confondu,émerveillé,interdit,stupéfait,suffoqué,surpris,éberlué,frais,ému,milk-shake,glacé,gelé,froid,glacial,transi,refroidi
+frappée|Adjectif Nom Verbe:tapée,flopée,paquet,ribambelle,tripotée
+frappement|?:cognement,martèlement
+frapper|Verbe:amocher,abîmer,enlaidir,casser,battre,blesser,défigurer,asséner,bagarrer,taper,cogner,batailler,administrer,appliquer,infliger,châtier,corriger,malmener,maltraiter,assommer,bâtonner,boxer,calotter,meurtrir,mutiler,navrer,estropier,léser,contusionner,déchirer,écorcher,écharper,éreinter,brutaliser,brusquer,houspiller,molester,rosser,rudoyer,tourmenter
+frappeur|Adjectif Nom:estampeur
+frasque|Nom:équipée,escapade,fugue,évasion,fredaine,bordée,sortie,aventure,extravagance,absurdité,bizarrerie,excentricité,incartade,folie,caprice,dérèglement,divagation,énormité,écart,erreur,démence,faute,dévergondage,inconduite
+fraternel|Adjectif:confraternel,solidaire,collégial,bienveillant,cordial,affectueux,amical,généreux,désintéressé,prodigue,magnanime,libéral,bienfaisant,magnifique,charitable,obligeant,sensible,humain,altruiste,secourable,consolateur,miséricordieux
+fraternelle|Adjectif:généreuse,désintéressée,prodigue,magnanime,libérale,bienfaisante,magnifique,charitable,obligeante,sensible,humaine,bienveillante,altruiste
+fraternellement|Adverbe:amicalement,cordialement
+fraternisation|Nom:accord,entente,raccommodement,réconciliation,rapprochement,accommodement,replâtrage
+fraterniser|Verbe:pactiser,sympathiser,traiter
+fraternité|Nom:amitié,affection,sentiment,attachement,intelligence,camaraderie,complicité,compréhension,sympathie,bienveillance,charité,bienfaisance,philanthropie,miséricorde,pitié,indulgence,altruisme,générosité,bonté,aumône,offrande,obole,assistance,accord,union,harmonie,entente,communion,concorde,confiance,solidarité,association,coopération,entraide,réciprocité,interdépendance,mutualité
+fratricide|Adjectif Nom:assassin,meurtrier,tueur,homicide,criminel,égorgeur,éventreur,parricide,infanticide,régicide,meurtre,assassinat,crime,égorgement,exécution,génocide,matricide
+fraude|Nom Verbe:contrebande,trafic,frelatage,tromperie,maquillage,fard,escroquerie,resquille,spoliation,captation,dépossession,éviction,expropriation,extorsion,vol,supercherie,fourberie,attrape,falsification,imposture
+frauder|Verbe:tromper,frustrer,falsifier,frouiller,tricher,resquiller,maquiller,truquer,dissimuler,abuser,berner,baratiner
+fraudeur|Adjectif Nom:contrebandier,passeur,escroc,voleur,trafiquant,resquilleur,filou,tricheur,écornifleur,spoliateur,expropriateur,extorqueur,falsificateur,trompeur,faussaire,menteur,cambrioleur,pickpocket,détrousseur,larron,pillard,malfaiteur,aigrefin
+fraudeuse|Adjectif Nom:tricheuse,falsificatrice,trompeuse,faussaire,menteuse
+frauduleusement|Adverbe:en fraude,malhonnêtement
+frauduleux|Adjectif:falsifié,faux,malhonnête,subreptice,caché,clandestin,furtif,sournois,souterrain
+fraxinelle|Nom:dictame
+frayage|Nom:facilitation,aide
+frayé|Nom Verbe:fréquenté,passant,encombré,couru,battu,suivi
+frayer|Verbe:percer,ouvrir,tracer,entrouvrir,fréquenter,commercer,voisiner,pratiquer,hanter,côtoyer,approcher,défaire,déboucher,déboutonner,débrider,décacheter,déclouer,découvrir,desserrer,forcer,tirer,dégager,marquer,dessiner,esquisser,ébaucher,présenter,circonscrire,délinéer,retracer,décrire,montrer,indiquer
+frayeur|Nom:affolement,effroi,inquiétude,peur,panique,égarement,terreur,désarroi,folie,déraison,alarme,alerte,agitation,épouvante,émotion,tourment,angoisse,appréhension,crainte,anxiété,détresse,pressentiment,prémonition,doute,transe,émoi,phobie,trouble,horreur,affres,consternation,frousse,trac
+freak|Nom:hippie,beatnik,toxicomane
+fredaine|Nom:équipée,escapade,fugue,évasion,frasque,bordée,sortie,aventure,fuite,échappée,absence
+fredonnement|Nom:bourdonnement,bruit,ronflement,vrombissement,rumeur,son,murmure,tintement,bruissement,chuchotement,chuintement,frémissement,gémissement,grincement,sifflement
+fredonner|Verbe:bourdonner,bruire,froufrouter,murmurer,ronfler,ronronner,vrombir,chanter,chantonner,psalmodier,gazouiller,hurler
+freesia|Nom:frésia
+freezer|Nom:réfrigérateur,frigidaire,frigorifique,glacière,chambre,conservateur,congélateur
+frégate|Nom Verbe:escorteur
+frein|Nom:mors,obstacle,inhibition,blocage,paralysie,entrave,repli
+freinage|Nom:enraiement,enrayement,blocage,ralentissement,diminution
+freiner|Verbe:brider,empêcher,refréner,comprimer,entraver,contrarier,contrecarrer,combattre,gêner,nuire,contredire,enrayer,briser,étouffer,neutraliser,réprimer,réfréner,juguler,modérer,endiguer,bloquer,ralentir,retarder,diminuer,réduire
+frelatage|Nom:fraude,tromperie
+frelaté|Adjectif Verbe:impur,altéré,gâté,trafiqué,falsifié,sophistiqué,pourri
+frelater|Verbe:adultérer,affaiblir,corrompre,décomposer,appauvrir,avilir,avarier,dégrader,gâter,vicier,altérer
+frêle|Adjectif:faible,chétif,fragile,déficient,délicat,fluet,gringalet,freluquet,criquet,désarmé,impuissant,fatigué,vulnérable,précaire,altérable,périssable,mièvre,éphémère,passager,instable,changeant,malingre,malade,menu,élancé,mince,fin,délié,gracile,grêle,ténu
+freluquet|Nom:avorton,embryon,mauviette,faible,chétif,fragile,déficient,délicat,frêle,fluet,gringalet,criquet,désarmé,impuissant,fatigué,godelureau,damoiseau,mirliflore,galant,blanc-bec,gandin,séducteur,demi-portion,efflanqué
+freluquets|Nom:godelureaux,galants,gandins,séducteurs
+frémir|Verbe:bouillir,bouillonner,cuire,mijoter,mitonner,bouillotter,bruire,chuchoter,chuinter,murmurer,bruiter,froufrouter,bourdonner,crisser,craindre,appréhender,redouter,se méfier
+frémissant|Adjectif Verbe:tremblant,frissonnant,gelé,glacé,grelottant,morfondu,transi,froufroutant,bruissant
+frémissement|Nom:bruissement,bourdonnement,chuchotement,chuintement,fredonnement,gémissement,grincement,murmure,sifflement,friselis,frisson,froufrou,ondoiement,tremblement,tressaillement,crispation,soubresaut,sursaut,crainte,émoi,émotion,frissonnement,froissement,palpitation,battement,convulsion,contraction,tachycardie,tremblotement,spasme,oscillation,vacillement,trépidation,ébranlement,mouvement,secousse,tressautement
+frénésie|Nom:emportement,ardeur,emballement,élan,fougue,exaltation,impétuosité,transport,enthousiasme,inspiration,enivrement,extase,délire,lyrisme,chaleur,engouement,fanatisme,ferveur,flamme,fièvre,feu,fureur,passion,agitation,furie,déchaînement,folie,violence,débordement,égarement,colère,rage,acharnement,bouillonnement,déferlement,vivacité,véhémence,tourbillon,manie,habitude
+frénétique|Adjectif:furieux,passionné
+frénétiquement|Adverbe:furieusement,ardemment,fougueusement
+fréon|Nom:chlorofluorocarbone
+fréquemment|Adverbe:généralement,continuellement,habituellement,journellement,souvent,couramment,ordinairement,régulièrement,usuellement
+fréquence|Nom:alternance,tour,ordre,flux,rythme,succession,cadence,période,variation,bascule,répétition,nombre,réitération,périodicité,intervalle
+fréquent|Adjectif:habituel,itératif,fréquentatif,recommencé,renouvelé,répété,répétitif,perpétuel,continuel,incessant,éternel,infini,ininterrompu,continu,durable,usuel,usité,commun,familier,ordinaire,courant
+fréquentable|Adjectif:recommandable
+fréquentatif|Adjectif Nom:itératif,fréquent,recommencé,renouvelé,répété,répétitif
+fréquentation|Nom:accointance,lien,attache,relation,rapport,familiarité,camaraderie,intimité,amitié,désinvolture,liberté,effronterie,simplicité,contact,pratique,assiduité,usage,voisinage,entourage,connaissance,accointances
+fréquentative|Adjectif:itérative,fréquente,recommencée,renouvelée,répétée,répétitive
+fréquente|Adjectif Verbe:itérative,fréquentative,recommencée,renouvelée,répétée,répétitive,nombreuse,abondante,dense,copieuse,visite,entrevue,démarche,tournée,ronde,consultation,perquisition
+fréquenté|Adjectif Verbe:passant,encombré,couru,battu,suivi,frayé,peuplé,habité,fourni,populeux,surpeuplé
+fréquenter|Verbe:acoquiner,accointer,associer,flirter,courtiser,sortir,commercer,frayer,voisiner,pratiquer,hanter,côtoyer,approcher,mouvoir,déplacer,manœuvrer,bouger,adopter,visiter,examiner
+frère|Adjectif:franc-maçon,compagnon,maître,frangin,ami,frérot,religieux,croyant,dévot,mystique,pratiquant,spirituel,père,prêtre,abbé,moine,prieur,semblable,analogue,similaire,ressemblant,identique,congénère,prochain
+frérot|Nom:frère,frangin
+frésia|?:freesia
+fresque|Nom:peinture
+fret|Nom:charge,chargement,marchandise,nolis,cargaison,article,fourniture,produit,denrée,stock
+fréter|Verbe:affréter,noliser
+fréteur|Nom:armateur
+frétillant|Adjectif Verbe:remuant,fringant,alerte,agile,ardent,animé,déluré,dispos,fougueux,gaillard,ingambe,leste,pimpant,primesautier,agité,excité,instable,mobile,nerveux,sautillant,trépignant,turbulent,actif,déchaîné,rapide,sémillant,vif,gai
+frétillement|Nom:trémoussement,tortillement,dandinement,agitation
+frétiller|Verbe:danser,trémousser,tortiller,dandiner,sautiller,agiter,remuer
+fretin|Nom:alevin,blanchaille,frai,ponte,poisson,friture,marée,pêche,nourrain
+frettage|Nom:cerclage,renforcement
+freux|Nom:corneille,choucas,corvidé
+friable|Adjectif:cassant
+friand|Adjectif:amateur,connaisseur,curieux,collectionneur,gourmet,gourmand,aficionado,chaland,prétendant,dilettante,gastronome,glot,écœurant
+friandise|Nom:berlingot,bonbon,sucrerie,confiserie,douceur,dragée,praline,caramel,sucre,fondant,chatterie,cajolerie,câlinerie,gâterie,gourmandise,appétit,nanan
+fric|Nom:flouze,monnaie,pièce,sou,pèze,pognon,argent,blé
+fricassée|Nom Verbe:ragoût,gibelotte,mélange,fricot,rata,repas
+fricasser|Verbe:cuire,cuisiner,bouillir,rôtir,chauffer,griller,rissoler,mijoter,mitonner,brûler,calciner,sécher,braiser,frire
+fric-frac|Nom:cambriolage
+friche|Nom:brande,lande,brousse,garrigue,gâtine,jachère,maquis,assolement
+frichti|Nom:bouffe,bouffetance,repas
+fricot|Nom:fricassée,rata,repas
+fricotage|Nom:grenouillage,magouille,tripotage,tripatouillage,combine,manœuvre,trafic,micmac,manigance,manipulation,escroquerie,malversation
+fricoter|Verbe:combiner,comploter,conspirer,ourdir,grenouiller
+fricoteur|Adjectif:aigrefin,escroc
+friction|Nom:bouchonnement,pansage,frottement,brouille,massage
+frictionné|Verbe:frotté,massé,lustré,essuyé,gratté,râpé
+frictionner|Verbe:bouchonner,chiffonner,frotter,masser,briquer,brosser,astiquer,lustrer,fourbir,essuyer,racler,râper,limer,décaper,amasser,assembler,pétrir,presser,oindre,graisser,huiler,lubrifier,enduire
+frigidaire|Nom:réfrigérateur,glacière,frigo,frigorifique,chambre,conservateur,congélateur,freezer
+frigide|Adjectif Nom:froid,glacé,insensible
+frigidité|Nom:anaphrodisie,flegme,apathie
+frigo|Adverbe Nom:frigidaire,réfrigérateur,glacière
+frigorifier|Verbe:congeler,geler,frapper,glacer,réfrigérer,refroidir,surgeler
+frigorifique|Adjectif:réfrigérant,réfrigérateur,frigidaire,glacière,chambre,conservateur,congélateur,freezer
+frileusement|Adverbe:craintivement,peureusement
+frileux|Adjectif:peureux,pusillanime,timide,timoré
+frilosité|?:pusillanimité,timidité
+frimas|Nom Verbe:brouillard,brume,crachin,bruine,embrun,vapeur,grésil,verglas,gelée,confiture,givre
+frime|Nom Verbe:esbroufe,hâblerie,bluff,épate,bluffe,hâble,tromperie,vantardise,bonimente,crâne,fanfaronne,parade,simulacre,fantôme,illusion,mensonge,ombre,semblant,simulation,imitation,tralala,fla-fla
+frimer|Verbe:esbroufer,épater,hâbler,bluffer,bonimenter,crâner,fanfaronner,parader,plastronner
+frimeur|Adjectif Nom:bluffeur,épateur,bonimenteur,crâneur,fanfaron,paradeur,poseur,prétentieux,esbroufeur,hâbleur
+frimeuse|?:bluffeuse
+frimousse|Nom:faciès,face,visage,figure,tête,physionomie,effigie,traits,portrait,minois,mine,bouille
+fringale|Nom:faim,appétit,boulimie,creux,disette,famine
+fringant|Adjectif:alerte,branle-bas,éveil,alarme,vif,leste,éveillé,rapide,élégant,gracieux,charmant,joli,délicat,distingué,brillant,aisé,fin,élancé,raffiné,chic,coquet,frétillant,remuant,agile,ardent,animé,déluré,dispos,fougueux,gaillard,ingambe,pimpant,primesautier,allègre,vigoureux,valide,vert,guilleret,costaud,lascar
+fringante|Adjectif:guillerette,folâtre,gaie,joyeuse,primesautière,boulevardière,spontanée
+fringue|Nom:fripe,frusque,harde
+fringuer|Verbe:déguiser,fagoter,nipper,vêtir
+fringues|Nom:frusques,hardes
+fripe|Nom:accoutrement,affublement,déguisement,harnachement,attifement,défroque,oripeau,nippe,guenille,ajustement,antiquité,vieillerie,brocante,occasion,vétusté,fagotage,fringue,frusque,harde
+fripé|Verbe:chiffonné,froissé,plissé,usé,usagé,avachi,défraîchi,fatigué,râpé,élimé,déchiré,délabré,miteux
+friper|Verbe:chiffonner,froisser,bouchonner,plisser
+friperie|Nom:brocante,antiquités,ferraille,chine,fripes,occasions,vieilleries,décrochez-moi-ça,vieillerie,antiquaille,antiquité
+fripes|Nom:brocante,antiquités,friperie,ferraille,chine,occasions,vieilleries
+fripier|Nom:brocanteur,antiquaire,chineur,camelot,chiffonnier,ferrailleur,casseur,revendeur
+fripière|Nom:brocanteuse,antiquaire,chineuse,chiffonnière
+fripon|Adjectif Nom:coquin,gredin,faquin,bélître,maraud,vaurien,pendard,gueux,garnement,canaille,scélérat,voleur,égrillard,gaillard,érotique,libertin,osé,leste,grivois,filou,escroc,futé,malin,débrouillard,rusé,roué,finaud,madré,malicieux,déloyal,infidèle,perfide,traître,félon,renégat,bandit,dévoyé,arsouille,chenapan,vermine
+friponnerie|Nom:coquinerie,canaillerie,crapulerie,bassesse,improbité,indélicatesse,lâcheté,malhonnêteté,débauche,escroquerie,filouterie,vol,malversation,tromperie,prévarication,fripouillerie
+fripouille|Nom:vaurien,maraud,faquin,coquin,sacripant,chenapan,goujat,grossier,rebut,racaille,salopard,populace,plèbe,peuple,roturier,lie,meute,troupeau,tourbe,vulgaire,vermine
+fripouillerie|Nom:brigandage,banditisme,déprédation,exaction,gangstérisme,pillage,piraterie,terrorisme,vandalisme,vol,friponnerie,crapulerie
+friquet|Nom:moineau
+frire|Verbe:fricasser,cuire,braiser,mijoter,mitonner,rissoler,rôtir,poêler
+frisage|Nom:bouclage,crêpage
+frisant|Adjectif Verbe:ondulant,ondoyant,rasant,ennuyeux,tondant
+frisbee|Nom:discoplane
+frisé|Adjectif Nom Verbe:crépu,bouclé,crêpelé,crêpé,ondulé,frisotté
+friselis|Nom:frémissement,frisson,froufrou,ondoiement,bruissement
+friser|Verbe:bichonner,attifer,boucler,parer,pomponner,crêper,frôler,frisotter,effleurer,côtoyer,coudoyer,raser,moutonner,se pommeler,écumer,onduler,ondoyer,permanenter
+frisette|Nom:accroche-cœur,guiche,bouclette,anglaise,boucle,frison,frisottis,frisure,lambris,boiserie
+frison|Adjectif:frisette,accroche-cœur,boucle,bouclette,frisottis,guiche
+frisotté|Adjectif Verbe:crépu,frisé,bouclé,crêpelé,crêpé,ondulé
+frisotter|Verbe:friser
+frisottis|Nom:frisette,accroche-cœur,boucle,bouclette,frison,guiche
+frisquet|Adverbe Adjectif Nom:frais,froid,glacé,flegmatique,glacial,distant,austère,impassible,insensible,sérieux,posé,réservé,sévère,froidure,froideur,fraîcheur
+frisson|Nom:friselis,frémissement,froufrou,ondoiement,tremblement,tressaillement,crispation,soubresaut,sursaut,crainte,émoi,émotion,frissonnement,froissement,bruissement,tremblotement,spasme,convulsion,oscillation,vacillement,trépidation,ébranlement,mouvement,secousse,tressautement
+frissonnant|Adjectif:frémissant,gelé,glacé,grelottant,morfondu,transi,tremblant,tremblotant,tintinnabulant
+frissonnement|Nom:frisson,tremblement,tressaillement,frémissement,crispation,soubresaut,sursaut,crainte,émoi,émotion,froissement,bruissement,grelottement,hérissement,horripilation,tremblotement,spasme,convulsion,oscillation,vacillement,trépidation,ébranlement,mouvement,secousse,tremblote,chevrotement
+frissonner|Verbe:trembler,frémir,vibrer,trembloter,palpiter,grelotter,tressaillir,sursauter,tressauter
+frisure|Nom:frisette
+frit|Adjectif Verbe:cuit
+fritillaire|Nom:couronne impériale
+fritons|?:grattons,greubons,rillons,rillot
+friture|Nom:poisson,grésillement,bruissement,crépitement,parasite,marée,pêche,fretin,alevin,nourrain
+frivole|Adjectif:évaporé,futile,léger,superficiel,insignifiant,puéril,vain,changeant,fuyant,insouciant,étourdi,instable,fluctuant,creux,vide,nul,inconstant,adultère,infime,négligeable,minime,mince,véniel,anodin,dérisoire,banal,insoucieux,indifférent,oublieux,imprévoyant,négligent,indolent,fataliste,insoucieuse,insouciante,indifférente,oublieuse,imprévoyante,négligente,indolente
+frivolité|Nom:amusement,divertissement,jeu,plaisir,délassement,passe-temps,récréation,distraction,dérivatif,rigolade,babiole,jouet,amusette,gadget,broutille,futilité,vétille,affiquet,bagatelle,bibelot,breloque,fanfreluche,brimborion,colifichet,fantaisie,enfantillage,puérilité,légèreté,baliverne,bêtise,sottise,naïveté,niaiserie,inconstance,vanité,vide,insignifiance,nullité,inutilité,bricole
+froc|Nom:habit,pantalon
+froid|Adjectif Nom:constipé,anxieux,embarrassé,guindé,solennel,coincé,crispé,flegmatique,placide,calme,impassible,imperturbable,fraîcheur,frais,humidité,fraîche,rafraîchi,neuf,nouveau,récent,jeune,pur,débours,coût,dépense,frigide,glacé,insensible,frisquet,glacial,distant,austère,sérieux,posé,réservé,sévère,froidure,froideur,mésentente,glaçant
+froide|Adjectif:inexpressive,atone,vague,terne,objective,impartiale,neutre,détachée,scientifique
+froidement|Adverbe:fraîchement,nouvellement,récemment,calmement,imperturbablement,impassiblement,objectivement,scientifiquement,sèchement,durement
+froideur|Nom:antipathie,aversion,antagonisme,répulsion,dégoût,inimitié,haine,opposition,désaccord,aridité,sécheresse,austérité,pauvreté,stérilité,frugalité,ascèse,ascétisme,sobriété,restrictions,privations,rigidité,sévérité,froid,glacé,frisquet,flegmatique,glacial,distant,austère,impassible,insensible,sérieux,posé,réservé,sévère,froidure,fraîcheur,frais,mésentente,impassibilité
+froids|Adjectif Nom:glaciaux,glacés,hivernaux,polaires
+froidure|Nom:engelure,crevasse,enflure,gelure,rougeur,érythème,froid,glacé,frisquet,flegmatique,glacial,distant,austère,impassible,insensible,sérieux,posé,réservé,sévère,froideur,fraîcheur,frais,gerçure
+froissable|Adjectif:infroissable
+froissant|Adjectif Verbe:blessant,désobligeant,offensant,injurieux,mortifiant,déplaisant,arrogant,acerbe,vexant,méchant,choquant,offusquant
+froissé|Verbe:fripé,chiffonné,plissé,meurtri,blessé,écrasé,foulé,contusionné,vexé,humilié,mortifié,offensé,piqué
+froissement|Nom:frisson,tremblement,tressaillement,frémissement,crispation,soubresaut,sursaut,crainte,émoi,émotion,frissonnement,bruissement
+froisser|Verbe:chiffonner,choquer,heurter,offusquer,blesser,scandaliser,offenser,vexer,déplaire,effaroucher,rebuter,indigner,contrarier,flétrir,altérer,décolorer,défraîchir,faner,gâter,rider,sécher,ternir,friper,bouchonner,plisser,cogner,percuter,emboutir,achopper,buter,tamponner,télescoper,casser,meurtrir,écraser,contusionner,froncer,plier,doubler,rucher
+froissure|Nom:pli
+frôlement|Nom:attouchement,palpation,chatouille,effleurement,contact,toucher,caresse
+frôler|Verbe:effleurer,caresser,glisser,érafler,friser,boucler,côtoyer,coudoyer,raser,tondre,ennuyer,démolir
+fromage|Nom Verbe:neufchâtel
+fromage de tête|?:hure,groin
+fromager|Adjectif Nom Verbe:crémier
+fromagère|Adjectif Nom:crémière
+fromagerie|Nom:crémerie
+froment|Adjectif Nom:blé,céréale,sarrasin,touselle
+fromental|Adjectif:avoine élevée
+fronce|Nom Verbe:pli,pince,tenaille,plissé,plissure
+froncé|Adjectif Nom Verbe:plissé,parcheminé,ridé,raviné
+froncement|Nom:pli,grimace
+froncer|Verbe:plisser,grigner,godailler,goder,plier,froisser,chiffonner,doubler,rucher
+frondaison|Nom:bois,bosquet,boqueteau,sylve,futaie,forêt,bocage,fourré,buisson,chênaie,châtaigneraie,sapinière,pinède,feuillaison,feuillage,verdure,feuille,herbe,végétation
+fronde|Nom:lance-pierre,insoumission,désobéissance,désertion,indiscipline,insubordination,mutinerie,rébellion,révolte,sédition,catapulte
+fronder|Verbe:railler,brocarder,chansonner,chahuter
+frondeur|Adjectif Nom:contestataire,opposant,protestataire,moqueur,railleur,narquoise,blagueur,malicieux,facétieux,pince-sans-rire,ironique,caustique,sardonique,persifleur,goguenard,séditieux,agitateur,comploteur,émeutier,factieux,insurgé,mutin,rebelle
+front|Nom:façade,devanture,avant,devant,endroit,entrée,face,fronton,apparence,extérieur,frontispice,union,avis,en-tête,introduction,préface,impudence,audace,cynisme,impudeur,aplomb,insolence,effronterie,hardiesse,impertinence,ligne,barre,chemin
+frontail|Nom:têtière
+frontalier|Adjectif:limitrophe,voisin,contigu,proche,zonier
+frontalière|Adjectif Nom:zonière
+frontière|Nom:borne,limite,terme,fin,bornage,bout,aboutissement,repère,confins,extrémité,terminus,lisière,démarcation,bordure,délimitation,séparation,ligne,bord,cadre,commencement,périmètre,orée,liséré,bande
+frontispice|Nom:façade,devanture,avant,devant,endroit,entrée,face,front,fronton,apparence,extérieur,avis,en-tête,introduction,préface,vignette,gravure,timbre
+fronton|Nom:façade,devanture,avant,devant,endroit,entrée,face,front,apparence,extérieur,frontispice,tympan,pignon
+frottage|Nom:astiquage,nettoyage,polissage,lustrage,grattage,raclage,ravalement,ponçage,décapage
+frotté|Verbe:fourbi,attirail,barda,matériel,astiqué,frictionné,massé,lustré,essuyé,gratté,râpé,lissé,moiré,poli,ciré
+frotte-manche|?:flatteur,adulateur,cajoleur,caudataire,courtisan,encenseur,flagorneur,hypocrite,obséquieux
+frottement|Nom:friction,brouille,bruit,mésintelligence,grattement,démangeaison
+frotter|Verbe:astiquer,nettoyer,polir,fourbir,cirer,briquer,brosser,épousseter,étriller,panser,peigner,décrotter,dépoussiérer,bouchonner,peindre,décrire,dépeindre,encaustiquer,enduire,recouvrir,badigeonner,barbouiller,oindre,étendre,plaquer,appliquer,couvrir,étaler,mastiquer,revêtir,essuyer,sécher,éponger,essorer,frictionner,masser,lustrer,racler,râper,limer
+frottoir|Nom:brosse,balai,époussette,blaireau,pinceau,saie,veinette,hérisson,écouvillon,goupillon,grattoir
+froufrou|Nom:friselis,frémissement,frisson,ondoiement,bruissement
+froufroutant|Adjectif Verbe:bruissant,frémissant
+froufrouter|Verbe:bourdonner,bruire,fredonner,murmurer,ronfler,ronronner,vrombir,chuchoter,chuinter,bruiter,frémir,crisser
+frouiller|?:frauder,tricher
+froussard|Adjectif Nom:couard,craintif,pusillanime,poltron,lâche,timoré,pétochard,trouillard,peureux
+frousse|Nom:appréhension,inquiétude,peur,anxiété,effroi,frayeur,épouvante,phobie,trac,pétoche,trouille
+fructiculteur|?:fruiticulteur,arboriculteur
+fructifiant|Verbe:fécond,prolifique,créateur,inventif,imaginatif,productif,généreux,fertile,fructueux,abondant
+fructifier|Verbe:croître,développer,produire,rapporter,restituer,répéter
+fructose|Nom:lévulose
+fructueuse|Adjectif:lucrative
+fructueusement|Adverbe:profitablement
+fructueux|Adjectif:enrichissant,avantageux,lucratif,payant,productif,rémunérateur,rentable,ornant,fécond,prolifique,créateur,inventif,imaginatif,généreux,fertile,fructifiant,abondant,profitable,utile,juteux,créatif,nécessaire,indispensable,bon,précieux,commode,pratique,efficace
+frugal|Adjectif:sobre,ascétique,austère,simple,tempérant,continent,chaste
+frugalement|Adverbe:légèrement,doucement,inconsidérément,sobrement,discrètement
+frugalité|Nom:austérité,ascèse,ascétisme,sobriété,restrictions,privations,rigidité,froideur,sécheresse,sévérité,tempérance,abstinence,modération,pondération
+frugivore|Adjectif Nom:végétarien,herbivore
+fruit|Nom:agrume,citron,orange,pamplemousse,pomelo,bergamote,clémentine,mandarine,baie,anse,ouverture,effet,conséquence,réaction,produit,contrecoup,portée,résultante,conclusion,résultat,suite,drupe,graine,jujube,épine du Christ,paliure,recette,formule
+fruit de la passion|?:grenadille
+fruit de mer|?:coquillage
+fruiticulteur|Nom:fructiculteur,arboriculteur
+frusque|Verbe:fripe,fringue,harde
+frusques|Nom Verbe:fringues,hardes
+fruste|Adjectif:balourd,lourdaud,gauche,grossier,maladroit,malappris,rustaud,stupide,obtus,rustre,butor,sot,bête,balourde,grossière,maladroite,obtuse,sotte,rude,sauvage,primitif,inculte,impoli,malpoli,brut,commun,rudimentaire,sommaire,imprécis,imparfait,bestial,béotien,brute,commune,imprécise,imparfaite,bestiale,impolie,béotienne,mufle
+frustrant|Adjectif Verbe:spoliant,désavantageux,décevant
+frustration|Nom:spoliation
+frustrer|Verbe:frauder,tromper,falsifier,priver,léser,spolier,désavantager,déposséder,dépouiller,déshériter,sevrer,nuire
+fucus|Nom:algue,varech,goémon,euglène,agar-agar,gélose,carragheen
+fuel|Nom:fioul,mazout,pétrole,gazole,gasoil,huile,hydrocarbure,naphte,bitume,goudron,kérosène,essence
+fugace|Adjectif:court,bref,concis,laconique,momentané,éphémère,passager,transitoire,abrégé,sommaire,lapidaire,succinct,précaire,temporaire,fugitif,provisoire,périssable,rapide,fuyard,évadé,proscrit,instable,évanescent,variable,furtif,subreptice,secret,clandestin,caché,discret,fragile,corruptible,incertain
+fugacité|Nom:évanescence,brièveté,instantanéité
+fugitif|Adjectif:éphémère,momentané,bref,passager,temporaire,provisoire,périssable,rapide,fugace,précaire,transitoire,évadé,évanescent,fuyard,proscrit,instable,variable,fugueur,furtif,subreptice,secret,clandestin,caché,discret,fuyant,insaisissable,évasif,mobile,incertain,inconstant,vaincu,lâche,pleutre,fragile,capricieux,mouvant,errant,changeant,fluctuant,flottant
+fugitivement|Adverbe:brièvement
+fugue|Nom Verbe:équipée,escapade,évasion,frasque,fredaine,bordée,sortie,aventure,fuite,échappée,absence,ricercare,fantaisie
+fuguer|Verbe:fuir
+fugueur|Adjectif Nom:fugitif
+fui|Verbe:filé,délogé,déguerpi,éloigné,enfui,échappé,esquivé,éclipsé,évadé,envolé,décampé,détalé
+fuie|Nom Verbe:colombier,pigeonnier,volière,grenier,mansarde
+fuir|Verbe:absenter,manquer,disparaître,éloigner,partir,quitter,déménager,décamper,biaiser,obliquer,tergiverser,louvoyer,gauchir,échapper,éviter,esquiver,empêcher,conjurer,prévenir,obvier,éluder,couper,fuguer,détaler,filer,déloger,déguerpir,goutter,couler,abandonner,émigrer,sortir,appareiller,démarrer,réchapper
+fuite|Nom:dispersion,dissémination,éparpillement,émiettement,dislocation,diffraction,échappatoire,excuse,prétexte,ruse,dérobade,subterfuge,écoulement,épanchement,coulure,coulée,dégoulinade,déversement,débordement,ruissellement,évacuation,suintement,flux,drainage,escampette,évasion,expatriation,déportation,émigration,exode,bannissement,faux-fuyant,pirouette,fugue,escapade,équipée,échappée,absence,fredaine,déperdition
+fulgurance|Nom:brillance,fulguration,lueur,lumière,clarté,rayon,scintillement,éclair,éclat,étincelle,illumination,luisance,phosphorescence,feu,flamme
+fulgurant|Adjectif Verbe:éclatant,étincelant,foudroyant,instantané,lumineux,éblouissant,clair,chatoyant,flamboyant,resplendissant,brillant,rutilant,luisant,ensoleillé
+fulgurante|Adjectif:lumineuse,éblouissante,étincelante,éclatante,claire,chatoyante,flamboyante,resplendissante,brillante,rutilante,luisante,ensoleillée
+fulguration|Nom:éclair,foudre,éclat,flamme,lueur,étincelage,flamboiement,tonneau,fulgurance,brillance
+fulgurer|Verbe:briller,chatoyer,étinceler,luire,pétiller,scintiller,éclairer,resplendir,flamboyer,rayonner,reluire,rutiler,éblouir,miroiter
+fuligineux|Adjectif:charbonneux,fumeux,noirâtre,obscur,fumant,brumeux,nébuleux,vague
+full-contact|?:boxe américaine
+full-size|?:haut-de-gamme,intégral
+full-time|?:temps complet
+fulmicoton|Nom:coton-poudre,nitrocellulose,pyroxyle
+fulminant|Adjectif Verbe:foudroyant,soudain,tonitruant,vociférant,furibond,menaçant,grondant
+fulmination|Nom:condamnation
+fulminer|Verbe:exploser,éclater,tonner,tempêter,pester,invectiver,injurier,crier,maudire,apostropher,menacer,agresser,intimider,inquiéter,effrayer,avertir,fumer,rager,jurer,maugréer,grogner
+fumable|Adjectif:respirable
+fumage|Nom:fumaison
+fumaison|Nom:fumage
+fumant|Adjectif:fuligineux,fumeux
+fumé|Adjectif Nom Verbe:saur
+fumée|Adjectif Nom Verbe:buée,émanation,exhalaison,fumerolle,nuage,nuée,vapeur,gaz,brouillard,brume
+fumer|Verbe:boucaner,dessécher,durcir,conserver,cuire,sécher,saurer,fumiger,enfumer,inhaler,pester,fulminer,rager,jurer,maudire,maugréer,grogner,invectiver,pétuner,priser
+fumerole|?:furole,feu follet
+fumerolle|Nom:fumée,buée,émanation,exhalaison,nuage,nuée,vapeur,feu follet,mofette,solfatare
+fumet|Nom:effluve,effluence,émanation,parfum,exhalaison,arôme,relent,remugle,bouffée,miasme,odeur,senteur,fragrance,puanteur,saveur,sapidité,goût,piment,sel,bouquet,charme
+fumeuse|Adjectif Nom:nébuleuse,voie lactée,galaxie,nuageuse,brumeuse,vaporeuse,obscure,confuse,trouble,inintelligible
+fumeux|Adjectif:fuligineux,charbonneux,noirâtre,obscur,fumant,brumeux,nébuleux,vague
+fumier|Nom:compost,débris,engrais,humus,mélange,terreau,crottin,amendement,apport,fertilisant,fertilisation,fumure,guano,limon,marne,poudrette,purin,colombin,lisier
+fumigateur|Nom:inhalateur
+fumigation|Nom:enfumage,inhalation,aspiration,inspiration,respiration
+fumiger|Verbe:enfumer,fumer,inhaler,purifier,nettoyer,épurer,dépurer,désinfecter,assainir,laver,lessiver,balayer,déterger,purger,clarifier
+fumiste|Adjectif Nom:farceur,mystificateur,plaisantin,fantaisiste,amateur
+fumisterie|Nom:invention,mystification,tromperie
+fumure|Nom:engrais,amendement,apport,compost,fertilisant,fertilisation,fumier,guano,limon,marne,poudrette,purin,terreau,bonification,engraissement,enrichissement,marnage,colombin,lisier
+fun|?:amusement,joie,plaisir,joyeux
+funambule|Nom:acrobate,gymnaste,virtuose,équilibriste,voltigeur,trapéziste,casse-cou,cascadeur,fildefériste,saltimbanque,bateleur,baladin,jongleur,clown,bouffon,pitre,comédien
+funboard|?:planche à voile
+funèbre|Adjectif:funéraire,mortuaire,lugubre,sinistre,triste,macabre,accablant,chagrin,mortel,sépulcral,caverneux,maussade,morne,morose,sombre
+funérailles|Nom:enterrement,inhumation,obsèques,ensevelissement,enterrements
+funéraire|Adjectif:funèbre,mortuaire
+funeste|Adjectif Verbe:fatal,inévitable,mortel,meurtrier,sinistre,catastrophique,navrant,tragique,malheureux,affligeant,calamiteux,nocif,néfaste,nuisible,irréparable,irrémédiable,définitif,lamentable,déplorable,pitoyable,minable,désolant,mauvais,piteux,piètre,misérable,dommageable,préjudiciable,maléfique,incommodant,malsain,dangereux,destructeur,pernicieux,attentatoire
+funiculaire|Adjectif:téléphérique
+fur|Nom:taux
+furet|Nom:fouineur,fouilleur,fureteur
+fureter|Verbe:farfouiller,trifouiller,fourrager,fouiller,fouiner,espionner
+fureteur|Adjectif:chercheur,savant,érudit,investigateur,curieux,fouilleur,fouineur,espion,furet,inquisiteur,indiscret
+fureur|Nom:acharnement,entêtement,obstination,ténacité,persévérance,insistance,zèle,ardeur,rage,cruauté,fanatisme,emballement,délire,exaltation,ferveur,flamme,fièvre,feu,frénésie,passion,agitation,furie,déchaînement,folie,enthousiasme,violence,débordement,égarement,colère,transport,furia,impétuosité,brutalité,intensité
+furia|Nom:impétuosité,rage,fureur
+furibard|Adjectif:furieux
+furibond|Adjectif:fulminant,foudroyant,tonitruant,vociférant,menaçant,grondant,furieux,forcené,enragé,fou,exalté,acharné,déchaîné,violent
+furie|Nom:frénésie,fièvre,agitation,exaltation,ardeur,fureur,déchaînement,folie,enthousiasme,violence,passion,débordement,égarement,colère,rage,acharnement,transport,harpie,mégère,pie-grièche,impétuosité,bouillonnement,déferlement,vivacité,véhémence,tourbillon,fougue,emportement,brutalité,intensité
+furieuse|Adjectif Nom:fusée,furieusement,furieux,furole,furoncle,furtif,furtive,furtivement,furtivité,fus
+furieusement|Adverbe:ardemment,fougueusement,frénétiquement,fusée,furieuse,furieux,furole,furoncle,furtif,furtive,furtivement,furtivité,fus,passionnément,follement,énormément,beaucoup
+furieux|Adjectif Nom:enragé,acharné,fou,violent,forcené,frénétique,passionné,furibard,furibond,exalté,déchaîné,fusée,furieuse,furieusement,furole,furoncle,furtif,furtive,furtivement,furtivité,fus,possédé,délirant,énergumène,eu,emporté,agressif,brutal,coléreux,cruel,irascible,sanguinaire,véhément
+furole|Nom:fumerole,feu follet,fusée,furieuse,furieusement,furieux,furoncle,furtif,furtive,furtivement,furtivité,fus
+furoncle|Nom:abcès,anthrax,bouton,bubon,fongus,lipome,panaris,phlegmon,bourbillon,chancre,folliculite,sycosis,inflammation,clou,fusée,furieuse,furieusement,furieux,furole,furtif,furtive,furtivement,furtivité,fus,tumeur,tuméfaction,enflure,excroissance,tubérosité,ampoule,loupe,kyste,orgelet,fibrome,cancer
+furtif|Adjectif:subreptice,secret,clandestin,caché,fugitif,fugace,discret,fusée,furieuse,furieusement,furieux,furole,furoncle,furtive,furtivement,furtivité,fus,frauduleux,sournois,souterrain
+furtive|Adjectif:fusée,furieuse,furieusement,furieux,furole,furoncle,furtif,furtivement,furtivité,fus,secrète,dérobée,discrète,clandestine,impénétrable,confidentielle,retirée,cachée,énigmatique
+furtivement|Adverbe:clandestinement,secrètement,discrètement,incognito,en cachette,subrepticement,fusée,furieuse,furieusement,furieux,furole,furoncle,furtif,furtive,furtivité,fus,confidentiellement
+furtivité|?:discrétion,fusée,furieuse,furieusement,furieux,furole,furoncle,furtif,furtive,furtivement,fus
+fus|Verbe:fusée,furieuse,furieusement,furieux,furole,furoncle,furtif,furtive,furtivement,furtivité
+fusain|Nom:charbon,crayon
+fusant|Adjectif Nom Verbe:détonant,éclatant
+fuscine|Nom:trident
+fuseau|Nom:fusée,rochet,pantalon
+fuseaux|Nom:fusées,rochets,pantalon
+fusée|Nom:astronef,satellite,vaisseau spatial,fuseau,rochet,pantalon,furieuse,furieusement,furieux,furole,furoncle,furtif,furtive,furtivement,furtivité,fus,munition,balle,cartouche,obus,projectile,boulet,bombe,torpille,ogive,cintre,mitraille,roquette,rouquette,sisymbre
+fusées|Nom:fuseaux,rochets,pantalon
+fuselé|Adjectif Nom Verbe:effilé,mince,aigu,aminci,allongé,délié,élancé,étroit,filiforme,fusiforme,fin
+fuser|Verbe:bondir,charger,foncer,fondre,glisser,jaillir,sourdre,gicler,surgir,sauter,partir,apparaître
+fusette|Nom:bobine,bobineau,rouleau,navette
+fusible|Adjectif Nom:coupe-circuit,coupe-batterie,plomb,saturne,grain
+fusiforme|Adjectif:fuselé,allongé,délié,effilé,élancé,étroit,filiforme,fin
+fusil|Nom:affiloir,aiguisoir,affûtoir,carabine,arme,rifle,mousqueton,mousquet,pétoire,tromblon,espingole
+fusilier|Nom:soldat,tireur
+fusiliers|Nom:infanterie,fantassins,piétons,chasseurs,tirailleurs
+fusillade|Nom:salve,décharge,bordée,tir
+fusillé|Verbe:exécuté,tué
+fusiller|Verbe:exécuter,tuer,assassiner,occire,abattre,descendre,supprimer,anéantir,massacrer,décimer,exterminer,poignarder,empoisonner
+fusilleur|Nom:exécuteur,tueur
+fusil-mitrailleur|Nom:mitraillette
+fusion|Nom:absorption,assimilation,ingestion,liquidation,amalgame,mélange,alliage,alliance,combinaison,union,réunion,rapprochement,confusion,fusionne,coalescence,soudure,fonte,intégration,concentration,incorporation,unification,liquéfaction,condensation,association,assemblage,unité,accord,entente,abouchement,cohérence
+fusionne|Verbe:amalgame,mélange,alliage,alliance,combinaison,union,réunion,rapprochement,fusion,confusion
+fusionnement|Nom:absorption,réunion,unification
+fusionner|Verbe:agréger,allier,amalgamer,apparier,assembler,associer,assortir,coupler,fondre,joindre,lier,mélanger,marier,mêler,combiner,brouiller,embrouiller,rassembler,conglomérer,collectionner,synthétiser,centraliser,unifier,unir,niveler,uniformiser,réunir,harmoniser,intégrer,coaliser,fédérer,annexer,souder,enchaîner
+fustet|Nom:sumac,amarante
+fustigation|Nom:fessée,correction,flagellation,fouettement
+fustiger|Verbe:fesser,corriger,cravacher,étriller,flageller,fouetter,battre,fouailler,cingler,frapper,pourfendre,attaquer,condamner,blâmer,reprocher,stigmatiser,sermonner,admonester,chapitrer,critiquer,réprimander,gourmander,houspiller,morigéner,foudroyer
+fût|Verbe:baril,barrique,feuillette,foudre,futaille,muid,quartaut,tonne,tonneau,tonnelet,bidon,gourde,jerrycan,nourrice,container,cuve,réservoir,colonne,pilier,pilastre,poteau,pylône,cariatide,stèle,obélisque,aiguille,cippe,futaie,pièce,tinette,chape
+futaie|Nom:bois,bosquet,boqueteau,sylve,frondaison,forêt,bocage,fourré,buisson,chênaie,châtaigneraie,sapinière,pinède,broussaille,taillis,fût,futaille,baril,tonneau,breuil
+futaille|Nom:baril,barrique,feuillette,foudre,fût,muid,quartaut,tonne,tonneau,tonnelet,futaie
+futaine|Nom:basin
+futal|Nom:falzar,grimpant,pantalon
+futé|Adjectif Nom:espiègle,malicieux,vif,malin,coquin,narquois,astucieux,taquin,roué,finaud,rusé,roublard,habile,dégourdi,déluré,débrouillard,intelligent,madré,fripon,adroit,compétent,capable,émérite,virtuose,avisé,retors,diplomate,lutin,esprit,génie,mauvais,malice
+futile|Adjectif:byzantin,raffiné,subtil,compliqué,entortillé,farfelu,oiseux,pédant,tarabiscoté,creux,concave,encaissé,évidé,rentrant,cavité,vain,verbeux,inutile,frivole,léger,superficiel,insignifiant,puéril,changeant,fuyant,insouciant,étourdi,instable,fluctuant,vide,nul,infime,négligeable,minime,mince,véniel,anodin,dérisoire,banal,apparent
+futilement|Adverbe:puérilement
+futilité|Nom:babiole,jouet,amusette,gadget,broutille,frivolité,vétille,affiquet,bagatelle,bibelot,breloque,fanfreluche,brimborion,baliverne,sornette,niaiserie,sottise,faribole,billevesée,bourde,calembredaine,fadaise,puérilité,figurine,statuette,saxe,biscuit,chinoiserie,colifichet,fantaisie,enfantillage,légèreté,bêtise,naïveté,vanité,vide,insignifiance,nullité,inutilité,inanité
+futon|?:matelas
+fûts|Nom:tonneaux,tonnes,barriques,tonnelets,pièces,tinettes,barils,muids,chapes
+futur|Adjectif:avenir,lendemain,postérité,destinée,devenir,changer,évoluer,muter,évolution,mouvement,fiancé,promis,prochain,postérieur,éventuel,possible,ultérieur,postériorité,prospectif,prévisionnel
+futurible|Adjectif Nom:futurologue
+futuriste|Adjectif Nom:avant-gardiste,moderniste,novateur
+futurologie|Nom:anticipation,prospective
+futurologue|Nom:futurible,prospectiviste
+futurs|Adjectif:devenirs,évolutions,mouvements
+fuyant|Adjectif Nom Verbe:évasif,équivoque,ambigu,détourné,douteux,vague,frivole,futile,léger,superficiel,insignifiant,puéril,vain,changeant,insouciant,étourdi,instable,fluctuant,insaisissable,évanescent,fugitif,mobile,incertain,inconstant,indécis,hésitant,flottant,perplexe,désorienté,embarrassé,vacillant,timoré,irrésolu,aboulique,ondoyant,faible,flou,imperceptible,fragile,capricieux
+fuyante|Adjectif Nom:évasive,équivoque,ambiguë,détournée,douteuse,vague
+fuyard|Adjectif:fugitif,évadé,proscrit,fugace,éphémère,instable,évanescent,variable,vaincu,lâche,pleutre,battu,perdant,découragé

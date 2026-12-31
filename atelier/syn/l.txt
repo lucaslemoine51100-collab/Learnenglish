@@ -1,0 +1,1058 @@
+la|Determinant Nom Pronom:cette,une
+là|Adverbe:çà,ici,jusque,présentement,actuellement
+label|Nom:marque,empreinte,repère,stigmate,pointe,montre,sceau,cachet,timbre,estampille,poinçon,griffe,signature
+labeur|Nom:travail,profession,évolution
+labeurs|Nom:travaux,tâches,besognes,œuvres,actions,ouvrages,corvées,études,exercices,pratiques,opérations
+labile|Adjectif:instable
+laborantin|Nom:préparateur
+laboratoire|Nom:atelier,manufacture,chantier,boutique,hangar,ouvroir,officine,cabinet
+laborieuse|Adjectif:active,affairée,entreprenante,remuante,travailleuse,vive,occupée,empressée,difficile
+laborieusement|Adverbe:difficilement,péniblement,durement,douloureusement
+laborieux|Adjectif:ardu,difficile,pénible,rude,malaisé,raide,escarpé,dur,incommode,malcommode,gênant,délicat,compliqué,complexe,confus,périlleux,exigeant,fastidieux,fatigant,ennuyeux,lassant,harassant,accablant,épuisant,exténuant,écrasant,éreintant,excédant,assommant,ennuyant,travailleur,studieux,accrocheur,appliqué,chercheur,fouilleur,zélé,consciencieux,actif,ouvrier
+labour|Nom:ameublissement,amendement,bêchage,sarclage,binage,hersage,labourage,façonnage,champ,terre
+labourable|Adjectif:arable,cultivable,fertile,meuble,souple,mobilier,ameublement
+labourage|Nom:écroûtage,écroûtement,sarclage,labour,façonnage,champ,terre
+labourer|Verbe:ameublir,bêcher,sarcler,biner,herser,amender,cultiver,retourner,écroûter,sillonner,façonner,remuer,travailler,gratter,scarifier,balafrer
+laboureur|Nom:agriculteur,cultivateur,éleveur,planteur,horticulteur,maraîcher,arboriculteur,paysan,fermier,métayer,campagnard,rural
+laboureuse|?:agricultrice,cultivatrice,paysanne
+labyrinthe|Nom:détour,boucle,courbe,angle,coude,tournant,zigzag,circonvolution,crochet,déviation,lacet,dédale,raccourci,écart,sinuosité,biais,digression,circonlocution,diversion,périphrase,ruse,subterfuge,subtilité,écheveau,lacis,méandre,entrelacement,réseau
+labyrinthes|Nom:écheveaux,dédales,embrouillaminis
+lacer|Verbe:mailler
+lacération|Nom:dilacération
+lacéré|Verbe:écorché,déchiré,dépouillé,égratigné
+lacérer|Verbe:dilacérer,émietter,déchirer
+lacet|Nom:collet,encolure,corde,cordelette,cordon,cordelière,ficelle,laisse,lien,longe,tendeur,cordage,détour,boucle,courbe,angle,coude,tournant,zigzag,circonvolution,crochet,déviation,dédale,labyrinthe,raccourci,écart,sinuosité,biais,digression,circonlocution,diversion,périphrase,ruse,subterfuge,subtilité,lacs,piège,rets,attache,entrave
+lâchage|Nom:largage,parachutage,abandon
+lâche|Adjectif Nom Verbe:couard,peureux,poltron,pusillanime,capon,tavernier,pleutre,froussard,craintif,timoré,fuyard,fugitif,vaincu,paniquard,trouillard
+lâché|Adjectif Nom Verbe:planté,semé,campé
+lâchement|Adverbe:peureusement,craintivement
+lâcher|Nom Verbe:détendre,apaiser,calmer,décontracter,distraire,émettre,exhaler,répandre,diffuser,radiodiffuser,télédiffuser,darder,lancer,proférer,dégager,laisser,abandonner,négliger,omettre,consentir,confier,remettre,donner,léguer,transmettre,maintenir,perdre,larguer,parachuter,renvoyer,relâcher,desserrer,trahir,dénoncer,livrer,divulguer,vendre,tromper,desservir,révéler
+lâcheté|Nom:couardise,poltronnerie,crapulerie,bassesse,canaillerie,friponnerie,improbité,indélicatesse,malhonnêteté,débauche,pleutrerie,peur,veulerie,pusillanimité
+lâcheur|Nom:parjure,violation,faux,renégat,traître,infidèle
+lacis|Nom:entrelacement,entrelacs,réseau,entrecroisement,filet,chaîne,nœud,labyrinthe,dédale,méandre,tissu
+laconique|Adjectif:concis,bref,dépouillé,succinct,sobre,serré,lapidaire,court,incisif,nerveux,précis,fugace,momentané,éphémère,passager,transitoire,abrégé,sommaire,précaire,sec,raccourci,rapide,superficiel,simple,fragmentaire,spartiate,austère
+laconiquement|Adverbe:brièvement,compendieusement,succinctement,rapidement,elliptiquement,allusivement
+laconisme|Nom:brièveté,concision,densité,dépouillement,précision,sobriété
+lacs|Nom:lacet,piège,rets,nœud,boucle,collet,lien,épissure,appât,attrape,trappe,traquenard,appeau,chausse-trappe,hameçon,gluau,souricière,ratière
+lactase|Nom:galactosidase
+lactation|Nom:allaitement,tétée,alimentation,nourriture
+lacté|Adjectif:blanchâtre,blafard,blême,laiteux,lactescent,opalescent,opalin,blanc
+lactée|Adjectif:laiteuse,lactescente,opaline,blanche,blanchâtre
+lactescent|Adjectif:blanchâtre,blafard,blême,laiteux,lacté,opalescent,opalin,blanc
+lactescente|Adjectif:laiteuse,lactée,opaline,blanche,blanchâtre
+lactoflavine|Nom:riboflavine
+lactogène|?:galactogène
+lactomètre|Nom:aréomètre,alcoomètre,densimètre,glucomètre,oléomètre,uromètre,galactomètre,pèse-lait
+lactosérum|Nom:petit-lait,babeurre
+lactosérums|?:petits-laits,babeurres
+lactucarium|Nom:opium de laitue
+lacunaire|Adjectif:ébauché,imparfait,incomplet,lacuneuse,lacuneux
+lacune|Nom:ignorance,incompétence,incapacité,impéritie,inaptitude,insuffisance,inexpérience,bêtise,ânerie,carence,défaut,manque,déficit,imperfection,médiocrité,espace,omission,oubli,absence,trou,amnésie,inadvertance,inattention,distraction,étourderie,négligence,amnistie,pardon
+lacuneuse|Adjectif:lacunaire
+lacuneux|Adjectif:lacunaire
+lacustre|Adjectif:aquatique,aquacole,fluviatile,nautique,sur pilotis
+lad|Nom:palefrenier,valet
+là-dedans|?:dans
+là-dessus|?:sur ce point,à ce niveau,sur,dessus
+ladino|?:judéo-espagnol
+ladre|Adjectif Nom:avaricieuse,cupide,avide,mesquine,serrée,grippe-sou,rapace,pingre,sordide,intéressée,avaricieux,mesquin,serré,intéressé,grigou,regardant,avare,lépreux,lépreuse,malpropre,chiche,abject
+ladrerie|Nom:avarice,cupidité,lésinerie,parcimonie,avidité,rapacité,léproserie,lèpre,maladrerie
+lady|Nom:dame,femme
+lagon|Nom:lagune,grau,liman,moere,étang,mare,flaque,barbotière,canardière
+lagopède|Nom:gélinotte,ganga,grouse,tétras,perdreau,poule,perdrix
+lagotriche|Nom:singe laineux
+lagune|Nom Verbe:étang,bassin,mare,marais,marécage,réservoir,lagon,grau,liman,moere
+lai|Adjectif Nom:pièce,ode,chanson,strophe,laïque
+laïc|Adjectif:séculier,laïque,profane,temporel
+laîche|Nom:carex
+laïcisation|Nom:sécularisation
+laïciser|Verbe:séculariser
+laid|Adjectif:disgracié,contrefait,éconduit,hideux,repoussant,affreux,atroce,horrible,ignoble,répugnant,inélégant,balourd,grossier,lourd,ridicule,indélicat,inesthétique,ingrat,oublieux,stérile,abominable,vilain,disgracieux,déplaisant,désagréable,enlaidi,difforme,monstrueux,abject,honteux,vil,bas,immoral,monstre,horreur,épouvantail,tocard,mauvais,sale,incommode
+laide|Adjectif:hideuse,repoussante,affreuse,atroce,horrible,ignoble,répugnante,abominable,vilaine,disgracieuse,déplaisante,désagréable,inesthétique,inélégante,dégoûtante
+laideur|Nom:disgrâce,défaveur,malheur,infortune,revers,misère,adversité,détresse,difformité,infirmité,discrédit,hideur,horreur,saleté,malpropreté,vilenie,impureté,obscénité,cochonnerie,saloperie,crasse,méchanceté,vacherie
+laie|Adjectif Nom Verbe:sanglier,marcassin,pécari,phacochère,porc,solitaire,sente,chemin,venelle,piste
+lainage|Nom:laine,tricot,chandail,toison,chevelure,pelage,fourrure
+laine|Nom Verbe:lainage,tricot,chandail,pelote,écheveau,angora,pelage,poil,fourrure,toison,robe,manteau
+laineuse|Adjectif Nom:douce,duveteuse,poilue,veloutée
+laineux|Adjectif:doux,duveteux,poilu,velouté
+laïque|Adjectif Nom:civil,poli,lai,pièce,ode,chanson,strophe,laïc,profane,temporel,novice,ignorant
+laisse|Nom:atterrissement,alluvion,sédiment,corde,cordelette,cordon,cordelière,ficelle,lacet,lien,longe,tendeur,cordage,attache,entrave,ligature,chaîne,ruban,fil,bride,licol
+laissé-pour-compte|Adjectif Nom:exclu
+laisser|Verbe:abandonner,négliger,omettre,consentir,confier,remettre,donner,léguer,transmettre,maintenir,lâcher,perdre,larguer,parachuter,renvoyer,sacrifier,immoler,offrir,abdiquer,résigner,délaisser
+laisser-aller|Nom:négligence,incurie,désinvolture,désordre,abandon,relâchement,débraillé,laxisme,indulgence,faiblesse,non-intervention,laisser-faire,non-ingérence,repos,sans-gêne
+laisser-faire|?:non interventionnisme,non-intervention,laisser-aller,non-ingérence
+laissez-passer|Nom:sauf-conduit,passeport,permis,visa,passavant,coupe-file,passe-droit
+laitance|Nom:laite
+laite|Nom:laitance
+laiterie|Nom:beurrerie,crémerie
+laiteuse|Adjectif:lactée,lactescente,opaline,blanche,blanchâtre
+laiteux|Adjectif:blanchâtre,blafard,blême,lactescent,lacté,opalescent,opalin,blanc
+laitier|Adjectif:crémier
+laitière|Adjectif Nom:crémière
+laiton|Nom:archal
+laitue|Nom:salade,batavia,romaine,mâche
+laïus|Nom:allocution,discours,harangue,speech,adresse,oraison,briefing,ficaire
+laïusser|Verbe:discourir
+laïusseur|Adjectif:hâbleur
+laïusseuse|?:hâbleuse
+laize|Nom:lé,largeur,envergure,ampleur,carrure,diamètre
+lallation|Nom:lambdacisme,gazouillis
+lama|Nom Verbe:alpaga,tissu,guanaco,vigogne
+lamaïsme|Nom:bouddhisme,tantrisme,zen
+lambda|Nom:commun,de base
+lambdacisme|Nom:lallation,gazouillis
+lambeau|Nom:débris,morceau,bout,haillon,loque,oripeau,guenille,chiffon,défroque
+lambeaux|Nom:débris,morceaux,bouts,haillons,oripeaux,loques,guenilles
+lambin|Adjectif Nom:traînard,lent
+lambiner|Verbe:attarder,retarder,attendre,traîner,musarder,flâner,errer,baguenauder,muser,lanterner,tarder,traînasser,traînailler,vagabonder,durer,languir,différer,balader
+lambourde|Nom:bastaing,chevron,poutre,faîtière,sablière,faîtage,charpente,ferme,chevêtre,madrier,solive,poutrelle,longeron
+lambris|Nom:boiserie,charpente,châssis,huisserie,menuiserie,moulure,panneau,parquet,frisette,plafond,voûte,caisson,solive,coupole
+lambrisser|Verbe:boiser
+lambrusque|Nom:vigne sauvage
+lame|Nom Verbe:ailette,aube,bistouri,couteau,scalpel,épée,sabre,fleuret,glaive,rapière,cimeterre,yatagan,flot,onde,vague,flux,reflux,afflux,courant,eau,lamelle,fer,indéfini,indéterminé,flou,confus,imprécis,incertain,nébuleux,obscur,abstrait,vaporeux,houle,vaguelette,ressac,rouleau
+lame de fond|?:tsunami,raz de marée
+lamelle|Nom:lame,fer,rondelle,tranche,paillette,parcelle,étincelle
+lamellirostre|Adjectif Nom:ansériforme
+lamentable|Adjectif:déplorable,pitoyable,minable,désolant,navrant,mauvais,piteux,piètre,misérable,funeste,défectueux,imparfait,exécrable,horrible,faux,inexacte,pauvre,néfaste,nuisible,méchant,infect,cruel,piteuse,navrante,malheureux,triste
+lamentablement|Adverbe:piteusement,pitoyablement
+lamentation|Nom:complainte,plainte,mélodie,chant,cantilène,geignement,gémissement,jérémiade,pleur,sanglot,soupir,souffrance,douleur,doléance,regrets,psalmodie,psaume,récit
+lamenter|Verbe:chialer,sangloter,gémir,larmoyer,couiner,implorer,déplorer,pleurer,regretter,plaindre,désoler,repentir,geindre,excuser,regret,remords,contrition,repentance
+lamento|Nom:complainte
+lamie|Nom:taupe,touille
+lamier|Nom:ortie blanche
+laminage|Nom:aplatissage,compression,écrasement,plaquage,écrabouillage,écrabouillement,anéantissement,aplatissement,étirage,allongement,corroyage
+laminer|Verbe:écraser,aplatir,comprimer,presser,briser,broyer,fouler,piler,désagréger,étirer,réduire,user
+lamineur|Adjectif Nom:étireur
+lamineuse|Adjectif Nom:étireuse
+laminoir|Nom:étireuse,presse
+lampadaire|Nom:candélabre,lampe,réverbère,luminaire,lustre,tube,applique,suspension,lanterne,flambeau,lampion,lumignon,quinquet
+lamparo|Nom:pêche au pharillon,pharillon
+lampe|Nom Verbe:ampoule,cloque,flambeau,bougie,candélabre,chandelier,cierge,fanal,lumière,torche,lampadaire,réverbère,luminaire,lustre,tube,applique,suspension,lanterne,lampion,lumignon,quinquet,loupiote,plafonnier,veilleuse
+lampée|Nom Verbe:gorgée,coup,trait,gorgeon
+lamper|Verbe:boire,avaler,absorber,laper,déguster,siroter,trinquer,sabler
+lampion|Nom:lampe,luminaire,lustre,tube,applique,suspension,lampadaire,lanterne,flambeau,réverbère,candélabre,lumignon,quinquet
+lampiste|Nom:éclairagiste
+lampourde|Nom:petite bardane
+lamprillon|Nom:lamproie
+lamproie|Nom:lamprillon
+lampyre|Nom:ver luisant
+lance|Nom Verbe:hallebarde,hast,javelot,javeline,sagaie,pilum,pique,pertuisane,sarisse,jette,émet,commercialise,part,méchanceté,enfonce,parsème,coud,éveille,arrête,relance,reprise,rappel,dard,trait
+lance-bombes|Nom:mortier
+lancée|Adjectif Nom Verbe:élan,jetée,émise,commercialisée,partie
+lance-engins|?:lance-missiles
+lance-fusées|Nom:lance-roquettes
+lancement|Nom:jet,jaillissement,ruissellement,propulsion,avion,largage,publication,parution,apparition,édition,sortie,projection,mappemonde,représentation,identification,proclamation,avis,annonce,reproduction,ouvrage,œuvre,publicité,réclame,slogan,propagande,battage
+lance-missiles|Nom:lance-engins
+lance-pierre|Nom:fronde,catapulte
+lancer|Nom Verbe:efforcer,tenter,éprouver,entreprendre,tâtonner,aborder,sonder,attaquer,débuter,commencer,hasarder,exercer,évertuer,élancer,ruer,envoler,émettre,exhaler,répandre,diffuser,radiodiffuser,télédiffuser,darder,proférer,lâcher,dégager,flanquer,jeter,envoyer,balancer,appliquer,administrer,asséner,impulser,animer,promouvoir,projeter,propulser,commercialiser,partir
+lance-roquettes|Nom:bazooka,lance-fusées
+lancette|Nom:vaccinostyle
+lanceur|Nom:jeteur,promoteur
+lanceur de disque|?:discobole
+lanceuse|Nom:jeteuse,instigatrice
+lancier|Nom:hallebardier,pertuisanier
+lancinant|Adjectif Verbe:cuisant,pénible,amer,douloureux,éprouvant,affligeant,cruel,déchirant,dur,vif,piquant,assommant,fastidieux,ennuyeux,obsédant,envoûtant,obnubilant,tenaillant
+lanciner|Verbe:tourmenter,obséder,hanter,obnubiler,envoûter,poursuivre,posséder,travailler,tracasser,importuner,accabler,agiter
+lançon|?:équille,anguille de sable
+land|Nom:état,région
+lande|Nom:brande,friche,bruyère,brousse,garrigue,gâtine,jachère,maquis,pâtis,pinède,résistance,steppe,pampa,plaine,prairie,toundra
+landier|Nom:chenet,hâtier
+landtag|?:diète
+langage|Nom:baragouin,galimatias,jargon,charabia,idiolecte,idiome,langue,parler,dialecte,patois,style,forme,écriture,plume,élocution,expression,tour,ton,tournure,tonalité,accent,intonation,timbre,note
+lange|Nom Verbe:couche,strate,lit,accouchement,enduit,catégorie
+langé|Verbe:emmailloté,enveloppé,ligoté
+langer|Verbe:emmailloter,envelopper,changer
+langoureuse|Adjectif:alanguie,languide,languissante,amoureuse,lascive,voluptueuse,doucereuse,indolente
+langoureusement|Adverbe:indolemment,languissamment,mollement
+langoureux|Adjectif:alangui,languissant,nonchalant,énamouré,transi,languide,amoureux,lascif,voluptueux,doucereux,sentimental
+langoustine|Nom:gambas,homard de Norvège,scampi
+langoustines|Nom:scampi,crevettes,bouquets,gambas
+langue|Nom:dialecte,patois,idiome,langage,parler,jargon,péninsule,avancée,isthme,verbe,parole
+langue-de-bœuf|?:fistuline,foie-de-bœuf
+langue-de-chien|?:cynoglosse
+langue de moineau|?:passerine
+langue de serpent|?:ophioglosse,herbe sans couture
+languette|Nom Verbe:patte,tenon,lichette,morceau,mouillette
+langueur|Nom:alanguissement,amollissement,étiolement,décadence,abattement,mélancolie,spleen,tristesse,nostalgie,chagrin,bourdon,cafard,dépression,hypocondrie,neurasthénie,stagnation,arrêt,stase,marasme,immobilisme,inertie,engourdissement,atrophie
+langue verte|?:argot,jargon,verlan,slang
+langui|Verbe:morfondu
+languide|Adjectif:langoureuse,alanguie,languissante,amoureuse,lascive,voluptueuse,doucereuse,indolente,langoureux,alangui,languissant,amoureux,lascif,voluptueux,doucereux,sentimental
+languir|Verbe:lambiner,traîner,flâner,tarder,traînasser,traînailler,lanterner,errer,vagabonder,muser,durer,attendre,stagner,végéter,dépérir,décliner,désirer,soupirer,morfondre,sécher,dessécher,tarir,racornir,déshydrater,assécher,étancher,flétrir,faner,éponger,souffrir,endurer,supporter,porter,subir,pâtir,éprouver,tolérer,permettre,séjourner,croupir
+languissamment|Adverbe:langoureusement,indolemment,mollement
+languissant|Adjectif Verbe:alangui,nonchalant,langoureux,énamouré,transi,languide,amoureux,lascif,voluptueux,doucereux,sentimental,mélancolique,triste,abattu,nostalgique,chagrin,cafardeux,déprimé,hypocondriaque,atrabilaire,neurasthénique,mou,souple,amorphe,apathique,atone,indolent,lymphatique,traînant,lent,monotone,tardant
+languissante|Adjectif:langoureuse,alanguie,languide,amoureuse,lascive,voluptueuse,doucereuse,indolente
+langur|?:entelle
+lanier|Nom:faucon,crécerelle,épervier,gerfaut,rapace,émouchet,émerillon,hobereau
+lanière|Nom:baby-sitting,bretelle,bandoulière,brassière,courroie,sangle,attache,transmission,guide,rêne,bride,longe,bricole,cuir,corde,côtoie,licol,mors,bande,bandage,bandeau,ventrière
+lanterne|Nom Verbe:fanal,falot,feu,flambeau,phare,lampe,luminaire,lustre,tube,applique,suspension,lampadaire,réverbère,candélabre,lampion,lumignon,quinquet,balise,veilleuse
+lanterner|Verbe:balader,trimbaler,errer,baguenauder,musarder,vadrouiller,flâner,traîner,muser,lambiner,tarder,traînasser,traînailler,vagabonder,durer,languir,différer
+lanternes|Nom Verbe:fanaux,falots,feux,flambeaux,phares
+lanthanide|Nom:terre rare
+lapalissade|Nom:évidence,vérité,certitude,réalité,truisme,banalité,authenticité,axiome,clarté,généralité,cliché,poncif,platitude,tautologie
+laper|Verbe:boire,avaler,lamper,absorber,déguster,siroter,trinquer,sabler
+lapidaire|Adjectif Nom:concis,bref,dépouillé,laconique,succinct,sobre,serré,court,incisif,nerveux,précis,fugace,momentané,éphémère,passager,transitoire,abrégé,sommaire,précaire,sec,raccourci,résumé,restreint,extrait,rapide,superficiel,simple,fragmentaire
+lapidation|Nom:lynchage,exécution
+lapider|Verbe:tuer,attaquer
+lapidifier|Verbe:pétrifier
+lapilli|Nom:pouzzolane
+lapine|Nom Verbe:hase
+lapinière|Nom:clapier
+lapis-lazuli|Nom:bleu,ecchymose,conscrit,lazurite
+lapon|Adjectif Nom:esquimau,eskimo,inuit
+lapons|Adjectif Nom Verbe:esquimaux,eskimos,inuit
+laps|Adjectif Nom:espace,intervalle
+lapsus|Nom:erreur,méprise,égarement,fourvoiement,errements,fausseté,faute,étourderie,gaffe,inadvertance,illusion,coquille,bévue,perle,contrepèterie,cuir,grain,boule,goutte,bêtise,bijou,joyau,larme,marguerite,merveille,modèle,perfection,perlouse,phénix,trésor
+laquais|Nom Verbe:domestique,serviteur,valet,ordonnance,chasseur,groom
+laque|Nom Verbe:résine,gomme,baume,vernis,enduit,émail,teinture
+laquelle|Determinant Pronom:qui,dont,que,lequel,lesquels,lesquelles,auquel,à laquelle,auxquels,auxquelles,duquel,de laquelle,desquels,desquelles,quoi,quiconque,quel,quelle,quels
+laquer|Verbe:peindre,poncer,décaper,frotter,polir,vernir,cirer,enduire,glacer,lisser,lustrer
+laraire|Nom:autel,table,tertre,piédestal
+larcin|Nom:chapardage,maraude,filouterie,escroquerie,tricherie,vol,essor
+lard|Nom:barde,poète,armure,charcuterie,cochonnaille,boudin,saucisson,cuisine,jambon,pâté,couenne,peau,graillon,graisse,gras,lipide,saindoux,suif,panne,cambouis,lardon,bacon,crépine
+larder|Verbe:piquer,percer,blesser,cribler,poignarder,darder,transpercer,tuer
+lard fumé|?:bacon
+lardon|Nom:lard,bacon,couenne,graillon,crépine,panne
+lare|Adjectif Nom:indigète
+lares|Nom:mânes,esprits,fantômes
+largable|Adjectif:éjectable,jetable
+largage|Nom:lancement,publication,lâchage,parachutage,abandon
+large|Adverbe Adjectif Nom:ample,spacieux,étendu,grand,vaste,volumineux,abondant,copieux,béant,ouvert,développé,désenveloppé,déployé,accru,montré,épanoui,extensif,dilatant,augmentatif,extensive,dilatante,augmentative,élevé,long,colossal,énorme,immense,grandiose,monumental,considérable,important,évasé,gros,géant,imposant,généreux,riche,aisé,libéral,compréhensif
+largement|Adverbe:beaucoup,abondamment,amplement,copieusement,profusément,à foison,considérablement,énormément,plantureusement,en masse,fabuleusement,suffisamment,généreusement,fastueusement,richement,libéralement,spacieusement,vastement
+larges|Adjectif:libéraux,tolérants,non-directifs,généreux,compréhensifs
+largesse|Nom:bienfait,charité,don,cadeau,aumône,secours,obole,libéralité,bonté,munificence,présent,faveur,service,générosité,magnificence,philanthropie,altruisme,humanité,humanisme,humanitarisme,pourboire,gratification,bonification,prime,prodigalité,désintéressement
+largesses|Nom:gratification,prime,don,cadeau,avantage,récompense,libéralité,pourboire,générosité,étrennes,présent,indemnité
+largeur|Nom:ampleur,abondance,envergure,dimension,grandeur,grosseur,proportion,mesure,mensuration,longueur,hauteur,profondeur,épaisseur,importance,taille,format,consistance,étendue,compacité,densité,lourdeur,viscosité,large,évasé,ample,étendu,vaste,spacieux,immense,grandiose,monumental,gros,important,géant,imposant,généreux,riche,aisé,libéral,compréhensif
+largué|Verbe:parachuté
+larguer|Verbe:parachuter,lâcher,abandonner,renvoyer,laisser
+larigot|Nom:petit nasard,nasard
+larme|Nom Verbe:goutte,globule,gouttelette,eau,perle,larmoiement,sanglot,pleurnichement,pleurnicherie,mal,chagrin,souffrance,grain,boule,bêtise,bévue,bijou,joyau,lapsus,marguerite,merveille,modèle,perfection,perlouse,phénix,trésor,peu,brin,soupçon,nuage,doigt,miette,guère,à peine,modérément,rarement,prou,légèrement,vaguement,pleur
+larmes|Nom Verbe:sanglot,soupir,pleurs,spasmes,gémissement,plainte
+larmier|Nom:gouttière,dalle,chéneau,mouchette
+larmoiement|Nom:hypersécrétion,ptyalisme,séborrhée,sialorrhée,larme,eau,goutte,gouttelette,perle,sanglot,pleurnichement,pleurnicherie,mal,chagrin,souffrance,pleur,gémissement
+larmoyant|Adjectif Verbe:émouvant,plaintif,gémissant,geignard,pleurnichard,pleureur,pleurnicheur,geignant,pleurard,braillard,suppliant,implorant,pressant,priant,quémandant,mendiant,quémandeur
+larmoyante|Adjectif:pleureuse,gémissante,geignarde,pleurarde,pleurnicharde,pleurnicheuse,braillarde
+larmoyer|Verbe:chialer,sangloter,gémir,lamenter,couiner,implorer,pleurer,plaindre
+larron|Nom:voleur,acolyte,compère,associé,aide,auxiliaire,sacripant,vaurien,gredin,canaille,crapule,dévoyé,nervi,brigand,pendard,aigrefin,cambrioleur,pickpocket,détrousseur,pillard,fraudeur,malfaiteur,escroc
+larvaire|Adjectif:embryonnaire
+larve|Nom:asticot,chenille,bombyx,lémure,ver,lombric,vermisseau,ascaride,ténia
+larvé|Adjectif:discontinu,interrompu,coupé,intermittent,alternatif,temporaire,momentané,irrégulier,endémique,saccadé,chronique,anormal,latent
+laryngite|Nom:croup,diphtérie,mal de gorge
+laryngologue|Nom:oto-rhino-laryngologiste
+larynx|Nom:gosier,bouche,estomac,gorge,luette,œsophage,pharynx
+las|Interjection Adjectif:écœuré,dégoûté,abattu,révolté,découragé,épuisé,déprimé,accablé,affaibli,fatigué,exténué,harassé,anémié,diminué,excédé,éreinté,brisé,flapi,courbaturé,courbatu,rompu,reclus,moulu,assommé,hélas,expérimenté
+lascar|Nom:gaillard,alerte,allègre,dispos,fringant,vigoureux,vif,valide,ingambe,vert,guilleret,costaud,compère,drille,dunette,roof,vibord
+lascif|Adjectif:concupiscent,débauché,impudique,impur,libidineux,licencieux,lubrique,luxurieux,pornographique,langoureux,alangui,languissant,languide,amoureux,voluptueux,doucereux,sentimental,charnel,érotique,caressant,leste,léger,sensuel,suave,salace,sybarite,épicurien,jouisseur,excitant,agréable,doux
+lascive|Adjectif:langoureuse,alanguie,languide,languissante,amoureuse,voluptueuse,doucereuse,indolente,charnelle,érotique,caressante,légère,polissonne,sensuelle,suave,libidineuse,impudique,licencieuse
+lascivement|Adverbe:impudiquement,lubriquement,sensuellement,voluptueusement
+lasciveté|Nom:érotisme,libertinage,polissonnerie,sensualité,suavité,volupté,concupiscence,lascivité,paillardise,salacité,lubricité
+lascivité|Nom:impudicité,dévergondage,impudeur,luxure,lubricité,indécence,obscénité,licence,débauche,lasciveté,libertinage,paillardise,pornographie
+laser|Nom:imprimante,périphérique,matricielle
+lassant|Adjectif Verbe:ennuyeux,accablant,fastidieux,monotone,rébarbatif,insipide,soporifique,fade,pénible,somnifère,endormant,contrariant,inopportun,fatigant,harassant,épuisant,exténuant,écrasant,laborieux,éreintant,excédant,rude,assommant,ennuyant,foulant,fatiguant,tuant,crevant,vannant,abrutissant,déprimant,énervant
+lassante|Adjectif:ennuyeuse,fastidieuse,monotone,rébarbative,insipide,soporifique,fade,pénible,somnifère,endormante,contrariante,inopportune
+lassé|Verbe:blasé,rassasié,fatigué,dégoûté,désabusé,insensible,indifférent,sceptique,blindé,cuirassé,embêté,ennuyé,dérangé,contrarié,agacé,importuné,assommé
+lasser|Verbe:blaser,dégoûter,désabuser,fatiguer,rassasier,soûler,courbaturer,ankyloser,embêter,ennuyer,déranger,contrarier,agacer,importuner,assommer,barber,excéder,accabler,déplaire,enquiquiner,impatienter,énerver,exaspérer,crisper,horripiler,irriter
+lassis|Nom:filoselle
+lassitude|Nom:courbature,fatigue,ankylose,crampe,écœurement,dégoût,nausée,répugnance,répulsion,abattement,révolte,indignation,ennui,mélancolie,désœuvrement,tristesse,morosité,tracas,souci,contrariété,embarras,tourment,épuisement,accablement,anéantissement,surmenage,faiblesse,asthénie,alanguissement,essoufflement,harassement,ahan,fourbure,peine
+latanier|Nom:palmier,arec,chamérops,cocotier,dattier,doum,kentia,palmiste,sagoutier,tallipot
+latence|Nom:hystérésis,retard,attente,devenir
+latent|Adjectif:informulé,implicite,inexprimé,non dit,sous-entendu,tacite,larvé,anormal,caché,secret,endémique,menaçant,récessif
+latéral|Adjectif:collatéral,transversal,horizontal,longitudinal,fléchi,oblique
+latéralement|Adverbe:de côté,transversalement,obliquement
+latéraux|Adjectif:collatéraux,transversaux,horizontaux,longitudinaux,fléchis,obliques
+latex|Nom:caoutchouc,gomme
+laticlave|Nom:tunique,dolman,redingote,veste,kimono,chiton
+latifundia|Nom:fazendas
+latifundium|Nom:fazenda
+latin|Adjectif Nom:romain
+latitude|Nom:permission,possibilité,liberté,faculté,facilité
+latitudes|Nom:pouvoirs,facultés,droits,possibilités,aptitudes,maîtrises,valeurs,capacités,libertés
+latitudinaire|Adjectif:laxiste,permissif
+latrines|Nom:aise,facilité,naturel,désinvolture,souplesse,grâce,toilettes,cabinet,content,heureux,water-closets,water-closet,commodités,lavabo,sanitaires,vespasiennes
+lattage|Nom:lattis
+latte|Nom Verbe:chevron,madrier,planche,ais,volige,bardeau,sapine,planchette,tablette
+latter|Verbe:voliger,planchéier
+lattis|Nom:lattage
+laudateur|Nom:louangeur,panégyriste,complimenteur,encenseur
+laudatif|Adjectif:louangeur,élogieux,flatteur,complimenteur,courtisan,encenseur,flagorneur,glorificateur,loueur,thuriféraire,admirateur,adulateur,approbateur
+laudative|Adjectif:louangeuse,élogieuse,flatteuse,complimenteuse,courtisane,encenseuse,flagorneuse,glorificatrice,loueuse,thuriféraire,admiratrice,adulatrice,approbatrice
+laudatrice|?:louangeuse,élogieuse,flatteuse
+lauréat|Adjectif Nom:gagnant,vainqueur,encaissant,acquérant,vainquant,arrivant,victorieux,triomphateur,dominateur,champion
+lauréate|Adjectif Nom:gagnante,vainqueur,première,triomphatrice,championne,victorieuse
+laurier|Nom:gloire,succès
+lauriers|Nom:gloire,célébrité,renom,honneurs,éclat,immortalité,popularité,illustration,notoriété,retentissement,engouement,vogue,glorification,victoire,succès,conquête,triomphe,réussite,exploit,palmes,avantage,avènement,établissement,comble,consécration
+laurier tulipier|?:magnolia
+lavable|Adjectif:lessivable
+lavabo|Nom:cuvette,bock,bassinet,tub,bidet,siège,aiguière,fontaine,lave-mains,water-closet,cabinet,commodités,latrines,sanitaires,toilettes,vespasiennes
+lavage|Nom:ablution,débarbouillage,toilette,bain,douche,nettoyage,lessive,lavure,blanchissage,décantation,décantage,dégorgement,lavement,clystère,assainissement,nettoiement,lessivage,époussetage,rinçage,décrassage,savonnage
+lavallière|Adjectif Nom:cravate,régate
+lavandière|Nom:bergeronnette,hochequeue,blanchisseuse,laveuse,buandière
+lavaret|Nom:corégone
+lavasse|Nom Verbe:lavure,rinçure
+lave|Nom Verbe:basalte,magma,mélange
+lavé|Adjectif Verbe:délayé,pâle,passé
+lave-linge|Nom:machine à laver
+lave-mains|Nom:lavabo,aiguière,fontaine
+lavement|Nom:clystère,lavage
+laver|Verbe:baigner,immerger,tremper,plonger,inonder,mouiller,arroser,irriguer,nettoyer,blanchir,savonner,lessiver,éclaircir,décolorer,javelliser,chauler,enlever,ôter,emporter,retirer,dégager,débarrasser,détacher,séparer,arracher,décoller,déclouer,défaire,effacer,récurer,dégraisser,décrasser,doucher,frotter,lotionner,rincer,délaver,astiquer,purifier,épousseter
+laverie|Nom:blanchisserie,buanderie,pressing,lavoir
+lavette|Nom:chiffe
+laveur|Adjectif Nom:blanchisseur,buandier,nettoyeur,cireur,technicien de surface
+laveuse|Adjectif Nom:lavandière,blanchisseuse,buandière
+lavis|Nom:aquarelle,peinture,gouache,dessin
+lavoir|Nom:blanchisserie,buanderie,laverie,pressing
+lavure|Nom:bouillon,consommé,potage,soupe,brouet,décoction,concentré,pot-au-feu,court-bouillon,lavage,ablution,bain,douche,nettoyage,lessive,blanchissage,décantation,décantage,dégorgement,lavasse,rinçure,bibine
+laxatif|Adjectif:évacuant,partant,purgatif,purge,dépuratif
+laxative|Adjectif:purgative,drastique
+laxisme|Nom:indulgence,laisser-aller,faiblesse,permissivité,compréhension,patience
+laxiste|Adjectif Nom:latitudinaire,permissif,indulgent,complaisant,libéral
+laxité|Nom:distension,relâchement
+layette|Nom:bonneterie,linge,trousseau
+layon|Nom:chemin,route,voie,allée,avenue,piste,sentier,hayon
+layout|?:catégorisation,classification,typage,typologie
+lazurite|Nom:lapis-lazuli
+lazzarone|Nom:mendiant
+lazzi|Nom:quolibet,moquerie,plaisanterie,raillerie,ironie,dérision,pointe,blague,canular,mystification,boutade,clownerie,pitrerie,facétie,farce,niche,humour,malice
+le|Determinant Pronom:ce,un
+lé|Nom:laize,largeur,envergure,ampleur,carrure,diamètre
+leader|Nom:champion,vainqueur,gagnant,virtuose,chef,responsable,dirigeant,patron,maître,commandant,directeur,supérieur,meneur,premier,tête,meilleur,important,entraîneur,agitateur,instigateur,protagoniste
+leasing|Nom:crédit-bail,location,loyer,bail,cession,fermage,affermage,louage,réservation,amodiation
+lécanore|Nom:orseille,lichen,parmélie,rocelle,usnée,verrucaire
+lécher|Verbe:licher,pourlécher,sucer,boire,régaler,soigner,choyer,dorloter,gâter,cultiver,élever,entretenir,fignoler,téter,suçoter,aspirer
+lèche-vitrine|?:chalandage
+lèche-vitrines|Nom:shopping,chalandage,magasinage
+leçon|Nom:admonestation,réprimande,remontrance,semonce,gronderie,avertissement,critique,blâme,objurgation,désapprobation,conclusion,fin,terme,terminaison,issue,solution,dénouement,épilogue,résultat,péroraison,moralité,enseignement,cours,courant,promenade,évolution,conseil,morale,éthique,déontologie,précepte,règle,instruction,prescription,principe,dogme,recommandation,proposition,aphorisme,prêche
+lecteur|Nom:bouquineur,bibliomane,liseur
+lectorat|Nom:audience,public
+lectrice|Nom:liseuse
+lecture|Nom:déchiffrage,relecture,scolarité,cursus,culture,connaissance,savoir,science,lettres,instruction
+légal|Adjectif:authentique,original,vrai,constitutionnel,inné,réglementaire,juridique,prescrit,permis,normal,légitime,juste,conforme,autorisé,admis,licite,moral,autorisation
+légalement|Adverbe:constitutionnellement
+légalisation|Nom:officialisation,réglementation,institutionnalisation|Nom:libéralisation,déréglementation
+légaliser|Verbe:authentiquer,authentifier,certifier,confirmer,réaffirmer,assurer,affermir,répéter,garantir,attester,corroborer,homologuer,valider,constitutionaliser,officialiser,institutionnaliser
+légalisme|Nom:formalisme,juridisme
+légalité|Nom:loi,régularité,autorisation,législation,droit,code,justice,acte,arrêt,arrêté,édit,constitution,jurisprudence,ordonnance,charte,correction,proportion
+légat|Nom:ambassadeur,envoyé,plénipotentiaire,nonce,représentant,émissaire,diplomate,ministre,mandataire,accrédité,commissionnaire,intermédiaire,messager,médiateur,entremetteur,délégué,porteur,estafette,député,facteur,coursier,parlementaire,excellence,consul,habile,rusé,subtil,circonspect,adroit,fin,roué,courrier,gouverneur,administrateur,proconsul,satrape,vicaire,pacha,bey,prélat
+légataire|Nom:héritier,parent,successeur,descendant,bénéficiaire,héritière,parente,descendante
+légation|Nom:ambassade,consulat,représentation,mission,diplomatie,nonciature
+légaux|Adjectif:réglementaires,constitutionnels,juridiques,prescrits,permis,normaux,légitimes,justes,conformes
+lège|Adjectif:léger
+légendaire|Adjectif:fabuleux,mythologique,mythique,chimérique,imaginaire,irréel,féerique,fictif,fantastique,prodigieux,incroyable,extraordinaire,étonnant,inventé,utopique,mental,feint,fabriqué
+légende|Nom Verbe:conte,histoire,fiction,récit,nouvelle,roman,explication,éclaircissement,interprétation,commentaire,exposition,exposé,précision,lumière,indication,renseignement,exégèse,cause,motif,fable,apologue,parabole,allégorie,fabliau,moralité,saga,fantaisie,invention,utopie,anecdote,folklore,ethnomusicologie,inscription,mythe,odyssée,relation,narration,chronique,rapport
+léger|Adjectif:aérien,céleste,élevé,supérieur,éthéré,vaporeux,badin,espiègle,gai,mutin,enjoué,folâtre,divertissant,aimable,détaché,bénin,digeste,assimilable,digestible,sain,enfantin,gamin,immature,impubère,infantile,puéril,simple,étourdi,distrait,écervelé,évaporé,inattentif,irréfléchi,imprudent,inconsidéré,insouciant,rêveur,chaviré,flou,vague
+légère|Adjectif:bénigne,aimable,insoucieuse,insouciante,indifférente,oublieuse,imprévoyante,négligente,indolente,frivole,étourdie,fataliste,lascive,amoureuse,charnelle,érotique,caressante,polissonne,sensuelle,suave,voluptueuse,aérienne,éthérée,impalpable,mince,menue,subtile,fine,petite,licencieuse,libidineuse,libertine,égrillarde,indécente,inconvenante,impudique,débauchée,dévergondée,crue,salée
+légèrement|Adverbe:doucement,inconsidérément,frugalement,lestement,peu,brin,soupçon,nuage,doigt,larme,miette,guère,à peine,modérément,rarement,prou,vaguement
+légèreté|Nom:dextérité,adresse,agilité,habileté,art,précision,talent,virtuosité,savoir-faire,enfantillage,puérilité,futilité,frivolité,baliverne,bêtise,sottise,naïveté,niaiserie,finesse,grâce,beauté,distinction,élégance,charme,douceur,vanité,vide,insignifiance,nullité,inutilité,broutille,bagatelle,humour,esprit,ironie,verve,malice,imprudence,audace,hardiesse
+leggings|Nom:croupion,croupe,leggins,houseaux,jambières
+leggins|Nom:jambière,cnémide,guêtre,houseau,leggings,houseaux,jambières,molletière
+légiférant|Verbe:législateur,codificateur
+légiférer|Verbe:administrer,codifier,décréter,arrêter,édicter,ordonner,prescrire,régler,réglementer,fixer
+légion|Nom:cohorte,troupe,multitude,série,suite,kyrielle,ribambelle,brochette,chapelet,rang,nuée,masse
+légionellose|?:maladie du légionnaire
+législateur|Adjectif Nom:codificateur,légiférant
+législation|Nom:droit,loi,texte,parlement,code,justice,légalité,acte,arrêt,arrêté,édit,constitution,jurisprudence,ordonnance,charte
+législature|Nom:mandat,mission
+légiste|Adjectif Nom:jurisconsulte,juriste,arrêtiste,conseiller
+légitimant|Verbe:justificateur,disculpant,justificatif,preuve
+légitimation|Nom:reconnaissance,exploration,gratitude,aveu
+légitime|Adjectif Nom Verbe:excusable,admissible,pardonnable,rémissible,défendable,justifiable,légal,réglementaire,constitutionnel,juridique,prescrit,permis,normal,juste,conforme,ordinaire,courant,naturel,régulier,correct,autorisé,admis,licite,moral,autorisation,régulière,femme
+légitimement|Adverbe:justement,pertinemment,précisément,à juste titre,conformément
+légitimer|Verbe:justifier,innocenter,prouver,permettre,excuser
+légitimes|Adjectif Nom Verbe:légaux,réglementaires,constitutionnels,juridiques,prescrits,permis,normaux,justes,conformes
+légitimité|Nom:authenticité,pertinence,bien-fondé,conformité,vérité,recevabilité,bon droit,validité,justesse,exactitude
+legs|Nom:héritage,succession,patrimoine,transmission,douaire,espérances,dévolution,bien,possession,fortune,domaine,apanage,hérédité,série,suite,enchaînement,filiation,défilé,testament,don,volonté
+léguer|Verbe:laisser,abandonner,négliger,omettre,consentir,confier,remettre,donner,transmettre,maintenir,lâcher,perdre,transférer,déléguer,fournir,passer,diffuser,communiquer,enseigner,révéler,propager,véhiculer,conduire
+légume|Nom:courgette,courge,potiron,primeur
+légumine|Nom:aleurone
+légumineuse|Adjectif Nom:fabacée
+léiomyome|Nom:fibrome
+leishmaniose|Nom:kala-azar
+leitmotiv|Nom:antienne,refrain,rengaine,thème,répétition,ritournelle,chanson,chant,scie,tube,rabâchage
+lemme|Nom:déduction,entrée
+lémur|Nom:maki
+lémure|Nom:larve,zombi,revenant,fantôme
+lémurien|Nom:prosimien,maki
+lendemain|Nom:avenir,futur,postérité,destinée,demain
+lénifiant|Adjectif Verbe:apaisant,calmant,consolant,relaxant,adoucissant,analgésique,sédatif,berceur,berçant,lénitif
+lénifiante|Adjectif:lénitive,calmante
+lénifier|Verbe:adoucir,atténuer,corriger,édulcorer,modérer,tempérer,diminuer,tamiser,baisser,attiédir,insensibiliser,anesthésier,calmer,chloroformer,endormir,soulager
+léninisme|Nom:collectivisme,mutualisme,marxisme,communisme,autogestion,bolchevisme
+lénitif|Adjectif:lénifiant,calmant
+lénitive|?:calmante,lénifiante
+lent|Adjectif:engourdi,gourd,léthargique,inerte,paralysé,raide,rigide,empoté,ankylosé,gauche,lourd,endormi,gaffeur,grossier,balourd,maladroit,interminable,long,ennuyeux,infini,lambin,traînard,apathique,alangui,indolent,mou,nonchalant,paresseux,retardataire,tardif,indécis,lourdaud,poussif,essoufflé,asthmatique,traînant,languissant,monotone,tardant
+lente|Adjectif Nom Verbe:œuf,ovocyte,ovule,oosphère,germe,pou,vermine,parasite
+lentement|Adverbe:adagio,doucement,insensiblement,lento,longtemps,interminablement,amplement,abondamment,beaucoup,minutieusement,patiemment,courageusement,pas à pas,poussivement,soudainement,brusquement
+lentes|Adjectif Nom Verbe:poux,vermines,parasites
+lenteur|Nom:retard,atermoiement,prudence,lourdeur,paresse,stupidité
+lenticulaire|Adjectif:lentiforme
+lentiforme|Adjectif:lenticulaire
+lentille|Nom:ers,éphélide,verre de contact,loupe,tumeur,gemme
+lentille bâtarde|?:ers
+lento|Adverbe:lentement
+léonin|Adjectif:excessif,inéquitable,injuste
+léonure|Nom:agripaume
+léopard|Nom:fauve,carnassier,félidé,félin,lion,panthère,tigre,once,jaguar
+léopard des neiges|?:once,grain
+lépidoptère|Nom:papillon
+lépidostée|Nom:brochet-lance
+lépiote|Nom:coulemelle
+lépiote élevée|?:coulemelle
+lèpre|Nom:ladrerie
+lépreuse|Adjectif Nom:galeuse,scrofuleuse,ladre
+lépreux|Adjectif Nom:galeux,scrofuleux,ladre,avare,lesquelles,léproserie,leptocéphale,lequel,lerche,les,lès,léser,lésine,lésiner
+léproserie|Nom:ladrerie,avarice,maladrerie,lesquelles,lépreux,leptocéphale,lequel,lerche,les,lès,léser,lésine,lésiner
+leptocéphale|Nom:anguille,pibale,congre,civelle,gymnote,lesquelles,lépreux,léproserie,lequel,lerche,les,lès,léser,lésine,lésiner
+leptospire|Nom:spirochète,tréponème
+lequel|Determinant Pronom:qui,dont,lesquelles,lépreux,léproserie,leptocéphale,lerche,les,lès,léser,lésine,lésiner,que,laquelle,lesquels,auquel,à laquelle,auxquels,auxquelles,duquel,de laquelle,desquels,desquelles,quoi,quiconque,quel,quelle,quels
+lerche|Adverbe:beaucoup,lesquelles,lépreux,léproserie,leptocéphale,lequel,les,lès,léser,lésine,lésiner
+lérot|Nom:rat,mulot
+les|Determinant Pronom:ces,des,certains,quelques,lesquelles,lépreux,léproserie,leptocéphale,lequel,lerche,lès,léser,lésine,lésiner
+lès|Preposition:lez,à côté de,près de,lesquelles,lépreux,léproserie,leptocéphale,lequel,lerche,les,léser,lésine,lésiner
+léser|Verbe:blesser,meurtrir,mutiler,navrer,estropier,contusionner,casser,déchirer,écorcher,écharper,éreinter,frapper,abîmer,frustrer,priver,spolier,désavantager,déposséder,dépouiller,déshériter,sevrer,nuire,offenser,choquer,lesquelles,lépreux,léproserie,leptocéphale,lequel,lerche,les,lès,lésine,lésiner,défavoriser,endommager,contrarier,discréditer,ruiner
+les gens|?:on,nous,eux,je,certains,quelques-uns
+lésine|Nom Verbe:avarice,lésinerie,radinerie,lesquelles,lépreux,léproserie,leptocéphale,lequel,lerche,les,lès,léser,lésiner
+lésiner|Verbe:économiser,épargner,chicaner,regarder,lesquelles,lépreux,léproserie,leptocéphale,lequel,lerche,les,lès,léser,lésine,mégoter
+lésinerie|Nom:avarice,cupidité,ladrerie,parcimonie,avidité,rapacité,lésine,radinerie
+lésineur|Adjectif Nom:avare
+lésion|Nom:blessure,plaie,mal,coup,fracture,cassure,meurtrissure,contusion,écorchure,égratignure,griffure,entaille,entorse,chancre,ulcération,bouton,abcès,tumeur,ecchymose,bleu,bosse,bris,rupture,fêlure,dommage,préjudice,dol,atteinte,tort,perte,dam,détriment,désavantage,injustice,traumatisme,choc,tuméfaction,gonflement,enflure,tumescence
+lésionnel|Adjectif:organique
+lésionnelle|Adjectif:organique
+lesquelles|Determinant Pronom:lépreux,léproserie,leptocéphale,lequel,lerche,les,lès,léser,lésine,lésiner,que,laquelle,lesquels,auquel,à laquelle,auxquels,auxquelles,duquel,de laquelle,desquels,desquelles,quoi,quel,quelle,quels
+lesquels|Determinant Pronom:qui,dont,que,lequel,laquelle,lesquelles,auquel,à laquelle,auxquels,auxquelles,duquel,de laquelle,desquels,desquelles,quoi,quel,quelle,quels
+lessivable|Adjectif:lavable
+lessivage|Nom:blanchissage,décoloration,lessive,nettoiement,savonnage,éluviation,nettoyage,assainissement,lavage,époussetage,rinçage,décrassage
+lessive|Nom Verbe:blanchissage,décoloration,lessivage,nettoiement,savonnage,lavage,ablution,bain,douche,nettoyage,lavure,décantation,décantage,dégorgement
+lessiver|Verbe:blanchir,laver,nettoyer,savonner,éclaircir,décolorer,javelliser,chauler,récurer,dégraisser,décrasser,doucher,baigner,frotter,lotionner,rincer,délaver,astiquer,purifier,épousseter,essuyer,brosser,décaper,cirer,épurer,dépurer,désinfecter,assainir,fumiger,balayer,déterger,purger,clarifier
+lest|Nom:ballast,remblai,estive,alpage,charge,poids,lestage
+lestage|Nom:lest
+leste|Adjectif Verbe:agile,vif,prompt,rapide,preste,alerte,mobile,souple,délié,adroit,branle-bas,éveil,alarme,fringant,éveillé,croustilleuse,croustillante,crue,égrillarde,grivoise,triviale,croustilleux,croustillant,cru,égrillard,grivois,trivial,dispos,allègre,découplé,frais,ingambe,ouvert,coquin,fripon,gaillard,érotique,libertin,osé,ardent
+lesté|Verbe:alourdi,chargé,muni
+lestement|Adverbe:alertement,vivement,agilement,gauloisement,gaillardement,légèrement
+lester|Verbe:plomber,alourdir,sceller
+létal|Adjectif:mortel,mortifère,fatal,lugubre,absolu,complet
+létaux|Adjectif:mortels
+léthargie|Nom:assoupissement,endormissement,somnolence,torpeur,sommeil,engourdissement,coma,mort cérébrale,évanouissement,insensibilité,appesantissement,hypnose,magnétisme,somnambulisme,catalepsie,narcose,somme,sieste,repos,inactivité,calme,inertie,atonie,demi-sommeil,mollesse
+léthargique|Adjectif:engourdi,gourd,inerte,paralysé,raide,rigide,empoté,ankylosé,gauche,lent,lourd,endormi,inactif,désœuvré,oisif,inoccupé,immobile,végétatif,stagnant,chômant,fainéant,paresseux,retraité,croupissant,inactive,désœuvrée,oisive,inoccupée,végétative,stagnante,fainéante,paresseuse,retraitée,croupissante,indolore,insensible,apathique,ensommeillé
+letton|Adjectif:balte,estonien,lithuanien
+lettre|Nom Verbe:bafouille,poulet,babillarde,billet,argent,ticket,attestation,épître,missive,caractère,majuscule,capitale,initiale,lettrine,message,pensée,annonce,avis,communication,dépêche,mot,terme,parole,propos,dispute,querelle,pli,plissement
+lettré|Adjectif Nom Verbe:érudit,savant,docte,cultivé,instruit,docteur,sommité,humaniste,philosophe,sage,omniscient
+lettres|Nom Verbe:scolarité,cursus,culture,connaissance,savoir,science,lecture,instruction
+lettrine|Nom:majuscule,capitale,initiale,lettre
+leucémie|Nom:leucose
+leucocyte|Nom:globule,granulocyte,lymphocyte,monocyte
+leucome|Nom:albugo,néphélion
+leucopénie|Nom:agranulocytose,lymphopénie
+leucorrhée|Nom:perte blanche
+leucose|Nom:leucémie
+leude|Nom:antrustion
+leur|Determinant Pronom:à elles,à eux
+leurant|?:mystifiant,abusant,bernant,dupant,faisant marcher,possédant,trompant
+leurre|Nom Verbe:appât,amorce,piège,appeau,attrape,farce,blague,bateau,malice,ruse,mystification,duperie,tromperie,attrape-nigaud,bluff,intimidation,esbroufe,épate,battage,vantardise,chantage,surenchère,escalade,illusion,erreur,aberration,apparence,mirage,chimère,rêve,songe,utopie,vision,fantasme,fantôme,sournoiserie,artifice,duplicité,mensonge,simulation
+leurrer|Verbe:bluffer,abuser,épater,intimider,tromper,dindonner,mystifier,amuser,rouler,embobiner,embabouiner,baratiner,emberlificoter,piéger,prendre,attraper,posséder,saisir,coincer,feinter,berner,entortiller,renarder,duper,ruser,truquer,tricher,filouter,enjôler,jouer,déjouer,égarer
+leurs|Determinant Nom Pronom:à elles,à eux
+levage|Nom:manutention,manipulation,transport,emballage,chargement,déchargement
+levain|Nom:ferment,levure,moisissure,bacille,enzyme
+levant|Adjectif Nom Verbe:élévateur,élévatoire,est,orient,élevant,fermentant,relevant,guérissant,dépendant,remplaçant,assaisonnant,refaisant,remontant,fortifiant,aidant,montant
+levantin|Adjectif Nom:moyen-oriental
+levé|Adjectif:haussé,dressé,élevé,fermenté,soulevé,ameuté,agité,déchaîné,entraîné,exalté,transporté
+levée|Adjectif Nom Verbe:chaussée,digue,remblai,talus,route,pli,élevée,remontée,élévation,hausse,aidée,montée
+lève-glace|?:lève-vitre
+lever|Nom Verbe:fermenter,bouillir,chauffer,travailler,gonfler,mijoter,hausser,élever,surélever,surhausser,exhausser,monter,remonter,redresser,relever,majorer,augmenter,hisser,arborer,envoyer,guinder,ponctionner,prélever,saisir,imposer,extraire,retrancher,rectifier,guérir,dépendre,remplacer,assaisonner,refaire,trousser,rétablir,aider,retrousser,soulever,écarter,ameuter
+lève-tôt|?:matinal
+lève-vitre|?:lève-glace
+levier|Nom:barre,tige,baguette,barreau,tringle,axe,épar,traverse,bâton,ferme,cric,vérin,appui,commande,manette,pédale,pied-de-biche,poignée,clef,pédalier,palonnier,manivelle,pince-monseigneur,pied-de-chèvre,pince
+lévite|Nom Verbe:redingote,tunique,habit,jaquette,manteau
+levraut|Nom:lièvre,hase
+lèvre|Nom:babine,lippe,bouche,commissure,grimace
+lèvres|Nom:badigoinces,babines
+lévrier|Nom:barzoï,sloughi
+lévulose|Nom:fructose
+levure|Nom Verbe:ferment,levain,moisissure,bacille,enzyme
+lexème|Nom:lexie,mot,expression,syntagme
+lexical|Adjectif:lexicographique,terminologique
+lexicaux|Adjectif:lexicographiques,terminologiques
+lexicographe|Nom:dictionnariste,lexicologue,terminologue,linguiste,étymologiste,grammairien,phonéticien,phonologue,sémanticien,syntacticien
+lexicographie|Nom:linguistique,phonétique,stylistique,syntaxe,dialectologie,étymologie,grammaire,lexicologie,onomastique,philologie,phonologie,sémantique,sémiotique
+lexicographique|Adjectif:lexical,terminologique
+lexicographiques|Adjectif:lexicaux,terminologiques
+lexicologie|Nom:linguistique,phonétique,stylistique,syntaxe,dialectologie,étymologie,grammaire,lexicographie,onomastique,philologie,phonologie,sémantique,sémiotique,sémiologie,symptomatologie
+lexicologue|Nom:lexicographe,dictionnariste,terminologue,linguiste,étymologiste,grammairien,phonéticien,phonologue,sémanticien,syntacticien
+lexie|Nom:lexème,mot,expression,syntagme,phrase,formule,locution,sentence,tirade,énoncé,discours
+lexique|Nom:dictionnaire,glossaire,nomenclature,vocabulaire,code,thesaurus,répertoire,encyclopédie,abécédaire,mot,terme,terminologie,jargon
+lexis|Nom:jugement virtuel
+lez|Preposition:lès,à côté de,près de
+lézard|Nom:gecko,tarente,saurien
+lézarde|Nom Verbe:craquèlement,craquelure,fendillement,fissure,gerçure,crevasse,fente,cassure,anfractuosité,entaille,faille,fondrière,engelure,fêlure,coupure,rainure,strie,estafilade,incision,déchirure
+lézardé|Adjectif Verbe:craquelé,crevassé,desséché,fendillé,fendu,fissuré,gercé
+lézarder|Verbe:crevasser,craqueler,fendiller,fendre,fissurer,gercer,fêler,couper,disjoindre,cliver,diviser,entrouvrir,tailler,paresser
+liage|Nom:bottelage,ficelage,ligotage
+liaison|Nom:acoquinement,association,complicité,amourette,aventure,flirt,bluette,caprice,passade,tocade,fantaisie,badinage,fleurette,péripétie,connecteur,prise,connexion,continuité,continuation,enchaînement,pérennité,permanence,persistance,persévérance,constance,cohésion,scénario,traitement,corrélation,relation,rapport,concordance,dépendance,correspondance,réciprocité,interface,limite,intimité,familiarité,amitié
+liaisonner|Verbe:maçonner
+liant|Adjectif Nom Verbe:affable,accueillant,aimable,amène,avenant,courtois,obligeant,civil,sociable,engageant,ciment,mortier,béton,lien,communicatif,expansif,confiant,causant,exubérant,ouvert,familier,social,accommodant,agréable
+liard|Nom:centime,peuplier noir,peuplier,tremble,ypréau,grisard,radis,sol,argent,sou
+liasse|Nom Verbe:amas,pile,tas
+libation|Nom:beuverie
+libelle|Nom Verbe:brochure,opuscule,prospectus,tract,pamphlet,livret,bulletin,diatribe,satire,factum,attaque,critique,écrit,livre,fascicule,cahier,livraison,plaquette,publication,imprimé,épigramme,invective,diffamation,placard,pasquinade,raillerie,caricature,moquerie
+libellé|Nom Verbe:texte,écrit,formule,suscription,adresse
+libellée|Verbe:écrite,consignée,rédigée,transcrite,notée,inscrite,marquée,calligraphiée,griffonnée,exprimée,exposée,composée
+libeller|Verbe:écrire,consigner,correspondre,rédiger,transcrire,noter,inscrire,marquer,calligraphier,griffonner,exprimer,exposer,composer,mandater
+libelliste|Nom:pamphlétaire,polémiste
+libellule|Nom:æschne,æshne,æshne,æschne,agrion,demoiselle,archiptère,termite,éphémère
+libéral|Adjectif Nom:généreux,désintéressé,prodigue,magnanime,bienfaisant,magnifique,charitable,obligeant,sensible,humain,bienveillant,fraternel,altruiste,large,évasé,ample,étendu,vaste,spacieux,immense,grandiose,monumental,gros,important,géant,imposant,riche,aisé,compréhensif,largeur,espace,tolérant,non-directif,permissif,indulgent,laxiste,complaisant
+libérale|Adjectif Nom:généreuse,désintéressée,prodigue,magnanime,bienfaisante,magnifique,charitable,obligeante,sensible,humaine,bienveillante,fraternelle,altruiste
+libéralement|Adverbe:abondamment,généreusement,largement
+libéralisation|Nom:déréglementation,légalisation
+libéraliser|Verbe:autoriser,déréglementer
+libéralisme|Nom:individualisme,tolérance
+libéralité|Nom:aumône,don,offrande,obole,charité,bienfait,faveur,assistance,cadeau,largesse,secours,bonté,munificence,présent,service,gratification,prime,avantage,récompense,pourboire,générosité,étrennes,largesses,indemnité,magnificence,pot-de-vin,bakchich,arrosage,commission,bonification,ristourne,surpasse,prodigalité,désintéressement
+libéralités|Nom:pots-de-vin,bakchichs,arrosages,commissions,bonifications,gratifications,pourboires,dons
+libérateur|Adjectif Nom:émancipateur,sauveur,défenseur,rédempteur,messie,bienfaiteur,sauveteur
+libération|Nom:acquit,reçu,quittance,quitus,récépissé,décharge,règlement,élargissement,accroissement,émancipation,affranchissement,manumission,indépendance,majorité,délivrance,dégagement,défoulement,rachat,salut,salutation,révérence,courbette,compliment,cérémonie,sauvegarde
+libératrice|Adjectif Nom:émancipatrice,sauveuse,défenseuse,rédemptrice
+libéraux|Adjectif Nom:tolérants,non-directifs,larges,généreux,compréhensifs
+libéré|Adjectif Nom Verbe:acquitté,disculpé,réhabilité,gracié,absous,réglé,affranchi,émancipé,racheté,timbré,libre,éclairé,exempt,quitte,déchargé,immunisé,dispensé,exonéré,dégagé,indemne,débarrassé,relâché,élastique,affaibli,inattentif,négligent,inappliqué,facile,amoral,débauché,dissolu,immoral,libertin
+libérer|Verbe:dételer,détacher,décrocher,exempter,affranchir,éviter,amnistier,excuser,dégrever,dispenser,gracier,préserver,épargner,décharger,dégager,absoudre,acquitter,commuer,pardonner,remettre,relaxer,délivrer,dénoncer,rédimer,racheter
+libertaire|Adjectif Nom:anarchisant,anarchiste,égalitariste,antiautoritaire
+liberté|Nom:autonomie,indépendance,souveraineté,identité,autogestion,séparatisme,nationalisme,particularisme,disponibilité,congé,vacance,disposition,familiarité,camaraderie,intimité,amitié,fréquentation,désinvolture,effronterie,simplicité,franc-parler,sincérité,naturel,immunodépresseur,licence,impunité,latitude,permission,possibilité,faculté,facilité,délivrance,libre-arbitre,libre choix,loisir,privauté,sans-gêne,caresse,tolérance,compréhension
+libertés|Nom:pouvoirs,facultés,droits,possibilités,aptitudes,maîtrises,valeurs,capacités,latitudes
+libertin|Adjectif Nom:dévergondé,débauché,immoral,égrillard,coquin,fripon,gaillard,érotique,osé,leste,grivois,sensuel,sexuel,amoureux,excitant,libre,licencieux,voluptueux,luxurieux,stimulant,impie,irréligieux,sacrilège,impénitent,mécréant,incroyant,incrédule,athée,païen,hérétique,scandaleux,sybarite,épicurien,esthète,libidineux,indécent,inconvenant,impudique,paillard,salé
+libertinage|Nom:dévergondage,immoralité,licence,vice,perversion,impudicité,dépravation,débauche,débordement,égarement,exubérance,amoralité,corruption,cynisme,stupre,obscénité,lubricité,lasciveté,érotisme,polissonnerie,sensualité,suavité,volupté,concupiscence,incrédulité,luxure,lascivité,paillardise,pornographie,espièglerie,puérilité,bouffonnerie,badinage,gauloiserie,galanterie
+libertine|Adjectif Nom Verbe:licencieuse,libidineuse,égrillarde,indécente,inconvenante,impudique,débauchée,dévergondée,crue,salée,graveleuse,grivoise,légère
+libidinal|Adjectif:instinctuel,pulsionnel
+libidinaux|Adjectif:instinctuels,pulsionnels
+libidineuse|Adjectif Nom:impudique,licencieuse,sensuelle,lascive,libertine,égrillarde,indécente,inconvenante,débauchée,dévergondée,crue,salée,graveleuse,grivoise,légère
+libidineux|Adjectif Nom:concupiscent,lascif,débauché,impudique,impur,licencieux,lubrique,luxurieux,pornographique,sensuel,libertin,égrillard,indécent,inconvenant,dévergondé,érotique,paillard,salé,graveleux,grivois,vicieux,corrompu,immoral,mauvais,pervers,dissolu
+libido|Nom:désir,plaisir,pulsion,sexualité,tendance,penchant,érotisme,reproduction,volupté
+libraire|Nom:bibliothécaire,archiviste,conservateur,chartiste
+librairie|Nom:bibliothèque,armoire,meuble,rayonnage,casier,cabinet,kiosque,commerce,boutique
+libre|Adjectif:affranchi,libéré,émancipé,racheté,timbré,éclairé,autonome,indépendant,souverain,disponible,vacant,érotique,sensuel,sexuel,amoureux,excitant,libertin,licencieux,voluptueux,luxurieux,stimulant,exempt,quitte,déchargé,immunisé,dispensé,exonéré,dégagé,indemne,incontrôlable,invérifiable,incontrôlé,rebelle,inoccupé,vide,inhabité,vague,oisif,désœuvré,insoumis
+libre-arbitre|?:liberté,libre choix,indépendance
+libre choix|?:libre-arbitre,liberté,indépendance
+librement|Adverbe:impunément,franchement,carrément
+LibreOffice|LibreOffice:bureautique,suite bureautique,tableur,traitement de texte,présentation,OpenOffice
+libre-service|Nom:drugstore,self-service,supermarché,supérette
+librettiste|Nom:écrivain,auteur,romancier,félibre,historien,grammairien,biographe,pamphlétaire,commentateur,exégète,glossateur,scoliaste,journaliste,parolier,poète,chansonnier
+libretto|Nom:livret,cahier
+libyen|Adjectif:cyrénaïque
+lice|Nom:arène,cirque,stade,carrière,palissade,bordure
+licence|Nom:amoralité,immoralité,débauche,perversion,autorisation,permission,accord,approbation,acquiescement,agrément,consentement,habilitation,permis,visa,brevet,acte,certificat,commission,diplôme,garantie,dévergondage,libertinage,vice,impudicité,dépravation,débordement,égarement,exubérance,titre,grade,attestation,récompense,médaille,prix,baccalauréat,doctorat,corruption,cynisme,stupre,obscénité
+licenciable|?:congédiable
+licenciement|Nom:congédiement,congé,éviction,dépossession,disgrâce,élimination,éloignement,évincement,révocation,renvoi,rejet,proscription,expulsion,exclusion,départ,destitution,lock-out
+licencier|Verbe:congédier,chasser,destituer,limoger,écarter,renvoyer,remercier,révoquer,expulser,éjecter,exclure,évincer,exiler,excommunier,expatrier,refouler,reconduire
+licencieuse|Adjectif:graveleuse,obscène,grivoise,grossière,croustillante,crue,égrillarde,grasse,lubrique,ordurière,osée,scabreuse,scatologique,libidineuse,impudique,sensuelle,lascive,libertine,indécente,inconvenante,débauchée,dévergondée,salée,légère
+licencieux|Adjectif:amoral,immoral,débauché,concupiscent,lascif,impudique,impur,libidineux,lubrique,luxurieux,pornographique,érotique,sensuel,sexuel,amoureux,excitant,libre,libertin,voluptueux,stimulant,gaulois,égrillard,grivois,leste,léger,gras,épais,gros,dodu,bouffi,corpulent,charnu,étoffé,fort,obèse,plantureux,replet,rond,ventru,huileux
+lichen|Nom:lécanore,parmélie,rocelle,usnée,verrucaire,mousse,écume,crème,bulle,moussaillon
+licher|Verbe:lécher,pourlécher,sucer,boire
+lichette|Nom:languette,morceau,mouillette
+licier|Nom:tisserand,tisseur
+licitation|Nom:enchère,criée,encan,saisie,adjudication,vente
+licite|Adjectif Verbe:permis,autorisé,admis,légitime,légal,moral,autorisation
+licol|Nom:lien,attache,entrave,ligature,corde,chaîne,cordon,ruban,ficelle,fil,bride,laisse,lacet,rêne,mors,guide,lanière,courroie
+licorne de mer|?:narval
+lie|Nom Verbe:incrustation,dépôt,tartre,précipité,vase,calamine,sédiment,résidu,écume,mère,racaille,populace,plèbe,peuple,roturier,fripouille,meute,troupeau,tourbe,vulgaire,vermine
+lié|Adjectif Nom Verbe:connexe,adhérent,analogue,dépendant,joint,uni,voisin,corrélatif,correspondant,relatif,ficelé,attaché,ligoté,fixé,assujetti,assuré,immobilisé,chevillé,rivé,collé,noué,scellé,coincé,pris,groupé,assemblé,réuni,interdépendant,corrélé,ligaturé,bandé,garrotté,solidaire,associé,engagé,responsable,tributaire,soumis,obligé,imposable
+lied|Nom:ballade,chanson,refrain,poème
+lien|Nom:accointance,fréquentation,attache,relation,rapport,analogie,similitude,ressemblance,proximité,affinité,parenté,voisinage,correspondance,affection,relie,affecte,intéresse,chaînage,arpentage,étayage,chaîne,bague,ciment,mortier,béton,liant,concordance,connexité,dépendance,corde,cordelette,cordon,cordelière,ficelle,lacet,laisse,longe,tendeur,cordage,entrave
+liens|Nom:fils,rejeton,fiston,garçon,petit,ficelles
+lier|Verbe:accoler,embrasser,coller,associer,adhérer,unir,juxtaposer,allier,joindre,relier,combiner,mêler,concilier,harmoniser,assortir,assujettir,asservir,astreindre,attacher,maintenir,enchaîner,immobiliser,imposer,forcer,contraindre,botteler,assembler,gerber,grouper,boulonner,assurer,fixer,river,visser,cimenter,affermir,amalgamer,consolider,sceller,encoller
+liesse|Nom:gaieté,alacrité,allégresse,contentement,joie,enjouement,jubilation,entrain,exultation,hilarité,jovialité,amusement,plaisanterie,ravissement,délice,enchantement,exaltation,ivresse,fierté,ardeur,plaisir,réjouissance,agape,fête,divertissement,distraction,noce,festin
+lieu|Nom:coin,angle,carrefour,emplacement,place,terrain,position,situation,secteur,endroit,recto,canton,matière,local,bâtiment,pièce,siège,habitation,logement,régional,voisin,localité,ville,contrée,parage,voisinage,zone,site,point,repère,partie,région,pays,province,territoire,terroir,sol,occasion,terre,propriété
+lieu commun|?:poncif,cliché,truisme,banalité,stéréotype
+lieu noir|?:colin,merlu,colinot
+lieur|Adjectif Nom:botteleur
+lieuse|Adjectif Nom:botteleuse,faucheuse
+lieutenant|Nom:officier,second
+lieux|Nom:endroits,parages,places
+lièvre|Nom:hase,levraut
+lifter|Verbe:retendre,rajeunir,rénover
+lifting|Nom:déridage,lissage,remodelage,toilettage,glaçage
+ligament|Nom:fibre,fibrille,fil,filament,linéament,tissu,attache,tendon
+ligature|Nom Verbe:bandage,attelle,bande,écharpe,minerve,pansement,lien,attache,entrave,corde,chaîne,cordon,ruban,ficelle,fil,bride,licol,laisse,lacet,nœud,garrot
+ligaturé|Adjectif Verbe:lié,attaché,bandé,garrotté
+ligaturer|Verbe:lier,serrer
+lige|Adjectif:affidé,inconditionnel
+light|?:édulcorant,adoucissant,aspartame,saccharine,sucrette,allégé,léger
+lignage|Nom:famille,foyer,maison,ménage,sang,dynastie,descendance,progéniture,généalogie,souche,parentèle,race,extraction,lignée,parenté,postérité,ascendance,filiation,racine,tronc,tige,branche
+ligne|Nom:arête,angle,nervure,bord,bordure,garniture,ornement,cordon,haie,barrière,carnèle,file,rangée,suite,procession,défilé,queue,colonne,caravane,enfilade,chapelet,barre,chemin,front,limite,borne,bornage,bout,lisière,cadre,extrémité,fin,commencement,périmètre,frontière,démarcation,niveau,degré,échelon,palier
+lignée|Nom Verbe:ascendance,parenté,race,généalogie,filiation,famille,extraction,descendance,origine,souche,pedigree,lignage,sang,dynastie,postérité,rejetons,progéniture,avenir,racine,tronc,tige,maison,branche
+ligne équinoxiale|?:équateur
+lignes|Nom:niveaux,degrés,échelons,paliers,plans
+ligot|Nom:allume-feu,allumette,fagot,javelle,falourde,fascine,fagotin,bourrée,cotret,margotin
+ligotage|Nom:liage
+ligoté|Adjectif Verbe:attaché,affecté,intéressé,emmailloté,enveloppé,langé,ficelé,lié
+ligoter|Verbe:attacher
+ligue|Nom Verbe:alliance,anneau,mariage,cabale,coalition,clique,conjuration,complot,coterie,faction,conspiration,parti,entente,association,bloc,agitation,garde,fédération,union,confédération,société,syndicat
+ligué|Verbe:coalisé,uni,réuni,associé
+liguer|Verbe:ameuter,rameuter,alerter,attrouper,rassembler,soulever,exciter,haranguer,échauffer,mobiliser,coaliser,unir,associer,joindre,grouper,fédérer,affilier,allier,assembler,confédérer,réunir
+ligueur|Adjectif Nom:conjuré,factieux,partisan,séditieux
+ligueuse|Adjectif Nom:conjurée,factieuse,partisane,séditieuse
+lilas|Adjectif Nom:aubergine,violacée,mauve,violine,morelle,buddleia,violet,rose,rosâtre,saumon,églantine,violacé,parme,prune,pourpre,violette
+lilas de chine|?:buddleia
+lilial|Adjectif:blanc,pur
+liliaux|Adjectif:blancs,purs
+lilliputien|Adjectif:nain,nabot,pygmée
+lilliputienne|Adjectif:minuscule,naine
+limace|Nom:gastéropode,loche
+limace de mer|?:liparis
+limaçon|Nom:colimaçon,escargot,hélix,gastéropode
+limage|Nom:ajustage,alésage,polissage,taraudage,montage
+liman|Nom:lagune,grau,moere,étang,lagon
+limbe|Nom:feuille,pétale,sépale,corolle
+limbes|Nom:enfer,abîme,géhenne,martyre,question,torture
+lime|Nom:citron,agrume,bergamote,limon,citrus,queue-de-rat,citron vert,râpe,rafle
+limer|Verbe:ébarber,ébavurer,rogner,frotter,frictionner,masser,briquer,brosser,astiquer,lustrer,fourbir,essuyer,racler,râper,décaper,dégrossir,affiner,polir,rifler,raboter
+limettier|Nom:citronnier
+limier|Nom:enquêteur,détective,policier
+liminaire|Adjectif:initial,premier,débutant,originaire,élémentaire,primitif,rudimentaire,primordial,introducteur,préliminaire,préparatoire,initiateur,introductif,introductive,introductrice,préalable,prélude,prologue,préambule,commencement,début,prodrome,préparation,introduction,avant-propos,présentation,préface,exposé,originel,meilleur,principal,supérieur,aîné,ancêtre,pionnier,major
+liminal|Adjectif:perceptible
+liminaux|Adjectif:perceptibles
+limitatif|Adjectif:restrictif,prohibitif,répressif
+limitation|Nom:contingentement,répartition,détermination,résolution,décision,volonté,caractérisation,définition,fermeté,spécification,ténacité,borne,bornage,réduction,restriction,délimitation,démarcation
+limitative|Adjectif:restrictive
+limite|Adjectif Nom Verbe:bord,bordure,côté,rebord,pourtour,banlieue,périphérie,contour,tour,liseré,orée,rive,côte,borne,terme,fin,bornage,bout,frontière,aboutissement,repère,butoir,butée,heurtoir,confins,extrémité,terminus,lisière,terminaison,queue,mort,issue,épilogue,conclusion,dénouement,délicat,joli,plaisant,ravissant,mince
+limité|Adjectif Verbe:borné,sot,obtus,étroit,épuisable,étréci,rétréci,court,petit,réduit,restreint,mince,étranglé,serré,juste,étriqué,collant,fini,défini,accompli,achevé,consommé,révolu,terminé,jalonné,délimité,repéré,tracé,localisé,circonscrit,cerné,déterminé,situé,diminué,soumis,ralenti,resserré,encaissé,vissé
+limiter|Verbe:borner,marquer,délimiter,localiser,barrer,border,terminer,arrêter,séparer,circonscrire,restreindre,fixer,établir,entourer,contingenter,rationner,démarquer,réduire,plafonner,cerner,déterminer,repérer,situer,culminer,cantonner
+limiteur|Nom:réducteur,simplificateur
+limitrophe|Adjectif:adjacent,contigu,proche,attenant,mitoyen,voisin,avoisinant,touchant,tangent,frontalier,près,à côté,contre,jouxtant,rapproché,imminent,familier
+limogé|Verbe:muté,destitué,disgracié,cassé,éloigné,congédié,exilé,déplacé
+limogeage|Nom:destitution,disgrâce,défaveur,éloignement,mutation,déplacement,révocation,abrogation
+limoger|Verbe:bannir,expulser,refouler,exiler,expatrier,déporter,exclure,chasser,éloigner,écarter,rejeter,repousser,déloger,débusquer,renvoyer,éliminer,détrôner,congédier,destituer,licencier,remercier,révoquer,muter,disgracier,casser,déplacer
+limon|Nom:alluvion,boue,lœss,atterrissement,dépôt,sédiment,accrue,relais,accroissement,argile,calamite,kaolin,marne,pisé,poterie,fange,gadoue,bourbe,vase,tourbe,citron,agrume,bergamote,lime,citrus,engrais,amendement,apport,compost,fertilisant,fertilisation,fumier,fumure,guano,poudrette,purin,terreau,sable,gravier,arène
+limonade|Nom:citronnade,soda,diabolo
+limonadier|Adjectif Nom:cabaretier,aubergiste,tavernier,cafetier,mastroquet
+limonadière|Adjectif Nom:cabaretière
+limonage|Nom:fertilisation
+limonaire|Nom:orgue
+limon des plateaux|?:lœss
+limoneuse|Adjectif:boueuse,bourbeuse,crottée,fangeuse,marécageuse,vaseuse,alluviale
+limoneux|Adjectif:argileux,marneux,boueux,bourbeux,crotté,fangeux,marécageux,vaseux,alluvial
+limonière|Nom:brancard,longeron,civière
+limonite|Nom:hématite,ferret
+limousine|Adjectif Nom Verbe:pèlerine,automobile
+limpide|Adjectif:coulant,liquide,liquoreux,flottant,fluctuant,insaisissable,jaillissant,suintant,suant,pleuvant,gouttant,débordant,dégoulinant,ruisselant,giclant,inondant,cristallin,clair,pur,transparent,argentin,diaphane,translucide,opalescent,maigre,fluide,influx,courant,onde,radiation,émanation,intelligible,compréhensible,accessible,lisible,facile,net,déchiffrable,simple,élémentaire
+limpidité|Nom:diaphanéité,transparence,intelligibilité,accessibilité,clarté,compréhension,évidence,facilité,luminosité,pureté,authenticité,netteté,franchise,visibilité
+limule|Nom:crabe des Moluques
+lin|Nom:batiste,toile,linon,blond,blondin,blondinet,doré,flavescent,platiné
+linaigrette|Nom:jonc des marais
+linaire|Nom:cymbalaire,lin sauvage,gueule de lion
+linceul|Nom:suaire,drap,linge,voile
+lin de Nouvelle-Zélande|?:phormion,chanvre
+linéaire|Adjectif Nom:linéal
+linéaires|Adjectif Nom:linéaux
+linéal|Adjectif:linéaire
+linéament|Nom:fibre,fibrille,fil,filament,ligament,tissu,trait,ébauche,esquisse,rudiment,embryon,germe,commencement,principe
+linéature|?:définition,trame
+linéaux|Adjectif:linéaires
+liner|Nom:paquebot,gros-porteur,long-courrier
+lingam|Nom:phallus
+linge|Nom Verbe:layette,bonneterie,trousseau,linceul,suaire,drap,voile,dessous,lingerie
+lingerie|Nom:linge,dessous,trousseau,chemiserie,bonneterie
+lingot|Nom:barre,pain,baguette,coup
+lingue|Nom Verbe:julienne,plante,potage
+linguet|?:rochet
+linguiste|Nom:grammairien,philologue,grammairienne,étymologiste,lexicographe,lexicologue,phonéticien,phonologue,sémanticien,syntacticien
+linguistique|Adjectif Nom:grammaire,syntaxe,morphologie,philologie,structure,norme,analyse,phonétique,stylistique,dialectologie,étymologie,lexicographie,lexicologie,onomastique,phonologie,sémantique,sémiotique,critique,érudition
+liniment|Nom:embrocation,onguent,crème,huile,baume,pommade,emplâtre
+linkage|Nom:lien,liaison
+linon|Nom:batiste,toile,lin
+linotte|Nom:écervelé,étourdi
+linotypie|Nom:imprimerie,typographie,xylographie,lithographie,phototypie,offset,impression,clichage,tirage
+lin sauvage|?:linaire,cymbalaire,gueule de lion
+linteau|Nom:architrave,entablement,épistyle,dessus-de-porte,sommier,poitrail
+linteaux|Nom:architraves,sommiers,poitrails
+lion|Nom:fauve,carnassier,félidé,félin,léopard,panthère,tigre
+liparis|Nom:limace de mer
+lipase|Nom:estérase,phosphatase,saponase
+lipide|Nom:graisse,gras,lard,saindoux,suif,panne,cambouis
+lipoïde|Adjectif Nom:graisseux,adipeux
+lipome|Nom:abcès,anthrax,bouton,bubon,fongus,furoncle,panaris,phlegmon
+lippe|Nom:babine,lèvre,grimace,contorsion,singerie,mimique,rictus,simagrée,moue,grigne,bouche,commissure
+lippée|Nom:goulée,bouchée,becquée,morceau,gorgée,repas
+liquéfacteur|Nom:condenseur
+liquéfaction|Nom:fusion,condensation
+liquéfié|Verbe:fondu,coulé,moulé,dissous,dégradé,flou,vaporeux,amalgamé
+liquéfiée|Verbe:fondue,amalgamée,assaillie
+liquéfier|Verbe:fondre,condenser
+liquette|Nom:chemise,dossier
+liqueur|Nom:boisson,breuvage,liquide,rafraîchissement,consommation,apéritif,digestif,élixir,philtre,nectar,potion,tisane,décoction,spiritueux,alcool,fine,eau-de-vie,cassis,bénédictine,chartreuse,curaçao,marasquin,menthe,mirabelle,lymphe,sève,humeur,pousse-café,rincette
+liquidable|Adjectif:jetable
+liquidateur|Adjectif Nom:bradeur,syndic,agent,arbitre,mandataire,représentant
+liquidation|Nom:absorption,assimilation,ingestion,fusion,bradage,abandon,sacrifice,braderie,foire,kermesse,marché,soldes,vente,faillite,banqueroute,krach,déconfiture,débâcle,culbute,ruine,chute,crise,échec,fiasco,fonte,suppression,abolition,abrogation,annulation,cessation,dérogation,destruction,élimination,débit,placement,solde,écoulement,commerce
+liquidatrice|?:administratrice,curatrice,tutrice,gérante,gestionnaire,bradeuse
+liquide|Adjectif Nom Verbe:boisson,breuvage,liqueur,rafraîchissement,consommation,apéritif,digestif,élixir,philtre,nectar,potion,tisane,décoction,coulant,limpide,liquoreux,flottant,fluctuant,insaisissable,jaillissant,suintant,suant,pleuvant,gouttant,débordant,dégoulinant,ruisselant,giclant,inondant,eau,flot,onde,pluie,nappe,source,fluide,influx,courant,radiation,émanation
+liquider|Verbe:bâcler,gâcher,saboter,expédier,brader,sacrifier,vendre,tuer,zigouiller,trucider
+liquidité|Nom:argent
+liquidités|Nom:trésorerie,paierie,trésor,finances,liquide,disponibilité
+liquoreuse|Adjectif:doucereuse,sirupeuse
+liquoreux|Adjectif:coulant,liquide,limpide,flottant,fluctuant,insaisissable,jaillissant,suintant,suant,pleuvant,gouttant,débordant,dégoulinant,ruisselant,giclant,inondant,fluide,influx,courant,onde,radiation,émanation,doucereux,sirupeux
+lire|Nom Verbe:bouquiner,dévorer,manger,anéantir,annihiler,consumer,engloutir,engouffrer,dévisager,dilapider,tourmenter,ronger,convoiter,ravager,déchiffrer,deviner,réciter,déclamer,psalmodier,prononcer,débiter,ânonner
+lis|Nom Verbe:lys,bouquines,déchiffres,devines
+lis de mer|?:encrine
+lise|Nom Verbe:sable mouvant,bouquine,déchiffre,devine
+liseré|Nom Verbe:bord,bordure,côté,rebord,pourtour,banlieue,périphérie,contour,tour,orée,limite,rive,côte,passepoil
+liséré|Nom Verbe:lisière,orée,extrémité,bordure,bord,frontière,limite,bande
+liseron|Nom:convolvulus,salsepareille,volubilis,belle-de-jour
+liseur|Adjectif Nom:lecteur
+liseuse|Adjectif Nom:lectrice
+lisibilité|Nom:accessibilité,compréhensibilité,intelligibilité
+lisible|Adjectif:intelligible,compréhensible,accessible,clair,limpide,facile,net,déchiffrable
+lisiblement|Adverbe:clairement
+lisier|Nom:fumier,amendement,colombin,compost,engrais,fumure,guano,purin
+lisière|Nom:confins,frontière,limite,borne,extrémité,terme,terminus,aboutissement,démarcation,bordure,délimitation,séparation,ligne,bornage,bout,bord,cadre,fin,commencement,périmètre,orée,liséré,bande,pourtour
+lis jaune|?:hémérocalle,lis rouge
+lis rouge|?:hémérocalle,lis jaune
+lissage|Nom:glaçage,nappage,lifting,déridage,remodelage,toilettage,lustrage,polissage
+lisse|Adjectif Nom Verbe:glabre,imberbe,nu,poli,égal,lustré,verni,glacé,satiné,longeron,soyeux,brillant,doux,duveteux,moelleux,velouté,velouteux
+lissé|Adjectif Nom Verbe:lustré,frotté,moiré,poli,ciré
+lisser|Verbe:polir,unir,égaliser,aplanir,aplatir,lustrer,glacer,adoucir,satiner,frotter,moirer,cirer,ragréer,araser,niveler,vernir,enduire,laquer,peindre
+listage|Nom:listing,liste
+liste|Nom Verbe:bibliographie,catalogue,nomenclature,référence,bordereau,relevé,état,note,facture,justificatif,mémoire,compte,détail,récapitulation,énumération,dénombrement,recensement,inventaire,répertoire,index,glossaire,table,tableau,évaluation,statistique,listage,listing,série,suite,errata,nombre,menu,kyrielle,matricule,numéro,immatriculation,recueil,peinture,représentation
+listel|Nom:encadrement,baguette,bordure,cadre,cartouche,chambranle,châssis,entourage,huisserie,mandorle,filet,cordonnet
+lister|Verbe:répertorier,programmer,établir,préparer,développer,classer
+listes|Nom Verbe:bordereaux,relevés,états,notes,factures,justificatifs,mémoires,comptes,détails,récapitulations,tableaux,peintures,représentations
+listing|Nom:listage,liste
+lit|Nom Verbe:couche,strate,accouchement,enduit,catégorie,lange,couchette,grabat,divan,hamac,litière,natte,paillasse,canapé-lit,sofa,cosy,berceau,paddock,plumard,pucier
+litanie|Nom:chanson,air,romance,couplet,complainte,aubade,ritournelle,rengaine,refrain,tube,comptine,ballade,invocation,adjuration,appel,dédicace,prière,sollicitation,supplication,kyrielle,suite,série,énumération,chant
+litchi|Nom:longane
+liteau|Nom:tasseau,raie,tanière
+liteaux|Nom:tasseaux,raies,tanières
+literie|Nom:couchage
+litham|Nom:litsam,voile
+lithiase|Nom:gravelle,calculs,pierre
+lithographe|Adjectif:graveur,ciseleur,guillocheur,sculpteur,graveuse,ciseleuse,guillocheuse,sculptrice
+lithographie|Nom Verbe:imprimerie,typographie,xylographie,phototypie,offset,impression,clichage,linotypie,tirage,image
+lithographier|Verbe:graver,tracer,buriner,ciseler,incruster,empreindre,imprimer
+lithogravure|?:gravure
+lithosphère|Nom:biosphère,atmosphère,hydrosphère
+lithuanien|Adjectif:balte,estonien,letton
+litière|Nom:civière,brancard,lit,couche,couchette,divan,hamac,natte,paillasse,canapé-lit,sofa,cosy,berceau,palanquin,basterne
+litige|Nom:différend,contestation,discorde,conflit,débat,discussion,dispute,controverse,polémique,chicane,altercation,désaccord,querelle,explication,chamaille,mésentente,démêlé,lutte,opposition,dissension,division,désordre,escarmouche,incident,contentieux,procès,affaire,doute,cause,action,audience,instance,cas,poursuite,critique,accusation
+litigieuse|Adjectif:douteuse,incertaine
+litigieux|Adjectif:conflictuel,antagonique,problématique,contentieux,contesté,douteux,incertain
+litorne|Nom:jocasse,grive
+litote|Nom:euphémisme,diminution,atténuation,antiphrase
+litre|Nom Verbe:bouteille,flacon,fiole,magnum,carafe,fillette,canette,gourde,bonbonne,dame-jeanne,fiasque,tourie,calebasse
+litsam|Nom:litham,voile
+littéraire|Adjectif Nom:simulé,fabriqué,feint,factice,faux,imité,contrefait,inventé,truqué,affecté,contraint,artificiel
+littéral|Adjectif Nom:exact,vrai,véridique,correct,juste,véritable,réel,strict,certain,conforme,parfait,textuel,certifié
+littéralement|Adverbe:à la lettre,exactement,fidèlement,précisément
+littéralité|Nom:exactitude,fidélité
+littérateur|Nom:auteur,écrivain
+littérature|Nom:belles-lettres,prose,poésie,édition,roman,théâtre
+littératures|Nom:belles-lettres
+littéraux|Adjectif Nom:textuels,exacts,tels
+littoral|Adjectif:atterrage,parage,côte,rivage,bord,cordon,côtier,plage
+littorine|Nom:bigorneau,vignot,coquillage,guignette,vigneau
+littorines|?:bigorneaux,coquillages,vignots
+liturgie|Nom:culte,rituel,cérémonial
+liturgique|Adjectif:cultuel,hiératique,sacré,saint,inviolable,tabou,vénérable,respectable,consacré,béni
+live|Adjectif:direct,en direct,en public
+livèche|Nom:ache
+livide|Adjectif:blafard,pâle,blanc,incolore,blême,exsangue,terne,triste,hâve,terreux,délavé,cireux,cadavérique,plombé,crayeuse,blafarde,blanche,cireuse,terreuse,délavée,crayeux,déterré,cadavéreux,pâlichon,pâlot,vitreux,décoloré,éteint,voilé
+lividité|Nom:pâleur,blancheur
+living|Nom:séjour,vivoir,living-room,salon
+living-room|?:salle de séjour,séjour,vivoir,living,salon
+livraison|Nom:fascicule,brochure,cahier,libelle,livre,livret,opuscule,plaquette,publication,arrivage,port,délivrance,remise
+livre|Nom Verbe:bouquin,bouc,écrit,libelle,fascicule,brochure,cahier,livraison,livret,opuscule,plaquette,publication,guide,conseiller,imprimé,tract,ouvrage,œuvre,édition,volume,album,manuel,à la main,artisanal,abrégé,précis,manuscrit,écriture,travail,entreprise,tableau,sculpture,composition,tome,partie,division,cubage
+livré|Verbe:fourni,approvisionné,armé,garni,muni,nanti,pourvu,servi,trahi,dénoncé,divulgué,vendu,trompé,révélé,montré
+livrée|Nom Verbe:uniforme,apparence,plumage,pennage,plumes
+livrer|Verbe:dévoiler,divulguer,découvrir,révéler,dénoncer,exposer,démasquer,apparaître,indiquer,dévouer,dédier,consacrer,offrir,sacrifier,vouer,donner,abandonner,extrader,fournir,procurer,apporter,vendre,produire,pourvoir,servir,alimenter,remettre,céder,délivrer,porter,prostituer,avilir,dévoyer,débaucher,déshonorer,dégrader,corrompre,trahir,tromper,desservir
+livresque|Adjectif:scolaire,abstrait,théorique
+livret|Nom:brochure,opuscule,prospectus,tract,pamphlet,libelle,bulletin,fascicule,cahier,livraison,livre,plaquette,publication,libretto,écrit,ouvrage,œuvre,imprimé,édition,volume,album,scénario,canevas,intrigue,anecdote,découpage,déroulement,trame,pièce
+livreur|Adjectif Nom:porteur,coursier,coolie,sherpa,commissionnaire,courrier,estafette,facteur,messager,déchargeur,déménageur,docker,manutentionnaire
+livreuse|Adjectif Nom:porteuse
+lixiviation|Nom:percolation
+llanos|Nom:savane
+lob|Nom:chandelle
+lobbies|Nom:groupes de pression
+lobby|Nom:groupe de pression
+lobélie|Nom:tabac indien
+lober|Verbe:tromper
+local|Adjectif Nom:appartement,logement,habitation,logis,meublé,pied-à-terre,studio,garçonnière,lieu,bâtiment,endroit,pièce,siège,régional,voisin,dialectal
+localement|Adverbe:ponctuellement,régionalement,régulièrement
+localier|Nom:correspondant local,correspondant,journaliste
+localisable|Adjectif:positionnable,situable
+localisation|Nom:détection,découverte,positionnement,locus,repérage,bornage,marquage,jalonnement,préparation,spatialisation
+localisé|Adjectif Verbe:limité,borné,étroit,réduit,circonscrit,cerné,délimité,déterminé,repéré,situé
+localiser|Verbe:borner,limiter,marquer,délimiter,barrer,border,terminer,arrêter,séparer,circonscrire,restreindre,fixer,établir,entourer,détecter,déceler,découvrir,percevoir,révéler,dévoiler,dépister,deviner,pénétrer,repérer,trouver,démarquer,contingenter,réduire,plafonner,cerner,déterminer,situer,spatialiser
+localité|Nom:hameau,bourg,bourgade,village,ville,lieu,coin,emplacement,endroit,contrée,secteur,parage,voisinage,zone,site,cité,commune,agglomération,métropole
+localités|Nom:hameaux,bourgs,bourgades,villages
+locataire|Nom:habitant,propriétaire,occupant,hôte,résidant,preneur,fermier
+locateur|?:propriétaire,bailleur
+location|Nom:affermage,bail,amodiation,contrat,convention,fermage,commandite,conduction,propagation,louage,loyer,métayage,redevance,terme,cession,leasing,réservation
+loch|Nom:nœud,fjord
+loche|Nom Verbe:limace,gastéropode
+locher|Verbe:secouer
+lock-out|Nom:licenciement,congédiement,départ,destitution,renvoi,révocation,fermeture
+locomotion|Nom:déplacement,transport,marche,déambulation,mouvement,promenade,allure,randonnée,progression,avance,retraite
+locomotive|Adjectif Nom:locomotrice,motrice,automotrice,machine,appareil,engin,outil,instrument,dispositif,moteur
+locomotrice|Adjectif Nom:locomotive,motrice,automotrice,machine
+locus|Nom:localisation,positionnement
+locuste|Nom:criquet,sauterelle
+locuteur|Nom:énonciateur,émetteur,interlocuteur,partenaire,personnage
+locution|Nom:expression,terme,mot,tour,tournure,formule,euphémisme,idiotisme,trait,pointe,figure,métaphore,symbole,gallicisme,phrase,lexie,sentence,tirade,énoncé,discours
+locutrice|Nom:énonciatrice,émettrice
+lœss|Nom:alluvion,boue,limon,atterrissement,dépôt,sédiment,accrue,relais,accroissement,limon des plateaux
+lof|Nom:amure
+loge|Nom Verbe:baignoire,piscine,cabane,maisonnette,masure,chaumière,cabanon,cahute,hutte,case,mas,chalet,abri,conciergerie,loggia,pièce,atelier,habite,logette,porterie,stalle,banquette,gradin,place,siège,miséricorde,box,temple,fanum,ziggourat,église
+logé|Verbe:domicilié,installé,hébergé,reçu,abrité,casé,placé,mis,habité
+logeable|Adjectif:commode,vaste
+logement|Nom:appartement,habitation,local,logis,meublé,pied-à-terre,studio,garçonnière,habitacle,cabine,cockpit,refuge,demeure,habitat,domicile,résidence,maison,abri,foyer,gîte,toit,retraite,hébergement,hospitalité,accueil,réception,asile,intérieur,interne,contenu,civil,privé,intime,secret,domestique,dedans,lieu,bâtiment,endroit,pièce
+loger|Verbe:crécher,habiter,résider,demeurer,nicher,percher,vivre,séjourner,gîter,camper,coucher,occuper,peupler,héberger,accueillir,recueillir,recevoir,abriter,installer,être
+logette|Nom:loge
+logeur|Nom:hôte,hôtelier
+logeuse|Nom:hôtesse,hôtelière
+loggia|Nom:balcon,avancée,mezzanine,moucharabieh,loge,pièce,atelier,habite
+logiciel|Adjectif Nom:progiciel,programme,développement,soft,software,package,annonce,plan
+logicien|Nom:dialecticien,argumentateur,philosophe,penseur,esprit,théoricien,métaphysicien,sage,calme,placide
+logicienne|Nom:dialecticienne,argumentatrice
+logique|Adjectif Nom:cohérent,homogène,adhérent,rationnel,ordonné,harmonieux,conséquent,dialectique,maïeutique,argumentation,raisonnement,dialogue,discursif,cartésien,déductif,discursive,cartésienne,déductive,géométrique,exact,méthodique,rigoureux,judicieuse,sage,sensée,pertinente,rationnelle,raisonnable,intelligente,judicieux,sensé,pertinent,intelligent,nécessité,mathématique,algèbre,calcul,géométrie,précis,automatique
+logiquement|Adverbe:rationnellement,mathématiquement,rigoureusement,automatiquement
+logis|Nom:appartement,logement,habitation,local,meublé,pied-à-terre,studio,garçonnière,demeure,habitat,domicile,résidence,maison,abri,foyer,gîte,toit,retraite,habitacle,home,nid,pénates
+logogramme|?:idéogramme,pictogramme,écriture
+logographe|Nom:prosateur,auteur,écrivain
+logogriphe|Nom:rébus,énigme,devinette,charade
+logopédie|Nom:orthophonie,phoniatrie
+logorrhée|Nom:faconde,bagout,bavardage,éloquence,emportement,exubérance,prolixité,verbiage,verve
+logos|Nom:dieu,divinité,déité,démiurge,verbe,idole,éternel,seigneur,père,juge,maître
+loi|Nom:bill,credo,foi,norme,principe,règle,édit,jurisprudence,droit,précédent,légalité,régularité,autorisation,législation,texte,parlement,code,justice,acte,arrêt,arrêté,constitution,ordonnance,charte,prescription,canon,ligne,agencement,domestique,ukase,commandement
+loi du silence|?:omerta
+loin|Adverbe:ailleurs,autre part,distant,éloigné,lointain,écarté,absent
+lointain|Adjectif Nom:arrière-plan,arrière-fond,arrière,fond,éloigné,espacé,écarté,détourné,reculé,exotique,étranger,tropical,loin,distant,ailleurs,absent,horizon,profondeur,creux,enfoncement,abysse,fosse,pénétration,force,hauteur
+lointaine|Adjectif:éloignée,reculée,indirecte
+loisible|Adjectif:permis,possible
+loisir|Nom:hobby,passe-temps,passion,liberté,permission,oisiveté,désœuvrement,inaction,paresse,fainéantise,relaxation,repos,détente,pause,sommeil,sieste,répit,relâche,arrêt,interruption,halte,délassement,inactivité
+lolo|Nom:rotoplot,robert,néné,sein
+lombalgie|Nom:lumbago
+lombes|Nom:rein,rognon,râble,ensellure
+lombric|Nom:ascaride,ver,vermisseau,ténia,chenille,larve,asticot
+londrès|Nom:cigare,havane,manille,cigarillo
+long|Adverbe Adjectif Nom:élancé,svelte,mince,fin,délié,sec,grand,élevé,étendu,vaste,colossal,spacieux,large,énorme,immense,grandiose,monumental,considérable,important,interminable,ennuyeux,infini,lent,apathique,alangui,indolent,inerte,mou,nonchalant,paresseux,retardataire,tardif,endormi,engourdi,indécis,éternel,prolixe,oblong,allongé
+longane|Nom:litchi
+longanimité|Nom:bénignité,affabilité,bienveillance,bonté,charité,douceur,indulgence,mansuétude,onction,clémence,compréhension,magnanimité,tolérance,faveur,grâce,pardon,constance,patience
+long-courrier|Nom:liner
+longe|Nom Verbe:corde,cordelette,cordon,cordelière,ficelle,lacet,laisse,lien,tendeur,cordage,lanière,courroie,guide,rêne,bride,bricole,cuir,bretelle,côtoie
+longer|Verbe:côtoyer,border,raser,coudoyer
+longeron|Nom:brancard,limonière,civière,lisse,poli,égal,lustré,verni,glacé,satiné,poutre,faîtière,sablière,lambourde,faîtage,charpente,ferme,chevêtre,madrier,solive,poutrelle
+longévité|Nom:durée
+longiligne|Adjectif Nom:filiforme,allongé,délié,effilé,filant,fin,grêle,maigre,mince,longuet,grand,élancé,oblong,longitudinal,interminable,étendu,éternel,infini,biscotte,gressin
+longitudinal|Adjectif:longuet,grand,élancé,longiligne,oblong,interminable,allongé,étendu,éternel,infini,biscotte,gressin,transversal,latéral,horizontal,fléchi,oblique
+longitudinale|Adjectif:plate,aplatie,écrasée,mince
+longitudinaux|Adjectif:transversaux,latéraux,horizontaux,fléchis,obliques
+longtemps|Adverbe:interminablement,amplement,abondamment,beaucoup,lentement,minutieusement,longuement,mûrement
+longue|Adjectif Nom:grande,éternelle,prolixe,longuette,oblongue
+longuement|Adverbe:longtemps,mûrement,beaucoup
+longuet|Adjectif Nom:gressin,grand,élancé,longiligne,oblong,longitudinal,interminable,allongé,étendu,éternel,infini,biscotte
+longuette|Adjectif Nom:longue
+longueur|Nom:dimension,grandeur,grosseur,proportion,mesure,mensuration,largeur,hauteur,profondeur,épaisseur,importance,taille,format,métrage,quantité,capacité,somme,contenance,dose,beaucoup
+longue-vue|Nom:lunette,lorgnette,télescope,microscope,jumelle,lorgnon,pince-nez,monocle,face-à-main
+look|Nom:habitus,apparence,allure,genre,image,style
+looping|Nom:boucle
+lopin|Nom:champ,glèbe,pré,prairie,pâturage,herbage,enclos,culture,campagne,plantation,enclave,parcelle,lot,coin,morceau
+loquace|Adjectif:bavard,volubile,discoureur,phraseur,prolixe,causant,disert,éloquent,parlant,exubérant,expressif,vivant,exprimant,avouant
+loquacité|Nom:bagout,volubilité,faconde,bavardage,boniment,verbiage,parlote,papotage,confabulation,bagou,bla-bla,cancan,potin,ragot,éloquence,verve,atticisme,rhétorique,verbosité,prolixité
+loque|Nom Verbe:chiffon,guenille,haillon,serpillière,oripeau,charpie,chiffe,harde,défroque,lambeau
+loques|Nom Verbe:oripeaux,haillons,guenilles,lambeaux
+loquet|Nom:bobinette,fermoir,agrafe,attache,boucle,fermail,fibule,fermeture,crochet,serrure,verrou,loqueteau,clenche,targette,cadenas,sûreté
+loqueteau|Nom:loquet,clenche,serrure,verrou,targette,bobinette
+loqueteuse|Adjectif:haillonneuse,déguenillée,pauvre
+loqueteux|Adjectif:haillonneux,déguenillé,pauvre
+lorette|Nom:grisette
+lorgne|Verbe:guigne,malheur,convoite
+lorgner|Verbe:regarder,guigner,reluquer
+lorgnette|Nom:jumelle,lunette,télescope,microscope,longue-vue,lorgnon,pince-nez,monocle,face-à-main
+lorgnon|Nom:binocle,besicles,pince-nez,face-à-main,lunette,monocle,lorgnette,télescope,microscope,jumelle,longue-vue
+lorgnons|Nom Verbe:besicles,lunettes,binocles
+loriot|Nom:compère-loriot,orgelet,grive dorée
+lorry|Nom:wagonnet
+lors|Adverbe:alors,donc,tandis,lorsque,dès
+lorsque|Conjonction:lors,dès,quand,comme,simultanément,si,supposé que,sinon,tandis,pendant,cependant,alors
+losange|Nom Verbe:rhombe,quadrilatère,carré,rectangle,trapèze,quadrangle,parallélogramme
+loser|?:perdant,raté
+lot|Nom:accessit,nomination,récompense,distinction,prix,assortiment,assemblage,association,ensemble,jeu,série,choix,enclave,parcelle,lopin,coin,part,sort,portion,quotité,contingent,morceau,tranche,fraction,prorata
+loterie|Nom:loto,tirage,tombola,arlequin,bingo,sweepstake,hasard,jeu
+loti|Adjectif Verbe:partagé,morcelé,fractionné,fragmenté,divisé,découpé
+lotion|Nom:ablution,tonique
+lotionner|Verbe:laver,nettoyer,blanchir,lessiver,récurer,dégraisser,savonner,décrasser,doucher,baigner,frotter,rincer,délaver
+lotir|Verbe:fournir,partager,morceler,diviser,fractionner,fragmenter,découper
+lotissement|Nom:morceau,terrain loti
+lotisseur|Nom:promoteur
+loto|Nom:bingo,loterie,tirage,tombola,arlequin,sweepstake,hasard,jeu
+lotte|Nom:baudroie
+lotus|Nom:nélombo,nénuphar,nymphéa,lys,jaunet
+louable|Adjectif:amodiable,digne,honnête,méritant,respectable,sérieux,noble,juste,honorable,vertueux,méritoire,grave,distant,fier,bien,bon,estimable
+louage|Nom:fermage,affermage,location,loyer,métayage,redevance,terme,bail,cession,leasing,réservation,amodiation
+louange|Nom Verbe:apologie,plaidoyer,éloge,glorification,défense,justification,compliment,félicitation,panégyrique,encensement,approbation,discours,dithyrambe,congratulations,applaudissement,flatterie,oraison,encens
+louanger|Verbe:aduler,encenser,flatter,flagorner,louer,glorifier,courtiser,vanter,badiner,marivauder,exalter
+louangeur|Adjectif Nom:adulateur,flatteur,adorateur,complimenteur,courtisan,flagorneur,admirateur,idolâtre,fanatique,amoureux,apologiste,exégète,panégyriste,applaudisseur,élogieux,dithyrambique,apologétique,apologique,glorificateur,laudateur,laudatif,encenseur,loueur,thuriféraire,approbateur
+louangeuse|Adjectif Nom:élogieuse,dithyrambique,apologétique,apologique,glorificatrice,laudative,flatteuse,laudatrice,complimenteuse,courtisane,encenseuse,flagorneuse,loueuse,thuriféraire,admiratrice,adulatrice,approbatrice
+louche|Adjectif Nom Verbe:ambigu,équivoque,double,indécis,énigmatique,douteux,incertain,flottant,obscur,inquiétant,bigle,bigleux,cuillère,cuiller,ambiguïté,quiproquo,suspect,trouble,étrange,torve,malfamé,déconsidéré,borgne,discrédité,problématique,boueux,vaseux,terne,sale,nébuleux,bizarre,malsain,émotion,brouille,embrouille,perturbe,dérange,bouleverse,intimide,véreux
+loucher|Verbe:bigler,ciller
+loucherie|Nom:strabisme
+loué|Verbe:félicité,cédé
+louer|Verbe:admirer,contempler,apprécier,simuler,goûter,priser,se passionner pour,célébrer,aduler,encenser,flatter,flagorner,louanger,glorifier,courtiser,vanter,affermer,amodier,arrenter,auréoler,nimber,entourer,envelopper,couronner,ceindre,complimenter,applaudir,approuver,congratuler,féliciter,exalter,magnifier,chanter,déifier,diviniser,bénir,céder,préconiser,recommander,avertir
+loueur|Nom:amodiataire,louangeur,complimenteur,courtisan,encenseur,flagorneur,flatteur,glorificateur,laudatif,thuriféraire,admirateur,adulateur,approbateur,bailleur
+loueuse|Nom:louangeuse,complimenteuse,courtisane,encenseuse,flagorneuse,flatteuse,glorificatrice,laudative,thuriféraire,admiratrice,adulatrice,approbatrice,bailleuse
+loufoque|Adjectif Nom:burlesque,bouffon,cocasse,comique,caricatural,saugrenu,vaudevillesque,grotesque,parodique,abracadabrant,absurde,fou,excentrique
+loufoquerie|Nom:bizarrerie,extravagance,folie
+louis|Nom:or,pépite,paillette
+loup|Nom:bar,masque,visage,abri
+loupage|Nom:loupé,ratage,manqué,raté
+loup-cervier|Nom:lynx,caracal
+loup de Tasmanie|?:thylacine
+loupe|Nom Verbe:kyste,tumeur,lentille,gemme,tanne,ennuie,tuméfaction,enflure,excroissance,tubérosité,ampoule,abcès,furoncle,orgelet,fibrome,cancer
+loupé|Adjectif Nom Verbe:loupage,ratage,manqué,raté
+louper|Verbe:foirer,échouer,rater,manquer,queuter
+loup fouisseur|?:protèle
+loup-garou|Nom:lycanthrope,ogre,vampire,goule,anthropophage
+loupiote|Nom:lampe,lumière
+loups-cerviers|Nom:lynx
+loups-garous|Nom:lycanthropes
+lourd|Adverbe Adjectif Nom:appuyé,remarqué,soutenu,insistant,posé,fondé,pressé,chargé,plein,excessif,tarabiscoté,empilé,engourdi,gourd,léthargique,inerte,paralysé,raide,rigide,empoté,ankylosé,gauche,lent,endormi,épais,dense,gros,fort,solide,consistant,pâteux,gluant,visqueux,grossier,pesant,ramassé,dru,indigeste,inassimilable,inélégant
+lourdaud|Adjectif Nom:balourd,fruste,gauche,grossier,maladroit,malappris,rustaud,stupide,obtus,rustre,butor,sot,bête,rude,sauvage,primitif,inculte,impoli,malpoli,lent,pataud,pattu
+lourde|Adjectif Nom Verbe:épaisse,dense,grosse,forte,solide,consistante,pâteuse,gluante,visqueuse,grossière,pesante,ramassée,drue
+lourdement|Adverbe:bêtement,gauchement,maladroitement,niaisement,prétentieusement,sottement,stupidement,grossièrement,brutalement,environ,massivement,pesamment
+lourder|Verbe:jeter
+lourdeur|Nom:épaisseur,consistance,grosseur,largeur,étendue,abondance,compacité,densité,viscosité,inélégance,goujaterie,balourdise,lenteur,retard,atermoiement,prudence,paresse,stupidité,pesanteur
+lourdingue|Adjectif:lourd
+loustic|Nom:farceur,bouffon,facétieux,goguenard,gouailleur,narquois,plaisantin,blagueur
+loutre|Nom:ondatra
+loutre de mer|?:otarie
+louveteau|Nom:scout,éclaireur,guide,routier
+louvoiement|Nom:détour,hésitation,manœuvre
+louvoyer|Verbe:biaiser,obliquer,fuir,tergiverser,gauchir,naviguer,slalomer,chanceler,tituber,vaciller,zigzaguer
+lovelace|Nom:séducteur
+lover|Verbe:gléner,enrouler,torsader
+loyal|Adjectif:équitable,juste,impartial,intègre,objectif,droit,fair-play,loyauté,franc-jeu,régulier,féal,dévoué,fidèle,partisan,sûr,assidu,constant,sincère,adepte,croyant,ouaille,pratiquant,franc,direct,honnête,ouvert,cordial,spontané,carré,précis,net,clair,déclaré,probe,irréprochable,incorruptible,correct,honorable,vertueux,impeccable
+loyale|Adjectif:franche,droite,directe,sincère,honnête,ouverte,cordiale,spontanée,carrée,précise,nette,claire,déclarée
+loyalement|Adverbe:honnêtement,passablement,correctement,régulièrement,sportivement
+loyalisme|Nom:fidélité,exactitude,attachement,dévouement
+loyaliste|Adjectif Nom:dévoué
+loyauté|Nom:dévouement,abnégation,sacrifice,désintéressement,détachement,fidélité,conscience,zèle,soin,amour,culte,dévotion,vénération,générosité,fair-play,franc-jeu,loyal,régulier,droiture,probité,honnêteté,sincérité,franchise,véracité,ouverture,authenticité,exactitude,vérité
+loyaux|Adjectif:fidèles,corrects,probes,honnêtes,droits
+loyer|Nom:fermage,affermage,location,louage,métayage,redevance,terme,bail,cession,leasing,réservation,amodiation,récompense
+lu|Verbe:feuilleté,parcouru,compulsé,consulté,dévoré,relu,déchiffré,épelé,deviné,découvert,discerné
+lubie|Nom:caprice
+lubricité|Nom:immoralité,amoralité,corruption,cynisme,débauche,dépravation,vice,stupre,obscénité,libertinage,licence,dévergondage,impudicité,impudeur,luxure,lascivité,indécence,sadisme,cruauté,férocité,sauvagerie,atrocité,inhumanité,barbarie,perversion,bestialité,salacité,lasciveté
+lubrifiant|Adjectif Nom Verbe:huile,vaseline,graisse,talc,cire,graphite,graissant,huilant
+lubrification|Nom:graissage,entretien,huilage,onction
+lubrifié|Verbe:graissé,oint,huilé,enduit,sali,encrassé,assaisonné,brillantiné
+lubrifier|Verbe:graisser,oindre,huiler,enduire,salir,encrasser,assaisonner,brillantiner,cosmétiquer,frictionner
+lubrique|Adjectif:concupiscent,lascif,débauché,impudique,impur,libidineux,licencieux,luxurieux,pornographique,graveleuse,obscène,grivoise,grossière,croustillante,crue,égrillarde,grasse,licencieuse,ordurière,osée,scabreuse,scatologique,graveleux,grivois,grossier,croustillant,cru,égrillard,gras,ordurier,osé,scabreux
+lubriquement|Adverbe:impudiquement,lascivement
+lucane|Nom:cerf-volant
+lucarne|Nom:faîtière,enfaîteau,fenêtre,jour,ouverture,baie,croisée,vasistas,tabatière,lunette,soupirail,judas,guichet,hublot,sabord,imposte,œil-de-bœuf,oculus,regard,vue,attention,comparaison,vis-à-vis
+lucide|Adjectif:clairvoyant,pénétrant,conscient,éveillé,responsable,éclairé,instruit,averti,savant,sensé,avisé,érudit,sage,perspicace,lumineux,intelligent
+lucidement|Adverbe:consciemment,en face
+lucidité|Nom:clairvoyance,discernement,flair,acuité,pénétration,sagacité,finesse,subtilité,compréhension,perspicacité,intelligence,jugement,sagesse
+luciférien|Adjectif Nom:diabolique,démoniaque,infernal,méphistophélique,satanique,malin
+luciférienne|Adjectif Nom:démoniaque,diabolique,infernale,satanique
+lucilie|Nom:mouche dorée,mouche verte
+lucratif|Adjectif:enrichissant,fructueux,avantageux,payant,productif,rémunérateur,rentable,ornant,fécond,profitable,utile
+lucrative|Adjectif:fructueuse
+lucre|Nom:gain,profit
+ludique|Adjectif:joueur,compétiteur,équipier,sportif,champion
+ludisme|Nom:jeu,amusement,divertissement,délassement,plaisir,badinage,manège,plaisanterie,sport,match,interprétation
+luette|Nom:gosier,bouche,estomac,gorge,larynx,œsophage,pharynx,uvule
+lueur|Nom:clarté,lumière,embrasement,éclat,illumination,nitescence,rayon,réverbération,transparence,aurore,aube,halo,diffraction,éclair,fulguration,foudre,flamme,fulgurance,brillance,scintillement,étincelle,luisance,phosphorescence,feu,éclairage
+luffa|Nom:éponge
+luge|Nom Verbe:glisse,traîneau,bobsleigh,schlitte,toboggan,troïka
+luger|Nom Verbe:pistolet,browning,colt,parabellum,revolver
+luges|Nom Verbe:traîneaux,schlittes,toboggans,troïkas
+lugubre|Adjectif:sinistre,triste,funèbre,macabre,accablant,chagrin,mortel,létal,mortifère,fatal,absolu,complet,sépulcral,caverneux,maussade,morne,morose,sombre
+lugubrement|Adverbe:sinistrement,tristement
+lui|Pronom Verbe:il,celui-ci,celui-là,ce dernier,lui-même,sézigue,sézig,soi,elle
+lui-même|Pronom:il,celui-ci,celui-là,ce dernier,lui,sézigue,sézig,soi,elle
+luire|Verbe:briller,rayonner,reluire,resplendir,étinceler,flamboyer,scintiller,chatoyer,miroiter,brasiller,papilloter,illuminer,éclairer,diaprer,barioler,rutiler,pétiller,fulgurer,éblouir,irradier,éclater,émaner
+luisance|Nom:lueur,lumière,clarté,rayon,scintillement,éclair,éclat,étincelle,illumination,fulgurance,phosphorescence,feu,flamme
+luisant|Adjectif Nom Verbe:brillant,lumineux,étincelant,scintillant,coruscant,reluisant,miroitant,chatoyant,éblouissant,éclatant,flamboyant,rayonnant,radieux,coloré,moiré,lustré,phosphorescent,clair,resplendissant,rutilant,ensoleillé,fulgurant,fluorescent,luminescent,photogène,vernissé
+luisante|Adjectif:lumineuse,lustrée,phosphorescente,éblouissante,étincelante,éclatante,claire,chatoyante,flamboyante,resplendissante,brillante,rutilante,ensoleillée,fulgurante
+lulu|Nom:alouette
+lumachelle|Nom:falun
+lumbago|Nom:entorse,foulure,luxation,effort,lombalgie,rhumatisme,arthrite,sciatique,goutte
+lumière|Nom:bougeoir,chandelier,chandelle,lumignon,clarté,lueur,embrasement,éclat,illumination,nitescence,rayon,réverbération,transparence,aurore,aube,halo,diffraction,éclairage,explication,éclaircissement,interprétation,commentaire,exposition,exposé,légende,précision,indication,renseignement,exégèse,cause,motif,flambeau,bougie,candélabre,cierge,fanal,lampe,torche,loupiote,scintillement
+lumières|Nom:savoir,pouvoir,connaissance,érudition,culture,instruction,science,doctrine
+lumignon|Nom:bougeoir,chandelier,chandelle,lumière,bougie,cierge,lampe,luminaire,lustre,tube,applique,suspension,lampadaire,lanterne,flambeau,réverbère,candélabre,lampion,quinquet,veilleuse
+luminaire|Nom:lampe,lustre,tube,applique,suspension,lampadaire,lanterne,flambeau,réverbère,candélabre,lampion,lumignon,quinquet,torche,brandon,chandelle,torchère
+luminance|Nom:brillance
+luminescence|Nom:brillance,éclat,intensité,luminosité,fluorescence,phosphorescence,incandescence
+luminescent|Adjectif:fluorescent,phosphorescent,photogène,brillant,étincelant,luisant
+lumineuse|Adjectif:luisante,lustrée,phosphorescente,éblouissante,étincelante,éclatante,claire,chatoyante,flamboyante,resplendissante,brillante,rutilante,ensoleillée,fulgurante
+lumineusement|Adverbe:clairement
+lumineux|Adjectif:ardent,brûlant,enflammé,embrasé,flamboyant,incandescent,exalté,amoureux,passionné,fervent,brillant,étincelant,scintillant,coruscant,luisant,reluisant,miroitant,chatoyant,éblouissant,éclatant,rayonnant,radieux,clair,transparent,pur,distinct,net,visible,audible,intelligible,sûr,manifeste,évident,certain,patent,criant,sensible,creusent,frappant,impressionnant
+luminosité|Nom:brillance,éclat,intensité,luminescence,incandescence,intelligibilité,accessibilité,clarté,compréhension,évidence,facilité,limpidité,nitescence,rayonnement
+lunaire|Adjectif Nom:sélénite,monnaie-du-pape
+lunatique|Adjectif Nom:brouillonne,désordonnée,confuse,étourdie,bizarre,changeant,variable,incertain,mobile,capricieux,transitoire,éphémère,versatile,volage,cyclothymique,instable,flottant,indécis,fantasque,fantaisiste,original,follet,extravagant,inconséquent,farfadet
+lunch|Nom:brunch,petit déjeuner,cocktail,mélange,collation
+lunches|Nom Verbe:collations
+lunetier|Adjectif Nom:opticien
+lunetière|Adjectif Nom:opticienne
+lunette|Nom:fenêtre,jour,ouverture,baie,croisée,lucarne,vasistas,tabatière,soupirail,judas,guichet,hublot,sabord,jumelle,jumeau,longue-vue,lorgnette,lorgnon,monocle,pince-nez,binocle,face-à-main,télescope,microscope
+lunetterie|Nom:optique
+lunettes|Nom Verbe:besicles,lorgnons,binocles
+lupuline|Nom:minette,luzerne
+luron|Nom:bougre,drôle,gaillard,individu,oiseau,quidam
+luronne|Nom:bougresse,drôle,gaillarde
+lusin|Nom:cordage,corde,câble,filin,grelin,ralingue,trélingage,merlin
+lusitanien|Adjectif:ibérique,hispanique,espagnol,portugais
+lusitanienne|Adjectif Nom:portugaise
+lustrage|Nom:apprêt,recherche,préparatif,encaustiquage,frottage,astiquage,lissage,polissage
+lustration|Nom:aspersion,purification
+lustre|Nom Verbe:chandelier,candélabre,bougeoir,flambeau,applique,lampe,luminaire,tube,suspension,lampadaire,lanterne,réverbère,lampion,lumignon,quinquet,éclat,plafonnier,relief,saillie,reste,colline,splendeur
+lustré|Adjectif Verbe:frotté,frictionné,massé,essuyé,gratté,râpé,lisse,poli,égal,verni,glacé,satiné,longeron,luisant,lumineux,phosphorescent,lissé,moiré,ciré,soyeux,brillant,vernissé
+lustrée|Adjectif Verbe:luisante,lumineuse,phosphorescente
+lustrer|Verbe:frotter,frictionner,masser,briquer,brosser,astiquer,fourbir,essuyer,racler,râper,limer,décaper,lisser,polir,unir,égaliser,aplanir,aplatir,glacer,adoucir,satiner,moirer,cirer,chatoyer,vernir,enduire,laquer,peindre
+lutéine|Nom:progestérone
+luth|Nom:banjo,guitare,mandoline,cistre,mandore,théorbe,lyre,harpe,cithare,pentacorde,psaltérion
+luthéranisme|Nom:protestantisme,calvinisme
+luthérien|Adjectif Nom:protestant,calviniste,huguenot,anglican,baptiste,évangéliste,méthodiste,piétiste,presbytérien,quaker,affirmant
+luthérienne|Adjectif Nom:protestante
+luthier|Nom:mur,muret,murette,muraille,rempart,fortification,cloison,paroi,rudiment,embryon,germe,linéament,commencement,principe
+lutin|Adjectif:elfe,génie,farfadet,djinn,gnome,follet,korrigan,esprit,malicieux,vif,malin,coquin,narquois,futé,taquin,roué,espiègle,troll
+lutiner|Verbe:batifoler,folâtrer,gambader,marivauder,papillonner,ébattre,amuser
+lutrin|Nom:pupitre,bureau
+luttant|Verbe:combattant,agressif,combatif,soldat,adversaire
+lutte|Nom Verbe:affrontement,attaque,heurt,rencontre,combat,choc,baroud,bagarre,bataille,engagement,affaire,mêlée,conflit,duel,rixe,antagonisme,désaccord,opposition,rivalité,dispute,discorde,guerre,discussion,litige,chamaille,mésentente,démêlé,dissension,division,désordre,escarmouche,incident,effort,concentration,attention,tension,poussée,peine,difficulté,travail
+lutter|Verbe:affronter,opposer,attaquer,braver,risquer,exposer,défier,combattre,empoigner,barouder,bagarrer,batailler,foncer,guerroyer,colleter,prendre,jouter,rivaliser,militer,concurrencer
+lutteur|Nom:combatif,accrocheur,agressif,bagarreur,batailleur,belliqueux,querelleur,pugnace,jouteur,antagoniste,pugiliste,athlète,judoka,attaquant,obstiné,courageux,travailleur,battant
+lutteuse|Nom:batailleuse,accrocheuse,agressive,active,ardente,bagarreuse,combative,fonceuse,querelleuse
+luxation|Nom:entorse,foulure,lumbago,effort,déboîtement
+luxe|Nom Verbe:apparat,pompe,faste,étalage,éclat,cérémonial,ostentation,solennité,cortège,confort,aise,commodité,bien-être,standing,excès,excédent,comble,surplus,profusion,surabondance,pléthore,démesure,exagération,outrance,prodigalité,satiété,abus,opulence,magnificence,splendeur,somptuosité
+luxé|Verbe:disloqué,déboîté,désarticulé,démantibulé,démis,démanché,faussé,désossé,démoli,brisé,cassé
+luxembourgeois|Adjectif:grand-ducal
+luxer|Verbe:disloquer,déboîter,désarticuler,démantibuler,démettre,démancher,fausser,désosser,démolir,briser,casser,fouler
+luxueuse|Adjectif:opulente,fastueuse,magnifique,splendide,princière,royale,somptueuse,éclatante,riche,abondante,confortable
+luxueusement|Adverbe:fastueusement,magnifiquement,somptueusement,princièrement,richement,abondamment
+luxueux|Adjectif:éclatant,étincelant,éblouissant,flamboyant,brillant,rutilant,rayonnant,illustre,magnifique,glorieux,riche,fastueux,coloré,somptueux,beau,splendide,ostentatoire,pompeux,opulent,princier,royal,abondant,confortable,résidentiel,bourgeois,aisé,prospère,nanti,fortuné,florissant,sardanapalesque,luxurieux
+luxure|Nom:impudicité,dévergondage,impudeur,lubricité,lascivité,indécence,obscénité,licence,débauche,libertinage,paillardise,pornographie,sadisme,cruauté,férocité,sauvagerie,atrocité,inhumanité,barbarie,perversion,bestialité,stupre
+luxuriance|Nom:exubérance,abondance,surabondance,débordement,plénitude,épanouissement,fécondité,richesse,opulence,faconde,volubilité,exagération,prolixité,affluence
+luxuriant|Adjectif:abondant,nombreux,riche,copieux,fourmillant,surabondant,exubérant,touffu
+luxurieuse|Adjectif:sardanapalesque
+luxurieux|Adjectif:concupiscent,lascif,débauché,impudique,impur,libidineux,licencieux,lubrique,pornographique,érotique,sensuel,sexuel,amoureux,excitant,libre,libertin,voluptueux,stimulant,sardanapalesque,plantureux,gras,dodu,obèse,opulent,fertile,copieux,fastueux,luxueux,charnel,épicurien,sybarite,vicieux,corrompu,immoral,mauvais,pervers,dissolu,jouisseur,agréable,doux
+luzerne|Nom:lupuline,minette
+lycanthrope|Adjectif Nom:loup-garou
+lycanthropes|Adjectif Nom:loups-garous
+lycée|Nom:école,collège,université,institution,internat,externat,pension,conservatoire,prytanée,séminaire,gymnase,C.E.G.,institut,cours
+lycéen|Adjectif Nom:collégien,écolier,élève,étudiant,disciple,condisciple,potache,apprenti,aspirant,cancre,vétéran,redoublant
+lycéenne|Adjectif Nom:écolière,élève,collégienne
+lycope|Nom:pied-de-loup,marrube
+lycoperdon|Nom:vesse-de-loup
+lycose|Nom:araignée,arachnide,argyronète,épeire,faucheux,mygale,tarentule,tégénaire
+lymphangite|Nom:angéite,artérite,phlébite
+lymphatique|Adjectif:apathique,flegmatique,indolent,mou,faible,souple,amorphe,atone,languissant,nonchalant,végétatif,pâle
+lymphatisme|Nom:bonasserie,bonhomie,mollesse,faiblesse,apathie
+lymphe|Nom:sève,humeur,liqueur
+lymphocyte|Nom:leucocyte,globule,granulocyte,monocyte
+lymphoïde|Adjectif:adénoïde,ganglionnaire
+lymphokine|?:interleukine
+lymphopénie|Nom:leucopénie,agranulocytose
+lynchage|Nom:exécution,lapidation
+lyncher|Verbe:pendre,exécuter,tuer
+lynx|Nom:loup-cervier,loups-cerviers,caracal
+lyophilisation|Nom:déshydratation
+lyophilisé|?:déshydraté
+lyophiliser|Verbe:déshydrater
+lyre|Nom Verbe:cithare,psaltérion,harpe,luth,pentacorde
+lyrique|Adjectif Nom:emphatique,déclamatoire,pompeux,solennel,sentencieux,ampoulé,dithyrambique,enflé,mélodramatique,boursouflé,affecté,ronflant,épique,homérique,héroïque,poétique,enthousiaste,parnassien,sensible,imagé,touchant,idéal,beau,apollon
+lyriquement|Adverbe:poétiquement
+lyrisme|Nom:enthousiasme,inspiration,enivrement,extase,exaltation,frénésie,délire,chaleur,transport,engouement,emballement,fougue,poésie,vers,art,beauté,envoûtement
+lys|Nom:lis,bouquines,déchiffres,devines,nénuphar,nymphéa,lotus,jaunet

@@ -1,0 +1,898 @@
+habile|Adjectif:acrobatique,adroit,délicat,dégourdi,exercé,délié,preste,fin,ingénieux,rusé,subtil,intelligent,apte,capable,adéquat,propre,doué,attentiste,opportuniste,immobiliste,expectant,malin,diplomate,ambassadeur,plénipotentiaire,ministre,représentant,parlementaire,médiateur,émissaire,légat,nonce,envoyé,excellence,consul,circonspect,roué,diplomatique,expérimenté,éprouvé
+habilement|Adverbe:adroitement,prestement,aisément,intelligemment,dextrement,élégamment,bien,expertement,savamment,sciemment
+habileté|Nom:adresse,destination,appel,diplomatie,destine,proclamation,aptitude,disposition,prédisposition,penchant,goût,capacité,compétence,talent,génie,art,technique,dextérité,agilité,légèreté,précision,virtuosité,savoir-faire,politique,précaution,négociation,ingéniosité,maîtrise,contrôle,prestesse,diligence,ruse,astuce,artifice,feinte,fourberie,tromperie,rouerie,matoiserie,malice
+habilitation|Nom:autorisation,permission,accord,approbation,acquiescement,agrément,consentement,licence,permis,visa
+habilité|Adjectif Nom Verbe:apte,autorisé
+habiliter|Verbe:autoriser,permettre,mandater,déléguer
+habillage|Nom:blister,emballage,montage,rhabillage,raccommodage,réparation
+habillé|Adjectif Verbe:chic,élégant,fagoté,vêtu,revêtu,pourvu,couvert,recouvert,tapissé,affublé
+habillement|Nom:ajustement,adaptation,costume,habit,vêtement,tenue,complet,tailleur,uniforme,effets,mise,accoutrement,déguisement,harnachement,vêture
+habiller|Verbe:vêtir,costumer,équiper,travestir,endimancher,parer,déguiser,revêtir,pourvoir,couvrir,recouvrir,tapisser,rhabiller,raccommoder,réparer,accoutrer,caparaçonner,harnacher
+habilleur|Nom:tailleur,couturier,essayeur,giletier,rhabilleur,guérisseur
+habilleuse|Nom:couturière,essayeuse,giletière
+habit|Nom:costume,vêtement,habillement,tenue,complet,tailleur,uniforme,frac,queue de pie,froc,pantalon,effets,mise,accoutrement,déguisement,harnachement,redingote,tunique,jaquette,manteau,lévite,toilette,défroque,affaires,haillon
+habitable|Adjectif:vivable,pratique
+habitacle|Nom:cockpit,cabine,logement,refuge,maison,domicile,habitation,toit,foyer,logis,résidence,demeure,gîte,appartement,home,nid
+habitant|Nom Verbe:âme,citoyen,ressortissant,national,individu,locataire,propriétaire,occupant,hôte,résidant,indigène,aborigène,autochtone,natif,naturel,paroissien,fidèle,résident,assujetti,justiciable,sujet,dépendant
+habitante|Nom:occupante
+habitat|Nom:habitation,biotope,logis,demeure,logement,domicile,résidence,maison,abri,foyer,gîte,toit,appartement,retraite
+habitation|Nom:appartement,logement,local,logis,meublé,pied-à-terre,studio,garçonnière,gourbi,cabane,hutte,habitat,biotope,demeure,domicile,résidence,maison,abri,foyer,gîte,toit,retraite,lieu,bâtiment,endroit,pièce,siège,régional,voisin,habitacle,home,nid,pénates
+habite|Verbe:loge,loggia,pièce,atelier
+habité|Adjectif:peuplé,hanté,visité,logé,domicilié,installé,hébergé,reçu,abrité,casé,placé,mis,fréquenté,fourni,populeux,surpeuplé
+habiter|Verbe:cohabiter,coexister,crécher,loger,résider,demeurer,nicher,percher,vivre,séjourner,gîter,camper,coucher,occuper,peupler,héberger,installer,être,stagner,siéger,gésir,présider
+habituation|Nom:accoutumance
+habitude|Nom:accoutumance,insensibilisation,coutume,tradition,usage,règle,us,mode,mœurs,encroûtement,errements,comportement,conduite,méthode,procédé,expérience,pratique,apprentissage,expérimentation,épreuve,essai,observation,étude,démonstration,recherche,vérification,contrôle,test,routine,rite,rituel,manie,marotte,penchant,automatisme,tic,frénésie,obsession,hantise,monomanie
+habitudes|Nom:mœurs,us,coutumes,usages,principes,moralités
+habitué|Adjectif Nom Verbe:abonné,habituel,coutumier,accoutumé,adapté,acclimaté,assidu,régulier,exact,ponctuel,chevronné,ancien,expérimenté,capable,adroit,client,acheteur,consommateur,fidèle,pratique,chaland,prospect,entraîné,familiarisé,endurci,dressé,façonné,formé,initié,apprivoisé,plié
+habituel|Adjectif Nom:abonné,coutumier,habitué,attitré,patenté,encroûté,abruti,routinier,rebattu,accoutumé,arriéré,familier,intime,domestique,connu,ordinaire,normal,quotidien,simple,amical,usuel,facile,aisé,fréquent,général,commun,constant,courant,collectif,universel,global,unanime,total,vague,indécis,machinal,traditionnel,rituel,consacré,banal
+habituelle|Adjectif:coutumière,ordinaire,quotidienne,normale,familière,machinale,traditionnelle,rituelle,courante,consacrée,usuelle,commune,accoutumée,classique,usitée,orthodoxe,usée
+habituellement|Adverbe:assidûment,régulièrement,obstinément,banalement,ordinairement,communément,couramment,classiquement,traditionnellement,généralement,facilement,aisément,fréquemment,continuellement,journellement,souvent,usuellement,constamment,rituellement,invariablement,volontiers,bénévolement,gracieusement,naturellement
+habituels|Adjectif Nom:généraux,ordinaires,communs,constants,courants,collectifs,universels,globaux,unanimes,totaux,vagues,indécis
+habituer|Verbe:acclimater,accoutumer,adapter,apprivoiser,apaiser,calmer,familiariser,accommoder,apprêter,assaisonner,aguerrir,entraîner,dresser,dompter,charmer,séduire,domestiquer,amadouer,soumettre,éduquer,façonner,former,initier,apprendre,plier
+habitus|Nom:apparence,look
+hâble|?:esbroufe,hâblerie,bluff,épate,frime,bluffe
+hâbler|?:baratiner,séduire,courtiser,blaguer,plaisanter,mentir,moquer,railler,taquiner,esbroufer,épater,frimer,fanfaronner,plastronner,pavaner,affabuler,bluffer,exagérer,inventer
+hâblerie|Nom:esbroufe,bluff,épate,frime,bluffe,hâble,fanfaronnade,forfanterie,rodomontade,exagération,galéjade,jactance,vantardise,défi,charlatanisme,bravade,blague,crânerie,gasconnade
+hâbleur|Adjectif:baratineur,bellâtre,fat,blagueur,charlatan,bluffeur,escroc,imposteur,menteur,crâneur,vantard,matador,esbroufeur,frimeur,fanfaron,matamore,prétentieux,suffisant,fabulateur,mythomane,bonimenteur,bravache,brodeur,laïusseur,fier-à-bras,olibrius,original,phénomène,zigoto,ramenard
+hâbleuse|Adjectif Nom:baratineuse,crâneuse,blagueuse,bluffeuse,bonimenteuse,bravache,brodeuse,esbroufeuse,vantarde,menteuse,mythomane,fanfaronne,laïusseuse
+hachage|Nom:découpe,morcellement
+hache|Nom Verbe:cognée,merlin,erminette,machette,tomahawk,francisque,hachette,hachereau,hachoir
+haché|Adjectif:émietté,morcelé,heurté,saccadé,discontinu,trépidant,spasmodique,irrégulier,convulsif,agité
+hacher|Verbe:couper,hachurer,entailler,rayer,zébrer
+hachereau|Nom:hachette,hachoir,hache
+hachereaux|Nom:hachettes,hachoirs
+hachette|Nom:hachereau,hachoir,hache,herminette,serpe,faucille,serpette,vouge,ébranchoir
+hachettes|Nom:hachereaux,hachoirs
+hache-viande|Nom:hachoir,couperet,tranchoir,hansart
+hachis|Nom:farce,comédie,boulette,croquette,quenelle
+hachoir|Nom:couperet,machette,coupe-coupe,couteau,hache-viande,hachette,hachereau,hache,tranchoir,hansart
+hachoirs|Nom:hachereaux,hachettes
+hachure|Nom Verbe:entaille,raie,rayure,trait,zébrure,sillon,griffure,strie,striure,marbrure,ligne,bande
+hachurer|Verbe:érafler,abîmer,balafrer,blesser,déchirer,écorcher,égratigner,entailler,érailler,griffer,rayer,sillonner,strier,hacher,zébrer
+hacienda|Nom:fazenda
+hadal|Adjectif:abyssal,insondable,profond,pélagique,pélagien
+haddock|Nom:aiglefin,églefin,cabillaud
+hadith|Nom:sunna
+hadji|Nom:pèlerin
+hagard|Adjectif:ahuri,absent,délirant,dément,effaré,égaré,halluciné,saisi,troublé,visionnaire,épouvanté,médusé,terrifié
+hagiographe|Adjectif Nom:biographe
+hagiographie|Nom:biographie
+haie|Nom:barrière,clôture,fermeture,barrage,palissade,borne,obstacle,mur,fossé,séparation,grille,parapet,balustrade,bordure,bord,garniture,ornement,cordon,ligne,carnèle,enceinte,grillage,porte,chaîne,barbelé,fourré,massif,buisson,breuil,garni,enfoncé
+haillon|Nom:chiffon,guenille,serpillière,loque,oripeau,charpie,chiffe,harde,défroque,lambeau,débris,morceau,bout,vêtement,habit,costume,accoutrement,toilette,tenue,mise,uniforme,affaires,effets
+haillonneuse|Adjectif:loqueteuse
+haillonneux|Adjectif:loqueteux
+haillons|Nom:lambeaux,débris,morceaux,bouts,oripeaux,loques,guenilles
+haine|Nom:animosité,malveillance,inimitié,ressentiment,agressivité,rancune,antipathie,colère,emportement,véhémence,aversion,antagonisme,répulsion,dégoût,froideur,opposition,désaccord,détestation,exécration,hostilité,rancœur,horreur,épouvante,effroi,peur,saisissement,répugnance,phobie,crainte
+haineuse|Adjectif Nom:malveillante,agressive,méchante,venimeuse,vindicative,rancunière
+haineusement|Adverbe:méchamment,fielleusement,hostilement,défavorablement,contrairement
+haineux|Adjectif Nom:enfiellé,fielleux,amer,venimeux,sournois,hypocrite,méchant,malveillant,agressif,hostile,opposé,inamical,antagonique,défavorable,adverse,menaçant,rancunier,vindicatif
+haïr|Verbe:abhorrer,abominer,détester,exécrer,honnir,mépriser,maudire,répudier,vilipender,vomir,jalouser,envier,convoiter,anathématiser,vouer,réprouver,sentir,percevoir,flairer,renifler,humer,respirer,palper
+haire|Nom:cilice
+haïssable|Adjectif:abominable,détestable,horrible,ignoble,atroce,exécrable,effrayant,insupportable,déplorable,méprisable,dégoûtant,odieux,écœurant,répugnant,affreux,maudit,irréconciliable
+halage|Nom:tirage,remorquage,traction,touage,treuillage
+hâle|Nom Verbe:bronzage
+hâlé|Adjectif Verbe:basané,bistré,bronzé,brun,foncé,bruni,sombre,châtain,brunâtre,bistre,marron,chocolat,tabac,terreux,cuivré,doré
+halée|Verbe:trotte,remorquée,tractée,traînée,attirée,amenée,trottine,marche
+hâlée|Adjectif Verbe:tannée,ennuyée,battue
+haleine|Nom Verbe:expiration,échéance,souffle,respiration,halètement,endurance,bouffée,courant,rafale,vent,soupir,esprit
+halener|Verbe:flairer
+haler|Nom Verbe:tirer,remorquer,traîner,touer,treuiller,amener
+hâler|Verbe:bronzer,brunir,cuivrer,dorer,noircir,tanner,teindre,assombrir,obscurcir,salir,ennuyer,battre
+haletant|Adjectif Verbe:essoufflé,ahanant,époumoné,fatigué,pantelant,suffoqué,palpitant,tremblant,ému,précipité,hâtif,pressé,dépôt,hâté,brusqué,accéléré,soufflant,stupéfiant,épatant,respirant,expirant,exhalant,soupirant
+halètement|Nom:anhélation,dyspnée,essoufflement,suffocation,souffle,haleine,respiration,endurance,bouffée,courant,rafale,vent,soupir,esprit
+haleter|Verbe:anhéler,essouffler,époumoner,fatiguer,souffler,panteler,palpiter,suffoquer,trembler,respirer,inhaler,aspirer,expirer,soupirer,exhaler,attiser,éteindre,balayer
+haleur|Nom:remorqueur,tireur,toueur,mitrailleur,pickpocket
+half-track|Nom:blindé,char,tank,endurci,cuirassé
+halieutique|Adjectif Nom:piscicole
+haliotide|Nom:ormeau,oreille,myosotis
+halitueuse|?:moite
+halitueux|Adjectif:moite,mouillé,humide,suintant,fiévreux
+hall|Nom:antichambre,vestibule,entrée,approche,hangar,remise,entrepôt,dock,grange,fenil,abri,salle,chambre,pièce,salon,carrée,galerie,narthex,porche,cabinet,passage
+hallali|Interjection Nom:défaite,désastre,glas,ruine,sonnerie,appel,timbre
+halle|Nom:marché,foirail,bazar,foire,transaction
+hallebarde|Nom:lance,pertuisane
+hallebardier|Nom:lancier,pertuisanier
+hallier|Nom:broussaille,buisson,fourré,maquis,taillis
+hallucinant|Adjectif Verbe:effrayant,abominable,affolant,affreux,angoissant,effarant,effroyable,menaçant,atterrant,monstrueux,pétrifiant,dantesque,redoutable,saisissant,étonnant,pharamineux,phénoménal,extraordinaire,fantastique,colossal,gigantesque,incroyable,formidable,prodigieux,pyramidal,sublime,génial,fabuleux,énorme,inouï
+hallucination|Nom:berlue,vision,éblouissement,apparition,phantasme,délire,illusion,rêve,cauchemar,égarement,bizarrerie,folie,réalité,psychose,aliénation,obsession
+hallucinatoire|Adjectif:fantasmatique,hallucinogène,psychotrope
+halluciné|Adjectif Nom Verbe:fou,aliéné,dément,insensé,irresponsable,forcené,schizophrène,paranoïaque,possédé,déséquilibré,détraqué,névrosé,anormal,hagard,ahuri,absent,délirant,effaré,égaré,saisi,troublé,visionnaire,épouvanté,médusé,terrifié
+hallucinée|Adjectif Nom Verbe:folle,aliénée,démente,insensée,irresponsable,forcenée,schizophrène,paranoïaque,inconsciente,possédée,déséquilibrée,détraquée,névrosée
+halluciner|Verbe:éblouir
+hallucinogène|Adjectif Nom:hallucinatoire,fantasmatique,psychotrope
+halo|Nom:aréole,inflammation,aura,ambiance,atmosphère,émanation,auréole,nimbe,couronne,diadème,clarté,lumière,lueur,embrasement,éclat,illumination,nitescence,rayon,réverbération,transparence,aurore,aube,diffraction,cerne,irradiation
+halte|Interjection Nom Verbe:arrêt,jugement,bivouac,campement,cantonnement,camp,escale,port,relâche,étape,station,repos,arrivée,route,gare,terminus,embarcadère,aéroport,relais,pause,répit,interruption,coupure,discontinuité,cessation,suspension,entracte,rupture,hiatus,vacance,chômage,intervalle,interclasse,silence,récréation,hôtel,poste,commutateur,détente,sommeil
+hamac|Nom:lit,couche,couchette,divan,litière,natte,paillasse,canapé-lit,sofa,cosy,berceau
+hamadryade|Nom:cobra,naja,serpent à lunettes,nymphe,naïade,dryade,néréide,océanide,oréade,hyade,déesse,chrysalide
+hamadryas|Nom:cynocéphale,babouin,drill,mandrill
+hamburger|Nom:cheeseburger,sandwich
+hameau|Nom:bourg,village,bourgade,agglomération,localité,cité,commune
+hameaux|Nom:bourgs,bourgades,localités,villages
+hameçon|Nom:appât,piège,attrape,collet,lacet,lacs,trappe,traquenard,appeau,chausse-trappe,gluau,souricière,ratière
+hammam|Nom:bain,baignade,immersion,ablution,douche,toilette,sauna,thermes,piscine,étuve,autoclave,séchoir,bain turc
+hampe|Nom:bâton,trique,gourdin,matraque,pieu,canne,béquille,piolet,manche,verge,férule,règle,sceptre
+hanche|Nom Verbe:croupe,fémur,flanc,reins
+hanchement|Nom:déhanchement
+hancher|Verbe:déhancher
+hand|?:handball,balle à la main
+handball|Nom:balle à la main,hand
+handicap|Nom:difformité,déformation,disgrâce,malformation,imperfection,dysmorphie,infirmité,inconvénient,infériorité,désavantage,atrophie,débilité,impotence,incapacité,invalidité,mutilation,omnium,holding
+handicapant|Verbe:gênant,invalidant,abolissant
+handicapé|Adjectif Nom Verbe:estropié,amputé,éclopé,impotent,infirme,manchot,mutilé,unijambiste,défavorisé,invalide,disgracié,difforme
+handicaper|Verbe:désavantager,défavoriser,invalider,abolir
+hangar|Nom:appentis,remise,atelier,manufacture,chantier,boutique,laboratoire,ouvroir,bercail,abri,bergerie,parc,toit,étable,porcherie,écurie,grange,bâtiment,fenil,grenier,magasin,pailler,resserre,entrepôt,dock,hall,don,diminution,délai
+hanneton|Nom:cétoine
+hansart|Nom:hachoir,couperet,hache-viande,tranchoir
+hanse|Nom:guilde,corporation,association
+hanté|Adjectif Verbe:visité,habité
+hanter|Verbe:fréquenter,commercer,frayer,voisiner,pratiquer,côtoyer,approcher,obséder,obnubiler,envoûter,poursuivre,posséder,travailler,lanciner,tracasser,importuner,accabler,agiter
+hantise|Nom:fantasme,imagination,vision,divagation,élucubration,extravagance,chimère,obsession,manie,habitude,marotte,tic,frénésie,monomanie,tracas,angoisse,tentation,crainte,souci
+haplobionte|?:haplonte
+haploïdie|?:génome
+haplonte|?:haplobionte
+happer|Verbe:saisir,attraper,croquer,agripper,arrêter,colleter,intercepter,atteindre,surprendre,confisquer,réquisitionner
+haquebute|Nom:arquebuse
+haquenée|Nom:pouliche,jument,poulinière
+haquet|Nom:charrette
+hara-kiri|Nom:seppuku
+harangue|Nom:allocution,discours,laïus,speech,adresse,oraison,briefing,matricaire,propos,conférence,déclaration,causerie,message,plaidoyer,plaidoirie,prédication,homélie,sermon,exhortation,appel,catilinaire,philippique,prosopopée,prêche,prône,catéchisme,remontrance,tirade,diatribe,couplet
+haranguer|Verbe:ameuter,rameuter,alerter,attrouper,rassembler,soulever,exciter,échauffer,mobiliser,liguer,endoctriner,catéchiser,influencer,circonvenir,persuader,inspirer,conseiller,fanatiser,prêcher,sermonner
+haranguet|?:sprat
+harangueur|Nom:débatteur,orateur,rhéteur
+harangueuse|Nom:oratrice
+haras|Nom:écurie,étable,box,stalles
+harassant|Adjectif Verbe:fatigant,lassant,accablant,épuisant,exténuant,écrasant,laborieux,pénible,éreintant,excédant,rude,assommant,ennuyant,foulant,tuant
+harassé|Adjectif Verbe:épuisé,abattu,déprimé,accablé,affaibli,fatigué,las,exténué,anémié,diminué,excédé,éreinté,brisé,flapi,courbaturé,courbatu,rompu,reclus,moulu,assommé,fourbu,recru,raplapla,flagada,ramollo
+harassement|Nom:épuisement,fatigue,lassitude,surmenage,faiblesse,anéantissement,essoufflement,ahan,fourbure,peine,abattement
+harasser|Verbe:éreinter,fatiguer,accabler,briser,épuiser,exténuer
+harcelant|Adjectif:ennuyeux
+harcelé|Adjectif:obsédé,monomane,obnubilé,tourmenté,envoûté,tiraillé,ballotté,écartelé
+harcèlement|Nom:guérilla
+harceler|Verbe:agacer,irriter,énerver,exciter,tracasser,tourmenter,taquiner,titiller,contrarier,provoquer,asticoter,embêter,interroger,plaisanter,aguicher,assaillir,poursuivre,aiguillonner,talonner,presser,houspiller,tarabuster,ennuyer,brutaliser,critiquer,quereller,réprimander,pourchasser,traquer,chasser,serrer,briguer,rechercher,secouer,ballotter,ébranler,cahoter,bousculer,remuer,agiter
+harde|Nom:fripe,fringue,frusque,guenille,haillon,loque,oripeau,défroque,chiffon,harpail,nippe,troupeau,cheptel,meute,troupe
+hardes|Nom Verbe:frusques,fringues,troupeaux,cheptel,meutes,troupe
+hardi|Interjection Adjectif Nom:audacieux,courageux,brave,fier,aventureux,hasardeux,intrépide,risqué,téméraire,imprudent,dangereux,casse-cou,déterminé,résolu,amené,défini,décidé,précis,spécifique,éhonté,insolent,impudent,effronté,impudique,osé,cynique,entreprenant,énergique,assuré,hasardé,aléatoire,aventuré,exposé,fortuit,incertain,périlleux,étourdi,inconséquent,inconsidéré,irréfléchi
+hardie|Adjectif:audacieuse,courageuse,aventureuse,intrépide,entreprenante,brave,résolue,décidée,déterminée,énergique,assurée,téméraire,osée,présomptueuse,arrogante,suffisante,prétendue,orgueilleuse,vaniteuse
+hardiesse|Nom:audace,cran,estomac,aplomb,bravoure,résolution,assurance,courage,intrépidité,sang-froid,énergie,vaillance,valeur,crânerie,fermeté,héroïsme,témérité,effronterie,culot,toupet,impudence,outrecuidance,impertinence,sans-gêne,détermination,volonté,vitalité,dynamisme,poigne,ardeur,vigueur,constance,puissance,risque,cœur,imprudence,imprévoyance,négligence,irréflexion,légèreté
+hardiment|Adverbe:bravement,courageusement,résolument,crânement,fièrement,fougueusement,impétueusement,franchement,directement,brutalement,simplement,ouvertement,clairement,nettement,évidemment,carrément,vraiment,certainement,effrontément,impudemment
+harem|Nom:gynécée,sérail
+hareng|Nom:rollmops,kipper
+harengère|Nom:poissarde
+harenguet|Nom:sprat
+harfang|Nom:chouette blanche
+hargne|Nom:colère,humeur,grogne
+hargneuse|Adjectif:grincheuse,grognonne,acariâtre,acrimonieuse
+hargneusement|Adverbe:agressivement,méchamment,durement,cruellement,salement,odieusement,violemment,beaucoup,très,rageusement
+hargneux|Adjectif:coléreux,colérique,atrabilaire,irascible,rageur,susceptible,nerveux,gringe,acariâtre,acrimonieux,grincheux,méchant,cruel,dur,malfaisant,odieux,malin,démoniaque,malveillant,brutal,vipérin,scélérat,diabolique,satanique,détestable,querelleur,chicaneur,chicanier,batailleur,agressif,tracassier,roquet,chien
+haricot|Nom:fayot,flageolet,mangetout,zélé,godillot,fève,féverole,flûte
+haridelle|Nom:rosse
+harissa|Nom:piment,pili-pili,poivre,poivron,paprika
+harle|Nom:bec-scie
+harmonie|Nom Verbe:accord,unisson,concorde,entente,coordination,arrangement,conciliation,alliance,pacte,beauté,éclat,splendeur,vénusté,magnificence,joliesse,perfection,agrément,charme,délicatesse,distinction,fraîcheur,grâce,conformité,affinité,analogie,concordance,similitude,ressemblance,union,unité,consonance,assonance,écho,rime,contrepoint,convenance,adéquation,élégance,raffinement,goût
+harmonieuse|Adjectif:agréable,ajustée,accordée,belle,équilibrée,eurythmique,mélodieuse,musicale,ordonnée,proportionnée,symétrique
+harmonieusement|Adverbe:esthétiquement,plastiquement,harmoniquement,mélodieusement,musicalement
+harmonieux|Adjectif:artistique,beau,esthétique,chantant,mélodieux,cohérent,homogène,adhérent,logique,rationnel,ordonné,euphonique,eurythmique,équilibré,agréable,ajusté,accordé,musical,proportionné,symétrique,harmonique,régulier,similaire,suave,convenable,assorti,pondéré,rythmé,cadencé
+harmonique|Adjectif Nom:harmonieux
+harmoniquement|Adverbe:harmonieusement,mélodieusement
+harmonisable|?:accordable,approuvable
+harmonisation|Nom:accompagnement,arrangement,orchestration,homogénéisation,régulation,instrumentation
+harmonisé|Verbe:orchestré,instrumenté,arrangé
+harmoniser|Verbe:allier,joindre,unir,lier,relier,associer,combiner,mêler,concilier,assortir,accorder,apparier,réassortir,adapter,conformer,marier,garnir,pourvoir,réconcilier,réunir,arbitrer,concorder,correspondre,convenir,coïncider,synchroniser,cadrer,équilibrer,contrebalancer,compenser,corriger,pondérer,neutraliser,arranger,orchestrer,coordonner,homogénéiser,instrumenter,rythmer,cadencer
+harnaché|Verbe:accoutré,vêtu,fagoté
+harnachement|Nom:accoutrement,affublement,déguisement,attifement,défroque,oripeau,nippe,fripe,guenille,ajustement,attelage,équipement,harnais,attirail,assortiment,appareil,outillage,bagage,fagotage,habillement,vêtement,costume,habit,effets,tenue,mise,joug
+harnacher|Verbe:accoutrer,vêtir,fagoter,enharnacher,habiller,costumer,couvrir,caparaçonner
+harnais|Nom:attelage,harnachement,équipement,joug
+haro|Nom:cri,appel,hurlement,vocifération,exclamation,protestation,clameur,acclamation,tollé,vagissement,avertissement,criaillerie,piaillerie,au secours
+harpagon|Nom:avare,avaricieux,cupide,avide,regardant,mesquin,grippe-sou,pingre,grigou,pleure-misère
+harpail|Nom:harde,nippe
+harpe|Nom:lyre,luth,cithare,pentacorde,psaltérion
+harpie|Nom:chipie,mégère,peste,furie,pie-grièche,gorgone,polypier
+harpon|Nom:crampon,agrafe,attache,croc,crochet,grappin,griffe,piton,foène,ancre,dard
+harponner|Verbe:accrocher,agripper,prendre
+hasard|Nom:aléa,aubaine,chance,occasion,veine,fortune,avantage,circonstance,cas,conditions,données,opportunité,modalités,particularité,conjoncture,situation,moment,éventualité,occurrence,coïncidence,risque,danger,dessein,sort,fatalité,indéterminisme,contingence,loterie,loto,tirage,tombola,arlequin,bingo,sweepstake,jeu,mégarde,inadvertance,erreur,inattention,événement
+hasardé|Verbe:aventuré,hasardeux,risqué,aléatoire,exposé,fortuit,hardi,imprudent,incertain,périlleux,téméraire,contingent,problématique,douteux,indéterminé,hypothétique,conditionnel,possible,éventuel,contesté,précaire,confus
+hasarder|Verbe:aventurer,risquer,tenter,exposer,essayer,aller,progresser,boursicoter,agioter,jouer,miser,spéculer,trafiquer,compromettre,efforcer,éprouver,entreprendre,tâtonner,aborder,sonder,attaquer,débuter,commencer,lancer,exercer,évertuer,expérimenter,étudier,constater,vérifier,voir,goûter
+hasardeuse|Adjectif:aventureuse
+hasardeusement|?:aléatoirement,problématiquement
+hasardeux|Adjectif:aléatoire,incertain,douteux,problématique,fluctuant,hypothétique,conjectural,aventuré,hasardé,risqué,aventureux,audacieux,hardi,intrépide,téméraire,imprudent,dangereux,casse-cou,chanceux,heureux,supposé,exposé,fortuit,périlleux,impondérable,imprévisible,précaire,fragile,passager,éphémère,chancelant
+hasardisation|?:randomisation
+hase|Nom:lapine,lièvre,levraut
+hast|Nom:javelot,lance,sagaie,pique,pertuisane,sarisse,jette,émet,commercialise,part
+hâte|Nom Verbe:accélération,augmentation,précipitation,accroissement,brusquerie,rudesse,soudaineté,empressement,ardeur,avidité,presse,zèle,vivacité,promptitude,élan,attention,impatience,soin,vitesse,rapidité,diligence,agacement,énervement,exaspération,irritation,nervosité,fièvre,désir,irritabilité,colère,irréflexion,impétuosité,frénésie,affolement,précocité,avance,affluence,foule,multitude,bousculade
+hâté|Verbe:précipité,hâtif,haletant,pressé,dépôt,brusqué,accéléré
+hâtelet|Nom:brochette,broche
+hâter|Verbe:accélérer,activer,presser,précipiter,dépêcher,sprinter,expédier,pousser,avancer,forcer,brusquer,bousculer,diligenter,empresser,démener,jeter
+hâtier|Nom:chenet,landier,amuse-bouche,entrée,tapas,zakouski
+hâtif|Adjectif:aventuriste,irréfléchi,écervelé,impulsif,prématuré,précoce,pressé,bâclé,précipité,haletant,dépôt,hâté,brusqué,accéléré,avancé,rapide,véloce,prompt,diligent,empressé,expéditif,alerte,bref,leste,agile,preste,vif
+hâtive|Adjectif:prématurée,précoce,pressée,bâclée
+hâtiveau|Nom:primeur
+hâtiveaux|Nom:primeurs
+hâtivement|Adverbe:brusquement,soudain,soudainement,promptement,instantanément,précipitamment,incessamment,sitôt,subitement,sur-le-champ,vite,expéditivement,rapidement,prématurément,précocement,de bonne heure,rondement
+hauban|Nom:cordage
+haubaner|Verbe:étayer
+haubert|Nom:armure,blindage,défense,cuirasse,bouclier,cotte,caparaçon,rempart,protection,tunique,chemise,jaseran,cotte de maille,plastron
+hausse|Nom Verbe:augmentation,accroissement,croissance,élargissement,allongement,étirement,amplification,enrichissement,accumulation,majoration,enchérissement,renchérissement,surenchérissement,crue,élévation,progression,rehaussement,relèvement,haussement,montée,ascension,pente,recrudescence,reprise,renforcement,redoublement,regain,retour,aggravation,redressement,remontée,aidée,levée
+haussé|Verbe:élevé,haut,nourri,levé,dressé,fermenté
+haussement|Nom:hausse
+hausser|Verbe:agrandir,accroître,allonger,amplifier,étendre,ajouter,augmenter,élargir,exhausser,élever,éduquer,surélever,surhausser,monter,remonter,redresser,lever,relever,majorer,enfler,rehausser,embellir,assaisonner,louer,guérir,dépendre,remplacer,refaire,trousser,rétablir,remblayer,boucher,combler,valoriser,améliorer
+haussier|Adjectif Nom:boursicoteur,spéculateur,baissier
+haut|Adverbe Adjectif Nom:élevé,haussé,nourri,escarpé,abrupt,ardu,raide,montant,malaisé,difficile,grand,dominant,culminant,supérieur,éminent,cime,faîte,crête,pointe,tête,éminence,flèche,noble,seigneur,patricien,gentilhomme,altesse,prince,chevalier,généreux,magnanime,majestueux,pinacle,apogée,summum,sommet,comble
+hautain|Adjectif:altier,orgueilleux,fier,dédaigneux,arrogant,insolent,méprisant,suffisant,important,rogue,superbe,autoritaire,despotique,impérieux,dominateur,dictatorial,tyrannique,intransigeant,cassant,impératif,condescendant,complaisant,supérieur,prétentieux,digne,noble,indépendant,majestueux,crâne,courageux,cavalier,protecteur
+hautaine|Adjectif Nom:altière,condescendante,cavalière,superbe,méprisante,impérieuse,orgueilleuse,arrogante,fière,insolente,infatuée,prétentieuse
+hautbois|Nom:bombarde,canon
+haut-de-chausses|Nom:chausse,culotte,rhingrave
+haut-de-forme|Nom:claque,gibus,tube,huit-reflets,tuyau,canule
+haut-de-gamme|?:full-size,intégral
+haute-contre|Adjectif Nom:contre-ténor,sopraniste
+haute-fidélité|Nom:hi-fi
+hautement|Adverbe:franchement,ouvertement,très,beaucoup,bien,fort,tout,trop,énormément,excessivement,parfaitement,généralement,fortement,infiniment
+hautesse|Nom:altesse
+hauteur|Nom:altitude,élévation,colline,éminence,butte,côte,mamelon,croupe,mont,coteau,dimension,grandeur,grosseur,proportion,mesure,mensuration,largeur,longueur,profondeur,épaisseur,importance,taille,format,augmentation,promotion,surélévation,sommet,cime,faîte,tertre,bosse,crête,arête,pinacle,sein,montagne,monticule,creux,enfoncement,abysse
+hauteurs|Nom:coteaux,élévations,éminences,sommets,tertres,bosses,mamelons,crêtes
+haut-fond|Nom:récif,écueil,brisant,roc
+haut-le-cœur|Nom:nausée,écœurement
+haut-le-corps|Nom:bond,sursaut,tressaillement
+haut-mal|?:épilepsie,mal sacré
+haut-parleur|Nom:baffle,enceinte,tweeter,woofer,porte-voix,mégaphone
+hauts-de-chausses|Nom:grègues,culottes
+hauts-fonds|Nom:bancs,récifs
+hauturier|Adjectif:de haute mer,au long cours
+hauturière|Adjectif:de haute mer,au long cours
+havane|Adjectif Nom:cigare,londrès,manille,cigarillo,tabac,pétun,nicotine,caporal,gris,cigarette,pipe,chique,prise
+hâve|Adjectif:blafard,pâle,blanc,incolore,blême,livide,exsangue,terne,triste,terreux,délavé,crayeuse,blafarde,blanche,cireuse,terreuse,délavée,crayeux,cireux,émacié,cachectique,maigre
+haveneau|Nom:crevettier,truble,épuisette
+haver|Verbe:entailler,cocher,couper,creuser,ébrécher,écorner,inciser,mortaiser
+havre|Nom:refuge
+havresac|Nom:sac à dos,sac
+hayon|Nom:layon,sentier
+hé|Interjection:eh,hep,psitt,hem,hum,ho,oh,holà,ohé,pst
+hebdomadaire|Adjectif:revue,magazine,journal,publication,périodique,gazette,bulletin,quotidien,illustré,feuille
+hebdomadaires|Adjectif:journaux,publications,périodiques,gazettes,revues,bulletins,quotidiens,magazines,illustrés,feuilles
+hebdomadier|Nom:semainier
+hébergé|Verbe:logé,domicilié,installé,reçu,abrité,casé,placé,mis,habité
+hébergement|Nom:logement,hospitalité,accueil,réception,asile,abri
+héberger|Verbe:accueillir,recevoir,réceptionner,admettre,agréer,fêter,recueillir,loger,abriter,habiter,installer
+hébété|Adjectif Nom Verbe:abêti,abruti,ahuri,sidéré,troublé,stupide,bête,abasourdi,engourdi,ensommeillé,traumatisé,étonné,interdit,ébaudi,idiot,absurde,balourd
+hébétement|Nom:abêtissement,abrutissement,crétinisation,hébétude,engourdissement
+hébéter|Verbe:abêtir,abrutir,ahurir
+hébétude|Nom:abêtissement,abrutissement,crétinisation,hébétement,engourdissement,stupeur,abattement,accablement,anéantissement,étonnement,stupéfaction
+hébraïque|Adjectif:biblique,inspiré,judaïque,révélé,sacré,israélite,hébreu,juif,sémite,sémitique
+hébraïques|Adjectif:hébreux,juifs,judaïques,israélites
+hébreu|Adjectif Nom:hébraïque,israélite,juif,judaïque,sémite
+hébreux|Adjectif:juifs,hébraïques,judaïques,israélites
+hécatombe|Nom:carnage,massacre,tuerie,extermination,génocide,holocauste,boucherie,décimation,ravage
+hectique|Adjectif:étique
+hectisie|?:étisie,cachexie,consomption
+hectogramme|Nom:quintal
+hédonisme|Nom:épicurisme,eudémonisme,optimisme
+hédoniste|Adjectif:épicurien,sensuel,voluptueux,heureux,optimiste
+hégémonie|Nom:absoluité,autorité,souveraineté,totalité,perfection,absolutisme,autoritarisme,autocratie,césarisme,dictature,tyrannie,colonisation,colonialisme,expansion,impérialisme,suprématie,supériorité,domination,prépondérance,pouvoir,primauté,prépotence,maîtrise,prééminence,préexcellence
+hégémonique|Adjectif:absolutiste,autoritaire,autocrate,dictatorial,tyrannique,totalitaire,absolu
+heimatlos|Adjectif:apatride,déplacé,sans-patrie
+hein|Interjection:comment,pardon,quoi
+hélas|Interjection Verbe:las
+héler|Verbe:appeler,nommer,interpeller,apostropher,demander,réclamer,requérir,sommer
+hélianthe|Nom:tournesol,soleil,astre,jour,girandole
+hélice|Nom:colimaçon,hélicoïde,spirale,volute,enroulement,arabesque,tigette
+hélicoïdal|Adjectif:en colimaçon,en spirale,spiroïdal
+hélicoïdaux|Adjectif:en colimaçon,en spirale
+hélicoïde|Adjectif Nom:hélice,colimaçon,spirale
+hélicon|Nom:saxhorn
+hélicoptère|Nom:giravion,autogire,girodyne
+héligare|Nom:héliport
+héliographie|Nom:héliogravure,photogravure
+héliogravure|Nom:héliographie,photogravure
+héliostat|Nom:cœlostat,sidérostat
+héliotropine|Nom:pipéronal
+héliotropisme|Nom:phototropisme
+héliport|Nom:aéroport,aérodrome,altiport,héligare
+héliporté|Adjectif Verbe:aéroporté,aéromobile
+hélix|Nom:colimaçon,limaçon,escargot
+hellène|Adjectif:grec,hellénique
+hellénique|Adjectif:grec,grecque,hellène
+helléniser|Verbe:gréciser
+hellénisme|Nom:grécité,humanisme,atticisme,classicisme,culture,civilisation,sagesse,sapience,savoir
+hello|Interjection:ohé,salut
+helvète|Adjectif:suisse,confédéré,helvétique
+helvétique|Adjectif:helvète,suisse
+hem|Interjection:hé,hum
+hématémèse|Nom:hémoptysie
+hématie|Nom:érythrocyte,réticulocyte
+hématite|Nom:ferret,limonite
+hématome|Nom:coup,bleu,ecchymose
+hématopoïèse|Nom:érythropoïèse
+hémérocalle|Nom:lis jaune,lis rouge
+hémicrânie|Nom:céphalée,migraine
+hémicycle|Nom:amphithéâtre,arène,cirque,théâtre,carrière,gradins,parlement,chambre,assemblée,convention,représentation
+hémine|Nom:bilirubine,biliverdine
+hémione|Nom:ânesse,onagre,bourrique,zèbre
+hémiplégie|Nom:paralysie
+hémiplégique|Adjectif Nom:paralysé
+hémiptère|?:rhynchote
+hémistiche|Nom:césure,coupure,interruption,repos,coupe,pause
+hémoglobine|Nom:sang,cruor,sérum,race
+hémoptysie|Nom:hématémèse
+hémorragie|Nom:apoplexie,congestion,attaque,saignement,épanchement,perte,effusion
+hémostase|Nom:coagulation
+hep|Interjection:eh,hé,psitt,ohé,pst
+hépatite|Nom:ictère,jaunisse,cholémie
+héraut|Nom:annonciateur,chantre,messager
+herbage|Nom Verbe:champ,glèbe,pré,prairie,pâturage,lopin,enclos,culture,campagne,plantation,herbe,pacage,pâquis,alpage
+herbager|Nom Verbe:éleveur
+herbagère|Nom:éleveuse
+herbe|Nom Verbe:graminée,graminacée,herbage,pâturage,végétation,verdure,gazon,foin,fourrage,herbette,regain,pelouse,pré,prairie,ivraie,chiendent,vertugadin,feuillage,feuille,frondaison
+herbé|Verbe:herbeux,herbu,verdoyant,vert
+herbe aux chantres|?:sisymbre
+herbe-aux-chats|?:valériane
+herbe aux coqs|?:tanaisie,barbotine,herbe aux mites
+herbe aux écrouelles|?:scrofulaire
+herbe aux mites|?:tanaisie,barbotine,herbe aux coqs
+herbe aux perles|?:grémil
+herbe aux poules|?:jusquiame,herbe des chevaux
+herbe aux poux|?:staphisaigre
+herbe de Saint-Benoît|?:benoîte,doucereuse,mielleuse,pateline
+herbe de Saint-Jacques|?:jacobée
+herbe de Saint-Jean|?:armoise,semen-contra
+herbe de Saint-Laurent|?:pouliot,sanicle
+herbe des chevaux|?:jusquiame,herbe aux poules
+herbée|Verbe:herbeuse,herbue,verdoyante,verte
+herbe Saint-Jean|?:gléchome,glécome
+herbe sans couture|?:ophioglosse,langue de serpent
+herbette|Nom:herbe,végétation,verdure,gazon,foin,fourrage,regain,graminée,pelouse,pré,prairie,pâturage
+herbeuse|Adjectif:herbée,herbue,verdoyante,verte
+herbeux|Adjectif:herbé,herbu,verdoyant,vert
+herbicide|Adjectif Nom:biocide,fongicide,pesticide,débroussaillant,défoliant,désherbant,insecticide,raticide
+herbivore|Adjectif:phytophage,ruminant,végétarien,végétalien,frugivore
+herborisé|Adjectif Verbe:arborisé,arborescent,dendritique
+herboriser|Verbe:botaniser
+herbu|Adjectif Nom:herbeux,herbé,verdoyant,vert
+herbue|Adjectif Nom:herbeuse,herbée,verdoyante,verte
+hercule|Nom:colosse,force de la nature,titan,géant,monstre,champion
+herculéen|Adjectif:colossal,gigantesque,monumental,titanesque,immense,énorme,démesuré,formidable,extraordinaire,exagéré,monstrueux,fort,fortin,forteresse,vigoureux,robuste,puissant,ferme,résistant,solide,dur,athlétique,trapu,énergique,trempé,capable,doué,habile,intelligent,invincible
+herculéenne|Adjectif:colossale,forte
+hère|Nom:homme
+héréditaire|Adjectif:atavique,congénital,transmissible,inné,génétique,ancestral,successible,communicable,contagieux
+héréditairement|Adverbe:congénitalement,génétiquement
+hérédité|Nom:atavisme,héritage,génotype,antécédents,ascendance,phénotype,soma,succession,patrimoine,legs,série,suite,enchaînement,filiation,défilé,transmissibilité,contagion,transmission,propagation,cession,communication,circulation,dévolution,passation,diffusion,expansion,dissémination,progression,marche,extension
+hérésiarque|Nom:hérétique,renégat,apostat,relaps,dissident,hétérodoxe,incroyant,mécréant,païen,infidèle,impie
+hérésie|Nom:hétérodoxie,dissidence,schisme,apostasie,sacrilège,déviation,impiété,agnosticisme,athéisme,blasphème,incroyance,irréligion,paganisme,péché,profanation
+hérétique|Adjectif:hérésiarque,renégat,apostat,relaps,dissident,hétérodoxe,incroyant,mécréant,païen,infidèle,impie,irréligieux,sacrilège,impénitent,incrédule,libertin,athée,scandaleux,déloyal,récidiviste,schismatique,séparatiste
+hérissé|Adjectif Verbe:ébouriffé,dépeigné,hirsute,échevelé,rebroussé,garni,entouré,touffu
+hérissement|Nom:frissonnement,horripilation
+hérisser|Verbe:armer,renforcer,cuirasser,fortifier,blinder,barder,ébouriffer,dépeigner,écheveler,horripiler,irriter
+hérisson|Nom:brosse,balai,époussette,frottoir,blaireau,pinceau,saie,veinette,écouvillon,goupillon,égouttoir,clayon,clisse,faisselle,ours,porc-épic,herse,émotteuse,sarrasine,porte-bouteilles,if,séchoir,étuve,sèche-linge
+héritabilité|?:phénotype,transmissibilité
+héritage|Nom:alleu,domaine,continuation,suite,prolongement,continuité,prolongation,reprise,hérédité,atavisme,génotype,antécédents,ascendance,succession,patrimoine,transmission,legs,douaire,espérances,dévolution,hoirie,bien,possession,fortune,apanage,série,enchaînement,filiation,défilé,testament,don,volonté
+hériter|Verbe:recevoir,échoir,recueillir,capter,penser,succéder,remplacer,continuer
+héritier|Adjectif Nom:aîné,premier-né,disciple,élève,écolier,adepte,catéchumène,tenant,partisan,parent,successeur,descendant,bénéficiaire,légataire,hoir,propriétaire,possesseur,possédant,actionnaire,acquéreur,continuateur,remplaçant,dauphin,épigone
+héritière|Adjectif Nom:parente,descendante,bénéficiaire,légataire
+hermaphrodite|Adjectif Nom:androgyne,bisexué,monoïque
+herméneutique|Adjectif Nom:exégèse,commentaire,interprétation,discussion,explication,critique,glose,paraphrase,translation
+herméticité|Nom:étanchéité
+hermétique|Adjectif:alchimique,magique,ésotérique,occulte,initiatique,mystérieux,sibyllin,énigmatique,abscons,impénétrable,secret,étanche,imperméable,sec,isolé,assèche,boit,inconnaissable,incompréhensible,inintelligible,discret,confidentiel,caché,mystère,arcane,énigme,recette,obscur,prophétique,inspiré,confus
+hermétisme|Nom:alchimie,gnose,occultisme,magie,astrologie,ésotérisme
+hermétiste|?:occultiste
+hermine|Nom:fourrure,poil,toison,pelage,pelleterie,peau,pelisse,manteau,étole,parement,manchon,roselet,martre,pékan
+herminette|Nom:hachette
+hernie|Nom:évagination,invagination,prolapsus,étranglement,éventration,descente,procidence
+héroïne|Nom:femme,dame,épouse,mère,sœur,demoiselle,fille,matrone,ménagère,sirène,déesse,nymphe,égérie,géante,personnage,phénomène
+héroïnomane|Adjectif Nom:toxicomane,drogué,intoxiqué,opiomane,morphinomane,cocaïnomane,éthéromane,alcoolique
+héroïque|Adjectif:courageux,brave,valeureux,crâne,intrépide,vaillant,résolu,éprouvé,décidé,aguerri,indomptable,audacieux,téméraire,épique,homérique,lyrique,chevaleresque,mémorable,noble,sublime,stoïcien,austère,dur,ferme,stoïque,impassible,impavide,inébranlable,stoïcienne,courageuse,dure
+héroïquement|Adverbe:courageusement,stoïquement,inébranlablement
+héroïsme|Nom:courage,bravoure,résolution,cran,sang-froid,énergie,vaillance,valeur,crânerie,fermeté,hardiesse,intrépidité,témérité,sacrifice,grandeur
+héros|Nom:brave,demi-dieu,preux,surhomme,géant,protagoniste,acteur,instigateur,animateur,meneur
+herpe|Nom:épave,ruine,débris
+hersage|Nom:ameublissement,amendement,bêchage,sarclage,binage,labour
+herse|Nom Verbe:émotteuse,hérisson,sarrasine
+herser|Verbe:ameublir,bêcher,sarcler,biner,labourer,amender,émotter,rouler
+hésitant|Adjectif Nom Verbe:ballotté,tiraillé,indécis,chancelant,branlant,faible,incertain,oscillant,trébuchant,vacillant,confus,craintif,désorienté,douteux,embarrassé,empêché,flottant,fluctuant,irrésolu,perplexe,timoré,aboulique,ondoyant,fuyant,flou,indéterminé,imprécis,vague,interrogatif,réticent,circonspect,réservé
+hésitation|Nom:atermoiement,ajournement,délai,remise,retard,tergiversation,faux-fuyant,flottement,incertitude,indécision,doute,balancement,embarras,errements,tâtonnement,réticence,scrupule,résistance,indétermination,imprécision,irrésolution,perplexité,louvoiement,détour,manœuvre,honte,pudeur,appréhension,minutie,égard,délicatesse,vacillation,tremblement
+hésiter|Verbe:barguigner,délibérer,douter,balancer,tergiverser,flotter,atermoyer,attendre,osciller,tâtonner,toucher
+hétaïre|Nom:courtisane,flatteuse,mondaine
+hétéroclite|Adjectif:composite,mêlé,mixte,hétérogène,mâtiné,impur,différent,distinct,autre,dissemblable,divergent,contraire,contradictoire,singulier,étrange,discordant,disparate,changé,méconnaissable,divers,bigarré,irrégulier,mélangé,varié,bariolé,diversifié,modifié
+hétéroclites|Adjectif:différentes,distinctes,autres,dissemblables,divergentes,contraires,contradictoires,hétérogènes,singulières,étranges,discordantes,disparates,changées,méconnaissables,plusieurs,différents,distincts,divergents,singuliers,discordants,changés
+hétérodoxe|Adjectif Nom:déviationniste,dissident,hérétique,hérésiarque,renégat,apostat,relaps,incroyant,mécréant,païen,infidèle,impie,non-conformiste,indépendant,individualiste,contestataire,original
+hétérodoxie|Nom:déviationnisme,dissidence,hérésie,schisme,apostasie,sacrilège,déviation
+hétérogamie|Nom:anisogamie
+hétérogène|Adjectif:allogène,étranger,composite,mêlé,mixte,hétéroclite,mâtiné,impur,différent,distinct,autre,dissemblable,divergent,contraire,contradictoire,singulier,étrange,discordant,disparate,changé,méconnaissable,irrégulier,bigarré,mélangé,divers
+hétérogénéité|Nom:bigarrure,bariolage,mélange,variété,disparité,dissimilitude,dissemblance,différence
+hétérogènes|Adjectif:différentes,distinctes,autres,dissemblables,divergentes,contraires,contradictoires,singulières,étranges,discordantes,disparates,hétéroclites,changées,méconnaissables,plusieurs,différents,distincts,divergents,singuliers,discordants,changés
+hétérogenèse|?:mutation
+hétérogreffe|Nom:hétéroplastie,xénogreffe
+hétéromorphe|Adjectif:diversiforme
+hétéromorphisme|Nom:dimorphisme
+hétéroplastie|?:hétérogreffe
+hétéroptère|?:rhynchote
+hétéroside|Nom:glucoside,holoside
+hêtre|Nom:fayard
+heu|Interjection Nom:euh
+heur|Nom:bonheur,chance,plaisir
+heure|Nom:durée,moment,temps,plombe
+heureuse|Adjectif Nom:bienheureuse,sainte,chanceuse,bonne
+heureusement|Adverbe:avantageusement,favorablement,bien
+heureux|Adjectif Nom:aise,facilité,naturel,désinvolture,souplesse,grâce,toilettes,cabinet,latrines,content,bénéfique,avantageux,bienfaisant,favorable,salutaire,bienheureux,saint,chanceux,aventureux,hasardeux,incertain,risqué,comblé,satisfait,ravi,enchanté,radieux,réjoui,gai,joyeux,rassasié,épicurien,sensuel,voluptueux,hédoniste,exquis,charmant,propice,convenable,opportun
+heurt|Nom:affrontement,attaque,rencontre,combat,lutte,choc,bousculade,accrochage,désordre,chahut,remous,secousse,cognement,collision,accident,télescopage,coup,brutalité,atteinte,violence,horion,tape,gifle,soufflet,calotte,claque,chiquenaude,pichenette,entrechoquement,gnon,impact,but,bruit,conséquence,effet,retentissement,percussion,impulsion,saccade,soubresaut
+heurté|Adjectif Verbe:haché,saccadé,discontinu,trépidant,spasmodique,irrégulier,convulsif,agité
+heurter|Verbe:achopper,buter,coincer,arrêter,choquer,offusquer,froisser,blesser,scandaliser,offenser,vexer,déplaire,effaroucher,rebuter,indigner,contrarier,cogner,frapper,battre,rosser,coudoyer,côtoyer,emboutir,défoncer,démolir,caramboler,entrechoquer,taper,brutaliser,assener,porter,toucher,donner,marteler,tambouriner,atteindre,percuter,tamponner,télescoper,casser
+heurtoir|Nom:butoir,butée,limite,marteau,amortisseur
+hexacoralliaire|Nom:madrépore
+hexagonal|Adjectif:français,gaulois,tricolore,métropolitain
+hexapode|Adjectif:insecte
+hiatus|Nom:cacophonie,espace,interruption,arrêt,coupure,discontinuité,cessation,pause,suspension,halte,entracte,rupture,relâche,vacance,chômage,interstice,intervalle,fente,méat,jour
+hibernal|Adjectif:hiémal,hivernal
+hibernation|Nom:dormance,hivernage,hiver
+hibernaux|Adjectif:hiémaux,hivernaux
+hibiscus|Nom:althæa,ketmie
+hibou|Nom:hulotte,chat-huant,chevêche,chouette,effraie,strix
+hic|Nom:os,difficulté
+hickory|Nom:pacanier
+hidalgo|Nom:noble,seigneur
+hideur|Nom:laideur,horreur
+hideuse|Adjectif:laide,repoussante,affreuse,atroce,horrible,ignoble,répugnante,abominable,vilaine,disgracieuse,déplaisante,désagréable,inesthétique,inélégante,dégoûtante
+hideusement|Adverbe:affreusement
+hideux|Adjectif:laid,repoussant,affreux,atroce,horrible,ignoble,répugnant,abominable,effroyable,épouvantable,exécrable,monstrueux,infâme,dégoûtant,effrayant,révoltant,intolérable,vilain,disgracieux,déplaisant,désagréable,inesthétique,inélégant,enlaidi,difforme,abject,honteux,vil,bas,immoral,monstre,horreur,épouvantail,poussant,retardant,refusant,mauvais,sale,incommode
+hie|Nom:dame,dameuse,demoiselle,paveuse,hilaire,hiémal,hiémaux,hier,hiérarchie,hiérarchique,hiérarchisation,hiérarchiser,hiérarque,hiératique,pilon,broyeur,marteau
+hiémal|Adjectif:hibernal,hivernal,hilaire,hie,hiémaux,hier,hiérarchie,hiérarchique,hiérarchisation,hiérarchiser,hiérarque,hiératique
+hiémaux|Adjectif:hibernaux,hivernaux,hilaire,hie,hiémal,hier,hiérarchie,hiérarchique,hiérarchisation,hiérarchiser,hiérarque,hiératique
+hier|Adverbe Nom:naguère,récemment,jadis,hilaire,hie,hiémal,hiémaux,hiérarchie,hiérarchique,hiérarchisation,hiérarchiser,hiérarque,hiératique,autrefois,anciennement,antan,voyant,criard,éclatant,outrancier,indiscret,provocateur
+hiérarchie|Nom:classification,taxinomie,zootaxie,classement,grade,degré,échelon,promotion,diplôme,fonction,échelle,filière,hilaire,hie,hiémal,hiémaux,hier,hiérarchique,hiérarchisation,hiérarchiser,hiérarque,hiératique
+hiérarchique|Adjectif:échelonné,ordonné,structuré,hilaire,hie,hiémal,hiémaux,hier,hiérarchie,hiérarchisation,hiérarchiser,hiérarque,hiératique
+hiérarchisation|Nom:classement,ordre,rangement,classification,arrangement,répartition,tri,triage,nomenclature,ordonnancement,structuration,hilaire,hie,hiémal,hiémaux,hier,hiérarchie,hiérarchique,hiérarchiser,hiérarque,hiératique
+hiérarchiser|Verbe:agencer,classer,distribuer,échelonner,étager,graduer,ordonner,organiser,structurer,subordonner,hilaire,hie,hiémal,hiémaux,hier,hiérarchie,hiérarchique,hiérarchisation,hiérarque,hiératique
+hiérarque|Nom:cacique,hilaire,hie,hiémal,hiémaux,hier,hiérarchie,hiérarchique,hiérarchisation,hiérarchiser,hiératique
+hiératique|Adjectif Nom:sacré,solennel,figé,hilaire,hie,hiémal,hiémaux,hier,hiérarchie,hiérarchique,hiérarchisation,hiérarchiser,hiérarque,liturgique,cultuel
+hiératisme|Nom:immobilité,solennité
+hiéroglyphe|Nom:écriture,graphisme,manuscrit,autographe,grimoire,écrit,calligraphie,caractères,idéogramme,cryptogramme,sténographie
+hiéroglyphique|Adjectif:indéchiffrable,sibyllin
+hi-fi|Adjectif Nom:haute-fidélité
+higoumène|?:abbé,supérieur
+hi-han|Nom:braiment
+hilaire|Adjectif:hie,hiémal,hiémaux,hier,hiérarchie,hiérarchique,hiérarchisation,hiérarchiser,hiérarque,hiératique
+hilarant|Adjectif:amusant,plaisant,divertissant,distrayant,drôle,désopilant,réjouissant,comique,spirituel,joyeux
+hilare|Adjectif:gai,rigolard,réjoui
+hilarité|Nom:gaieté,alacrité,allégresse,contentement,joie,liesse,enjouement,jubilation,entrain,exultation,jovialité,amusement,plaisanterie,rire,rigoler,glousser,plaisanter,jouer,ignorer,éclat,risée,sourire
+hindi|Adjectif Nom:hindoustani
+hindou|Adjectif Nom:hindouiste,indien
+hindoue|Adjectif Nom:indienne
+hindouisme|Nom:brahmanisme
+hindouiste|Adjectif Nom:hindou
+hindoustani|Adjectif:hindi
+hinterland|Nom:arrière-pays
+hippie|Adjectif:beatnik,baba cool,anticonformiste,freak
+hippique|Adjectif:équestre,équin
+hippisme|Nom:équitation
+hippodrome|Nom:champ de courses,cirque
+hippogriffe|Nom:griffon
+hippophaé|?:argousier
+hippophagique|Adjectif:chevalin
+hippopotamesque|Adjectif:éléphantesque,énorme,monstrueux,gigantesque
+hirondeau|Nom:hirondelle,martinet,sterne
+hirondelle|Nom:aronde,hirondeau,martinet,sterne,fouet,marteau
+hirondelle de mer|?:sterne
+hirondelle des marais|?:glaréole,perdrix de mer
+hirsute|Adjectif Nom:bourru,bougon,acariâtre,rude,brusque,rustre,rustaud,grincheux,grognon,revêche,rébarbatif,grossier,cavalier,broussailleuse,échevelée,ébouriffée,broussailleux,ébouriffé,dépeigné,échevelé,hérissé,rebroussé,garni,entouré,touffu
+hirsutisme|Nom:pilosisme,virilisation
+hispanique|Adjectif:espagnol,ibérique,portugais,lusitanien
+hisser|Verbe:arborer,afficher,planter,envoyer,guinder,lever
+histoire|Nom:anecdote,écho,fait,événement,récit,conte,fable,fiction,nouvelle,légende,roman,feuilleton,série,dramatique,rubrique,article,critique,film,annales,aventure,intrigue,chronique,invention
+histoires|Nom:annales,chroniques,commentaires,documents,recueils,revues
+histologie|Nom:biologie,génétique,cytologie
+histologique|Adjectif:cytologique
+historicité|Nom:authenticité
+historien|Nom:annaliste,mémorialiste,chroniqueur,écrivain,auteur,romancier,félibre,grammairien,librettiste,biographe,pamphlétaire,commentateur,exégète,glossateur,scoliaste,journaliste,historiographe,archéologue,paléographe,archiviste
+historienne|Nom:annaliste,chroniqueuse,historiographe,biographe,mémorialiste,archéologue,paléographe,archiviste
+historier|Verbe:enjoliver
+historiette|Nom:anecdote
+historiographe|Nom:historien,annaliste,chroniqueur,biographe,mémorialiste,archéologue,paléographe,archiviste,historienne,chroniqueuse
+historique|Adjectif Nom:diachronique,évolutif,fameux,célèbre,illustre,renommé,réputé,glorieux,mémorable,insigne,marquant,extraordinaire,inoubliable,vrai,connu,réel,frappant,grandiose,saillant,véridique,véritable,exact,authentique,incontestable,avéré,juste,certain,sûr,fidèle,loyal
+historiquement|Adverbe:chronologiquement,temporellement
+historisme|Nom:relativisme
+histrion|Nom:acteur,comédien,interprète,vedette,star,protagoniste,baladin,figurant,artiste,comparse,acrobate,bateleur,bouffon,clown,danseur,paillasse,saltimbanque,cabotin
+hitlérien|Adjectif Nom:national-socialiste
+hitlérienne|Adjectif Nom:national-socialiste
+hit-parade|Nom:box-office,palmarès
+hiver|Nom:hibernation
+hivernage|Nom:hibernation,dormance
+hivernal|Adjectif:glacial,froid,glacé,polaire,hiémal,hibernal
+hivernaux|Adjectif:glaciaux,froids,glacés,polaires,hiémaux,hibernaux
+hiverner|Verbe:migrer
+ho|Interjection:oh,hé,holà,doucement
+hobby|Nom:loisir,passe-temps,passion
+hobereau|Nom:aristocrate,noble,grand,seigneur,patricien,gentilhomme,altesse,prince,chevalier,cavalier,faucon,crécerelle,épervier,gerfaut,rapace,émouchet,émerillon,lanier,junker,sieur,sire,suzerain,souverain,maître,châtelain,paladin
+hocco|Nom:coq indien
+hochant|Verbe:branlant,instable,chancelant,tremblant,vacillant
+hochement|Nom:branlement,nutation,secouement,cahot,secousse
+hochequeue|Nom:bergeronnette,lavandière
+hocher|Verbe:agiter,remuer,secouer,ballotter,ébranler,cahoter,bousculer,harceler
+hochet|Nom:gadget,babiole,bricole,frivolité,colifichet
+hoir|Nom:héritier
+hoirie|Nom:héritage
+holà|Interjection Nom:ho,oh,hé,doucement
+holding|Nom:consortium,cartel,trust,société,association,omnium,handicap,compagnie,pool,humanité,ordre,civilisation
+hold-up|Nom:braquage
+hollandais|Adjectif Nom:batave,néerlandais
+hollandaise|Adjectif Nom:néerlandaise,batave
+hollande|Nom:édam,gouda,mimolette
+holocauste|Nom:génocide,ethnocide,sacrifice,massacre,carnage,hécatombe,tuerie,extermination,dévouement,abnégation,abandon,privation,renoncement,offrande,immolation,propitiation
+holoside|Nom:glucoside,hétéroside
+holothurie|Nom:concombre de mer,tripang
+homard de Norvège|?:langoustine,gambas,scampi
+home|Nom:foyer,maison,domicile,habitation,logement,toit,logis,résidence,demeure,gîte,habitacle,appartement,nid
+homélie|Nom:discours,propos,conférence,déclaration,allocution,adresse,harangue,causerie,message,plaidoyer,plaidoirie,prédication,sermon,prêche,prône,remontrance,réprimande,exhortation,leçon,catéchisme
+homéopathique|Adjectif:infinitésimal
+homérique|Adjectif:épique,lyrique,héroïque,chevaleresque,courageux,audacieux,mémorable,noble,sublime,valeureux
+homicide|Adjectif Nom:assassin,meurtrier,tueur,criminel,égorgeur,éventreur,parricide,infanticide,fratricide,régicide,crime,forfait,délit,infraction,mal,faute,assassinat,péché,monstruosité,infamie,atrocité,meurtre,égorgement,exécution,génocide,matricide
+hominidé|Nom:anthropopithèque,hominien,pithécanthrope,homme,humain,être,créature,personne,humanité,mortel,prochain,particulier,quidam,semblable,autrui
+hominien|Nom:hominidé,anthropopithèque,pithécanthrope,homme,humain,être,créature,personne,humanité,mortel,prochain,particulier,quidam,semblable,autrui,primate,simien,singe
+hominisation|Nom:anthropogénie
+hominoïde|?:anthropoïde,humanoïde,automate
+hommage|Nom:vénération,témoignage,culte,adoration,piété,tribut
+hommasse|Adjectif:masculin
+homme|Nom:bonhomme,aimable,altruiste,bon,bonasse,brave,débonnaire,serviable,gars,type,créature,personne,femme,être,individu,personnalité,âme,entité,exister,subsister,vivre,gonze,zigue,hère,hominien,humain,hominidé,humanité,mortel,prochain,particulier,quidam,semblable,autrui,unité,individualité,échantillon,spécimen,mâle,géniteur
+homme à tout faire|?:factotum,intendant
+homme bleu|?:touareg,berbère,nomade
+homme de lettres|?:gendelettre,femme de lettres,écrivain
+homme-grenouille|Nom:plongeur
+hommes|Nom:bonshommes,types,êtres,créatures,personnes,individus,personnalités,âmes,entités,gens,foule,monde,nation,public
+homochromie|Nom:mimétisme
+homogamie|?:isogamie,dioïque
+homogène|Adjectif:cohérent,adhérent,logique,rationnel,ordonné,harmonieux,régulier,similaire
+homogénéisateur|Adjectif Nom:mélangeur
+homogénéisation|Nom:harmonisation,régulation
+homogénéiser|Verbe:harmoniser
+homogénéité|Nom:cohérence,cohésion,adhérence,agrégation,connexion,consistance,harmonie,solidité,aplomb,assiette,équilibre,stabilité,compacité,fixité
+homographe|Adjectif Nom:allophone,homonyme,homophone
+homographie|Nom:homonymie,homophonie
+homogreffe|Nom:autogreffe,autoplastie,isogreffe
+homologation|Nom:entérinement,acceptation,confirmation,enregistrement,ratification,approbation,authentification,autorisation,décision,officialisation,sanction,validation,signature,titularisation,installation,nomination,affectation
+homologie|Nom:ressemblance,rapport,analogie,correspondance,similitude,relation,connexion
+homologue|Adjectif Nom Verbe:analogue,semblable,pareil,similaire,équivalent,égal,identique,comparable,proche,ressemblant,concordant,conforme,congénère
+homologué|Adjectif:entériné,ratifié,validé,sanctionné,reconnu,approuvé,confirmé,qualifié,compétent,expérimenté,autorisé,diplômé,désigné,titularisé,installé,officialisé,nommé,affecté
+homologuer|Verbe:confirmer,réaffirmer,certifier,assurer,affermir,répéter,garantir,attester,corroborer,légaliser,valider,entériner,ratifier,enregistrer,sanctionner,reconnaître,approuver,titulariser,installer,officialiser,nommer,affecter
+homonyme|Adjectif Nom:homographe,homophone,nom,patronyme,dénomination,appellation,désignation,marque,substantif,surnom,sobriquet,pseudonyme,paronyme
+homonymie|Nom:homographie,homophonie
+homophile|?:homosexuel,inverti
+homophone|Adjectif:homonyme,homographe
+homophonie|Nom:homonymie,homographie
+homosexuel|Adjectif Nom:homophile,inverti
+hongre|Adjectif Nom Verbe:castré
+hongrois|Adjectif Nom:magyar
+hongroise|Adjectif Nom:magyare
+hongroyer|Verbe:corroyer,apprêter,raboter
+honnête|Adjectif:avouable,honorable,décent,convenable,bienséant,agréable,congru,correct,délicat,poli,consciencieux,scrupuleux,attentif,tatillon,assidu,méticuleux,travailleur,responsable,obstiné,exact,digne,méritant,respectable,sérieux,noble,juste,louable,vertueux,méritoire,grave,distant,fier,franc,droit,loyal,direct,sincère,ouvert,cordial,spontané
+honnêtement|Adverbe:dignement,honorablement,noblement,gravement,justement,loyalement,passablement,correctement,régulièrement,sportivement,moralement,vertueusement,psychologiquement
+honnêtes|Adjectif:loyaux,fidèles,corrects,probes,droits
+honnêteté|Nom:correction,punition,rature,droiture,intégrité,probité,incorruptibilité,moralité,improbité,honorabilité,pourvoir,loyauté,rectitude,rigueur,fermeté,logique,justice
+honneur|Nom:dignité,distinction,élégance,classe,panache,tenue,éclat,éducation,décence,fierté,grandeur,ampleur,élévation,étendue,excellence,force,gloire,immensité,importance,mérite,puissance,stature,taille,estime,respect,réputation,vertu,valeur,qualité,avantage
+honneurs|Nom:gloire,célébrité,renom,lauriers,éclat,immortalité,popularité,illustration,notoriété,retentissement,engouement,vogue,glorification
+honni|Verbe:vilipendé,bafoué,injurié
+honnir|Verbe:abhorrer,abominer,détester,exécrer,haïr,mépriser,conspuer,huer,manifester,siffler,bafouer,maudire,répudier,vilipender,vomir,injurier
+honorabilité|Nom:honnêteté,respectabilité,prestige
+honorable|Adjectif:avouable,honnête,décent,convenable,digne,méritant,respectable,sérieux,noble,juste,louable,vertueux,méritoire,grave,distant,fier,droit,intègre,loyal,probe,irréprochable,incorruptible,correct,impeccable,scrupuleux,délicat,corrompu,stipendié,honoré,flatté,estimé,honorifique,flatteur,estimable,considéré,vénérable,prestigieux,auguste,sacré
+honorablement|Adverbe:dignement,honnêtement,noblement,gravement,justement,bien
+honoraire|Adjectif:honorifique
+honoraires|Adjectif Nom:émolument,rémunération,paie,salaire,appointements,traitement,cachet,rétribution,indemnité,vacation,revenu,gain,émoluments,paye,solde,payement,gages,accueil,thérapeutique
+honoré|Adjectif Nom Verbe:flatté,estimé,honorable
+honorer|Verbe:adorer,glorifier,idolâtrer,aimer,déifier,sacraliser,vénérer,respecter,révérer,exalter,fêter,célébrer,accueillir,arroser,commémorer,consacrer,festoyer,gratifier,allouer,accorder,doter,récompenser,douer,favoriser,nantir,pourvoir,encenser,saluer,estimer,suivre,conserver
+honorifique|Adjectif:honoraire,flatteur,honorable
+honte|Nom:abjection,bassesse,vilenie,avilissement,déshonneur,ignominie,infamie,déchéance,souillure,turpitude,flétrissure,opprobre,indignité,dégradation,humiliation,affront,remords,repentir,regret,mortification,vexation,abaissement,aplatissement,confusion,avanie,scandale,éclat,esclandre,désordre,indignation,tapage,scrupule,doute,hésitation,indécision,pudeur,appréhension,minutie,égard,délicatesse
+honteuse|Adjectif:avilissante,confuse
+honteusement|Adverbe:bassement,scandaleusement,ignominieusement,indignement,ignoblement,ridiculement,grotesquement,vilainement,méchamment
+honteux|Adjectif:abject,avili,bas,ignoble,ignominieux,infâme,sordide,sale,ordurier,vil,embarrassé,troublé,confus,penaud,indécis,inquiet,gêné,désorienté,interdit,perplexe,emprunté,contraint,empoté,avilissant,humiliant,mortifiant,dégradant,vexant,abaissant,écrasant,blessant,immoral,amoral,déréglé,corrompu,débauché,dépravé,vicieux,impur,cynique
+hooligan|Nom:casseur,vandale,houligan
+hooliganisme|?:vandalisme
+hop|Interjection:houp
+hôpital|Nom:ambulance,infirmerie,secours,antenne,clinique,dispensaire,hospice,asile,maternité,sanatorium,hosto,préventorium,solarium
+hôpitaux|Nom:hospices,asiles,dispensaires,infirmeries,cliniques,maternités,sanatoriums
+hoquet|Nom:éructation,exhalaison,nausée,renvoi,rot
+hoqueter|Verbe:éructer,roter
+hoqueton|Nom:casaque
+horaire|Adjectif Nom:emploi du temps,guide,indicateur,planning,programme
+horde|Nom:clan,tribu,caste,coterie,parti,peuplade,troupe,ethnie,peuple,groupe,race,famille
+horion|Nom:coup,choc,heurt,brutalité,atteinte,violence,tape,gifle,soufflet,calotte,claque,chiquenaude,pichenette
+horizon|Nom:distance,étendue,champ,panorama,paysage,vue,perspective,lointain,espacé,écarté,détourné,reculé,arrière-plan
+horizontal|Adjectif:plan,plat,transversal,latéral,longitudinal,fléchi,oblique
+horizontalement|Adverbe:à plat
+horizontalité|Nom:planéité
+horizontaux|Adjectif:plans,plats,transversaux,latéraux,longitudinaux,fléchis,obliques
+horloge|Nom:clepsydre,coucou,avion,pendule,carillon,sablier,jaquemart,comtoise,balancier,pendulette,cadran
+horloger|Adjectif Nom:bijoutier,orfèvre,joaillier
+horlogère|Adjectif Nom:bijoutière,orfèvre,joaillière
+horlogerie|Nom:bijouterie,joaillerie,orfèvrerie
+hormis|Preposition:excepté,sauf,fors,sinon,hors,sans,rien
+hormonal|Adjectif:glandulaire,glanduleux
+hormone|Nom Verbe:glande
+horodaté|Adjectif Verbe:daté
+horodateur|Adjectif:dateur,pointeuse
+horoscope|Nom:astrologie,prédiction
+horreur|Nom:abomination,atrocité,barbarie,sauvagerie,détestation,aversion,exécration,épouvante,frayeur,effroi,terreur,peur,panique,affolement,appréhension,angoisse,affres,consternation,répulsion,saisissement,répugnance,haine,phobie,laid,affreux,hideux,abominable,vilain,disgracieux,déplaisant,désagréable,inesthétique,inélégant,repoussant,répugnant,enlaidi,difforme,monstrueux,abject,honteux
+horrible|Adjectif:abominable,détestable,ignoble,atroce,exécrable,effrayant,insupportable,déplorable,haïssable,affreux,effroyable,terrible,monstrueux,épouvantable,cruel,mercenaire,reître,douloureux,odieux,intolérable,repoussant,méprisable,dégoûtant,écœurant,répugnant,maudit,dantesque,terrifiant,tragique,catastrophique,infernal,hideuse,laide,repoussante,affreuse,répugnante,hideux,laid,infâme,révoltant
+horriblement|Adverbe:abominablement,affreusement,effroyablement,atrocement,ignoblement,monstrueusement,extrêmement
+horrifiant|Adjectif Verbe:terrible
+horrifié|Verbe:épouvanté,effrayé,paniqué,affolé,alarmé,angoissé,apeuré,atterré,consterné,effaré,inquiété,stupéfié,terrifié,terrorisé
+horrifier|Verbe:épouvanter,affoler,alarmer,angoisser,apeurer,atterrer,consterner,effarer,effrayer,inquiéter,stupéfier,terrifier,terroriser
+horripilant|Adjectif:agaçant,crispant
+horripilation|Nom:hérissement,frissonnement
+horripiler|Verbe:hérisser,irriter,agacer,impatienter,contrarier,énerver,exaspérer,ennuyer,crisper,lasser
+hors|Adverbe Preposition:hormis,sauf,fors,excepté,indemne,rescapé,sauvé,intact
+horsain|Nom:étranger
+hors champ|?:off,en marge
+hors circuit|?:out,dépassé
+hors cycle|?:acyclique,apériodique,aléatoire,modelé
+hors de saison|?:saison,moment,époque,ère,période,cycle,temps,âge,de saison
+horse-power|Nom:cheval-vapeur
+hors-la-loi|Nom:clandestin,caché,secret,subreptice,résistant,illégal,desperado,outlaw,bandit
+hors normes|?:atypique,anomal,exceptionnel,inhabituel,irrégulier
+hors pair|?:inégalé
+hors-texte|Nom:tiré à part
+horticulteur|Nom:agriculteur,cultivateur,éleveur,planteur,maraîcher,arboriculteur,laboureur,paysan,fermier,métayer,pépiniériste,sylviculteur,fleuriste,jardinier,bouquetière,primeuriste
+horticultrice|?:jardinière,fleuriste,maraîchère,agricultrice
+horticulture|Nom:arboriculture,sylviculture,agrumiculture,jardinage,maraîchage
+hosanna|Nom:alléluia,hymne
+hospice|Nom:asile,abri,hôpital,dispensaire,infirmerie,clinique,maternité,sanatorium
+hospices|Nom:hôpitaux,asiles,dispensaires,infirmeries,cliniques,maternités,sanatoriums
+hospitalier|Adjectif:accueillant,ouvert,affable,amène,aimable,accort,avenant,abordable,gracieux,charitable,empressé,généreux,sympathique
+hospitalière|Adjectif Nom:accueillante,affable,aimable,amène,avenante,charitable,empressée,généreuse,ouverte,sympathique
+hospitalité|Nom:accueil,réception,asile,logement,abri,hébergement
+hostellerie|Nom:hôtellerie,auberge
+hostie|Nom:eucharistie,consubstantiation,sacrement,impanation,cène,communion,oublie,patène,plaisir
+hostile|Adjectif:adverse,antagonique,défavorable,opposé,inamical,malveillant,menaçant,haineux,rancunier,aigre,désobligeant,agressif,malintentionné,méchant,venimeux,vipérin,prévenu,rancuneux,vindicatif
+hostilement|Adverbe:défavorablement,contrairement,haineusement
+hostiles|Adjectif:inamicaux,défavorables,agressifs
+hostilité|Nom:guerre,belligérance,conflagration,conflit,campagne,combat,expédition,guérilla,lutte,bataille,opération,engagement,incursion,haine,animosité,aversion,antagonisme,antipathie,détestation,exécration,ressentiment,rancœur,inimitié,malveillance,sabotage,rancune,amertume
+hosto|Nom:hôpital
+hôte|Nom:amphitryon,maître,commensal,convive,invité,habitant,locataire,propriétaire,occupant,résidant,logeur,hôtelier,visiteur,représentant,voyageur
+hôtel|Nom:auberge,taverne,guinguette,restaurant,pension,palace,hôtellerie,cabaret,gargote,boui-boui,motel,relais,halte,poste,arrêt,étape,commutateur
+hôtel de ville|?:mairie,municipalité
+hôtelier|Adjectif Nom:aubergiste,restaurateur,cabaretier,tavernier,gargotier,logeur,hôte
+hôtelière|Adjectif Nom:aubergiste,logeuse,hôtesse
+hôtellerie|Nom:auberge,taverne,guinguette,hôtel,restaurant,pension,palace,cabaret,hostellerie,restauration,renaissance,réhabilitation
+hôtesse|Nom:geisha,ghesha,amphitryon,invitée,logeuse,hôtelière,réceptionniste,réceptionnaire
+hotte|Nom Verbe:benne,comporte,panier,récipient,chariot,wagonnet,banne,berline,panière,paneton,corbeille,cabas,bourriche,couffin
+houache|Nom:sillage
+houe|Nom Verbe:bêche,binette,pelle,grattoir,sarclette,sarcloir,bineuse,déchaussoir,fossoir,tranche,pioche,pic,piolet
+houille|Nom:alysse,charbon,anthracite,boulet,poussier,briquette
+houiller|Adjectif:carbonifère
+houillère|Adjectif Nom:charbonnage,carbonifère
+houka|Nom:narguilé,pipe à eau,pipe,calumet,chibouk
+houle|Nom:roulis,tangage,vague,tempête,orage,bourrasque,ouragan,trombe,tornade,cyclone,typhon,grain,tourmente,balancement,oscillation,ondulation,secouement,indéfini,indéterminé,flou,confus,imprécis,incertain,nébuleux,obscur,abstrait,vaporeux,lame,onde,vaguelette,ressac,rouleau
+houlette|Nom:bâton,pedum
+houleuse|Adjectif:agitée,troublée,orageuse,tumultueuse,violente
+houleux|Adjectif:troublé,orageux,tumultueux,agité,trouble,mouvementé
+houligan|?:hooligan,vandale
+houp|Interjection:hop
+houppe|Nom:aigrette,huppe,houppette,pompon,touffe,toupet,perruque,mèche,crinière,épi,toupillon
+houppelande|Nom:caftan,cape,pelisse,fourrure,paletot
+houppette|Nom:houppe,aigrette,huppe,pompon,touffe
+hourdage|Nom:hourdis
+hourder|Verbe:maçonner
+hourdis|Nom Verbe:aggloméré,préfabriqué,panneau,agglomérat,hourdage
+hourra|Nom:acclamation,ovation,applaudissement,bravo,transport,délire,vivat,ban,youpi
+hourvari|Nom:tapage
+houseau|Nom:contremaître,agent de maîtrise,guêtre,jambière,cnémide,leggins
+houseaux|Nom:guêtres,jambières,leggins,leggings
+houspiller|Verbe:brutaliser,battre,brusquer,cogner,corriger,frapper,malmener,maltraiter,molester,rosser,rudoyer,taper,tourmenter,harceler,assaillir,poursuivre,aiguillonner,talonner,presser,agacer,tarabuster,ennuyer,embêter,asticoter,critiquer,quereller,réprimander,disputer,chamailler,batailler,chicaner,gourmander,gronder,tancer,admonester,chapitrer,reprocher,sermonner,attraper,rabrouer
+houssaie|Nom:houssière
+housse|Nom Verbe:couverture,toiture,toit,couvercle,capote,banne,bâche,plaid,édredon,caparaçon,protection,enveloppe,contenant,étui,fourreau,gaine,écrin,emballage,cosse,gousse,bogue,écaille,carapace,gangue,fourre,taie,garnit,enfonce
+houssière|?:houssaie
+houssine|Nom:baguette,verge,bâton,canne,badine,cravache,jonc,stick
+houssoir|Nom:plumeau,balai,balayette,plumet
+hovercraft|Nom:aéroglisseur,hydroglisseur,naviplane,aérotrain
+huard|Nom:huart,plongeon,pygargue,saut
+huart|Nom:huard,plongeon,pygargue
+hublot|Nom:fenêtre,jour,ouverture,baie,croisée,lucarne,vasistas,tabatière,lunette,soupirail,judas,guichet,sabord
+huche|Nom Verbe:bahut,coffre,maie,armoire,buffet,dressoir,vaisselier,pétrin,embarras
+huchet|Nom:cornet,cor,sifflet,appeau,pipeau,signal
+hue|Interjection Verbe:à droite
+huée|Nom Verbe:bruit,cri,tollé,quolibet,pointe,pique,plaisanterie,raillerie,apostrophe
+huer|Verbe:conspuer,manifester,honnir,siffler,bafouer,crier,hurler,brailler,beugler,criailler,invectiver,bramer,rugir,mugir,glapir,croasser,vagir,proclamer,vilipender,hululer,ululer
+huguenot|Adjectif Nom:protestant,calviniste,luthérien,anglican,baptiste,évangéliste,méthodiste,piétiste,presbytérien,quaker,affirmant
+huilage|Nom:graissage,onction,lubrification
+huilant|Verbe:lubrifiant,huile,vaseline,graisse,talc,cire,graphite,graissant
+huile|Nom:baume,essence,extrait,gemme,onguent,embrocation,liniment,crème,graisse,oléagineux,lubrifiant,vaseline,talc,cire,graphite,graissant,huilant,mazout,pétrole,fioul,fuel,gazole,gasoil,hydrocarbure,naphte,bitume,goudron,kérosène
+huilé|Verbe:graissé,oint,lubrifié,enduit,sali,encrassé,assaisonné,brillantiné
+huiler|Verbe:graisser,oindre,lubrifier,enduire,salir,encrasser,assaisonner,brillantiner,cosmétiquer,frictionner
+huileuse|Adjectif:grasse,graisseuse,visqueuse,onctueuse,poisseuse,oléagineuse,oléifiante,oléifère,veloutée,moelleuse
+huileux|Adjectif:gras,épais,gros,dodu,bouffi,corpulent,charnu,étoffé,fort,obèse,plantureux,replet,rond,ventru,visqueux,poisseux,gluant,fertile,fécond,obscène,licencieux,graveleux,graisse,graisseux,onctueux,oléagineux,oléifiant,oléifère,velouté,moelleux,doux,glutineux,collant,sirupeux
+huis|Nom Verbe:porte
+huisserie|Nom:boiserie,charpente,châssis,lambris,menuiserie,moulure,panneau,parquet,encadrement,baguette,bordure,cadre,cartouche,chambranle,entourage,listel,mandorle,dormant,ébénisterie
+huissier|Nom:adjudicateur,commissaire-priseur,notaire,vendeur,appariteur,vigile,concierge,gardien,portier,cerbère,suisse,introducteur,officier
+huitante|Determinant:octante,quatre-vingt
+huître|Nom:belon,gryphée,marennes,perlot,tabac
+huit-reflets|Nom:haut-de-forme
+huître portugaise|?:gryphée
+huîtrier|Adjectif:bécasse,barge,courlis,échassier,outarde,ostréiculteur
+huîtrière|Adjectif Nom:ostréicultrice
+hulotte|Nom:chouette,chat-huant,chevêche,effraie,hibou,strix
+hululement|Nom:ululement
+hululer|Verbe:boubouler,ululer,huer
+hum|Interjection Nom:hem,hé
+humain|Adjectif:anthropomorphique,humanisé,clément,indulgent,miséricordieux,compréhensif,magnanime,doux,généreux,bon,désintéressé,prodigue,libéral,bienfaisant,magnifique,charitable,obligeant,sensible,bienveillant,fraternel,altruiste,homme,hominien,hominidé,être,créature,personne,humanité,mortel,prochain,particulier,quidam,semblable,autrui,humanoïde,humanitaire,caritatif,philanthropique,individu,unité
+humaine|Adjectif:généreuse,désintéressée,prodigue,magnanime,libérale,bienfaisante,magnifique,charitable,obligeante,sensible,bienveillante,fraternelle,altruiste,mortelle,terrienne,bonne,terrestre,foncière,paysanne
+humainement|Adverbe:charitablement,généreusement
+humanisation|Nom:adoucissement
+humanisé|Verbe:anthropomorphique,humain
+humaniser|Verbe:adoucir,civiliser
+humanisme|Nom:atticisme,classicisme,culture,civilisation,hellénisme,sagesse,sapience,savoir,philanthropie,altruisme,humanité,charité,largesse,bonté,humanitarisme
+humaniste|Adjectif Nom:lettré,philosophe,sage
+humanitaire|Adjectif:altruiste,caritatif,humain,philanthropique,charitable
+humanitarisme|Nom:philanthropie,altruisme,humanité,charité,largesse,bonté,humanisme
+humanitariste|Adjectif:philanthrope,donateur,bienfaiteur,mécène
+humanité|Nom:bienveillance,indulgence,mansuétude,complaisance,débonnaireté,obligeance,amabilité,affabilité,cordialité,faveurs,grâce,altruisme,douceur,bonté,charité,abnégation,bénignité,bienfaisance,clémence,compassion,dévouement,générosité,gentillesse,homme,hominien,humain,hominidé,être,créature,personne,mortel,prochain,particulier,quidam,semblable,autrui,pitié,sensibilité,philanthropie,largesse
+humanoïde|Adjectif:androïde,automate,anthropoïde,hominoïde,anthropomorphe,humain,bon
+humble|Adjectif:effacé,falot,modeste,insignifiant,ignoré,discret,terne,quelconque,réservé,simple,soumis,pauvre,obscur,sage,mesuré,résigné,subordonné,discipliné,respectueux,déférent,attentionné,attentif,poli,attaché
+humblement|Adverbe:modestement,simplement
+humectage|Nom:aspersion,arrosage,humidification,mouillage
+humecté|Verbe:humide,mouillé,humidifié,suintant,moite,imbibé,imprégné,transpirant,embué,embrumé,trempé,détrempé,pénétré,baigné
+humecter|Verbe:arroser,asperger,irriguer,doucher,bassiner,mouiller,tremper,inonder,baigner,imbiber,imprégner,humidifier,hydrater,détremper,pénétrer
+humer|Verbe:flairer,sentir,aspirer,respirer,inspirer,percevoir,renifler,palper,détester,haïr,subodorer,pressentir,deviner,soupçonner
+humeur|Nom:aigreur,amertume,acrimonie,animosité,rancœur,rancune,ressentiment,irritation,colère,dépit,bile,fiel,glaire,bouderie,brouille,désaccord,différend,discorde,dispute,fâcherie,malentendu,moue,querelle,trouble,mucosité,hargne,grogne,caractère,tempérament,tendances,naturel,complexion,impureté,saleté,souillure,corruption,altération,immondice,poison,pollution
+humide|Adjectif Nom:aqueuse,fluide,spongieuse,marécageuse,aqueux,spongieux,marécageux,brumeuse,nébuleuse,couverte,ouatée,brumeux,nébuleux,couvert,ouaté,mouillé,humecté,humidifié,suintant,moite,imbibé,imprégné,transpirant,embué,embrumé,fiévreux,halitueux,trempé,compromis,pluvieux,bruineux,orageux
+humidificateur|Nom:saturateur
+humidification|Nom:humectage,arrosage,mouillage,mouillement,aspersion,trempage
+humidifié|Verbe:humide,mouillé,humecté,suintant,moite,imbibé,imprégné,transpirant,embué,embrumé,trempé,compromis
+humidifier|Verbe:humecter,mouiller,arroser,diluer,compromettre
+humidité|Nom:aquosité,fraîcheur,frais,froid,fraîche,mouillure,moiteur,sueur,imprégnation,saturation
+humiliant|Adjectif Verbe:mortifiant,dégradant,avilissant,vexant,abaissant,honteux,écrasant,blessant,vexatoire
+humiliation|Nom:abaissement,décadence,diminution,affront,vexation,camouflet,avanie,raillerie,offense,indignité,outrage,soufflet,gifle,honte,déshonneur,flétrissure,opprobre,ignominie,bassesse,abjection,dégradation,remords,repentir,regret,mortification,avilissement,aplatissement,confusion,gangrène,nécrose,prosternation,génuflexion,agenouillement,courbure,insulte,rebuffade,brimade
+humilié|Adjectif Nom Verbe:agenouillé,prosterné,incliné,prié,vénéré,cédé,soumis,bafoué,outragé,ridiculisé,trompé,berné,raillé,persiflé,vilipendé,moqué,contrit,penaud,repentant,confus,consterné,déconfit,embarrassé,vexé,froissé,mortifié,offensé,piqué
+humilier|Verbe:abaisser,avilir,diminuer,baisser,bafouer,outrager,ridiculiser,tromper,berner,railler,persifler,vilipender,moquer,dévaloriser,dévaluer,déprécier,discréditer,encanailler,dégrader,rabattre,ravaler,abattre,mortifier,vexer,blesser,confondre,cingler,gifler,offenser,ulcérer,moucher,nettoyer,rembarrer,prosterner,incliner,courber,rabaisser,ravilir
+humilité|Nom:componction,modestie,soumission,timidité,discrétion,simplicité,réserve,retenue,servilité,bassesse,complaisance,courbette,obéissance,obséquiosité,prosternation
+humoriste|Adjectif Nom:chansonnier,auteur,amuseur,caricaturiste,comique,fantaisiste,farceur,ironiste,moqueur,plaisantin,railleur,rieur,pince-sans-rire,spirituel,plaisant,divertissant,blagueur,facétieux,bouffon,pitre,clown,satiriste
+humoristique|Adjectif:amusant,spirituel,fin,brillant
+humour|Nom:esprit,intelligence,mentalité,essence,fantaisie,caprice,imagination,initiative,originalité,ironie,verve,malice,légèreté,persiflage,moquerie,raillerie,sarcasme,gaieté,dérision,plaisanterie,blague,canular,mystification,boutade,clownerie,pitrerie,facétie,farce,niche,lazzi,sel
+humus|Nom:compost,débris,engrais,fumier,mélange,terreau,terreaux
+huppe|Nom:aigrette,touffe,plumet,houppe,houppette,pompon
+huppé|Adjectif:riche
+hure|Nom:groin,fromage de tête
+hurlant|Adjectif:criard,discordant
+hurlée|Nom Verbe:tranchée,fossé,cavité,trou,boyau,canal,sape,fortification,chemin,coupée,décidée
+hurlement|Nom:aboi,jappement,glapissement,grognement,beuglement,cri,meuglement,mugissement,clameur,bruit,tumulte,vacarme,cris,tollé,appel,vocifération,exclamation,protestation,acclamation,haro,vagissement,avertissement,criaillerie,piaillerie,gueulement,plainte,braillement,rugissement
+hurlements|Nom:gueulante,protestation,clameur,cris,tollé
+hurler|Verbe:aboyer,crier,gueuler,glapir,brailler,rugir,vociférer,bramer,beugler,japper,appeler,meugler,mugir,braire,chanter,fredonner,chantonner,psalmodier,gazouiller,criailler,invectiver,croasser,vagir,huer,proclamer,écrier,égosiller,époumoner,piailler,piauler,tempêter,gémir,pépier,jaser
+hurleur|Adjectif Nom:alouate,singe hurleur,bruyant,assourdissant,criard,rugissant,sonore,tapageur,tonitruant,tumultueux,turbulent,crieur,braillard
+hurleuse|Adjectif Nom:criarde,crieuse,braillarde
+hurluberlu|Nom:étourdi
+huron|Adjectif Nom:malotru,goujat
+hurricane|Nom:cyclone
+husky|?:samoyède
+hutte|Nom:baraque,maison,cabane,masure,maisonnette,chaumière,cabanon,cahute,case,mas,chalet,loge,abri,gourbi,habitation,wigwam,tente,tipi
+hyacinthe|Adjectif Nom:jacinthe,muscari,endymion
+hyade|?:nymphe,naïade,dryade,néréide,océanide,oréade,hamadryade,déesse,chrysalide
+hyalin|Adjectif:translucide,transparent
+hybridation|Nom:hybridisme,croisement,métissage,interfécondité,mélange,coupage
+hybride|Adjectif Nom Verbe:amphibie,ambigu,ambivalent,croisé,mâtiné,métis,métissé,mélangé,composite,impur,mulâtre,eurasien,quarteron,sang-mêlé,mixte,composé
+hybrider|Verbe:croiser,entrecroiser,entrelacer,mâtiner,mélanger,mêler,métisser,brasser
+hybridisme|Nom:hybridation,croisement,métissage
+hydne|Nom:pied-de-mouton
+hydrargyre|?:mercure
+hydratation|Nom:métissage
+hydrate|Nom Verbe:glucide,ose,oside
+hydraté|Verbe:aquifère,perméable
+hydrater|Verbe:humecter
+hydraulique|Adjectif Nom:hydrodynamique,hydromécanique,potamologie
+hydre|Nom:dragon
+hydrémie|Nom:hydrohémie
+hydrocarbure|Nom:benzène,détachant,bitume,goudron,asphalte,naphte,essence,carburant,pétrole,kérosène,huile,fuel,mazout
+hydrocraquage|Nom:craquage,cracking,vapocraquage
+hydrocution|Nom:noyade,submersion
+hydrodynamique|Adjectif:hydraulique,hydromécanique
+hydrofoil|Nom:hydroptère
+hydrofuge|Adjectif Nom Verbe:imperméable,hydrophile,hygroscopique,hygrométrique,étanche,impénétrable,inaccessible,insensible,ciré,gabardine,caoutchouc,trench-coat
+hydrofuger|Verbe:imperméabiliser
+hydroglisseur|Nom:aéroglisseur,hovercraft,naviplane,aérotrain
+hydrographie|Nom:hydrologie,océanographie
+hydrographique|?:océanographique,hydrologique
+hydrohémie|?:hydrémie
+hydrologie|Nom:hydrographie,océanographie
+hydrologique|Adjectif:hydrographique
+hydromécanique|Adjectif:hydraulique,hydrodynamique
+hydromel|Nom:breuvage,nectar,philtre,boisson
+hydrominéral|Adjectif:thermal
+hydrominéraux|Adjectif:thermaux
+hydrophile|Adjectif Nom:absorbant,essuie-tout,buvant,plongeant,hydrofuge
+hydropisie|Nom:anasarque
+hydropneumatique|Adjectif:oléopneumatique
+hydroponique|?:aquacole,aquatique
+hydroptère|Nom:hydrofoil
+hydrosphère|Nom:biosphère,atmosphère,lithosphère
+hydrothérapie|Nom:balnéothérapie,thalassothérapie
+hydroxyde|Nom:base
+hygiaphone|Nom:guichet,judas,ouverture,interphone,téléphone
+hygiène|Nom:diététique,alimentation,soins,salubrité,propreté,désinfection,assainissement,prophylaxie,précaution,préservation,conservation,immunisation,vaccination,asepsie,antisepsie
+hygiénique|Adjectif:sain,prophylactique,préventif,préservatif,assainissant,antiseptique,salubre,valide,tonique,droit,ingambe,sanitaire
+hygiéniquement|Adverbe:proprement,sainement
+hygroma|Nom:bursite
+hygromètre|Nom:hygroscope
+hygrométrie|Nom:hygroscopie
+hygrométrique|Adjectif:hygroscopique,hydrofuge
+hygroscope|Nom:hygromètre
+hygroscopie|Nom:hygrométrie
+hygroscopique|Adjectif:hygrométrique,hydrofuge
+hymen|Nom:hyménée,mariage,virginité,pucelage,pureté,innocence
+hyménée|Nom:hymen,mariage
+hyménoptère|Adjectif Nom:abeille,apis,reine,bourdon,apidé
+hymne|Nom:hosanna,alléluia,cantique,psaume,incantation,péan,poème,chanson,chant,ode
+hypallage|Nom:métonymie
+hyperacidité|Nom:hyperchlorhydrie
+hyperactif|?:remuant,pétulant,trépignant,zélé,speedé,pressé,agité
+hyperactive|?:remuante,pétulante,zélée
+hyperalgésie|Nom:hyperalgie
+hyperalgie|Nom:hyperalgésie
+hyperbate|Nom:inversion,anastrophe
+hyperbole|Nom:emphase,affectation,déclamation,grandiloquence,prétention,pompe,pédantisme,bouffissure,solennité,pathos,exagération
+hyperbolique|Adjectif:courbe,concave,convexe,cycloïdal,parabolique,arc,méandre,sinuosité,virage,volute,tournant,graphique,excessif
+hyperboliquement|Adverbe:emphatiquement
+hyperboréen|Adjectif:arctique,boréal,polaire,nordique,nord,septentrional
+hyperboréenne|Adjectif:arctique,boréale,polaire,septentrionale
+hyperchlorhydrie|Nom:hyperacidité
+hyperchromie|Nom:mélanisme
+hyperémie|?:congestion,apoplexie,fluxion,turgescence,tension
+hyperémotif|Adjectif Nom:hypersensible
+hyperémotive|Adjectif Nom:hypersensible
+hyperémotivité|Nom:hypersensibilité,hyperesthésie
+hyperesthésie|Nom:hypersensibilité,hyperémotivité
+hyperglycémie|Nom:diabète
+hypermarché|Nom:grande surface,supermarché
+hyperménorrhée|?:ménorragie
+hypermétrope|Adjectif Nom:presbyte
+hypermétropie|Nom:amétropie,presbytie
+hyperonyme|?:générique,ours
+hyperplasie|Nom Verbe:hypertrophie,exagération
+hypersécrétion|Nom:larmoiement,ptyalisme,séborrhée,sialorrhée,pleurnicherie
+hypersensibilité|Nom:anaphylaxie,allergie,hyperémotivité,hyperesthésie,susceptibilité,excitabilité,irritabilité
+hypersensible|Adjectif:hyperémotif,hyperémotive
+hypersonique|Adjectif:supersonique
+hyperthermie|Nom:fièvre,température,malaria,paludisme,émotion
+hypertrophie|Nom:épaississement,empâtement,bouffissure,assombrissement,exagération,dramatisation,surélévation,hyperplasie
+hypertrophié|Adjectif Verbe:démesuré,surdéveloppé,surdimensionné
+hypertrophier|Verbe:exagérer
+hyphe|?:thalle
+hypnagogique|?:hypnotique,narcotique,soporifique
+hypnose|Nom:fascination,hypnotisme,magie,magnétisme,léthargie,somnambulisme,catalepsie,narcose
+hypnotique|Adjectif:barbiturique,sédatif,somnifère,tranquillisant,hypnagogique,narcotique,soporifique,anesthésique,ennuyeux
+hypnotiser|Verbe:endormir,assoupir,anesthésier,insensibiliser,engourdir,ankyloser,magnétiser,aimanter,fasciner
+hypnotiseur|Nom:endormeur,guérisseur,rebouteux,charlatan,sorcier,magnétiseur
+hypnotiseuse|?:guérisseuse,rebouteuse,sorcière,magnétiseuse
+hypnotisme|Nom:fascination,hypnose,magie
+hypoalgésie|?:insensibilité
+hypoallergénique|?:anallergique,hypoallergique
+hypoallergique|?:hypoallergénique,anallergique
+hypocalorique|Adjectif:amaigrissant,amincissant,émaciant,allégé,léger,maigre
+hypocauste|Nom:four,fournil,chaufour,fourneau,creuset,chaudière,étuve,fournaise,foyer
+hypocondriaque|Adjectif Nom:bilieux,mélancolique,triste,abattu,languissant,nostalgique,chagrin,cafardeux,déprimé,atrabilaire,neurasthénique
+hypocondrie|Nom:mélancolie,neurasthénie,pessimisme,spleen,tristesse,abattement,langueur,nostalgie,chagrin,bourdon,cafard,dépression
+hypocoristique|Adjectif Nom:affectueuse,tendre,affectionnée,amicale,câline,caressante,amoureuse,chaleureuse,affectueux
+hypocras|Nom:sangria
+hypocrisie|Nom:chichi,recherche,pose,mièvrerie,faux-semblant,comédie,simulation,dissimulation,ruse,feinte,déguisement,sournoiserie,escobarderie,fourberie,flatterie,adulation,cajolerie,compliment,courbette,flagornerie,pommade,duplicité,fausseté,tromperie,artifice,mensonge,escroquerie,trahison,traîtrise,déloyauté,tartuferie,imposture,pharisaïsme,simagrée,mascarade,insincérité,bobard,blague,menterie,mystification
+hypocrite|Adjectif:artificieux,trompeur,captieux,rusé,dissimulateur,fourbe,sournois,dissimulatrice,sournoise,escobar,casuiste,sophiste,fallacieux,insidieux,mensonger,perfide,faux,spécieux,fielleux,haineux,amer,venimeux,méchant,flatteur,adulateur,cajoleur,caudataire,courtisan,encenseur,flagorneur,frotte-manche,obséquieux,sycophante,judas,grimacier,comédien,imposteur,dissimulé,traître,double
+hypocritement|Adverbe:perfidement
+hypodermique|Adjectif:sous-cutané
+hypogastre|Nom:abdomen,ventre,panse,bedaine,bas-ventre
+hypogé|Adjectif:endogé
+hypogée|Adjectif Nom:cimetière,nécropole,ossuaire,columbarium,catacombes,crypte,endogée,sépulture,construction
+hyponomeute|?:teigne
+hypophysaire|Adjectif:pituitaire
+hyposulfite|Nom:thiosulfate
+hyposulfureuse|?:thiosulfurique
+hyposulfureux|Adjectif:thiosulfurique
+hypothéquant|Verbe:engageant,alléchant,attirant,attrayant,aguichant,séduisant,agréable,aimable,plaisant,embauchant
+hypothèque|Nom Verbe:gage,caution,garantie,palladium,dépôt,aval,couverture,arrhes,cautionnement,assurance,signature,engagement,précaution,répondant
+hypothéquer|Verbe:engager,embaucher,commencer,investir,inciter,escompter,avancer,gager
+hypothèse|Nom:extrapolation,application,déduction,transposition,calcul,imagination,supposition,postulat,axiome,convention,principe,théorie,prévision,prescience,divination,augure,pressentiment,anticipation,prévoyance,conjecture,pronostic,probabilité,présomption,présupposition
+hypothétique|Adjectif:aléatoire,incertain,hasardeux,douteux,problématique,fluctuant,conjectural,conditionnel,possible,contingent,éventuelle,incertaine,indéterminé,éventuel,contesté,hasardé,précaire,confus,présomptif,préjugé,avancé,prévu,présumé,supposé,probable,équivoque,suspect,spéculatif,abstrait,philosophique,théorique
+hypothétiquement|Adverbe:conjecturalement,par conjecture,possiblement,éventuellement
+hypothyroïdie|Nom:myxœdème
+hypotonie|Nom:isotonie,asthénie
+hypotrophie|Nom:atrophie
+hypotypose|?:allégorie,description
+hypovitaminose|?:avitaminose
+hypoxémie|?:anoxémie
+hypoxie|?:anoxie
+hypsomètre|?:altimètre,baromètre,barographe
+hypsométrie|?:altimétrie,barométrie
+hypsométrique|?:barométrique
+hystérésis|?:latence,retard,rémanence
+hystérie|Nom:pithiatisme,névrose
+hystérique|Adjectif Nom:pithiatique,nerveux
+hystérotomie|?:césarienne

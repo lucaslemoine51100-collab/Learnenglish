@@ -1,0 +1,142 @@
+qat|?:khat
+quadra|?:quadragénaire
+quadragénaire|Adjectif Nom:quadra
+quadrangle|Nom:quadrilatère,carré,rectangle,losange,trapèze,parallélogramme
+quadrangulaire|Adjectif:carré,rectangulaire,trapézoïdal
+quadratique|?:rectangle,quadrilatère
+quadri|?:quadrichromie,quadriphonie
+quadrichromie|Nom:quadri,quadriphonie
+quadrige|Nom:char,chariot,blindé,tank
+quadrilatère|Nom:carré,rectangle,losange,trapèze,quadrangle,parallélogramme,quadratique
+quadrillage|Nom:contrôle,carroyage
+quadrille|Nom Verbe:contredanse,contravention,cuadrilla
+quadriller|Verbe:contrôler,carreler
+quadrilobe|Nom:quatre-feuilles,quartefeuille
+quadriphonie|Nom:quadri,quadrichromie
+quadrisyllabe|Nom:tétrasyllabe
+quadrivalent|Adjectif:tétravalent
+quadrupler|Verbe:multiplier,valoriser,accroître,développer
+quai|Nom:appontement,plate-forme,embarcadère,débarcadère,trottoir
+quaker|Nom:protestant,calviniste,luthérien,huguenot,anglican,baptiste,évangéliste,méthodiste,piétiste,presbytérien,affirmant
+qualifiable|Adjectif:nommable
+qualificatif|Adjectif:adjectif,déterminant,appositif,apposition,épithète,attribut,caractéristique,qualité,désignation,sélectif
+qualification|Nom:appellation,nom,dénomination,désignation,qualité,appréciation,épithète,titre,caractère,savoir-faire,adresse,technique,art
+qualificative|Adjectif:adjective,épithète,appositive
+qualifié|Adjectif Verbe:autorisé,compétent,capable,officiel,permis,toléré,expérimenté,confirmé,diplômé,désigné,homologué
+qualifier|Verbe:intituler,titrer,désigner,confirmer
+qualité|Nom:compétence,capacité,autorité,ressort,aptitude,mérite,vertu,valeur,honneur,avantage,prédicat,attribut,fonction,proposition,qualificatif,épithète,adjectif,caractéristique,désignation,sélectif
+quand|Adverbe Conjonction:comme,également,puisque,lorsque,simultanément,si,supposé que,sinon
+quant|?:relativement
+quant à|?:pour,contre,moyennant,comme,afin,vers,de,parce que,par,aussi,quelque,pendant
+quantième|Nom:combientième,nombre,chiffre,numéro,quantité,date,jour
+quantifiable|Adjectif:chiffrable,calculable,comptabilisable,mesurable,nombrable,commensurable
+quantification|Nom:décompte,évaluation,mesure
+quantifier|Verbe:mesurer,doser,évaluer,cadencer,rythmer,compter,chiffrer
+quantitatif|Adjectif:numérique,digital
+quantité|Nom:avalanche,débordement,déluge,pluie,averse,multitude,collection,recueil,assortiment,rassemblement,assemblage,amas,tas,accumulation,ensemble,réunion,foule,groupement,flopée,immensité,amplitude,espace,étendue,grandeur,infini,infinitude,abîme,infinité,mesure,modération,évaluation,rythme,dose,mensuration,échelle,précaution,disposition,moyen,cadence,mouvement
+quarantaine|Nom:boycott,ostracisme,boycottage,interdiction,refus,abstention,isolement,isolation,solitude,claustration,délaissement,exil,abandon,séquestration,quarante
+quarante|Nom:quarantaine,isolation,boycottage
+quart|Adjectif Nom:brigade,équipe,escouade,formation,groupe,peloton,troupe,gobelet,timbale,godet,chope,récipient,veille,éveil,insomnie,veillée
+quartaut|Nom:baril,barrique,feuillette,foudre,fût,futaille,muid,tonne,tonneau,tonnelet
+quartefeuille|?:quatre-feuilles,quadrilobe
+quarteron|Nom:métis,mulâtre,eurasien,sang-mêlé,croisé,hybride,petit nombre,poignée
+quartette|Nom:quatuor,ensemble,formation,orchestre
+quartier|Nom:arrondissement,district,secteur,faubourg,bout,morceau,part,section,segment,élément,division,fraction,fragment,portion,bouchée,tronçon,parcelle,cantonnement,tranche,rondelle,darne,tartine,coupe,côte,partie,décide,voisinage,entourage,mitoyenneté,environs,parage,proximité
+quarto|Adverbe:quatrièmement
+quartz|Nom:améthyste,violet
+quasi|Adverbe Nom:presque,approximativement,quasiment,environ,comme,à peu près,pour ainsi dire
+quasiment|Adverbe:pratiquement,pour ainsi dire,presque,approximativement,quasi,environ,comme,à peu près
+quatrain|Nom:couplet,stance,strophe,tercet,poème,pièce,impromptu
+quatre-feuilles|Nom:quadrilobe,quartefeuille
+quatre-heures|?:goûters,collations,goûter
+quatre-quatre|?:jeep,voiture,tout-terrain
+quatre-vingt|Nombre:huitante,octante
+quatre-vingt-dix|Nombre:nonante
+quatrièmement|Adverbe:quarto
+quatuor|Nom:orchestre,ensemble,formation,groupe,trio,quintette,sextuor,fanfare,harmonie,quartette
+que|Conjonction Pronom:lequel,laquelle,lesquels,lesquelles,auquel,à laquelle,auxquels,auxquelles,duquel,de laquelle,desquels,desquelles,quoi
+quel|Determinant Pronom:quoi,laquelle,lequel,lesquelles,lesquels,quelle,quels
+quelconque|Adjectif:anodin,insignifiant,inoffensif,négligeable,bénin,innocent,neutre,effacé,falot,modeste,ignoré,discret,humble,terne,médiocre,moyen,ordinaire,commun,modéré,passable,maigre,minime,piètre,minable,petit,mince,banal
+quelle|Determinant Pronom:quoi,laquelle,lequel,lesquelles,lesquels,quel,quels
+quel nombre|?:combien,à quel point
+quelque|Determinant:chaque,tout,pour,contre,moyennant,comme,quant à,afin,vers,de,parce que,par,aussi,pendant,certain
+quelquefois|Adverbe:parfois,occasionnellement,tantôt,rarement,de temps à autre,de temps en temps,peu,guère,exceptionnellement,bientôt,incessamment,récemment,après-midi
+quelques|Determinant:deux,une paire de,un couple de,un duo de,les,ces,des,certains,plusieurs,divers,différents,maints,nombreux
+quelques-uns|?:on,nous,eux,je,certains,les gens,divers,plusieurs
+quels|Determinant Pronom:quoi,laquelle,lequel,lesquelles,lesquels,quel,quelle
+quémandant|Verbe:suppliant,implorant,larmoyant,pressant,priant,mendiant,quémandeur
+quémander|Verbe:mendier,solliciter,quêter,postuler,implorer,réclamer
+quémandeur|Nom:mendiant,chemineau,clochard,indigent,gueux,pauvre,postulant,impétrant,candidat,aspirant,prétendant,outsider,solliciteur,courtisan,sigisbée,soupirant,amoureux,promis,ambitionnant,mendigot,quêteur,suppliant,implorant,larmoyant,pressant,priant,quémandant,tapeur
+quémandeuse|Nom:gueuse,clocharde,indigente,mendiante,tapeuse
+quenelle|Nom:godiveau,hachis,boulette,croquette,farce
+quenelle de lyon|?:ratte
+quenelles|Nom:godiveaux
+quenotte|Nom:dent
+querelle|Nom Verbe:algarade,sortie,scène,insulte,accrochage,incartade,attaque,avanie,altercation,dispute,différend,discussion,controverse,contestation,démêlé,chicane,empoignade,chamaillerie,bagarre,rixe,bataille,combat,échauffourée,grabuge,bouderie,brouille,dépit,désaccord,discorde,fâcherie,humeur,malentendu,moue,trouble,brouillerie,mésentente,désunion,dissension,zizanie,criaillerie
+quereller|Verbe:disputer,discuter,chicaner,discourir,débattre,sermonner,houspiller,brutaliser,critiquer,réprimander,harceler,chamailler,batailler,gourmander,gronder,tancer,admonester,chapitrer,reprocher,attraper,rabrouer,condamner
+querelleur|Adjectif:agressif,combatif,offensif,provocant,provocateur,batailleur,violent,menaçant,tapageur,bagarreur,belliqueux,guerrier,martial,chamailleur,ergoteur,discutailleur,accrocheur,lutteur,pugnace,pinailleur,chipoteur,chicaneur,procédurier,chicanier,hargneux,tracassier
+querelleuse|Adjectif:agressive,combative,offensive,provocante,provocatrice,batailleuse,violente,menaçante,tapageuse,bagarreuse,accrocheuse,active,ardente,fonceuse,lutteuse,belliqueuse,guerrière,martiale,tracassière
+quérir|Verbe:chercher,tenter,solliciter
+quérulence|Nom:plainte,revendication
+questeur|Nom:intendant,trésorier,économe,administrateur
+question|Nom:chapitre,partie,section,matière,sujet,objet,difficulté,gêne,embarras,mal,peine,complication,obstacle,corvée,tourment,tracas,crise,problème,impasse,empêchement,géhenne,enfer,limbes,martyre,torture,interrogation,demande,épreuve,examen,information,interpellation,questionnaire,interrogatoire,interview,substance,matériau,ennui,danger,controverse,énigme
+questionnable|?:consultable,interrogeable
+questionnaire|Nom:formulaire,interrogation,demande,épreuve,examen,information,interpellation,question,problème,difficulté,ennui,danger,controverse,énigme,colle,enquête,sondage,test
+questionné|Adjectif Verbe:torturé,supplicié,tourmenté
+questionnement|Nom:problématique
+questionner|Verbe:consulter,interroger,demander,solliciter,écouter,sonder,compulser,délibérer,examiner,interviewer,enquêter,entretenir,persécuter,martyriser,tourmenter,supplicier,torturer,scruter,tester,violer
+questionneur|Adjectif Nom:intervieweur,enquêteur,reporter,interrogateur
+quête|Nom Verbe:collecte,récolte,ramassage,collectage,poursuite,chasse,course,recherche,procès,accusation,enquête,mendie
+quêter|Verbe:mendier,quémander,solliciter,chasser,postuler,implorer,réclamer
+quêteur|Adjectif Nom:quémandeur,mendiant,mendigot,solliciteur
+quetsche|Nom:prune,mirabelle,pruneau,prunelle,reine-claude
+queue|Nom:appendice,arrière-garde,serre-file,fin,file,rangée,suite,procession,défilé,colonne,caravane,ligne,enfilade,chapelet,limite,terme,terminaison,terminus,mort,aboutissement,issue,épilogue,conclusion,dénouement,délicat,joli,plaisant,ravissant,mince,élancé,émincé,filiforme,étroit,svelte,pédicule,pied,pédoncule,pétiole,traîne,bout
+queue-de-cheval|Nom:prèle,prêle,queue-de-rat
+queue de pie|?:frac,habit
+queue-de-rat|Nom:lime,citron vert,prèle,prêle,queue-de-cheval
+queue-de-renard|Nom:amarante,passe-velours,pourpre
+queuter|Verbe:rater,louper
+qui|Pronom:laquelle,dont,lequel,lesquels,quiconque
+qui applique|?:applicateur,pratiquant
+quiche|Nom:flan,crème,dariole,far,tourte,flamiche
+quiconque|Pronom:chacun,chaque personne,chaque homme,chacune,chaque femme,qui,lequel,laquelle,personne,qui que ce soit
+quidam|Nom:bougre,drôle,gaillard,luron,individu,oiseau,homme,hominien,humain,hominidé,être,créature,personne,humanité,mortel,prochain,particulier,semblable,autrui
+quiddité|Nom:essence
+quiet|Adjectif:tranquille,paisible,calme,béat,serein
+quiétisme|Nom:passivité,inertie,apathie,inaction,torpeur,indifférence
+quiétude|Nom:accalmie,apaisement,pause,tranquillité,sérénité,embellie,éclaircie,rémission,béatitude,extase,bonheur,euphorie,contentement,bien-être,félicité,satisfaction,calme,douceur,paix,repos,sécurité,sûreté,assurance,confiance,abri,ordre
+quignon|Nom:croûton,chapon,bout
+quille|Nom Verbe:gambette,guibolle,jambe,étambot,étrave
+quilles|Nom Verbe:bowling
+quinaud|Adjectif:bredouille,confus
+quincaillerie|Nom:ferblanterie,monnaie
+quincaillier|Adjectif:ferblantier
+quinine|Nom:antipaludéen,chloroquine,antipaludique
+quinquagénaire|Adjectif:cinquantenaire,jubilé
+quinquet|Nom:lampe,luminaire,lustre,tube,applique,suspension,lampadaire,lanterne,flambeau,réverbère,candélabre,lampion,lumignon,veilleuse
+quintal|Nom:hectogramme
+quinte|Adjectif Nom:crise,accès,attaque,atteinte,bouffée,poussée,caprice,toux,toussotement,expectoration
+quintessence|Nom:élixir,essence,philtre,remède,moelle,substance,meilleur,substantialité,suc,jus,sève
+quintessencié|Adjectif Verbe:alambiqué,raffiné,sophistiqué
+quintette|Nom:orchestre,ensemble,formation,groupe,trio,quatuor,sextuor,fanfare,harmonie
+quinteux|Adjectif:capricieux
+quinto|Adverbe:cinquièmement
+quiproquo|Nom:équivoque,double,indécis,énigmatique,douteux,incertain,flottant,obscur,louche,inquiétant,ambiguïté,imbroglio,confusion,embrouillamini,complication,échiquier,enchevêtrement,désordre,malentendu,méprise,erreur,désaccord,dispute
+qui que ce soit|?:quiconque,personne
+quittance|Nom Verbe:acquit,reçu,quitus,récépissé,décharge,règlement,libération,émargement,signature,visa,facture
+quitte|Adjectif Verbe:exempt,affranchi,déchargé,immunisé,dispensé,exonéré,dégagé,libéré,libre,indemne,débarrassé
+quitter|Verbe:abandonner,abdiquer,cesser,délaisser,renoncer,abjurer,apostasier,renier,rétracter,désavouer,absenter,manquer,disparaître,éloigner,partir,fuir,déménager,décamper,périr,mourir,montrer,manifester,expirer,perdre,finir,filer,supprimer,effacer,émigrer,détaler,sortir,déguerpir,appareiller,démarrer,émerger,affleurer,poindre,saillir,naître,venir
+quitus|?:acquit,reçu,quittance,récépissé,décharge,règlement,libération,facture
+quoi|Interjection:hein,comment,pardon|Pronom:que,que,lequel,laquelle,lesquels,lesquelles,auquel,à laquelle,auxquels,auxquelles,duquel,de laquelle,desquels,desquelles,quel,quelle,quels
+quoique|Adverbe Conjonction:malgré,cependant,involontairement,bien que,encore que
+quolibet|Nom:lazzi,moquerie,plaisanterie,raillerie,ironie,dérision,pointe,pique,apostrophe,huée
+quorum|Nom:majorité,nombre
+quota|Nom:contingent,pourcentage
+quote-part|Nom:apport,cotisation,contribution,participation,écot,prorata,pourcentage,part,quotité
+quotidien|Adjectif Nom:familier,intime,domestique,connu,habituel,coutumier,ordinaire,normal,simple,amical,usuel,facile,aisé,machinal,traditionnel,rituel,courant,consacré,commun,accoutumé,journal,publication,périodique,gazette,revue,bulletin,hebdomadaire,magazine,illustré,feuille,journalier,travailleur,tabloïd
+quotidienne|Adjectif:habituelle,coutumière,ordinaire,normale,familière,machinale,traditionnelle,rituelle,courante,consacrée,usuelle,commune,accoutumée,journalière,travailleuse
+quotidiennement|Adverbe:journellement
+quotidienneté|Nom:banalité,platitude
+quotidiens|Adjectif Nom:journaux,publications,périodiques,gazettes,revues,bulletins,hebdomadaires,magazines,illustrés,feuilles
+quotient|Nom:division,rapport,ratio
+quotité|Nom:part,portion,lot,contingent,morceau,tranche,fraction,prorata,quote-part,cotisation,contribution,écot

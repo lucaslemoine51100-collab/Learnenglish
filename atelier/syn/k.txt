@@ -1,0 +1,64 @@
+kabbale|Nom:cabale
+kabyle|Adjectif Nom:berbère,touareg
+kafkaïen|Adjectif:absurde,ahurissant,inouï,surréaliste
+kaiser|Nom:empereur,souverain,monarque,chef,tsar,mikado,autocrate,césar
+kakemono|?:kakémono
+kakémono|Nom:estampe,makimono,kakemono
+kaki|Adjectif Nom:brun,chamois,fauve,grège,marron,verdâtre,plaquemine
+kakis|Nom:plaquemines
+kala-azar|?:leishmaniose
+kalachnikov|?:pistolet-mitrailleur,mitraillette
+kaléidoscopique|Adjectif:variable,incertain,capricieux,transitoire,éphémère
+kamikaze|Nom:suicidaire,autodestructeur,suicide,autodestruction,autolyse,destruction
+kanak|Adjectif:calédonien,canaque
+kandjar|Nom:poignard
+kangourou|Nom:wallaby
+kangourou-rat|?:potorou
+kaoliang|Nom:sorgho
+kaolin|Nom:argile,calamite,limon,marne,pisé,poterie,glaise,terre
+karbau|Nom:buffle,bœuf,yack
+karité|Nom:arbre à beurre
+katana|Nom:sabre,épée,lame,rapière,estoc,cimeterre,yatagan,kriss,coupe-chou,glaive,poignard,dague,couteau,fleuret,escrime,épéisme
+kava|Nom:poivrier,pipéracée,poivrière,poivrot
+kayac|Nom:kayak
+kayak|Nom:kayac,canoë,canot,périssoire
+kentia|Nom:palmier,arec,chamérops,cocotier,dattier,doum,latanier,palmiste,sagoutier,tallipot
+képi|Nom:coiffure,chapeau,couvre-chef,bonnet,capuche,casque,casquette,cornette,foulard,turban,shako
+kermesse|Nom:braderie,foire,liquidation,marché,soldes,vente,fête,solennité,réjouissances,cérémonie,vacance,congé,commémoration,jubilé,anniversaire,festival,gala,festin,ducasse
+kérosène|Nom:carburant,pétrole,hydrocarbure,naphte,bitume,goudron,essence,huile,fuel,mazout
+kerrie|?:spirée du Japon
+ketmie|Nom:hibiscus,althæa
+kevlar|?:aramide,polyamide
+khat|Nom:qat
+khmer|Adjectif Nom:cambodgien
+khmère|Adjectif Nom:cambodgienne
+khôl|Nom:eye-liner
+kibboutz|Nom:exploitation,ferme
+kidnapper|Verbe:ravir,séquestrer,voler
+kidnappeur|Nom:ravisseur
+kidnapping|Nom:enlèvement,rapt,vol,prise,razzia,ravissement,séquestration
+kieselguhr|Nom:tripoli
+kilt|Nom:jupe
+kimono|Adjectif Nom:peignoir,déshabillé,négligé,saut-de-lit,sortie de bain,tunique,dolman,redingote,veste,chiton,laticlave
+kinésithérapeute|Nom:masseur,soigneur
+kiosque|Nom:belvédère,mirador,tour,terrasse,pavillon,plate-forme,bibliothèque,librairie,armoire,meuble,rayonnage,casier,cabinet,gloriette,tonnelle,édicule,pergola,charmille,berceau
+kipper|Nom:hareng,rollmops
+kit|Nom:prêt-à-monter
+kitch|?:baroque,pompier
+kitchenette|Nom:cuisine,gastronomie,art culinaire,office,coin cuisine,cuisinette
+kitsch|Adjectif Nom:baroque,pompier,rétro,démodé,rétroviseur
+klaxon|Nom:avertisseur,trompe,sonnerie,corne,sirène,signal
+knock-out|Nom:assommé,évanoui,groggy,K.O.
+ko|?:groggy,sonné
+K.O.|?:knock-out,assommé,évanoui,groggy
+kob|Nom:cobe,antilope
+kohol|Nom:rimmel,mascara,fard
+kolkhoze|Nom:coopérative,association,mutuelle
+korrigan|Nom:esprit,lutin
+krach|Nom:banqueroute,faillite,échec,ruine,déconfiture,débâcle,culbute,liquidation,chute,crise,fiasco,effondrement,catastrophe
+krak|Nom:forteresse
+krill|Nom:plancton,zooplancton
+kriss|Nom:cimeterre,sabre,épée,yatagan
+kymrique|Adjectif:cymrique,gallois
+kyrielle|Nom:suite,série,litanie,liste,énumération,nomenclature,état,relevé,index,bordereau,mémoire,errata,nombre,menu,ribambelle,multitude,brochette,chapelet,rang,légion,nuée,masse
+kyste|Nom:germe,grain,gamète,graine,semence,embryon,spore,tumeur,loupe,tuméfaction,enflure,excroissance,tubérosité,ampoule,abcès,furoncle,orgelet,fibrome,cancer

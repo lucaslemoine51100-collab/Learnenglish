@@ -1,0 +1,105 @@
+:root{color-scheme:light dark;
+  --bureau:light-dark(#f3b9b4,#2b171b);--feuille:light-dark(#fff,#1b1720);--encre:light-dark(#191b2e,#ece7ee);
+  --bleu:light-dark(#1f35a3,#aab8ff);--surbleu:light-dark(#fff,#141a3d);--doux:light-dark(#6a5560,#b9a7b2);
+  --trait:light-dark(#e3cfd2,#43323b);--champ:light-dark(#fbf3f3,#251f2b);--marque:light-dark(#ffe58a,#6a5410)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+[hidden]{display:none!important}
+html,body{height:100%}
+body{margin:0;display:flex;flex-direction:column;background:var(--bureau);color:var(--encre);font:16px/1.5 "Instrument Sans",system-ui,sans-serif;overflow:hidden}
+h1,h2{font-weight:600;line-height:1.1;margin:0 0 12px}h2{font-size:22px}
+p{margin:0 0 12px}.note{color:var(--doux);font-size:14px}.note:empty{display:none}
+button,select,input,textarea{font:inherit;color:inherit}
+button{min-height:44px;padding:0 14px;border:0;border-radius:8px;background:var(--champ);cursor:pointer}
+button.plein{background:var(--bleu);color:var(--surbleu);font-weight:600}
+button:disabled{opacity:.45;cursor:default}
+:focus-visible{outline:3px solid var(--bleu);outline-offset:2px}
+input[type=text],select,textarea{width:100%;min-height:44px;padding:9px 12px;border:1px solid var(--trait);border-radius:8px;background:var(--champ);margin-bottom:12px}
+textarea{resize:vertical;line-height:1.5}
+label{display:block;font-size:14px;font-weight:500;margin-bottom:4px}
+.ligne{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}
+
+claude-header{display:flex;align-items:center;gap:8px;flex:none;min-height:36px;padding:4px max(12px,env(safe-area-inset-right,0px)) 0 max(12px,env(safe-area-inset-left,0px));font-size:14px;--claude-color:var(--encre)}
+claude-header button{min-height:32px;padding:0 10px;background:none}
+#livreBtn{display:flex;gap:6px;font-weight:600;flex:0 1 auto}#livreNom{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+#etat{flex:1;font-size:13px;text-align:right;line-height:1.2}
+#exporter{background:var(--bleu)}
+#onglets{display:flex;flex:none;overflow-x:auto;padding:0 6px}
+#onglets button{background:none;flex:1 0 auto;padding:0 9px;border-radius:0;border-bottom:3px solid transparent;font-size:15px}
+#onglets button[aria-current=true]{border-color:var(--bleu);font-weight:600}
+
+main{flex:1;min-height:0;display:grid;grid-template:minmax(0,1fr)/minmax(0,1fr)}
+main section{display:none;overflow-y:auto;padding:18px 16px 40px;background:var(--feuille)}
+#panneau{display:contents}
+[data-v=chapitres] #v-chapitres,[data-v=relire] #v-relire,[data-v=persos] #v-persos,[data-v=style] #v-style{display:block}
+[data-v=ecrire] #v-ecrire{display:flex}
+#v-ecrire{flex-direction:column;padding:0;overflow:hidden;background:none}
+#outils{display:flex;flex:none;overflow-x:auto;gap:2px;padding:4px 8px;background:var(--feuille);border-bottom:1px solid var(--trait)}
+#outils button{flex:none;background:none;padding:0 11px;font-size:15px;white-space:nowrap}
+#outils button:hover{background:var(--champ)}
+#defile{flex:1;overflow-y:auto;overscroll-behavior:contain}
+#feuille{position:relative;max-width:680px;min-height:100%;margin:0 auto;padding:36px clamp(18px,7vw,72px) 45vh;background:var(--feuille)}
+#titreCh{border:0;background:none;padding:0;margin:0 0 28px;text-align:center;font:500 30px/1.15 "EB Garamond",Garamond,serif}
+#ed{font:20px/1.55 "EB Garamond",Garamond,"Times New Roman",serif;outline:0;white-space:pre-wrap;overflow-wrap:break-word;min-height:40vh;caret-color:var(--bleu)}
+#ed p{margin:0;text-indent:1.4em}
+#ed p:first-child:not(.d),#ed p.sc+p:not(.d){text-indent:0}
+#ed p.sc{text-align:center;text-indent:0;margin:1em 0}
+#ed.nu p:first-child::before{content:"Écris ici. Un tiret en début de ligne ouvre un dialogue.";color:var(--doux);position:absolute;pointer-events:none}
+#ed::selection,#ed *::selection{background:var(--marque)}
+#compte{flex:none;margin:0;padding:5px 16px;text-align:center;font-size:13px;background:var(--feuille);border-top:1px solid var(--trait);font-variant-numeric:tabular-nums}
+#puce{position:absolute;display:flex;gap:1px;z-index:5;border-radius:8px;overflow:hidden;box-shadow:0 3px 14px #0004}
+#puce button{border-radius:0;background:var(--bleu);color:var(--surbleu);font-size:14px;font-weight:600;min-height:40px}
+
+#listeCh,#listeCorb{list-style:none;margin:0 0 12px;padding:0}
+#listeCh li{display:flex;align-items:center;border-bottom:1px solid var(--trait)}
+#listeCh .nom{flex:1;text-align:left;background:none;border-radius:0;padding:8px 4px;line-height:1.25}
+#listeCh small{display:block;color:var(--doux);font-size:13px}
+#listeCh li.ici .nom{font-weight:600;color:var(--bleu)}
+#listeCh .act{background:none;padding:0;width:36px;flex:none;color:var(--doux)}
+#listeCorb li{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:6px}
+#v-chapitres>button{width:100%;margin-bottom:8px}
+summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-size:14px;color:var(--doux)}
+
+.rem{padding:14px 0;border-top:1px solid var(--trait)}
+.rem b{font-size:14px;color:var(--bleu)}
+.rem q{display:block;quotes:none;font:18px/1.4 "EB Garamond",Garamond,serif;margin:4px 0 6px;white-space:pre-wrap}
+.rem q.neuf{background:var(--champ);padding:8px 10px;border-radius:8px}
+.rem p{margin-bottom:8px;font-size:15px}
+.perso{display:block;width:100%;text-align:left;margin-bottom:8px;padding:10px 14px;line-height:1.3}
+.perso small{display:block;color:var(--doux);font-size:13px}
+#ficheP{margin-top:20px}
+
+#bulle{position:fixed;z-index:20;left:0;right:0;bottom:0;max-height:62vh;overflow-y:auto;padding:16px 16px calc(16px + env(safe-area-inset-bottom,0px));background:var(--feuille);border-radius:16px 16px 0 0;box-shadow:0 -6px 30px #0005}
+#bulle header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:6px}
+#bulle header b{font:500 24px/1.1 "EB Garamond",Garamond,serif}
+#bulle .mots{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+#bulle .mots button{min-height:40px;padding:0 12px}
+#bulle .phrase{display:block;width:100%;height:auto;text-align:left;padding:10px 12px;margin-bottom:8px;font:18px/1.4 "EB Garamond",Garamond,serif;white-space:pre-wrap}
+#toast{position:fixed;z-index:40;left:50%;bottom:24px;transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);display:flex;align-items:center;gap:12px;padding:8px 8px 8px 16px;border-radius:10px;background:var(--encre);color:var(--feuille)}
+#toast span{padding:6px 8px 6px 0}#toast button{background:none;text-decoration:underline;font-weight:600}
+
+#accueil{display:none;position:fixed;inset:36px 0 0;z-index:10;place-items:center;overflow-y:auto;padding:20px 16px;background:var(--bureau)}
+.vide #accueil{display:grid}.vide #exporter,.vide #livreBtn{visibility:hidden}
+#nouveau{width:min(480px,100%);padding:44px clamp(22px,7vw,52px) 40px;background:var(--feuille);box-shadow:0 14px 40px #5b1a1a30}
+#nouveau h1{font:500 40px/1.05 "EB Garamond",Garamond,serif;margin-bottom:24px}
+#nouveau button{width:100%}
+dialog{width:min(480px,calc(100vw - 24px));max-height:calc(100% - 24px);overflow-y:auto;padding:24px 20px;border:0;border-radius:14px;background:var(--feuille);color:var(--encre)}
+dialog::backdrop{background:#2009}
+fieldset{border:0;padding:0;margin:0 0 12px}legend{font-size:14px;font-weight:500;padding:0;margin-bottom:6px}
+.choix{display:flex;gap:12px;padding:12px;margin-bottom:8px;border:2px solid var(--trait);border-radius:10px;font-weight:400;cursor:pointer}
+.choix:has(:checked){border-color:var(--bleu)}.choix b{display:block;font-size:16px}
+.coche{display:flex;gap:10px;align-items:center;min-height:44px;font-size:15px;font-weight:400}
+input[type=radio],input[type=checkbox]{width:20px;height:20px;flex:none;accent-color:var(--bleu)}
+.sansia .ia{display:none}
+
+@media(max-width:430px){#onglets{padding:0 2px}#onglets button{padding:0 5px;font-size:14px}#outils button{padding:0 9px;font-size:14px}}
+@media(min-width:1040px){
+  main{grid-template-columns:250px minmax(0,1fr) 350px}
+  #v-chapitres{display:block;order:0}#v-ecrire,[data-v] #v-ecrire{display:flex;order:1}
+  #panneau{display:block;order:2;overflow-y:auto;background:var(--feuille)}#panneau section{overflow:visible}
+  #onglets .petit{display:none}#onglets{align-self:flex-end;width:350px}
+  #outils{justify-content:center;background:none;border:0}#outils button:hover{background:var(--feuille)}
+  #compte{background:none;border:0}#feuille{min-height:calc(100% - 8px)}
+  #bulle{left:auto;right:auto;bottom:auto;width:380px;max-height:420px;border-radius:12px;box-shadow:0 8px 40px #0005}
+}
+@media(prefers-reduced-motion:no-preference){#bulle,#toast{animation:monte .16s ease-out}@keyframes monte{from{opacity:0}}}

@@ -1,0 +1,598 @@
+nabab|Nom:riche,possédant,richissime,milliardaire
+nabot|Adjectif Nom:nain,pygmée,lilliputien
+nacelle|Nom:barque,cabine,nef
+naco|nom:fenêtre à lames,fenêtre
+nacré|Adjectif Nom Verbe:irisé,iridescent,moiré,opalin
+nacrer|Verbe:iriser,moirer
+nage|Nom:natation,brasse,crawl,indienne
+nager|Verbe:flotter,ondoyer,émerger,surnager,baigner,naviguer,crawler,ramer,pagayer,godiller,canoter
+nageur|Adjectif Nom:baigneur,crawleur,plongeur,rinceur
+nageuse|Adjectif Nom:baigneuse
+naguère|Adverbe:anciennement,autrefois,jadis,hier,récemment,antan
+naïade|Nom:nymphe,dryade,néréide,océanide,oréade,hyade,hamadryade,déesse,chrysalide
+naïf|Adjectif Nom:benêt,sot,niais,nigaud,balourd,dadais,simplet,innocent,nouille,toquard,crédule,candide,gille,gobeur,godiche,gauche,bête,ingénu,franc,confiant,inexpérimenté,dupe,primitif,ancien,premier,initial,originel,primaire,élémentaire,grossier,simple,superstitieux,fétichiste
+nain|Adjectif:lilliputien,myrmidon,nabot,pygmée
+naine|Adjectif Nom:lilliputienne,minuscule
+naissance|Nom:agnelage,agnèlement,mise bas,commencement,début,origine,préliminaire,source,racine,prélude,départ,primeur,envoi,avènement,introduction,entrée,éclosion,apparition,effloraison,épanouissement,floraison,manifestation,production,sortie,enfantement,accouchement,couches,délivrance,parturition,gésine,extraction,déracinement,genèse,formation,élaboration,œuvre,jour,journée,date,nativité
+naissances|Nom:natalité
+naissant|Adjectif Verbe:commençant,débutant,originel,nouveau,neuf,récent,frais,original,inédit,novice,moderne,inattendu,inouï,insolite,renouvelé,inhabituel
+naître|Verbe:apparaître,paraître,montrer,présenter,manifester,révéler,poindre,dévoiler,dégager,arriver,parvenir,venir,survenir,commencer,débarquer,aborder,accéder,atteindre,éclore,fleurir,faner,flétrir,sortir,émerger,affleurer,quitter,saillir,provenir,émaner
+naïve|Adjectif Nom:primitive,ancienne,première,initiale,originelle,primaire,élémentaire,grossière,simple
+naïvement|Adverbe:bonnement,franchement,réellement,simplement,sincèrement,innocemment,niaisement,superstitieusement,crédulement
+naïveté|Nom:angélisme,irréalisme,candeur,enfantillage,puérilité,futilité,légèreté,frivolité,baliverne,bêtise,sottise,niaiserie,inexpérience,ignorance,maladresse,ingénuité,innocence,pureté,fraîcheur,simplicité,virginité,jobarderie,jobardise,crédulité,franchise,superstition,fétichisme
+naja|Nom:aspic,cobra,serpent à lunettes,hamadryade
+nanan|Nom:friandise
+nanar|Nom:navet
+nandou|Nom:autruche,ratite,casoar,émeu
+nanisme|Nom:achondroplasie
+nanoréseau|?:réseau
+nanti|Adjectif Nom Verbe:fourni,approvisionné,armé,garni,livré,muni,pourvu,servi,riche,possédant,ayant,privilégié,élu,avantagé,aidé,gratifié,prospère,florissant,fortuné,heureux,aisé,opulent,abondant,luxueux,fastueux,somptueux
+nantir|Verbe:gratifier,allouer,accorder,doter,récompenser,douer,favoriser,pourvoir,honorer,munir,équiper,donner,octroyer
+nantissement|Nom:antichrèse,gage,warrant
+nap|?:bcbg
+napée|Nom:nymphe
+napel|Nom:aconit
+naphte|Nom:bitume,goudron,hydrocarbure,asphalte,pétrole,kérosène,essence,huile,fuel,mazout
+nappage|Nom:glaçage,lissage
+nappe|Nom:eau,flot,onde,liquide,pluie,source,flaque,mare,flache,couche,pellicule
+napper|Verbe:couvrir
+napperon|Nom:set,dessous,dessus
+narcissique|Adjectif:égoïste,égocentrique,égotiste,indifférent,individualiste,insensible,personnel
+narcissisme|Nom:égoïsme,égocentrisme,égotisme,individualisme,insensibilité,vanité,nombrilisme
+narcoanalyse|?:subnarcose
+narcose|Nom:hypnose,magnétisme,léthargie,somnambulisme,catalepsie,anesthésie,assoupissement
+narcothérapie|Nom:cure de sommeil
+narcotique|Adjectif Nom:anesthésiant,somnifère,stupéfiant,analgésique,sédatif,insensibilisant,chloroformant,endormant,apaisant,calmant,anesthésique,hypnagogique,hypnotique,soporifique,ennuyeux
+narghilé|Nom:narguilé
+narguer|Verbe:braver,affronter,défier,provoquer,mépriser,oser,offenser,violer,crâner,poser,insulter,morguer,plastronner,railler,dauber,ironiser,bafouer
+narguilé|Nom:houka,narghilé,pipe à eau,pipe,calumet,chibouk
+narine|Nom:naseau
+narquois|Adjectif Nom:espiègle,malicieux,vif,malin,coquin,astucieux,futé,taquin,roué,farceur,bouffon,facétieux,goguenard,gouailleur,loustic,plaisantin,blagueur,moqueur,railleur,ironique,persifleur,sarcastique,lutin,esprit,génie,caustique
+narquoise|Adjectif:railleur,blagueur,malicieux,facétieux,pince-sans-rire,frondeur,ironique,caustique,sardonique,persifleur,goguenard
+narquoisement|Adverbe:ironiquement,sarcastiquement,malicieusement,astucieusement,railleusement
+narrateur|Nom:conteur,diseur,écrivain,auteur
+narration|Nom:affabulation,fable,invention,exposé,montré,énoncé,récit,discours,conférence,description,analyse,développement,mémoire,relation,rédaction,légende,conte,odyssée,mythe,histoire,roman,chronique,rapport,nouvelle,anecdote,corrélation,accointance,liaison
+narrer|Verbe:conter,raconter,relater,dire,exprimer,rapporter,décrire,retracer,détailler,exposer
+narthex|Nom:vestibule,entrée,antichambre,galerie,hall,porche,cabinet,passage
+narval|Nom:cétacé,baleine,cachalot,dauphin,marsouin,licorne de mer
+nasard|Adjectif Nom:larigot
+nasarde|Adjectif Nom Verbe:gifle,soufflet,claque,chiquenaude,affront,pichenette,tapette
+nase|Adjectif Nom:nez
+naseau|Nom:narine
+naseaux|Nom:nez,truffe,museau,mufle
+nasiller|Verbe:parler
+nasique|Nom:couleuvre,reptile,coronelle,ophidien
+nasitort|Nom:cresson,passerage,cardamine
+nasse|Nom:piège,filet,casier,ruche
+natal|Adjectif:originaire
+natalité|Nom:naissances
+natation|Nom:nage,brasse,crawl,indienne
+natif|Adjectif:aborigène,autochtone,indigène,naturel,habitant,issu,originaire,inné,nature,brut,pur,spontané
+nation|Nom:cité,ville,état,patrie,république,mentionné,convoqué,situation,métier,gouvernement,gens,foule,hommes,individus,monde,personnes,public,peuple,race,peuplade,tribu,ethnie,communauté,pays,population,contrée,concitoyen
+national|Adjectif:citoyen,habitant,ressortissant,individu,territorial
+nationalisation|Nom:étatisation,dirigisme,collectivisation,socialisation
+nationaliser|Verbe:étatiser,collectiviser,réquisitionner,socialiser
+nationalisme|Nom:autonomie,indépendance,souveraineté,liberté,identité,autogestion,séparatisme,particularisme,ethnocentrisme,chauvinisme
+nationaliste|Adjectif Nom:autonomiste,indépendantiste,séparatiste,chauvin,cocardier,xénophobe,régionaliste
+nationalité|Nom:citoyenneté
+national-socialiste|Adjectif Nom:hitlérien,hitlérienne
+nationaux|Adjectif Nom:territoriaux
+native|Adjectif Nom:issue,originaire,née,ouverture,sortie,porte,passage,débouché,exutoire,solution,échappatoire,expédient,aboutissement,résultat,conclusion
+nativité|Nom:naissance,Noël
+Nativité|?:noël
+nattage|Nom:entrecroisement,entrelacs,réseau,tissage,tressage,ourdissage
+natte|Nom Verbe:lit,couche,couchette,divan,hamac,litière,paillasse,canapé-lit,sofa,cosy,berceau,tresse,torsade,rouleau,torche,chignon,cordon,noue
+natter|Verbe:tresser,entrelacer,combiner
+naturalisable|?:acclimatable,adaptable
+naturalisation|Nom:acclimatement,acclimatation,accommodation,accoutumance,empaillage,rempaillage,taxidermie
+naturaliser|Verbe:empailler,acclimater
+naturalisme|Nom:réalisme
+naturaliste|Adjectif:biologiste,zoologiste,empailleur,rempailleur,empailleuse,rempailleuse,réaliste,taxidermiste
+nature|Adverbe Adjectif Nom:brut,grossier,brute,grossière,complexion,constitution,tempérament,caractère,écru,naturel,entité,abstraction,essence,être,existence,idée,espèce,groupe,catégorie,genre,sorte,variété,type,race,grège,univers,pur,spontané,autochtone,indigène,natif,réalité,réel,fait,matérialité,vérité,exactitude,évidence,Monde,Cosmos
+naturel|Adjectif Nom:adultérin,illégitime,aise,facilité,désinvolture,souplesse,grâce,toilettes,cabinet,latrines,content,heureux,autochtone,indigène,aborigène,originaire,compréhensible,intelligible,clair,accessible,simple,explicable,rationnel,cohérent,évident,normal,net,écru,nature,foncier,congénital,infus,inné,cadastre,immeuble,impôt,franc-parler,sincérité,liberté,humeur
+naturellement|Adverbe:aisément,facilement,simplement,commodément,couramment,volontiers,foncièrement,extrêmement,évidemment,normalement,ordinairement,spontanément,instinctivement,bénévolement,gracieusement,habituellement
+naturisme|Nom:nudisme
+naturiste|Adjectif:nudiste
+naufrage|Nom Verbe:échec,revers,défaite,fiasco,insuccès,déboires,sinistre,engloutissement,submersion,plongée,inondation,noyade
+naufragé|Adjectif:sinistré,englouti
+naufrager|Verbe:sombrer,engloutir,perdre
+naufrageur|Nom:pillard,pilleur
+naupathie|Nom:mal de mer
+nauséabond|Adjectif:écœurant,nauséeux,fétide,fade,répugnant,infect,dégoûtant,puant,rebutant,sale,malpropre,immoral,empuanti,malodorant,pestilentiel,méphitique,miasmatique,suffocant,empesté
+nausée|Nom:écœurement,dégoût,répugnance,répulsion,lassitude,abattement,révolte,indignation,éructation,exhalaison,hoquet,renvoi,rot,haut-le-cœur,malaise,dérangement,vertige,trouble,vapeur,maladie,indisposition,satiété,réplétion,satisfaction,saturation
+nauséeux|Adjectif:écœurant,nauséabond,fétide,fade,répugnant,infect,dégoûtant,puant,rebutant,sale,malpropre,immoral,émétique
+nautique|Adjectif:aquatique,aquacole,fluviatile,lacustre,naval,maritime,marin
+nautonier|Nom:nocher,batelier,pilote,aviateur,conducteur,timonier,barreur,capitaine,guide,mentor
+naval|Adjectif:maritime,marin,nautique
+navarin|Nom:mouton,bélier
+navel|Nom:orange,maltaise
+navet|Nom:nanar,chou-rave,turnep,rutabaga
+navette|Nom:bobine,bobineau,fusette,rouleau,bac,balancement
+navetteur|Nom:banlieusard
+navigant|Adjectif Nom:aviateur,aéronaute,pilote,aérostier,navigateur
+navigateur|Adjectif:aviateur,aéronaute,pilote,aérostier,navigant,explorateur,chercheur,voyageur,prospecteur,découvreur,marin,pêcheur,matelot,mousse,batelier,caboteur,timonier,soutier,canotier,cap-hornier,plaisancier,vacancier,amateur
+navigation|Nom:aviation,aéronautique,aéronavale,aéropostale,aérospatiale,batellerie,marine,transport,cabotage,pilotage,conduite,guidage,direction,téléguidage,traversée,trajet,transbordement,passage,voyage,franchie,déplacement,tournée,excursion,balade,circuit,croisière,périple,expédition,pérégrination,randonnée,pèlerinage
+navigatrice|?:exploratrice,chercheuse,voyageuse,prospectrice,découvreuse
+naviguer|Verbe:bourlinguer,louvoyer,nager,baigner,flotter,crawler,ramer,voguer,caboter,croiser,voyager,sillonner,marcher,aller
+naviplane|Nom:aéroglisseur,hovercraft,hydroglisseur,aérotrain
+navire|Nom:bateau,steamer,vapeur,vaisseau
+navire-citerne|Nom:tanker,bateau-citerne
+navrant|Adjectif Verbe:affligeant,attristant,désolant,déplorable,déchirant,poignant,décourageant,désespérant,triste,douloureux,consternant,atterrant,émouvant,touchant,attendrissant,impressionnant,bouleversant,troublant,saisissant,pathétique,éloquent,attachant,frappant,funeste,fatal,mortel,meurtrier,sinistre,catastrophique,tragique,malheureux,calamiteux,nocif,néfaste,nuisible,lamentable,pitoyable,minable,mauvais,piteux
+navrante|Adjectif:piteuse,pitoyable,minable,lamentable,déplorable
+navré|Verbe:consterné,atterré,attristé,fâché,désolé,vexé,irrité,affligé
+navrer|Verbe:affliger,attrister,accabler,troubler,affecter,atterrer,désoler,décourager,chagriner,déchirer,blesser,meurtrir,mutiler,estropier,léser,contusionner,casser,écorcher,écharper,éreinter,frapper,abîmer
+ne|Adverbe:non,pas
+né|Adjectif Nom Verbe:arrivé,parvenu,venu,survenu,apparu,débarqué,commencé
+néanmoins|Adverbe:mais,cependant,toutefois,pourtant,seulement,uniquement,exclusivement,simplement,malheureusement,purement,nonobstant
+néant|Nom:rien,non-être,bagatelle,de rien,en rien,pour rien,zéro,absence,vide
+néantiser|Verbe:anéantir,annuler,détruire
+nébuleuse|Adjectif Nom:brumeuse,couverte,humide,ouatée,voie lactée,galaxie,nuageuse,vaporeuse,obscure,confuse,fumeuse,trouble,inintelligible
+nébuleux|Adjectif:brumeux,couvert,humide,ouaté,flou,vague,vaporeux,léger,inconsistant,effacé,fondu,indistinct,incertain,indécis,fumeux,obscur,fuligineux,incompréhensible,inconcevable,impénétrable,insondable,inintelligible,inexplicable,indéchiffrable,confus,ténébreux,amphigourique,nuageux,trouble,boueux,vaseux,terne,sale,louche,bizarre,malsain,émotion,brouille,embrouille,perturbe
+nébulisation|Nom:vaporisation
+nébuliseur|Nom:aérosol,atomiseur,vaporisateur
+nébulosité|Nom:obscurité,noirceur,noir,assombrissement,opacité,occultation
+nécessaire|Adjectif Nom:apodictique,assertorique,boîte,récipient,contenant,boîtier,coffre,cassette,caisse,emballage,carton,écrin,étui,trousse,tronc,essentiel,indispensable,obligatoire,vital,fondamental,capital,essentielle,vitale,fondamentale,capitale,exigible,utile,primordial,obligé,exigé,forcé,imposé,pressant,impérieux,urgent,instant,impératif,insistant,astreignant,contraignant
+nécessaire à ongles|?:onglier
+nécessairement|Adverbe:forcément,obligatoirement,inévitablement,automatiquement
+nécessaires|Adjectif Nom:primordiaux,capitaux,importants,essentiels,obligatoires,indispensables,principaux
+nécessité|Nom Verbe:besoin,appétit,pauvreté,logique,dialectique,exigence,obligation,utilité,engagement,devoir,impératif,tâche,dette,promesse,serment,prescription,commandement
+nécessiter|Verbe:devoir,redevoir,obligation,responsabilité,charge,vertu,tâche,rôle,travail,corvée,impératif,fonction,service,dette,falloir,réclamer,requérir,mériter,appeler,occasionner,obliger
+nécessiteuse|Adjectif Nom:besogneuse,gênée,pauvre,impécunieuse,miséreuse,disetteuse,affamée,indigente,misérable
+nécessiteux|Adjectif Nom:besogneux,gêné,pauvre,impécunieux,miséreux,disetteux,affamé,indigent,misérable,appauvri,ruiné,malheureux,dénué
+nécessitons|Verbe:devons,redevons,endettons
+nécromancie|Nom:spiritisme,magie
+nécromancien|Nom:devin,prophète,augure,aruspice,mage,magicien,oracle,sibylle,sorcier,voyant,visionnaire,chiromancien,cartomancien,spirite,thaumaturge,nécromant
+nécromant|Nom:spirite,nécromancien
+nécrophilie|Nom:vampirisme,taphophilie
+nécropole|Nom:cimetière,ossuaire,columbarium,catacombes,crypte,hypogée,catacombe,charnier
+nécrose|Nom Verbe:escarre,ulcère,escarrification,ulcération,gangrène,mortification,putréfaction,humiliation,carcinome
+nécrosé|Verbe:gangreneux
+nécrosée|Verbe:gangreneuse,pourrie
+nécroser|Verbe:gangrener
+nectar|Nom:boisson,breuvage,liquide,liqueur,rafraîchissement,consommation,apéritif,digestif,élixir,philtre,potion,tisane,décoction,hydromel
+nectarine|Nom:brugnon
+née|Adjectif Nom Verbe:issue,native,originaire,ouverture,sortie,porte,passage,débouché,exutoire,solution,échappatoire,expédient,aboutissement,résultat,conclusion,venue,arrivée,survenue,avancée
+néerlandais|Adjectif Nom:batave,hollandais
+néerlandaise|Adjectif Nom:hollandaise,batave
+nef|Nom:vaisseau,navire,bateau,caraque|Nom:nacelle|Nom:église
+néfaste|Adjectif:funeste,fatal,mortel,meurtrier,sinistre,catastrophique,navrant,tragique,malheureux,affligeant,calamiteux,nocif,nuisible,irréparable,irrémédiable,définitif,mauvais,défectueux,imparfait,exécrable,horrible,faux,inexacte,lamentable,pauvre,méchant,infect,cruel,dommageable,préjudiciable,maléfique,incommodant,malsain,dangereux,destructeur,pernicieux,péjoratif,dépréciatif,défavorable
+négateur|Adjectif Nom:défiant,sceptique
+négatif|Adverbe Adjectif Nom:rien,zéro,cliché,contretype,non,nenni,pas du tout,photographie,épreuve,positif,instantané,image,tirage,photomaton,diapositive,portrait,phototype
+négation|Nom:négative,dénégation,annulation,contradiction,refus,récusation,inacceptation,abandon,rejet,veto,renvoi,rebuffade,blackboulage,dédit,démenti,résistance,réfutation,objection,prolepse
+négationnisme|?:révisionnisme,révisionniste,réformiste
+négationniste|?:révisionniste
+négative|Adjectif Nom Verbe:négation,dénégation,annulation,contradiction
+négativement|Adverbe:par la négative,péjorativement,défavorablement
+négativisme|?:inacceptation,refus
+négatrice|Adjectif Nom:défiante,sceptique
+négligé|Adjectif Nom Verbe:imparfait,approximatif,discutable,imprécis,inachevé,incomplet,insuffisant,vague,défectueux,ébauché,embryonnaire,rudimentaire,débraillé,déshabillé,nuisette,chemise de nuit,omis,oublié,peignoir,kimono,saut-de-lit,sortie de bain
+négligeable|Adjectif:anodin,quelconque,insignifiant,inoffensif,bénin,innocent,neutre,infime,menu,microscopique,minime,minuscule,modique,parcimonieux,sommaire,mince,véniel,dérisoire,banal,futile,vide,vain,frivole,médiocre,moyen,ordinaire,commun,modéré,passable,maigre,piètre,minable,petit,secondaire,accessoire,incident,inférieur,marginal,mineur,subalterne
+négligeant|Verbe:méconnaissable,changé,transformé,modifié,différent,vieilli,rajeuni
+négligemment|Adverbe:paresseusement
+négligence|Nom:imprudence,audace,hardiesse,imprévoyance,témérité,irréflexion,légèreté,inadvertance,étourderie,inattention,erreur,distraction,mégarde,insouciance,inconséquence,irresponsabilité,dissipation,omission,laisser-aller,incurie,désinvolture,désordre,abandon,relâchement,débraillé,oubli,absence,lacune,trou,amnésie,amnistie,pardon
+négligent|Adjectif Nom Verbe:feignant,mou,oisif,fainéant,indolent,nonchalant,traînard,simulant,flemmard,imprévoyant,écervelé,étourdi,évaporé,imprudent,inconséquent,insouciant,irréfléchi,insoucieux,indifférent,oublieux,frivole,léger,fataliste,désordonné,paresseux,relâché,élastique,affaibli,inattentif,inappliqué,libéré,libre,facile,amoral,débauché,dissolu,immoral,libertin
+négligente|Adjectif Nom:insoucieuse,insouciante,indifférente,oublieuse,imprévoyante,indolente,frivole,étourdie,légère,fataliste
+négliger|Verbe:excepter,exclure,réserver,écarter,ôter,retrancher,enlever,oublier,épargner,laisser,abandonner,omettre,consentir,confier,remettre,donner,léguer,transmettre,maintenir,lâcher,perdre,méconnaître,ignorer,sous-estimer,mésestimer,méjuger,mépriser,dédaigner,manquer,délaisser,taire,effacer,désapprendre,éponger,amnistier,pardonner
+négoce|Nom:commerce,trafic,business,débit,import-export,transaction,pacte,convention,accommodement,arrangement,accord,compromis,marché,échange,affaire,transfert
+négociabilité|Nom:cessibilité
+négociable|Adjectif:aliénable,cessible,vendable,transférable,commercialisable,monnayable,valable
+négociant|Nom Verbe:commerçant,marchand,détaillant,fournisseur,représentant,grossiste,importateur,concessionnaire,revendeur,distributeur,transitaire,consignataire,commissionnaire,vendeur,boutiquier
+négociante|Nom:boutiquière,commerçante,débitante,détaillante,marchande,vendeuse
+négociateur|Adjectif Nom:entremetteur,intermédiaire,courtier,médiateur,commissionnaire,mandataire,représentant,interprète,truchement,entremise,médiation,arbitre,conciliateur,ambassadeur,diplomate
+négociation|Nom:conférence,discours,exposé,causerie,réunion,entretien,conciliabule,conseil,pourparlers,briefing,palabre,assemblée,colloque,diplomatie,politique,précaution,habileté,marchandage,discussion,tractation,conversation,transaction,pourparler
+négociatrice|Adjectif Nom:entremetteuse,intermédiaire,courtière,médiatrice
+négocier|Verbe:acheter,acquérir,procurer,payer,brocanter,chiner,soudoyer,suborner,stipendier,corrompre,arbitrer,concilier,accorder,départager,juger,décider,évaluer,commercer,trafiquer,discuter,parler,conférer,débattre,parlementer,traiter,marchander,épiloguer,batailler,ergoter,palabrer,bavarder,controverser,échanger,vendre,composer,argumenter
+nègre|Adjectif Nom:noir,gâteau
+négrier|Adjectif Nom:esclavagiste
+négrille|Nom:pygmée
+negro-spiritual|Nom:gospel
+neigeoter|?:neiger
+neiger|Verbe:neigeoter
+neigeux|Adjectif:alpestre,alpin,montagneux,enneigé
+nélombo|Nom:lotus
+nem|?:pâté impérial
+nématode|Nom:ascaride,anguillule,ver
+néné|Nom:rotoplot,robert,lolo,sein
+nenni|Adverbe:non,rien,pas du tout,négatif
+nénuphar|Nom:nymphéa,lotus,lys,jaunet
+néoformation|Nom:néoplasme
+néoglucogenèse|?:gluconéogenèse
+néo-impressionnisme|?:pointillisme,tachisme
+néolithique|Adjectif:préhistoire,paléontologie,archéologie,paléolithique,mésolithique
+néologisme|Nom:nouveauté
+néophyte|Adjectif:bizut,bizuth,bleu,débutant,nouveau,converti,catéchumène,apprenti,prosélyte,adepte,initié
+néoplasme|Nom:néoformation
+nèpe|?:ranatre
+néphélion|Nom:leucome,albugo
+néphélométrie|?:turbidimétrie
+néphrétique|Adjectif:rénal
+néphrographie|Nom:urographie
+néphrologie|Nom:urologie
+népotisme|Nom:favoritisme,partialité,injustice,préférence,clientélisme
+néréide|Nom:ver,nymphe,naïade,dryade,océanide,oréade,hyade,hamadryade,déesse,chrysalide
+nerf|Nom:tendon,énergie
+nerveuse|Adjectif Nom:émotive,sensible,impressionnable,prompte,affective,intuitive,sensitive,sentimentale
+nerveusement|Adverbe:convulsivement,spasmodiquement,impatiemment,vigoureusement
+nerveux|Adjectif Nom:coléreux,colérique,hargneux,atrabilaire,irascible,rageur,susceptible,concis,bref,dépouillé,laconique,succinct,sobre,serré,lapidaire,court,incisif,précis,contracté,crispé,tendu,inquiet,resserré,acquis,convulsif,spasmodique,agité,émotif,sensible,impressionnable,prompt,affectif,intuitif,sensitif,sentimental,fébrile,fiévreux,énervé,excité,tourmenté
+nervi|Nom:sacripant,vaurien,gredin,canaille,crapule,dévoyé,brigand,pendard,larron,aigrefin,garnement,arsouille,chenapan,vermine,coquin,fripon,bandit
+nervosité|Nom:fébrilité,précipitation,agitation,énervement,empressement,impatience,agacement,hâte,exaspération,irritation,fièvre,avidité,désir,irritabilité,colère,excitation,éréthisme
+nervure|Nom Verbe:arête,angle,bord,ligne,charpente,carcasse,ossature,armature,structure,architecture,assemblage,châssis,bâti,ganse,ruban,cordonnet,cordon,passement,tirant,filet,pliure,moulure
+nervurer|Verbe:moulurer,plier,fileter
+net|Adverbe Adjectif Nom:blanc,incolore,clair,lumineux,éclatant,transparent,pur,distinct,visible,audible,intelligible,sûr,manifeste,évident,certain,compréhensible,accessible,simple,explicable,rationnel,cohérent,naturel,normal,concret,matériel,palpable,réel,positif,précis,explicite,exprimé,formulé,exprès,catégorique,formel,impératif,délibérément,intentionnellement,spécialement,volontairement
+nette|Adjectif Nom:blanche,incolore,expresse,explicite,formelle,impérative,positive,claire,précise,franche,droite,loyale,directe,sincère,honnête,ouverte,cordiale,spontanée,carrée,déclarée
+nettement|Adverbe:affirmativement,positivement,catégoriquement,clairement,distinctement,simplement,explicitement,expressément,précisément,absolument,franchement,directement,brutalement,ouvertement,évidemment,carrément,résolument,hardiment,vraiment,certainement,formellement,exactement,proprement,convenablement,soigneusement
+netteté|Nom:blancheur,innocence,pureté,propreté,transparence,franchise,précision,détermination,exactitude,méticulosité,rigueur,spécification,caractérisation,particularisation,clarté,concision,authenticité,limpidité,visibilité
+nettoiement|Nom:blanchissage,décoloration,lessivage,lessive,savonnage,nettoyage,assainissement,lavage,époussetage,rinçage,décrassage,ravalement,crépi
+nettoie-pipe|?:cure-pipe
+nettoyage|Nom:asepsie,désinfection,stérilisation,assainissement,épuration,purification,antisepsie,astiquage,polissage,frottage,curage,curetage,écurage,récurage,époussetage,brossage,dépoussiérage,essuyage,fourbissage,lavage,ablution,bain,douche,lessive,lavure,blanchissage,décantation,décantage,dégorgement,lessivage,ménage,famille,règle,couple,nettoiement,rinçage,décrassage,pressing,teinturerie,dégraissage
+nettoyant|Adjectif Nom Verbe:détergent,détersif,détachant,purifiant,purgatif,épurant
+nettoyante|?:détersive,siccative
+nettoyé|Verbe:net,propre,immaculé,pur,soigné,clair,distinct,précis,régulier,tranché,formel,explicite,lumineux,torché
+nettoyer|Verbe:aseptiser,désinfecter,stériliser,assainir,épurer,purifier,astiquer,frotter,polir,fourbir,cirer,baigner,immerger,tremper,plonger,inonder,mouiller,arroser,irriguer,laver,blanchir,savonner,lessiver,éclaircir,décolorer,javelliser,chauler,brosser,épousseter,étriller,panser,peigner,décrotter,dépoussiérer,bouchonner,peindre,décrire,dépeindre,curer,cureter
+nettoyeur|Adjectif Nom:cireur,laveur,technicien de surface
+neuf|Determinant Adjectif Nom:frais,froid,rafraîchi,nouveau,récent,jeune,pur,débours,coût,dépense,moderne,contemporain,actuel,avant-gardiste,original,inédit,naissant,novice,inattendu,inouï,insolite,renouvelé,inhabituel,printanier,gai,clair,vif,dernier
+neufchâtel|Nom:fromage
+neurasthénie|Nom:adynamie,asthénie,faiblesse,hypocondrie,mélancolie,pessimisme,spleen,tristesse,abattement,langueur,nostalgie,chagrin,bourdon,cafard,dépression,alarmisme,défaitisme,inquiétude
+neurasthénique|Adjectif Nom:adynamique,asthénique,amorphe,apathique,mélancolique,triste,abattu,languissant,nostalgique,chagrin,cafardeux,déprimé,hypocondriaque,atrabilaire,dépressif,pessimiste,alarmiste,défaitiste,inquiet
+neurodépresseur|Adjectif:neuroleptique,sédatif,tranquillisant
+neuroleptique|Adjectif Nom:neurodépresseur,sédatif,tranquillisant
+neuropsychiatre|Nom:aliéniste,psychiatre
+neutralisation|Nom:étouffement,arrêt,compensation
+neutraliser|Verbe:annihiler,détruire,anéantir,abolir,abattre,annuler,effacer,supprimer,compenser,balancer,consoler,corriger,dédommager,égaliser,équilibrer,contrebalancer,indemniser,réparer,enrayer,freiner,entraver,briser,étouffer,réprimer,réfréner,juguler,modérer,endiguer,bloquer,pondérer,harmoniser,contrôler,stopper,phagocyter,absorber,cannibaliser
+neutralité|Nom:abstention,renonciation,impartialité,indifférence,objectivité,justice,désintéressement
+neutre|Adjectif Nom:anodin,quelconque,insignifiant,inoffensif,négligeable,bénin,innocent,inodore,fade,imperceptible,insipide,impartial,indifférent,impassible,distant,objectif,but,visée,cible,juste,objective,impartiale,froide,détachée,scientifique
+neutron|Nom:atome,particule,molécule,ion,proton,corpuscule,fragment
+neuve|Adjectif:nouvelle,information,événement,dépêche,écho,bruit,récente,originale,inédite,moderne
+névralgie|Nom:migraine
+névralgique|Adjectif:douloureux,problématique,sensible
+névrite|Nom:radiculite,polynévrite
+névropathe|Adjectif Nom:névrosé
+névrose|Nom Verbe:folie,trouble,déséquilibre,aliénation,démence,délire,psychose,phobie,manie,déraison,dérangement,égarement,divagation,hystérie,pithiatisme,maladie,dérèglement
+névrosé|Adjectif Nom Verbe:fou,aliéné,dément,insensé,irresponsable,forcené,halluciné,schizophrène,paranoïaque,possédé,déséquilibré,détraqué,anormal,névropathe,psychopathe,malade mental
+névrosée|Adjectif Nom Verbe:folle,aliénée,démente,insensée,irresponsable,forcenée,hallucinée,schizophrène,paranoïaque,inconsciente,possédée,déséquilibrée,détraquée
+news|?:infos,magazine
+nez|Nom:nase,truffe,naseaux,museau,mufle,pif
+niable|Adjectif:contestable,réfutable
+niais|Adjectif Nom Verbe:béjaune,blanc-bec,sot,benêt,nigaud,naïf,balourd,dadais,simplet,innocent,nouille,toquard,bêta,nunuche,fat,vaniteux,avantageux,vain,suffisant,poseur,prétentieux,snob,bellâtre,gille,gobeur,crédule,imbécile,débile,idiot,arriéré,stupide,incapable,bête,pur,anodin,irresponsable,ingénu,candide,franc,confiant
+niaisement|Adverbe:bêtement,gauchement,lourdement,maladroitement,prétentieusement,sottement,stupidement,naïvement
+niaiserie|Nom:baliverne,sornette,sottise,faribole,billevesée,futilité,bourde,calembredaine,fadaise,puérilité,bagatelle,bêtise,ânerie,stupidité,balourdise,bévue,imbécillité,idiotie,inanité,absurdité,ineptie,gaffe,enfantillage,légèreté,frivolité,naïveté,platitude,vanité,vide,insignifiance,nullité,inutilité,broutille,ingénuité,candeur,franchise,crédulité,ignorance,pretintaille,babiole
+niaiseux|?:niais
+nib|Adverbe:rien
+niche|Nom Verbe:alcôve,chambre,ruelle,renfoncement,facétie,astuce,bouffe,bouffonnerie,galéjade,farce,plaisanterie,blague,canular,mystification,boutade,clownerie,pitrerie,lazzi,raillerie,humour,malice,tromperie,duperie,mensonge,falsification,artifice,attrape,feinte,leurre,tour,tricherie
+nichée|Nom Verbe:couvée
+nicher|Verbe:airer,nidifier,couver,incuber,entretenir,se tramer,habiter,résider,loger,demeurer,percher,vivre,séjourner,gîter,camper,coucher,occuper,peupler
+nichoir|Nom:nid
+nickel|Adjectif Nom:impeccable,net,métal
+nickelage|Nom:anodisation,oxydation,galvanisation,carburation,cémentation,électrolyse,métallisation
+nickeler|Verbe:anodiser,oxyder,galvaniser,électrolyser,métalliser
+nicodème|Nom:niais,nigaud,godiche
+nicotine|Nom:tabac,pétun,havane,caporal,gris,cigarette,cigare,pipe,chique,prise
+nicotinisme|Nom:tabagisme,tabacomanie
+nictation|Nom:clignotement
+nid|Nom:aire,surface,couveuse,couvoir,incubateur,gîte,abri,bauge,refuge,repaire,retraite,tanière,terrier,étape,maison,domicile,habitation,logement,toit,foyer,logis,résidence,demeure,habitacle,appartement,home,nichoir,antre,soue,breuil
+nidifier|Verbe:airer,nicher
+nielle|Nom Verbe:émail,décoration,émaillure,nigelle,maladie
+nielle des blés|?:gerzeau
+nieller|Verbe:graver,incruster
+nielles|Nom Verbe:émaux,décorations,émaillures
+nième|Adjectif:énième,ixième
+nier|Verbe:contester,contredire,disputer,refuser,revendiquer,chicaner,attaquer,disconvenir,infirmer,démentir,rejeter,dénier,désavouer,renier
+nigaud|Adjectif:benêt,sot,niais,naïf,balourd,dadais,simplet,innocent,nouille,toquard,godiche,nicodème,borné,obtus,abruti,inepte,absurde,ridicule,imbécile
+nigaude|Adjectif Nom Verbe:sotte,bornée,obtuse,abrutie,inepte,absurde,ridicule,imbécile
+nigauderie|Nom:sottise
+nigelle|Nom:nielle,maladie
+night-club|?:discothèque,club,dancing,boîte
+nihilisme|Nom:pessimisme,scepticisme,incroyance
+nihil obstat|?:imprimatur,autorisation
+nilgaut|Nom:antilope,algazelle,bubale,cob,damalisque,gnou,impala,oryx,saïga,springbok
+nimbe|Nom Verbe:auréole,halo,couronne,diadème,tiare,bandeau,guirlande
+nimbé|Verbe:auréolé,entouré,enveloppé
+nimber|Verbe:auréoler,entourer,envelopper,couronner,ceindre,louer
+nimbus|Nom:nuage,nue,nuée,cirrus,cumulus,stratus,altostratus,cumulo-nimbus
+ninas|Nom:cigarillo
+ni peu ni beaucoup|?:moyennement
+nippe|Nom Verbe:accoutrement,affublement,déguisement,harnachement,attifement,défroque,oripeau,fripe,guenille,ajustement,fagotage,harde,harpail
+nipper|Verbe:fringuer,déguiser,fagoter,vêtir
+nippon|Adjectif Nom:japonais
+nirvana|Nom:paradis
+nitescence|Nom:clarté,lumière,lueur,embrasement,éclat,illumination,rayon,réverbération,transparence,aurore,aube,halo,diffraction,luminosité,rayonnement
+nitrate|Nom:azotate
+nitraté|Verbe:azoté
+nitrique|Adjectif:azotique
+nitrite|Nom:azotite
+nitrocellulose|Nom:fulmicoton,coton-poudre
+nitrogène|Nom:azote
+niveau|Nom:diapason,accord,registre,ton,étiage,degré,échelon,palier,ligne,plan,stade,étape,phase,période,standing,classe,prestige,rang
+niveaux|Nom:degrés,échelons,paliers,lignes,plans
+nivelage|Nom:aplanissement
+niveler|Verbe:aplanir,égaliser,dégauchir,raboter,planer,polir,faciliter,écrêter,écimer,étêter,ajuster,équilibrer,unir,araser,ragréer,lisser,unifier,fusionner,mêler,uniformiser,réunir,harmoniser,intégrer
+niveleur|Adjectif Nom:égalisateur,égalitaire,égalitariste
+niveleuse|Adjectif Nom:grader
+nivellement|Nom:alignement,rangement,arrangement,ajustement,standardisation,uniformisation,aplanissement,égalisation,arasement,planage,terrassement,creusement,excavation,remblai
+nixe|Nom:nymphe
+nobiliaire|Adjectif Nom:armorial,généalogique,gotha,gentry,aristocratique
+noblaillon|Nom:nobliau
+noblaillons|?:nobliaux
+noble|Adjectif Nom:aristocrate,grand,seigneur,patricien,gentilhomme,altesse,prince,chevalier,cavalier,hobereau,aristocratique,auguste,solennel,majestueux,imposant,pompeux,respectable,vénérable,élevé,sacré,clown,baron,magnat,boyard,preux,paladin,écuyer,digne,honnête,méritant,sérieux,juste,louable,honorable,vertueux,méritoire,grave,distant,fier,indépendant
+noble art|?:boxe,pugilat,fixe,certifie,regarde,décide,donne
+noblement|Adverbe:aristocratiquement,élégamment,avec distinction,dignement,honnêtement,honorablement,gravement,justement
+nobles|Adjectif Nom:gentilshommes,aristocrates
+noblesse|Nom:aristocratie,oligarchie,chevalerie,féodalité,gentry,beau monde,gotha
+noblesses|Nom:gentries,beaux mondes,gothas
+nobliau|Nom:noblaillon
+nobliaux|Nom:noblaillons
+noce|Nom Verbe:bamboche,bambochade,débauche,ripaille,bombe,engin,crème,festin,agape,banquet,bombance,fête,beuverie,fiesta,bamboula,bringue,mariage,union,alliance,réjouissance,divertissement,distraction,liesse,plaisir,jubilation,joie,ribote,orgie,ribouldingue
+nocer|?:bambocher,ripailler,festoyer,banqueter,régaler,goberger,gueuletonner
+noceur|Adjectif:bambocheur,fêtard,débauché,viveur,noctambule
+noceuse|Adjectif Nom:bambocheuse,fêtarde
+nocher|Nom:nautonier,batelier,pilote
+nocif|Adjectif:funeste,fatal,mortel,meurtrier,sinistre,catastrophique,navrant,tragique,malheureux,affligeant,calamiteux,néfaste,nuisible,dangereux,dommageable,préjudiciable,maléfique,incommodant,malsain,destructeur,mauvais,pernicieux,délétère,malfaisant
+nocivité|Nom:nocuité,nuisance,dangerosité,gravité,préjudice,perniciosité,toxicité
+noctambule|Adjectif Nom Verbe:couche-tard,fêtard,débauché,viveur,noceur,bambocheur,nocturne,nuitard
+nocturne|Adjectif:noctambule,couche-tard,fêtard
+nocuité|Nom:nocivité,nuisance,dangerosité,gravité,préjudice
+nodal|Adjectif:crucial,essentiel,principal
+nodosité|Nom:nodule,nœud,nouure
+nodule|Nom:nodosité,nœud,nouure
+noël|Nom:Nativité
+Noël|?:nativité,naissance
+noétique|Adjectif:gnoséologie
+nœud|Nom:boucle,anneau,bouclette,embranchement,carrefour,rond-point,bifurcation,fourche,bretelle,entrelacement,entrelacs,réseau,entrecroisement,filet,lacis,chaîne,gland,balanite,ligature,attache,bandage,garrot,loch,fjord,nodosité,nodule,nouure,collet,lien,lacs,épissure
+noir|Adjectif Nom:nègre,gâteau,ébène,noirci,basané,bronzé,sombre,obscur,ténébreux,obscurité,noirceur,nébulosité,assombrissement,opacité,occultation,salsifis,foncé,triste,maussade,mélancolique,morne,morose
+noirâtre|Adjectif:fuligineux,charbonneux,fumeux,obscur,noiraud,sombre
+noiraud|Adjectif:noirâtre,sombre
+noirceur|Nom:obscurité,méchanceté,noir,nébulosité,assombrissement,opacité,occultation
+noirci|Verbe:barbouillé,maculé,sali,peinturé,souillé,badigeonné,taché,noir,ébène,basané,bronzé,sombre,obscur,ténébreux,ombré,ombragé
+noircir|Verbe:barbouiller,maculer,salir,peinturer,souiller,badigeonner,tacher,biser,embrasser,bronzer,brunir,cuivrer,dorer,hâler,charbonner,cuiter,alcooliser,griser,arsouiller,beurrer,culotter,roder,user,diaboliser,teindre,assombrir,obscurcir,soûler
+noircissement|Nom:assombrissement,obscurcissement,brouillage,confusion,enfumage
+noircisseur|Nom:barbouilleur,écrivassier
+noise|Nom:crosse,querelle,discussion
+noiseraie|Nom:coudraie
+noisetier|Nom:avelinier,coudrier
+noisette|Adjectif Nom:aveline
+noli me tangere|?:balsamine,impatiens
+nolis|Nom:fret,charge,chargement,marchandise,cargaison
+nolisement|?:affrètement
+noliser|Verbe:fréter,affréter
+nom|Nom:appellation,dénomination,désignation,qualification,patronyme,marque,substantif,homonyme,surnom,sobriquet,pseudonyme,nom de famille
+nomade|Adjectif Nom:ambulant,errant,mobile,changeant,baladeur,forain,ambulatoire,variable,bédouin,bohémien,rom,romanichel,tsigane,gitan,zingaro,manouche,bohémienne,romanichelle,gitane,aventurier,vagabond,perdu,mouvant,tzigane,voyageur,targui,globe-trotter,touareg,homme bleu,berbère,chemineau,migrateur,touriste,vacancier,estivant,campeur,visiteur,passager,pèlerin,représentant
+nomadiser|Verbe:vagabonder,voyager,errer,transhumer,migrer,déplacer
+nomadisme|Nom:errance,aventure,égarement,instabilité,flânerie,pérégrination,promenade,randonnée,vagabondage,voyage,immigration,exil,exode,déplacement,arrivée,entrée,migration,peuplement
+nombrable|Adjectif:mesurable,commensurable,calculable,quantifiable,chiffrable,dénombrable
+nombre|Nom Verbe:affluence,afflux,presse,flot,abondance,débordement,rassemblement,multitude,monde,foule,chiffre,assemblée,assistance,public,masse,peuple,cohue,fréquence,répétition,réitération,période,liste,énumération,nomenclature,état,relevé,série,suite,index,bordereau,mémoire,errata,menu,kyrielle,numéro,quantième,quantité,pluriel,multiple,plural
+nombre de|?:maint,beaucoup de
+nombrer|Verbe:chiffrer,dénombrer,évaluer
+nombreuse|Adjectif:abondante,fréquente,répétée,dense,copieuse,populeuse,peuplée,grouillante
+nombreux|Adjectif:abondant,riche,copieux,fourmillant,luxuriant,maints,divers,plusieurs,multiple,varié,certains,quelques,différents,populeux,peuplé,grouillant,dense
+nombril|Nom:ombilic
+nombrilisme|Nom:narcissisme,égotisme,égoïsme
+nom de baptême|?:prénom,petit nom
+nom de famille|?:patronyme,nom
+nom de lieu|?:toponyme
+nomenclature|Nom Verbe:bibliographie,catalogue,liste,référence,classement,ordre,rangement,classification,arrangement,répartition,tri,triage,hiérarchisation,dictionnaire,glossaire,lexique,vocabulaire,code,thesaurus,répertoire,encyclopédie,inventaire,récapitulation,recensement,tableau,évaluation,statistique,énumération,état,relevé,série,suite,index,bordereau,mémoire,errata,nombre,menu,kyrielle,recueil
+nominal|Adjectif:nominatif
+nominalement|Adverbe:nominativement,nommément
+nominalisation|?:substantivation
+nominaliser|Verbe:substantiver
+nominalisme|Nom:conceptualisme
+nominaliste|Adjectif Nom:conceptualiste
+nominatif|Adjectif:nominal
+nomination|Nom:accession,arrivée,avènement,montée,approche,rattachement,accessit,récompense,distinction,prix,lot,élection,vote,suffrage,scrutin,choix,désignation,consultation,cooptation,plébiscite,référendum,attribution,emploi,élévation,promotion,avancement,mouvement,émancipation,titularisation,homologation,validation,installation,officialisation,affectation
+nominativement|Adverbe:nominalement,nommément
+nominé|?:cité,sélectionné
+nommable|Adjectif:appelable,dénommable,énonçable,exprimable,formulable,qualifiable
+nommé|Adjectif Verbe:appelé,désigné,titularisé,homologué,validé,installé,officialisé,affecté
+nommément|Adverbe:nominalement,nominativement
+nommer|Verbe:appeler,héler,baptiser,oindre,immerger,purifier,régénérer,élire,choisir,adopter,préférer,plébisciter,envoyer,dépêcher,détacher,expédier,transmettre,mander,mandater,adresser,mentionner,citer,signaler,noter,enregistrer,inscrire,dénommer,surnommer,désigner,indiquer,titrer,intituler,présenter,titulariser,homologuer,valider,installer,officialiser,affecter
+non|Adverbe Nom:ne,pas,nenni,rien,pas du tout,négatif
+non-acceptation|?:dénégation,refus,rejet
+non-activité|?:disponibilité,chômage,retraite
+non-aligné|Adjectif:indépendant,non-engagé
+non-alignement|Nom:indépendance,non-engagement
+nonante|Determinant:quatre-vingt-dix
+nonce|Nom:ambassadeur,légat,envoyé,plénipotentiaire,représentant,émissaire,diplomate,ministre,mandataire,accrédité,parlementaire,médiateur,excellence,consul,habile,rusé,subtil,circonspect,adroit,fin,roué,prélat,évêque,archevêque,cardinal
+nonchalamment|Adverbe:mollement,faiblement,paresseusement
+nonchalance|Nom:fainéantise,flemme,paresse,apathie,nonchaloir
+nonchalant|Adjectif Nom:alangui,languissant,langoureux,énamouré,transi,fainéant,paresseux,vaurien,indolent,oisif,inactif,feignant,mou,négligent,traînard,simulant,flemmard,lent,long,apathique,inerte,retardataire,tardif,endormi,engourdi,indécis,mollasse,flasque,inconsistant,souple,amorphe,atone,lymphatique,aboulique
+nonchaloir|Nom:nonchalance,apathie
+nonciature|Nom:légation
+non-conformisme|Nom:originalité,indépendance,personnalité,cachet,chic
+non-conformiste|Adjectif Nom:marginal,asocial,secondaire,indépendant,individualiste,contestataire,original,hétérodoxe
+non-croyant|?:athée
+non cuit|?:cru,croustillant,rude,supposé,admis
+non-directif|?:libéral,tolérant,large,généreux,compréhensif
+non-directifs|?:libéraux,tolérants,larges,généreux,compréhensifs
+non-discrimination|?:égalitarisme
+non dit|?:informulé,implicite,inexprimé,latent,sous-entendu,tacite
+non-endettement|?:solvabilité,crédit
+non-engagé|Adjectif:non-aligné,indépendant
+non-engagement|?:non-alignement,indépendance
+non-être|Nom:néant
+non-existence|Nom:inexistence,irréalité
+non-figuratif|Adjectif:abstrait,conceptuel
+non-industriel|?:artisanal
+non-ingérence|?:non-intervention,laisser-aller,laisser-faire
+non-initié|Adjectif Nom:ignorant,profane
+non-intervention|Nom:non-ingérence,laisser-aller,laisser-faire,non-interventionnisme
+non interventionnisme|?:laisser-faire
+non-interventionnisme|?:non-intervention
+non-lieu|Nom:relaxe,acquittement,élargissement,relâchement
+non-logique|?:prélogique,alogique
+non-maîtrisable|?:ingérable,ingouvernable
+nonne|Nom:abbesse,supérieure,sœur,religieuse,mère,bonne sœur,pâtisserie
+nonobstant|Adverbe Preposition:malgré,toutefois,cependant,néanmoins,pourtant,seulement
+nonpareil|Adjectif:inégalable,supérieur,exceptionnel
+non-programmé|?:informel,inorganisé,déstructuré
+non-programmée|?:informelle,inorganisée,déstructurée
+non-satisfaction|Nom:insatisfaction
+non-sens|Nom:absurdité
+nonstop|?:continu,ininterrompu
+non-stop|?:direct,ininterrompu
+non-valeur|Nom:nullité,caducité,zéro,futilité,ânerie
+non-violent|Adjectif:pacifiste,colombe
+non-voyant|?:aveugle,absolu,entier
+nord|Adjectif Nom:arctique,boréal,hyperboréen,polaire,nordique,septentrion,Arctique
+nord-africain|Adjectif:barbaresque,berbère,maghrébin
+nord-américain|Adjectif:étasunien,américain,canadien
+nord-américaine|Adjectif:étasunienne,américaine
+nordique|Adjectif:arctique,boréal,hyperboréen,polaire,nord,septentrion,Arctique,scandinave,septentrional
+noria|Nom:sakieh,ronde,guet,danse
+normal|Adjectif:compréhensible,intelligible,clair,accessible,simple,explicable,rationnel,cohérent,évident,naturel,net,familier,intime,domestique,connu,habituel,coutumier,ordinaire,quotidien,amical,usuel,facile,aisé,machinal,traditionnel,rituel,courant,consacré,commun,accoutumé,légal,réglementaire,constitutionnel,juridique,prescrit,permis,légitime,juste,conforme,régulier
+normale|Adjectif Nom:habituelle,coutumière,ordinaire,quotidienne,familière,machinale,traditionnelle,rituelle,courante,consacrée,usuelle,commune,accoutumée
+normalement|Adverbe:naturellement,évidemment,couramment,ordinairement
+normalisation|Nom:standardisation,régularisation,rationalisation,taylorisation,planification,régulation,dispatching,équilibrage,contrôle,progressivité,répartition
+normalisé|Adjectif Verbe:standard,conforme,courant,standardisé
+normaliser|Verbe:conformer,accorder,adapter,calibrer,standardiser,assortir,approprier,ajuster,calquer,imiter,unifier,rationaliser,codifier,organiser,régulariser,fixer,réguler,contrôler,régler,discipliner
+normalité|Nom:norme,règle,usage
+normand|Adjectif Nom:viking
+normatif|Adjectif:directif,autoritaire
+normaux|Adjectif:légaux,réglementaires,constitutionnels,juridiques,prescrits,permis,légitimes,justes,conformes
+norme|Nom Verbe:credo,foi,loi,principe,règle,grammaire,syntaxe,morphologie,linguistique,philologie,structure,analyse,module,dimension,moyenne,normalité,usage,prescription,canon,ligne,origine
+normes|Nom Verbe:standards
+nos|Determinant:à nous
+nostalgie|Nom:mélancolie,spleen,tristesse,abattement,langueur,chagrin,bourdon,cafard,dépression,hypocondrie,neurasthénie,regret,pessimisme,alarmisme,défaitisme,inquiétude,repentir,déplaisir
+nostalgique|Adjectif Nom:mélancolique,triste,abattu,languissant,chagrin,cafardeux,déprimé,hypocondriaque,atrabilaire,neurasthénique,pessimiste,alarmiste,défaitiste,inquiet
+nota|Nom Verbe:note,annotation,notule,notice,explication,renvoi,mémorandum,avis,pensée,observation,réflexion,facture,addition
+notabilité|Nom:notable,personnalité,bourgeois,remarquable,important,frappant,marquant,mémorable,substantiel
+notable|Adjectif:appréciable,perceptible,sensible,visible,estimable,important,grave,considérable,sérieux,principal,essentiel,capital,fondamental,grand,utile,crucial,majeur,dominant,notabilité,personnalité,bourgeois,remarquable,frappant,marquant,mémorable,substantiel,extraordinaire,saillant,brillant,rare,formidable,épatant,émérite,excellent,glorieux
+notablement|Adverbe:remarquablement,considérablement,sensiblement,étonnamment,formidablement,supérieurement,brillamment,visiblement
+notaire|Nom:adjudicateur,commissaire-priseur,huissier,vendeur
+notamment|Adverbe:particulièrement,spécialement,singulièrement,surtout
+notarié|Adjectif:authentifié,authentique
+notation|Nom:note
+note|Nom Verbe:annotation,commentaire,renvoi,remarque,réflexion,mention,observation,glose,apostille,explication,post-scriptum,ajout,additif,bordereau,relevé,état,liste,facture,justificatif,mémoire,compte,détail,récapitulation,communiqué,avis,préavis,avertissement,faire-part,annonce,bulletin,renseignement,inoculé,publié,calcul,règlement,somme,montant,addition,paie,inventaire
+noté|Verbe:facturé,compté
+notée|Verbe:écrite,consignée,rédigée,transcrite,inscrite,marquée,calligraphiée,griffonnée,exprimée,exposée,composée,libellée
+noter|Verbe:annoter,commenter,expliquer,constater,enregistrer,remarquer,établir,vérifier,voir,observer,consigner,coter,estimer,écrire,correspondre,rédiger,transcrire,inscrire,marquer,calligraphier,griffonner,exprimer,exposer,composer,libeller,mentionner,citer,nommer,signaler,percevoir,distinguer,découvrir,aviser,relever,trouver,apercevoir,regarder,avertir,souligner,accentuer
+notes|Nom Verbe:bordereaux,relevés,états,listes,factures,justificatifs,mémoires,comptes,détails,récapitulations,commentaire,explication,remarques,observations,exégèse,glose,paraphrase
+notice|Nom:biographie,journal,mémoires,didascalie,préface,note,annotation,nota,notule,explication,renvoi,mémorandum,avis,pensée,observation,réflexion,facture,addition,abrégé,préambule,avant-propos,prélude,prologue,prolégomènes,avertissement,introduction,début,commencement,topo,croquis,plan,esquisse,exposé
+notification|Nom:annonce
+notifié|Verbe:annoncé,communiqué,dit,signifié
+notifier|Verbe:annoncer,aviser,avertir,informer,communiquer,proclamer,apprendre,indiquer,signaler,présager,dire,parler,exprimer,formuler,relater,raconter,exposer,révéler,énoncer,émettre,expliquer,préciser,avancer,affirmer,alléguer,déclarer,expliciter,signifier,désigner,figurer,manifester,spécifier
+notion|Nom:idée,élément,rudiment,concept
+notionnel|Adjectif:conceptuel
+notoire|Adjectif:connu,commun,évident,découvert,officiel,proverbial,public,révélé,su,éprouvé,établi,vrai,avéré,sûr,assuré,réel,confirmé,incontestable,exact,indéniable,indiscutable,indubitable,inévitable,fondé,flagrant,manifeste,décisif,apodictique,reconnu,prouvé,garanti,formel,inattaquable,irrécusable,certifié,placé,installé,certain,constaté,patent
+notoirement|Adverbe:manifestement,assurément,évidemment,officiellement,publiquement,proverbialement
+notoriété|Nom:gloire,célébrité,renom,honneurs,lauriers,éclat,immortalité,popularité,illustration,retentissement,engouement,vogue,glorification,renommée,réputation,estime,audience
+notre|Determinant:à nous
+nôtre|Adjectif Nom Pronom:à nous
+notule|Nom:note,annotation,nota,notice,explication,renvoi,mémorandum,avis,pensée,observation,réflexion,facture,addition
+nouage|Nom:tissage
+nouaison|Nom:nouure
+nouba|Nom:fête
+noue|Nom Verbe:tresse,natte,cordon
+noué|Adjectif Verbe:fixé,assujetti,assuré,immobilisé,chevillé,rivé,collé,lié,scellé,coincé,pris,attaché,tramé,contracté
+nouer|Verbe:attacher
+noueux|Adjectif:tordu,tors
+nougat|Nom:touron
+nouille|Nom:benêt,sot,niais,nigaud,naïf,balourd,dadais,simplet,innocent,toquard,pâte
+noumène|Nom:concept,idée
+nounou|Nom:nourrice,nurse,gouvernante,bonne,berceuse
+nounours|?:ours,peluche
+nourrain|Nom:poisson,friture,marée,pêche,fretin,alevin
+nourri|Adjectif Verbe:élevé,haut,haussé,alimenté,sustenté,ravitaillé,entretenu,préparé,apprêté,accommodé,arrangé,dressé,organisé,disposé,prévu,échafaudé,combiné,concerté,ourdi,goupillé
+nourrice|Nom:bidon,gourde,fût,jerrycan,container,cuve,réservoir,éleveuse,engraisseuse,bouteille,gouvernante,nurse,duègne,domestique,chaperon,servante,jerricane,jerrican,nounou,bonne,berceuse
+nourricerie|Nom:nursery,crèche,pouponnière,maternelle
+nourriceries|?:nurseries,pouponnières,maternelles
+nourricier|Adjectif:nutritif,producteur,nourrissant,nutritionnel
+nourricière|Adjectif:nutritive
+nourrir|Verbe:alimenter,allaiter,donner le sein,approvisionner,ravitailler,fournir,pourvoir,croûter,avaler,dévorer,déguster,croquer,grignoter,ronger,ingurgiter,absorber,mâcher,mastiquer,déjeuner,dîner,souper,collationner,sustenter,goinfrer,empiffrer,restaurer,rég
+nourrissage|Nom:élevage,engraissement,apiculture,pisciculture,aviculture,ostréiculture,alimentation,engraissage,gavage
+nourrissant|Adjectif Verbe:alimentaire,comestible,nutritif,digestif,calorique,nourricier,nutritionnel
+nourrisseur|Nom:éleveur,engraisseur,gaveur
+nourrisson|Nom:bébé,enfant,nouveau-né,poupon,petit,baby,enfançon,enfantelet,bambin,gamin,rejeton,descendant,chérubin,ange,adolescent,enfantelette,pouponne,tout-petit
+nourrissons|Nom Verbe:enfants,petits,bambins,gamins,rejetons,descendants,poupons,chérubins,anges,bébés,adolescents
+nourriture|Nom:aliment,mets,subsistance,vivre,pitance,soupe,pain,provende,manne,alimentation,nutrition,sustentation,approvisionnement,ravitaillement,gastronomie,allaitement,lactation,tétée,becquée,pâture,bectance,fourrage,aliments,plats,pacage,pâtée,repas
+nourritures|Nom:vivres,aliments
+nous|Pronom:je,moi,moi-même,nous-même,ego,nous-mêmes,on,eux,certains,les gens,quelques-uns
+nous-même|?:je,moi,moi-même,ego,nous
+nous-mêmes|Pronom:nous,je
+nouure|Nom:nodosité,nodule,nœud,nouaison
+nouveau|Adjectif Nom:bizut,bizuth,bleu,débutant,néophyte,frais,froid,rafraîchi,neuf,récent,jeune,pur,débours,coût,dépense,inaccoutumé,inhabituel,anormal,insolite,rare,inconnu,ignoré,inexploré,caché,secret,mystérieux,voilé,occulte,incognito,anonyme,étranger,méconnu,inédit,original,inexpérimenté,inexpert,novice,ignorant,apprenti,inhabile
+nouveau-né|Adjectif Nom:bébé,enfant,nourrisson,poupon,petit,baby,bambin
+nouveauté|Nom:actualité,événements,mode,innovation,création,invention,originalité,hardiesse,changement,découverte,trouvaille,imagination,fiction,néologisme,fraîcheur,primeur,jeunesse,étrenne,priorité,commencement
+nouveaux|Adjectif Nom:originaux,authentiques
+nouvel|Adjectif:nouveau
+nouvelle|Adjectif Nom:conte,histoire,fiction,récit,légende,roman,information,renseignement,communiqué,journal,actualité,événement,dépêche,écho,bruit,neuve,récente,originale,inédite,moderne,intrigue,fable,chronique,invention
+nouvellement|Adverbe:fraîchement,récemment,froidement,dernièrement
+nouvelliste|Nom:journaliste,écrivain
+novateur|Adjectif:créateur,auteur,concepteur,inventeur,fondateur,constructeur,bâtisseur,père,géniteur,inventif,innovant,futuriste,avant-gardiste,moderniste,initiateur,éducateur,révélateur,introducteur,promoteur,innovateur,précurseur,moderne,nouveau,novatoire,progressiste,réformiste
+novation|Nom:innovation
+novatoire|Adjectif:innovant,novateur
+novatrice|Adjectif Nom:initiatrice,éducatrice,révélatrice,introductrice,innovatrice
+novembre|Nom:brumaire
+novice|Adjectif Nom:arpète,apprenti,débutant,commençant,ignorant,illettré,inculte,ignare,analphabète,profane,inexpérimenté,incompétent,incapable,primitif,arriéré,bête,inexpert,nouveau,bleu,inhabile,jeune,juvénile,récent,petit,fils,junior,cadet,frais,neuf,original,inédit,naissant,moderne,inattendu,inouï,insolite,renouvelé,inhabituel,laïque,temporel
+noviciat|Nom:instruction,apprentissage,séminaire,probation
+novillada|?:corrida
+novocaïne|Nom:procaïne
+noyade|Nom:hydrocution,submersion,plongée,inondation,naufrage
+noyau|Nom:centre,cœur,origine,groupe
+noyautage|Nom:infiltration,entrisme,pénétration
+noyauter|Verbe:infiltrer,traverser,pénétrer
+noyaux|Nom:centres,cœurs,origines,groupes
+noyer|Nom Verbe:diluer,délayer,étendre,mouiller,atténuer,affaiblir,étouffer,asphyxier,étrangler,garrotter,oppresser,suffoquer,inonder,submerger,immerger,dévaster,engloutir,tuer,baigner,plonger,introduire,précipiter,descendre,disparaître,saborder,couler,sombrer,chavirer
+nu|Adjectif Nom:glabre,imberbe,lisse,inhabité,inoccupé,abandonné,vide,désert,déserté,sauvage,solitaire,dénudé,déshabillé,dévêtu,dépouillé,dévoilé,découvert,tondu,désertique
+nuage|Nom Verbe:cumulus,ballon,fumée,buée,émanation,exhalaison,fumerolle,nuée,vapeur,nue,cirrus,nimbus,stratus,altostratus,cumulo-nimbus,multitude,peu,brin,soupçon,doigt,larme,miette,guère,à peine,modérément,rarement,prou,légèrement,vaguement
+nuageuse|Adjectif:nébuleuse,voie lactée,galaxie,brumeuse,vaporeuse,obscure,confuse,fumeuse,trouble,inintelligible
+nuageux|Adjectif:nébuleux,brumeux,vaporeux
+nuance|Nom Verbe:couleur,peinture,teinte,ton,tonalité,coloration,coloris,différence,dissemblance,dissimilitude,distinction,divergence,distance,écart,inégalité,altérité,caractéristique,diversité,variété,particularité,contraste,disparité,opposition
+nuancé|Adjectif Verbe:mitigé,mêlé,partagé,mélangé
+nuancer|Verbe:diaprer,barioler,bigarrer,mitiger,mêler,partager,mélanger,colorer,teinter,rectifier,réviser
+nuancier|?:palette
+nubile|Adjectif:pubère,mariable,adolescent,pubescent
+nubilité|Nom:adolescence,puberté,mue,formation,jeunesse
+nucléaire|Adjectif Nom:atomique
+nudisme|Nom:naturisme
+nudiste|Adjectif Nom:naturiste
+nue|Adjectif Nom Verbe:nuage,nuée,cirrus,cumulus,nimbus,stratus,altostratus,cumulo-nimbus
+nuée|Adjectif Nom Verbe:fumée,buée,émanation,exhalaison,fumerolle,nuage,vapeur,nue,cirrus,cumulus,nimbus,stratus,altostratus,cumulo-nimbus,multitude,série,suite,kyrielle,ribambelle,brochette,chapelet,rang,légion,masse
+nuement|?:nûment,crûment,franchement
+nues|Adjectif Nom Verbe:ciel,firmament,voûte,calotte,dôme,éther,zénith
+nuire|Verbe:contrarier,contrecarrer,combattre,empêcher,gêner,freiner,contredire,discréditer,calomnier,compromettre,déconsidérer,déprécier,dénigrer,disqualifier,décrier,diffamer,frustrer,priver,léser,spolier,désavantager,déposséder,dépouiller,déshériter,sevrer,blesser,offenser,choquer,défavoriser,endommager,ruiner,préjudicier,attenter
+nuisance|Nom:malfaisance,méchanceté,méfait,maléfice,nocivité,nocuité,dangerosité,gravité,préjudice
+nuisette|?:chemise de nuit,déshabillé,négligé
+nuisible|Adjectif Nom:dévastateur,destructeur,démolisseur,exterminateur,ravageur,saboteur,dévastatrice,démolisseuse,destructive,destructrice,exterminatrice,ravageuse,saboteuse,funeste,fatal,mortel,meurtrier,sinistre,catastrophique,navrant,tragique,malheureux,affligeant,calamiteux,nocif,néfaste,malfaisant,mauvais,maléfique,méchant,pernicieux,malsain,insalubre,impur,contagieux,dangereux,maladif,morbide,immoral,défectueux
+nuit|Nom Verbe:obscurité,ténèbres,crépuscule,nuitée
+nuitamment|Adverbe:de nuit
+nuitard|?:noctambule
+nuitée|Nom Verbe:nuit
+nul|Determinant Adjectif Nom Pronom:futile,frivole,creux,vain,vide,léger,puéril,superficiel,aucun,annulé,nullard,propre-à-rien,inapte,impropre,incapable
+nullard|Adjectif Nom:nul
+nullement|Adverbe:aucunement,point,pas du tout
+nullité|Nom:futilité,frivolité,vanité,vide,insignifiance,enfantillage,puérilité,niaiserie,inutilité,légèreté,broutille,bagatelle,inexistence,absence,irréalité,invalidité,infirmité,caducité,non-valeur,zéro,ânerie,péremption,prescription,invalidation,arrêté,règle,ordonnance,instruction,recommandation,précepte,pretintaille,inanité,babiole
+nûment|Adverbe:nuement,crûment,franchement
+numéraire|Adjectif:liquide,somme,argent,espèces
+numéral|Adjectif:numérique,cardinal,ordinal
+numération|Nom:compte
+numérique|Adjectif:digital,binaire,numéral,cardinal,ordinal,quantitatif
+numériquement|Adverbe:arithmétiquement
+numériques|Adjectif:digitaux
+numérisation|Nom:digitalisation,seuillage,échantillonnage
+numériser|Verbe:digitaliser,codifier,scanner
+numériseur|Nom:digitaliseur,scanner,tomodensitomètre
+numéro|Nom:matricule,liste,immatriculation,nombre,chiffre,quantième,quantité
+numérotage|Nom:numérotation
+numérotation|Nom:dialing,numérotage,pagination,foliotage
+numéroté|Adjectif Verbe:immatriculé,enregistré,identifié,repéré,inscrit,inséré,marqué
+numéroter|Verbe:chiffrer,évaluer,compter,coder,calculer,immatriculer,enregistrer,identifier,repérer,inscrire,insérer,marquer,coter,folioter,paginer
+numismate|Nom:médailliste
+nummulitique|Adjectif Nom:paléogène
+nunuche|?:bêta,benêt,niais,sot
+nu-pieds|Nom:sandale
+nuptial|Adjectif:conjugal,matrimonial,marital,domestique
+nursage|?:nursing,soins
+nurse|Nom:gouvernante,duègne,domestique,chaperon,nourrice,servante,infirmière,soignante,assistante,nounou,bonne,berceuse
+nurseries|Nom:pouponnières,maternelles,nourriceries
+nursery|Nom:garderie,crèche,nourricerie,pouponnière,maternelle
+nursing|?:nursage,soins
+nutation|Nom:hochement
+nu-tête|?:découvert,tête nue,en cheveux
+nutritif|Adjectif:alimentaire,comestible,nourrissant,digestif,nourricier,producteur,calorique,nutritionnel,substantiel,consistant,riche
+nutrition|Nom:alimentation,nourriture,sustentation,approvisionnement,ravitaillement,gastronomie,digestion,absorption,assimilation,déglutition,ingestion,rumination,transformation
+nutritionnel|Adjectif:nourrissant,nutritif,nourricier
+nutritionniste|Nom:diététicien,diététiste,diététicienne
+nutritive|Adjectif:nourricière
+nymphe|Nom:femme,dame,épouse,mère,sœur,demoiselle,fille,matrone,ménagère,héroïne,sirène,déesse,égérie,hamadryade,cobra,naïade,napée,nixe,dryade,néréide,océanide,oréade,hyade,chrysalide
+nymphéa|Nom:nénuphar,lotus,lys,jaunet
+nymphomane|Adjectif:érotomane,obsédé
+nymphomanie|Nom:érotomanie,obsession,satyriasis

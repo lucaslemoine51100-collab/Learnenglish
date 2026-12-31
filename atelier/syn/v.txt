@@ -1,0 +1,853 @@
+vacance|Nom:congé,permission,fête,congédiement,détente,relâche,inactivité,disponibilité,liberté,disposition,solennité,réjouissances,cérémonie,commémoration,jubilé,anniversaire,kermesse,festival,gala,festin,foire,interruption,arrêt,coupure,discontinuité,cessation,pause,suspension,halte,entracte,rupture,hiatus,chômage,vacation,vacuité,vide,villégiature,week-end
+vacances|Nom:congés,repos,villégiatures,ponts
+vacancier|Adjectif Nom:aoûtien,estivant,curiste,juillettiste,touriste,plaisancier,navigateur,amateur,voyageur,villégiateur,campeur,visiteur,vagabond,passager,pèlerin,représentant,migrateur,nomade
+vacant|Adjectif:disponible,libre,inoccupé,vide,inhabité,vague,oisif,désœuvré,autonome,abandonné
+vacarme|Nom:barouf,boucan,bruit,tapage,raffut,chahut,désordre,tumulte,tohu-bohu,charivari,clameur,cris,tollé,hurlement,piaillerie,criaillerie,piaulement,récrimination,tintamarre,fracas,cacophonie,éclat,esclandre,scandale,confusion
+vacataire|Adjectif Nom:supplétif,complémentaire,supplémentaire,remplaçant,auxiliaire,contractuel,intérimaire,stagiaire,surnuméraire
+vacation|Nom:émolument,rémunération,paie,salaire,appointements,traitement,cachet,rétribution,honoraires,indemnité,revenu,gain,séance,session,débat,rassemblement,spectacle,vacance,disponibilité,vacuité,interruption
+vaccin|Nom:sérum,plasma
+vaccination|Nom:immunisation,immunité,prophylaxie,inoculation,sérothérapie,précaution,préservation,conservation,hygiène,asepsie,antisepsie
+vaccine|Nom Verbe:variole,clavelée
+vacciné|Nom Verbe:immun,immunisant,immunisé,mithridatisé
+vacciner|Verbe:immuniser,accoutumer,blinder,mithridatiser,inoculer,piquer,transmettre,prémunir,garantir,préserver,protéger,assurer,armer,munir,avertir
+vaccinostyle|Nom:lancette
+vache|Adjectif Nom Verbe:génisse,taure,vachette
+vacher|Adjectif Nom Verbe:bouvier,gardian,gaucho,cow-boy
+vachère|Adjectif Nom:bouvière
+vacherie|Nom:rosserie,méchanceté,malice,animosité,calomnie,saleté,malpropreté,vilenie,impureté,obscénité,cochonnerie,saloperie,laideur,crasse
+vacherin|Nom:comté,meringue
+vachette|Nom:vache,génisse
+vacillant|Adjectif Verbe:branlant,instable,chancelant,hochant,tremblant,faible,hésitant,incertain,oscillant,trébuchant,clignotant,intermittent,scintillant,flageolant,indécis,flottant,perplexe,désorienté,embarrassé,timoré,irrésolu,aboulique,ondoyant,fuyant,flou,chavirant,tombant,titubant
+vacillation|Nom:balancement,alternance,bascule,dandinement,flottement,fluctuation,tangage,tremblement,hésitation,vacillement,clignotement,variabilité,incertitude
+vacillement|Nom:flageolement,chancellement,trébuchement,oscillation,tremblement,frissonnement,tremblotement,frémissement,spasme,convulsion,frisson,tressaillement,trépidation,ébranlement,mouvement,secousse,clignotement,vacillation
+vaciller|Verbe:chanceler,tituber,flageoler,branler,basculer,osciller,papilloter,scintiller,cligner,ciller,slalomer,louvoyer,tanguer,balancer,rouler,remuer,agiter,trébucher,chavirer,buter,tomber,choir,trembler,zigzaguer
+vacive|Nom:brebis,agnelle,ouaille
+vacuité|Nom:vacance,disponibilité,vacation,interruption,vide
+vacuum|Nom:vide
+vade-mecum|Nom:agenda,calendrier,almanach,planning,carnet,calepin,bloc,registre,mémento,éphéméride,aide-mémoire,manuel,guide
+vadrouille|Nom Verbe:promenade,excursion,sortie,voyage,randonnée,virée,balade
+vadrouiller|Verbe:balader,trimbaler,errer,baguenauder,lanterner,musarder,divaguer,rôder,traîner,vagabonder,flâner,voyager,promener
+va-et-vient|Nom:bercement,balancement,oscillation,mouvement,battement,ballant,roulis,papillonnage,batifolage,remous,agitation,trouble,variation,évolution,tourbillon,tournoiement,tourbillonnement,bouillonnement,ondoiement,tangage,remue-ménage,animation,branle-bas,effervescence,tohu-bohu,tourmente,tumulte,turbulence,confusion,pagaille,désordre
+vagabond|Adjectif:chemineau,trimardeur,clochard,mendiant,trimard,errant,ambulant,aventurier,perdu,nomade,mobile,mouvant,galvaudeux,bohémien,voyageur,tsigane,gitan,bédouin,targui,globe-trotter,rôdeur,flâneur
+vagabondage|Nom:errance,aventure,égarement,instabilité,flânerie,nomadisme,pérégrination,promenade,randonnée,voyage,migration
+vagabonde|Adjectif Nom Verbe:galvaudeuse,clocharde
+vagabonder|Verbe:errer,divaguer,rôder,traîner,vadrouiller,flâner,voyager,lambiner,tarder,traînasser,traînailler,lanterner,muser,durer,languir,marcher,cheminer,avancer,trotter,trottiner,clopiner,précéder,suivre,défiler,venir,passer,nomadiser
+vagir|Verbe:crier,hurler,brailler,beugler,criailler,invectiver,bramer,rugir,mugir,glapir,croasser,huer,proclamer,piailler,piauler,égosiller,tempêter,gémir,pépier,jaser
+vagissement|Nom:cri,appel,hurlement,vocifération,exclamation,protestation,clameur,acclamation,tollé,haro,avertissement,criaillerie,piaillerie
+vague|Nom:onde,flot,vaguelette,ressac,marée,lame,flux,reflux,afflux,courant,eau,déferlement,torrent,onde de choc,raz-de-marée,houle,roulis,rut,rush,remou,déferlante,rouleau,fluctuation,déluge,pluie,ondée|Adjectif:flou,incertain,indistinct,indécis,brouillé,nébuleux,équivoque,confus,indéterminé,imprécis,obscur,douteux,ténébreux,ambigu,indéfini,vaporeux,brumeux,clair-obscur,évasif,imperceptible,incompréhensible,indiscernable,lâche,indéfinissable,abstrait,sombre,imparfait,approximatif,fumeux,fuligineux,délayé,inclassable,indéterminable,trouble,voilé,sibyllin,nuageux,estompé,inconsistant,diffus|Adjectif:ordinaire,général,quelconque,terne,habituel,commun,insignifiant,universel,global,consensuel,léger|Adjectif:fluctuant,ondulant,changeant,fuyant,inconstant,flottant|Adjectif:hésitant,irrésolu,perplexe,inexpressif,atone,froid,négligé
+vaguelette|Nom:vague,indéfini,indéterminé,flou,confus,imprécis,incertain,nébuleux,obscur,abstrait,vaporeux,lame,onde,houle,ressac,rouleau,ride
+vaguement|Adverbe:confusément,en désordre,indistinctement,obscurément,évasivement,allusivement,inconsciemment,peu,brin,soupçon,nuage,doigt,larme,miette,guère,à peine,modérément,rarement,prou,légèrement,faiblement
+vaguer|Verbe:errer
+vagues|Adjectif Nom Verbe:généraux,habituels,ordinaires,communs,constants,courants,collectifs,universels,globaux,unanimes,totaux,indécis
+vaillamment|Adverbe:courageusement,bravement,résolument
+vaillance|Nom:courage,bravoure,résolution,cran,sang-froid,énergie,valeur,crânerie,fermeté,hardiesse,héroïsme,intrépidité,témérité,prouesse,exploit
+vaillant|Adjectif:courageux,brave,valeureux,crâne,intrépide,résolu,éprouvé,décidé,aguerri,indomptable,héroïque,audacieux,téméraire,fougueux,ardent,bouillant,enthousiaste,impétueux,pétulant,emporté,indocile,enflammé,exubérant,effervescent,véhément,violent,preux
+vaille que vaille|?:clopin-clopant,cahin-caha
+vain|Adjectif:creux,concave,encaissé,évidé,rentrant,cavité,futile,verbeux,inutile,fat,sot,vaniteux,avantageux,suffisant,poseur,prétentieux,snob,niais,bellâtre,frivole,léger,superficiel,insignifiant,puéril,changeant,fuyant,insouciant,étourdi,instable,fluctuant,vide,nul,illusoire,trompeur,chimérique,faux,inefficace,inopérant,infructueux,impuissant
+vaincre|Verbe:bousculer,renverser,pousser,culbuter,bouleverser,battre,conquérir,assujettir,acquérir,soumettre,dominer,subjuguer,écharper,blesser,massacrer,gagner,encaisser,arriver,maîtriser,asservir,posséder,contrôler,terrasser,dompter,défaire,abattre,écraser,anéantir,déconfire,triompher
+vaincu|Adjectif Nom Verbe:battu,perdant,capot,déconfit,dominé,enfoncé,étrillé,maîtrisé,réduit,ruiné,renversé,terrassé,eu,fuyard,fugitif,lâche,pleutre,asservi,possédé,contrôlé,obéissant,soumis,discipliné,subordonné,gouvernable,docile,maniable,doux,faible,sage,découragé
+vaine|Adjectif:infructueuse,stérile,inefficace,inutile,ingrate,irréelle,imaginaire,chimérique,inexistante,fabuleuse,fausse,fantastique,illusoire
+vainement|Adverbe:infructueusement,inutilement,stérilement,en vain
+vainquant|Verbe:gagnant,lauréat,vainqueur,encaissant,acquérant,arrivant
+vainqueur|Adjectif Nom:champion,gagnant,leader,virtuose,conquérant,guerrier,envahisseur,conquistador,lauréat,encaissant,acquérant,vainquant,arrivant,gagnante,lauréate,première,triomphateur,victorieux,dominateur
+vaisseau|Nom:artère,avenue,bateau,barque,canot,chaloupe,embarcation,esquif,radeau,chaland,péniche,voile,cargo,navire
+vaisseau spatial|?:astronef,satellite,fusée
+vaisseaux|Nom:bateaux,barques,canots,chaloupes,embarcations,esquifs,radeaux,chalands,péniches,rafiots,cargos
+vaisselier|Nom:bahut,coffre,huche,maie,armoire,buffet,dressoir,crédence,buffet
+vaisselle|Nom:argenterie,orfèvrerie,plat,comprimé,écrasé,mince,camus,épaté,mets,morceau,pièce,soucoupe,sous-tasse,assiette,écuelle
+val|Nom:ravin,abîme,ravine,vallée,vallon,entaille,calanque,cavité,trouée,sillon,crevasse,combe,bassin,gorge,défilé,goulet
+valable|Adjectif:admissible,recevable,acceptable,tolérable,passable,plausible,possible,approuvable,probatoire,négociable,cessible,transférable,vendable,réglementaire,conforme,permis,valide,régulier,sérieux,posé,raisonnable,gravité,poids,froideur,austérité,sain
+valablement|Adverbe:réglementairement,validement
+valdinguer|Verbe:bousculer,dinguer
+valériane|Nom:herbe-aux-chats
+valérianelle|Nom:mâche
+valet|Nom:palefrenier,lad,serviteur,domestique,laquais,ordonnance,chasseur,groom
+valétudinaire|Adjectif:souffreteux,maladif,malingre,faible,infirme,cacochyme
+valeur|Nom:action,acte,part,certificat,courage,bravoure,résolution,cran,sang-froid,énergie,vaillance,crânerie,fermeté,hardiesse,héroïsme,intrépidité,témérité,coût,montant,prix,somme,frais,importance,portée,gravité,étendue,rôle,force,effet,efficacité,conséquence,poids,intérêt,influence,crédit,mérite,vertu,qualité,honneur,avantage
+valeureusement|Adverbe:bravement,courageusement
+valeureux|Adjectif:courageux,brave,crâne,intrépide,vaillant,résolu,éprouvé,décidé,aguerri,indomptable,héroïque,audacieux,téméraire,homérique,épique,mémorable,noble,sublime,preux
+valeur-limite|?:extremum,minimum,maximum
+valeurs|Nom:pouvoirs,facultés,droits,possibilités,aptitudes,maîtrises,capacités,libertés,latitudes
+validation|Nom:confirmation,assurance,affirmation,renouvellement,approbation,preuve,authentification,vérification,garantie,entérinement,ratification,continuation,maintien,homologation,acceptation,autorisation,décision,enregistrement,officialisation,sanction,titularisation,installation,nomination,affectation,visa,attestation,licence,passeport,sceau
+valide|Adjectif Verbe:gaillard,alerte,allègre,dispos,fringant,vigoureux,vif,ingambe,vert,guilleret,costaud,lascar,compère,drille,dunette,roof,vibord,réglementaire,conforme,permis,valable,régulier,sain,salubre,tonique,droit,hygiénique,acceptable,admissible,recevable
+validé|Verbe:homologué,entériné,ratifié,sanctionné,reconnu,approuvé,confirmé,titularisé,installé,officialisé,nommé,affecté
+validement|Adverbe:valablement,réglementairement
+valider|Verbe:authentifier,certifier,identifier,vérifier,authentiquer,confirmer,réaffirmer,assurer,affermir,répéter,garantir,attester,corroborer,homologuer,légaliser,crédibiliser,entériner,ratifier,enregistrer,sanctionner,reconnaître,approuver,titulariser,installer,officialiser,nommer,affecter
+validité|Nom:bien-fondé,légitimité,pertinence,recevabilité,bon droit,conformité,exactitude,justesse,vérité
+valise|Nom:attaché-case,mallette,bagage,équipage,fourniment,train,paquetage,malle,colis,coffre,ballot,caisse,cantine,attirail,sac,paquet,envoi,marchandise,fardeau,charge,contenant,boîte,cadre,cageot,emballage,enveloppe,container,récipient,tenant,fourre-tout
+vallée|Nom:cluse,gorge,défilé,combe,ravin,abîme,ravine,val,vallon,entaille,calanque,cavité,trouée,sillon,crevasse,bassin,goulet
+vallon|Nom:ravin,abîme,ravine,val,vallée,entaille,calanque,cavité,trouée,sillon,crevasse,combe,bassin,gorge,défilé,goulet
+vallonné|Adjectif Verbe:accidenté,montueux,varié
+vallonnement|Nom:colline,ondulation
+valoir|Verbe:coûter,inquisition,se monter à,mériter,gagner,encourir,équivaloir
+valorisant|Adjectif Verbe:gratifiant
+valorisation|Nom:plus-value,excédent,gain,amélioration,augmentation,exploitation,hausse
+valoriser|Verbe:quadrupler,multiplier,accroître,développer,améliorer,hausser
+valse|Nom Verbe:mouvement
+valser|Verbe:guincher,gigoter,dansotter,sauter,sautiller,agiter,danser
+valseuse|Adjectif Nom:danseuse
+valve|Nom:clapet,soupape,obturateur,diode,anode,cathode,composant
+vamp|Nom:aguicheuse,séductrice,charmeuse
+vampire|Adjectif Nom:fantôme,apparition,spectre,esprit,revenant,ombre,vision,farfadet,elfe,chimère,simulacre,phantasme,apparence,goule,strige,ogre,loup-garou,anthropophage
+vampiriser|Verbe:cannibaliser
+vampirisme|Nom:nécrophilie,possessivité,avidité
+van|Nom:tamis
+vandale|Adjectif Nom:barbare,arriéré,brute,béotien,hooligan,casseur,houligan,iconoclaste,destructeur,dévastateur
+vandaliser|Verbe:saccager,piller,ravager,détruire,dévaster,désoler,ruiner,massacrer,abîmer,chambarder
+vandalisme|Nom:brigandage,banditisme,déprédation,exaction,fripouillerie,gangstérisme,pillage,piraterie,terrorisme,vol,hooliganisme,barbarie
+vanesse|Nom:paon de jour,vulcain
+vanité|Nom:autosatisfaction,contentement,suffisance,orgueil,triomphalisme,égoïsme,égocentrisme,égotisme,individualisme,narcissisme,insensibilité,fatuité,infatuation,prétention,jactance,futilité,frivolité,vide,insignifiance,nullité,enfantillage,puérilité,niaiserie,inutilité,légèreté,broutille,bagatelle,inanité,inefficacité,pédanterie,affèterie,affectation,sottise,pretintaille,babiole,morgue,superbe,gloriole,présomption,satisfaction
+vaniteuse|Adjectif Nom:présomptueuse,arrogante,suffisante,prétendue,orgueilleuse,hardie,audacieuse
+vaniteusement|Adverbe:arrogamment,orgueilleusement
+vaniteux|Adjectif Nom:bêcheur,distant,fier,méprisant,orgueilleux,prétentieux,snob,fat,sot,avantageux,vain,suffisant,poseur,niais,bellâtre,infatué,fanfaron,pédant,affecté,maniéré,arrogant,satisfait,outrecuidant,superbe,admirable
+vannage|Nom:tamisage,tri,blutage,criblage,purification
+vannant|Verbe:tuant,épuisant,crevant,fatigant,exténuant,éreintant,assommant,abrutissant,lassant,déprimant,énervant,ennuyeux
+vanne|Nom Verbe:bobard,mensonge,canular,boniment,blague,bateau,déversoir,bonde,évacuateur,écluse,barrage,fermeture,robinet,mélangeur,mitigeur,obturateur,cataracte
+vanné|Adjectif:tamisé,fatigué
+vanner|Verbe:tamiser,fatiguer
+vannerie|Nom:rotin,osier,paille,roseau,bambou,raphia
+vannier|Nom:tresseur
+vannière|?:tresseuse
+vantail|Nom:battant,marteau,gagneur,panneau,volet
+vantard|Adjectif:crâneur,hâbleur,matador,blagueur,bluffeur,bonimenteur,bravache,brodeur,charlatan,esbroufeur,fanfaron,menteur,mythomane,matamore,fier-à-bras
+vantarde|Adjectif Nom:hâbleuse,blagueuse,bluffeuse,bonimenteuse,bravache,brodeuse,esbroufeuse,menteuse,mythomane,fanfaronne
+vantardise|Nom:bluff,intimidation,esbroufe,épate,tromperie,battage,leurre,chantage,surenchère,escalade,fanfaronnade,forfanterie,hâblerie,rodomontade,exagération,galéjade,jactance,défi,charlatanisme,bravade,frime,bluffe,bonimente,crâne,fanfaronne,parade,blague,crânerie,gasconnade,bavardage,baratin
+vanter|Verbe:aduler,encenser,flatter,flagorner,louanger,louer,glorifier,courtiser,complimenter,applaudir,approuver,congratuler,féliciter,exalter,magnifier,célébrer,chanter,déifier,diviniser,bénir,admirer,rehausser,préconiser,prôner,prêcher
+vapeur|Nom:bouffée,émanation,exhalaison,souffle,ballonnée,brouillard,brume,crachin,bruine,embrun,frimas,buée,condensation,fumée,fumerolle,nuage,nuée,gaz,fluide,atmosphère,air,grisou,malaise,dérangement,vertige,nausée,trouble,maladie,indisposition,steamer,navire,sueur,écume,excrétion,humeur,transpiration
+vapocraquage|?:craquage,cracking,hydrocraquage
+vaporeuse|Adjectif:nébuleuse,voie lactée,galaxie,nuageuse,brumeuse,obscure,confuse,fumeuse,trouble,inintelligible
+vaporeux|Adjectif:aérien,céleste,élevé,supérieur,éthéré,léger,arachnéen,fin,dentelé,ourlé,transparent,flou,vague,nébuleux,inconsistant,effacé,fondu,brumeux,indistinct,incertain,indécis,coulé,moulé,dissous,dégradé,liquéfié,amalgamé,nuageux,indéfini,indéterminé,confus,imprécis,obscur,abstrait,lame,onde,houle,vaguelette,ressac,rouleau
+vaporisateur|Nom:atomiseur,pulvérisateur,brumisateur,aérosol,bombe,nébuliseur,sulfateuse,inhalateur,fixateur
+vaporisation|Nom:évaporation,gazéification,sublimation,nébulisation,pulvérisation,épandage,poudrage,désagrégation,anéantissement,distillation,volatilisation,exaltation,purification
+vaporiser|Verbe:atomiser,pulvériser,disperser,émietter,parcelliser,évaporer,dissiper,volatiliser,gazéifier,sublimer,épandre,piler,détruire,abattre
+vaquer|Verbe:travailloter,travailler,adonner
+varangue|Nom:véranda,oriel,bungalow,bay-window,bow-window,galerie
+varappe|Nom Verbe:alpinisme,escalade,grimpe,randonnée,ascension,montagne,montée
+varapper|Verbe:escalader
+varappeur|Nom:alpiniste,montagnard,grimpeur,ascensionniste,pyrénéiste
+varappeuse|?:grimpeuse,alpiniste
+varech|Nom:algue,fucus,goémon,euglène,agar-agar,gélose,carragheen
+vareuse|Nom:blouse,tablier,chemisier,blouson,bourgeron,sarrau,corsage,marinière,caban,manteau,capote,surtout,blazer,veste,canadienne,saharienne,smoking,jaquette,paletot,dolman,pardessus
+varia|Nom Verbe:collection,recueil
+variabilité|Nom:fluctuation,flottement,balancement,variation,oscillation,changement,mobilité,vacillation,incertitude
+variable|Adjectif Nom:ambulatoire,changeant,nomade,incertain,mobile,capricieux,transitoire,éphémère,versatile,volage,lunatique,cyclothymique,instable,flottant,indécis,follet,extravagant,fantaisiste,inconséquent,farfadet,fugitif,fuyard,évadé,proscrit,fugace,évanescent,fragile,mouvant,errant,fuyant,fluctuant,inconstant,caractériel,kaléidoscopique
+variablement|Adverbe:inégalement
+variante|Nom Verbe:version,traduction
+variateur|Nom:gradateur
+variation|Nom:alternance,tour,ordre,flux,rythme,succession,fréquence,cadence,période,bascule,amplitude,portée,oscillation,écart,magnitude,changement,modification,mutation,transformation,transmutation,évolution,bouleversement,renouvellement,rectification,retournement,révolution,amélioration,renversement,fluctuation,flottement,balancement,variabilité,mobilité,remous,agitation,mouvement,trouble,tourbillon,tournoiement,tourbillonnement
+varié|Adjectif Verbe:diapré,chatoyant,bariolé,tacheté,éclectique,divers,syncrétique,multiple,nombreux,protéiforme,changeant,multiforme,vallonné,accidenté,montueux,bigarré,diversifié,hétéroclite,mélangé,mêlé,modifié,veiné,veineux
+varier|Verbe:ondoyer,sinuer,onduler,changer,moduler,différer,osciller,diversifier,bigarrer
+variété|Nom:bigarrure,bariolage,mélange,disparité,hétérogénéité,différence,dissemblance,dissimilitude,distinction,divergence,distance,écart,inégalité,altérité,caractéristique,diversité,nuance,particularité,espèce,groupe,catégorie,genre,sorte,type,race,essence,nature,multiplicité,abondance,quantité,multitude,pluralité,manière,acabit,forme,classe,trempe,ordre,façon,subdivision
+variétés|Nom:music-hall
+variole|Nom:vaccine,clavelée
+varlopage|?:rabotage,aplanissement,corroyage
+varlope|Nom Verbe:rabot,bouvet,guillaume,guimbarde,doucine,riflard
+varloper|Verbe:raboter,aplanir,corroyer,polir,dégauchir
+vasard|Adjectif Nom:vaseux
+vase|Nom Verbe:amphore,urne,boue,fange,gadoue,bourbe,limon,dépôt,tourbe,sédiment,bouille,pot,récipient,incrustation,tartre,lie,précipité,calamine,jarre,pichet,cruche,poil,potiche,poterie,réceptacle,réservoir,contenant,emballage,ustensile,boîte,bouteille,bocal,plat,seau,cuve,urinal,pistolet
+vaseline|Nom:lubrifiant,huile,graisse,talc,cire,graphite,graissant,huilant,pommade,baume,onguent,crème,embrocation,pâte,brillantine,gomina,paraffine
+vaseuse|Adjectif:boueuse,bourbeuse,crottée,fangeuse,marécageuse,limoneuse
+vaseux|Adjectif Nom:boueux,bourbeux,crotté,fangeux,marécageux,limoneux,trouble,terne,sale,obscur,nébuleux,louche,bizarre,malsain,émotion,brouille,embrouille,perturbe,dérange,bouleverse,intimide,vasard,vasouillard
+vasistas|Nom:fenêtre,jour,ouverture,baie,croisée,lucarne,tabatière,lunette,soupirail,judas,guichet,hublot,sabord,imposte,œil-de-bœuf,faîtière
+vasouillard|Adjectif:vaseux
+vasouiller|Verbe:cafouiller
+vasque|Nom:bassin,coupe
+vassal|Adjectif Nom:sujet,feudataire
+vassalité|Nom:servitude,esclavage,dépendance,subordination,sujétion,assujettissement,joug,abaissement,asservissement,soumission,obéissance,servilité,inféodation,résignation,infériorité,obédience
+vaste|Adjectif Nom:ample,large,spacieux,étendu,grand,volumineux,abondant,copieux,développé,désenveloppé,déployé,accru,montré,épanoui,élevé,long,colossal,énorme,immense,grandiose,monumental,considérable,important,évasé,gros,géant,imposant,généreux,riche,aisé,libéral,compréhensif,largeur,espace,logeable,commode
+vastement|Adverbe:spacieusement,amplement,largement
+va-t-en-guerre|?:belliciste,guerrier
+vaticinateur|Adjectif:devin
+vaticination|Nom:élucubration,divagation,fable,prédiction,prophétie,augure,divination,présage,prévision,pronostic,conjecture,annonce,anticipation,oracle
+vaticiner|Verbe:prédire,prophétiser,augurer,deviner,pronostiquer,conjecturer,envisager,dévoiler,anticiper
+va-tout|Nom:poker,tentative
+vaudeville|Nom:comédie,spectacle,parodie,farce,sottie,pièce,bouffonnerie,clownerie,proverbe,saynète,sketch,burlesque
+vaudevillesque|Adjectif:burlesque,bouffon,cocasse,comique,caricatural,saugrenu,loufoque,grotesque,parodique,abracadabrant,absurde
+vaurien|Adjectif:arsouille,mécréant,voyou,chenapan,garnement,sacripant,gredin,canaille,crapule,galopin,coquin,bandit,faquin,fripon,bélître,maraud,pendard,gueux,scélérat,voleur,fainéant,paresseux,indolent,nonchalant,oisif,inactif,fripouille,drôle,galapiat,gamin,polisson,gouape,frappe,dévoyé,nervi,brigand,larron,aigrefin,vermine
+vautour|Nom:charognard,chacal,urubu,condor,griffon,gypaète
+vautour des agneaux|?:gypaète,aigle
+vautré|Verbe:avachi,couché,étalé,étendu,répandu
+vautrer|Verbe:prélasser,détendre,relaxer,allonger,reposer,rouler,étendre
+vavasseur|Nom:arrière-vassal
+veau|Nom:broutard
+vécu|Adjectif Nom Verbe:réel,expérience
+vedette|Nom:acteur,comédien,interprète,star,protagoniste,baladin,histrion,figurant,artiste,comparse,créateur,peintre,dessinateur,sculpteur,virtuose,fantaisiste,sentinelle,factionnaire,guetteur,garde,vigie,guet,gardien,surveillant,canot
+végétal|Adjectif:arbre,axe,plante,graminée,arbuste,sème,campe,abandonne
+végétalien|?:phytophage,herbivore,végétarien
+végétarien|Adjectif:herbivore,phytophage,ruminant,végétalien,frugivore
+végétatif|Adjectif:inactif,désœuvré,oisif,inerte,inoccupé,immobile,léthargique,stagnant,chômant,fainéant,paresseux,retraité,croupissant,organique,corporel,pâle,lymphatique,mou
+végétation|Nom:flore,herbe,verdure,gazon,foin,fourrage,herbette,regain,graminée,pelouse,pré,prairie,pâturage,pousse,feuillage,feuille,frondaison
+végétative|Adjectif:inactive,désœuvrée,oisive,inerte,inoccupée,immobile,léthargique,stagnante,fainéante,paresseuse,retraitée,croupissante
+végéter|Verbe:languir,attendre,stagner,traîner,dépérir,décliner,désirer,soupirer,vivoter,subsister
+véhémence|Nom:animosité,malveillance,inimitié,ressentiment,agressivité,rancune,antipathie,haine,colère,emportement,impétuosité,ardeur,bouillonnement,déchaînement,déferlement,vivacité,violence,tourbillon,fougue,frénésie,furie,exaltation,intensité,accentuation,acmé,acuité,amplitude,puissance,virulence,force,grandeur,éloquence
+véhément|Adjectif:chaleureux,amical,empressé,enthousiaste,fervent,pressant,vif,fougueux,ardent,bouillant,impétueux,pétulant,vaillant,emporté,indocile,enflammé,exubérant,effervescent,violent,déchaîné,volcanique,endiablé,prompt,fort,torrentueux,effréné,passionné,expressif,émouvant,entraînant,agressif,brutal,coléreux,cruel,furieux,irascible,sanguinaire
+véhémente|Adjectif:impétueuse,ardente,fougueuse,déchaînée,violente,vive,volcanique,bouillante,endiablée,prompte,forte,torrentueuse,effrénée
+véhémentement|Adverbe:impétueusement,passionnément
+véhicule|Nom Verbe:automobile,auto,voiture,coupé,roadster,décapotable,phaéton,machine,attelage,camion,carriole,chariot,charrette,fardier,berline,cabriolet,fourgon,wagon,train
+véhiculer|Verbe:porter,soutenir,tenir,transporter,supporter,exhiber,arborer,produire,transmettre,donner,transférer,déléguer,léguer,fournir,passer,diffuser,communiquer,enseigner,révéler,propager,conduire,voiturer
+veille|Nom Verbe:gardiennage,garde,surveillance,insomnie,quart,récipient,éveil,veillée,soirée
+veillé|Verbe:surveillé,protégé,gardé
+veillée|Nom Verbe:soir,déclin,crépuscule,soirée,coucher,veille,éveil,insomnie,quart
+veiller|Verbe:gardienner,surveiller,protéger,occuper,employer,consacrer,attacher,songer,préoccuper,préserver,prémunir,sauvegarder,garantir,conserver,épargner,exempter,abriter,garder,parer,défendre,sauver,présider,diriger,conduire,régler,commander,contrôler,examiner,épier
+veilleur|Nom:épieur,espion,gardien,surveillant,conservateur,vigile,dépositaire,consignataire,geôlier,sentinelle,prétorien,cerbère,concierge,portier,guichetier,guetteur,factionnaire,vigie
+veilleuse|Nom:épieuse,espionne,gardienne,surveillante,conservatrice,dépositaire,consignataire,geôlière,sentinelle,concierge,portière,guichetière,quinquet,lampe,lumignon,lanterne
+veinard|Adjectif Nom:chanceux
+veine|Nom:aubaine,chance,occasion,fortune,hasard,avantage,filon,mine,couche,strate,gisement,bassin,gîte,placer,coïncidence,aléa,risque,danger,occurrence,dessein,sort,fatalité,artère
+veiné|Adjectif Verbe:marbré,jaspé,marqueté,veineux,varié,zébré,bigarré,rayé,taché,tigré,vergeté
+veiner|Verbe:marbrer,jasper,tacher,marquer,salir,souiller,éclabousser,maculer,colorer,tacheter,taveler,moirer
+veinette|Nom:brosse,balai,époussette,frottoir,blaireau,pinceau,saie,hérisson,écouvillon,goupillon
+veineux|Adjectif:veiné,varié
+veinure|Nom:marbrure,jaspure
+vélaire|Adjectif:palatal,palatin
+vélaires|Adjectif:gutturaux,rauques
+vélar|?:sisymbre
+vélie|Nom:punaise
+véliplanchiste|Nom:planchiste
+velléitaire|Adjectif Nom:aboulique,mou,capricieux,instable,amorphe,atone,atonique,apathique,entraînable,hésitant
+velléité|Nom:désir,indécision
+vélo|Nom:bécane,bicyclette,clou,bi,célérifère,vélocipède,cycle,V.T.T.,période
+véloce|Adjectif:rapide,prompt,diligent,empressé,expéditif,alerte,bref,hâtif,leste,agile,preste,pressé,vif
+vélocement|Adverbe:rapidement
+vélocipède|Nom:bicyclette,vélo,bi,célérifère,cycle,V.T.T.
+vélocité|Nom:hâte,virtuosité,brio,habileté,maîtrise,agilité,vitesse,rapidité,célérité,diligence,promptitude
+vélomoteur|Nom:cyclomoteur,moto,motocyclette,mob,deux-roues,bicyclette,mobylette,pétrolette,motocycle
+vélopousse|?:cyclo-pousse,cyclopousse,rickshaw,vélo-pousse
+vélo-pousse|?:cyclo-pousse,cyclopousse,rickshaw,vélopousse,pousse-pousse
+véloski|Nom:ski-bob
+velours|Nom:peluche,teddy-bear,panne
+velouté|Adjectif Nom Verbe:laineux,doux,duveteux,poilu,onctueux,huileux,moelleux,gras,onctuosité,douceur,potage,soupe,bouillon,consommé,minestrone,julienne,brouet,soyeux,lisse,satiné,velouteux,duveté,délicat,agréable
+veloutée|Adjectif Verbe:laineuse,douce,duveteuse,poilue,onctueuse,huileuse,moelleuse
+velouteux|Adjectif:soyeux,doux,duveteux,lisse,moelleux,satiné,velouté,délicat,agréable
+velu|Adjectif:barbu,poilu,pubescent,moustachu,chevelu,vétéran,briscard,combattant,tomenteux,villeux
+velue|Adjectif:pileuse,pilaire,poilue,chevelue,barbue,tomenteuse
+velum|?:tulle,voile
+venaison|Nom:gibier,faune,bêtes,viande,chair,pâture
+vénal|Adjectif:achetable,cessible,corrompu,corruptible
+vénalité|Nom:cupidité,avarice,rapacité,âpreté,avidité,convoitise,concupiscence,ambition,subornation,corruption,détournement,tromperie,séduction,malversation
+vend|Verbe:liquide,fluide,argent
+vendable|Adjectif:aliénable,cessible,négociable,transférable,commercialisable,monnayable,valable,publiable,éditable
+vendange|Nom:récolte
+vendangeon|Nom:aoûtat,trombidion,rouget
+vendangeur|Nom:vigneron,viticulteur,œnologue
+vendéen|Adjectif:chouan
+vendetta|Nom:vengeance,représailles,réparation,revanche,punition
+vendeur|Nom:adjudicateur,commissaire-priseur,huissier,notaire,commercial,marchand,commerçant,négociant,détaillant,grossiste,boutiquier,placier,démarcheur,courtier,représentant,démonstrateur
+vendeur de  journaux|?:crieur,annonceur
+vendeuse|Nom:boutiquière,commerçante,débitante,détaillante,marchande,négociante,placeuse,démarcheuse,courtière,représentante
+vendre|Verbe:brader,liquider,sacrifier,brocanter,acheter,chiner,échanger,marchander,troquer,revendre,commercialiser,exploiter,distribuer,changer,commercer,permuter,exporter,fournir,procurer,apporter,donner,livrer,produire,pourvoir,servir,alimenter,tuer,remettre,céder,délivrer,porter,monnayer,convertir,faire payer,négocier,traiter,débattre,composer,réaliser,accomplir
+vendu|Adjectif Nom Verbe:réalisé,accompli,compris,trahi,dénoncé,livré,divulgué,trompé,révélé,montré
+venelle|Nom:ruelle,rue
+vénéneux|Adjectif:empoisonné,venimeux
+vénérable|Adjectif Nom:antique,anachronique,ancien,archaïque,démodé,auguste,solennel,majestueux,imposant,pompeux,respectable,noble,élevé,sacré,clown,estimable,considéré,honorable,prestigieux,saint,inviolable,tabou,liturgique,consacré,béni,bienheureux,élu,glorieux,martyr,juste,digne,éminent
+vénération|Nom:admiration,contemplation,émerveillement,enthousiasme,adoration,culte,dévotion,piété,ferveur,respect,amour,passion,extase,confession,religion,rite,office,attachement,adulation,zèle,soin,dévouement,mysticisme,abnégation,sacrifice,désintéressement,détachement,fidélité,conscience,loyauté,générosité,hommage,témoignage,tribut
+vénéré|Verbe:agenouillé,prosterné,incliné,prié,cédé,humilié,soumis,aimé,affectionné,chéri,adoré,idolâtré,estimé,goûté,apprécié,raffolé
+vénérer|Verbe:adorer,glorifier,honorer,idolâtrer,aimer,déifier,sacraliser,respecter,révérer,exalter,agenouiller,prosterner,incliner,prier,céder,affectionner,chérir,estimer,goûter,apprécier,raffoler
+vénerie|Nom:chasse
+vénérien|Adjectif:sexuel,charnel,érotique,génital,physique
+venette|Nom:crainte,peur
+vengeance|Nom:punition,châtiment,peine,condamnation,pénitence,sanction,correction,damnation,répression,calamité,fléau,gage,réparation,riposte,rétorsion,réponse,vendetta,représailles,revanche,vindicte
+vengeant|Verbe:punitif,punissant
+venger|Verbe:punir,châtier,sévir,corriger,sanctionner,condamner,verbaliser,frapper,battre,réprimer,revaloir,rendre,remercier,revancher,réparer,dédommager,laver
+vengeresse|Adjectif Nom:punitive,pénalisante
+vengeur|Adjectif Nom:justicier,juge,redresseur de torts,redresseur,revanchard
+véniel|Adjectif:insignifiant,infime,négligeable,minime,mince,anodin,dérisoire,banal,futile,vide,vain,frivole,excusable
+venimeuse|Adjectif:haineuse,malveillante,agressive,méchante,vireuse
+venimeux|Adjectif:corrosif,corrodant,acerbe,brûlant,caustique,mordant,virulent,aigre,fielleux,haineux,amer,sournois,hypocrite,méchant,malveillant,agressif,désobligeant,malintentionné,hostile,vipérin,vénéneux,empoisonné,vireux,violent,âpre,envenimé,cuisant
+venin|Nom:bave,écume,mucus,salive,poison,toxique,toxine,virus,drogue,arsenic,ciguë,curare,strychnine
+venir|Verbe:arriver,parvenir,survenir,apparaître,naître,commencer,débarquer,aborder,accéder,atteindre,émaner,provenir,descendre,dériver,procéder,sortir,marcher,cheminer,avancer,trotter,trottiner,clopiner,errer,flâner,vagabonder,précéder,suivre,défiler,passer,radiner,émerger,affleurer,quitter,poindre,saillir,surgir,approcher
+vent|Nom:alizé,aquilon,bise,baiser,embrasse,blizzard,brise,courant,ordinaire,actuel,flot,flatulence,ballonnement,flatuosité,météorisme,ventosité,pet,gaz,odeur,souffle,haleine,respiration,halètement,endurance,bouffée,rafale,soupir,esprit,mousson,cyclone,zéphyr
+vent chaud|?:fœhn,sèche-cheveux
+vente|Nom Verbe:adjudication,attribution,braderie,foire,kermesse,liquidation,marché,soldes,cession,abandon,commercialisation,mercatique,exploitation,distribution,enchère,criée,licitation,encan,saisie,faillite,suppression,porte-à-porte,colportage,chine,démarchage,placage,revente,rétrocession,débit,placement,solde,écoulement,commerce
+venté|Adjectif Verbe:aéré,éventé,venteux
+venteux|Adjectif:ballonné,distendu,enflé,flatulent,gonflé,tendu,venté,aéré,éventé
+ventilateur|Nom:aérateur,soufflerie,radiateur
+ventilation|Nom:aérage,aération,assainissement,répartition
+ventilé|Verbe:aéré
+ventiler|Verbe:aérer,alléger,distraire,répartir
+ventôse|Nom:mars,germinal
+ventosité|?:ballonnement,enflure,flatulence,flatuosité,gonflement,météorisme,vent
+ventral|Adjectif:abdominal,tripal
+ventre|Nom:abdomen,hypogastre,panse,bedaine,bedon,tripe,boyau,gras-double,intestin,entrailles,giron,estomac,intestins,sac
+ventrée|Nom:repas,nourriture
+ventres|Nom:entrailles,viscères,intestins,tripes,boyaux
+ventrière|Nom:sangle,bande,bandage,bandeau,attache,lanière,courroie
+ventru|Adjectif:bombé,arrondi,bossu,convexe,cintré,courbe,gonflé,renflé,gras,épais,gros,dodu,bouffi,corpulent,charnu,étoffé,fort,obèse,plantureux,replet,rond,huileux,visqueux,poisseux,gluant,fertile,fécond,obscène,licencieux,graveleux,graisse,adipeux,graisseux,bedonnant,difforme
+ventrue|Adjectif:grasse,épaisse,grosse,dodue,bouffie,corpulente,charnue,étoffée,forte,obèse,plantureuse,replète,ronde
+vent tropical|?:mousson
+venu|Adjectif Nom Verbe:arrivé,parvenu,survenu,apparu,né,débarqué,commencé
+venue|Adjectif Nom Verbe:avènement,arrivée,accession,couronnement,sacre,née,survenue,avancée
+vénus|Nom:praire,déesse
+vénusien|Adjectif:extraterrestre,martien
+vénusté|Nom:beauté,éclat,splendeur,magnificence,joliesse,harmonie,perfection,agrément,charme,délicatesse,distinction,fraîcheur,grâce,gentillesse
+ver|Nom:nématode,ascaride,anguillule,néréide,lombric,vermisseau,ténia,chenille,larve,asticot
+véracité|Nom:exactitude,ponctualité,régularité,minutie,conscience,assiduité,correction,rectitude,rigueur,justesse,précision,plausibilité,vraisemblance,probabilité,sincérité,franchise,loyauté,droiture,ouverture,authenticité,vérité,véridicité,certitude,évidence,dogme,principe,axiome,truisme
+véranda|Nom:bungalow,chartreuse,villa,oriel,bay-window,bow-window,galerie,varangue
+verbal|Adjectif:oral,formel,parlé
+verbalement|Adverbe:oralement
+verbaliser|Verbe:punir,châtier,sévir,corriger,sanctionner,condamner,frapper,battre,réprimer,venger
+verbalisme|Nom:bavardage
+verbaux|Adjectif:oraux
+verbe|Nom:dieu,divinité,déité,démiurge,idole,logos,éternel,seigneur,père,juge,maître,parole,langue
+verbeux|Adjectif:creux,concave,encaissé,évidé,rentrant,cavité,vain,futile,inutile,diffus,délayé,détaillé,redondant,prolixe,répété,vague,brumeux,filandreux,discoureur,bavard,orateur,enflé,surabondant,superflu,excessif
+verbiage|Nom Verbe:bagout,volubilité,faconde,bavardage,boniment,parlote,loquacité,papotage,confabulation,bagou,bla-bla,cancan,potin,ragot,blabla,bruit,battage,bluff,fadaise,éloquence,emportement,exubérance,logorrhée,prolixité,verve,phraséologie,radotage,rabâchage,répétition,redondance,pléonasme,superfluité,redite,excès,délayage,remplissage
+verbicruciste|?:cruciverbiste,mots-croisiste
+verbosité|Nom:loquacité,volubilité
+verdâtre|Adjectif:glauque,vert,kaki,brun,chamois,fauve,grège,marron,plaquemine,olivâtre,terreux,pers,émeraude,verdoyant,olive,jade,sinople,tilleul
+verdelet|Adjectif:aigrelet,piqué,suret
+verdeur|Nom:jeunesse,vigueur,force
+verdict|Nom:jugement,procès,sentence,arrêt,décision,ordonnance,décret,arbitrage,pensée,adage,aphorisme,maxime
+verdir|Verbe:blêmir,pâlir,décomposer,bleuir,blanchir,verdoyer
+verdissement|Nom:virescence
+verdoyant|Adjectif Verbe:herbeux,herbé,herbu,vert,verdâtre,glauque,émeraude,olive,jade,sinople,tilleul
+verdoyante|Adjectif:herbeuse,herbée,herbue,verte
+verdoyer|Verbe:verdir,blêmir
+verdunisation|Nom:javellisation
+verdure|Nom:herbe,végétation,gazon,foin,fourrage,herbette,regain,graminée,pelouse,pré,prairie,pâturage,flore,pousse,feuillage,feuille,frondaison
+véreux|Adjectif:marron,brun,refait,suspect,châtaigne,malhonnête,douteux,louche
+verge|Nom Verbe:ancre,grappin,baguette,bâton,canne,badine,cravache,houssine,jonc,stick,trique,gourdin,matraque,pieu,béquille,piolet,manche,hampe,férule,règle,sceptre,pénis,phallus,sexe
+verger|Nom Verbe:enclos,clos,clôturé,closerie,jardin,parc,square,corral,entouré,potager,pépinière,serre,plantation,boisement,plantage,repiquage,semis,vignoble,ouche
+vergerette|Nom:érigéron
+vergeté|Adjectif:rayé,zébré,bigarré,marbré,taché,tigré,veiné
+vergeture|Nom:vibice,purpura
+verglas|Nom:frimas,brouillard,grésil,givre,glace
+vergne|Nom Verbe:aulne,bourdaine
+vergogne|Nom:honte,scrupule
+véridicité|Nom:vérité,véracité,exactitude,justesse
+véridique|Adjectif:exact,vrai,correct,juste,véritable,réel,strict,certain,conforme,parfait,textuel,littéral,certifié,authentique,incontestable,avéré,sûr,fidèle,historique,loyal
+véridiquement|Adverbe:sincèrement,vraiment
+vérifiable|Adjectif:constatable,contrôlable,observable,maîtrisable
+vérificateur|Adjectif:correcteur,examinateur,censeur,corrigeur,réviseur,scrutateur,inquisiteur,inspecteur,testeur,contrôleur,expérimentateur,essayeur
+vérification|Nom:confirmation,assurance,affirmation,renouvellement,approbation,preuve,authentification,garantie,validation,entérinement,ratification,continuation,maintien,contre-épreuve,contre-essai,contrôle,essai,tentative,épreuve,expérience,expérimentation,commencement,apprentissage,ébauche,esquisse,pratique,habitude,observation,étude,démonstration,recherche,test,application,constatation,pointage,appel,révision,correction,supervision,expertise
+vérifié|Verbe:étalonné,calibré
+vérifier|Verbe:authentifier,certifier,identifier,valider,authentiquer,avérer,constater,enregistrer,remarquer,établir,noter,voir,observer,consigner,contrôler,surveiller,examiner,inspecter,étalonner,calibrer,expérimenter,étudier,essayer,tenter,aventurer,éprouver,risquer,hasarder,goûter,tester,confirmer,justifier,prouver
+vérin|Nom:cric,levier
+vérisme|Nom:réalisme,matérialisme
+vériste|Adjectif Nom:réaliste,matérialiste,pragmatique
+véritable|Adjectif:exact,vrai,véridique,correct,juste,réel,strict,certain,conforme,parfait,textuel,littéral,certifié,factuel,attesté,observable,sincère,franc,ouvert,authentique,cordial,familier,loyal,droit,sûr,assuré,convaincu,confiant,éprouvé,fidèle,infaillible,tangible,matériel,sensible,fondé,admis,établi,sérieux,visible,incontestable
+véritablement|Adverbe:authentiquement,incontestablement,réellement,vraiment,effectivement,certainement,sérieusement,sûrement,fidèlement,assurément,franchement
+vérité|Nom:aphorisme,pensée,sentence,maxime,devise,adage,dicton,proverbe,proposition,précepte,authenticité,légitimité,pertinence,bien-fondé,conformité,certitude,conviction,croyance,évidence,dogme,révélation,réalité,truisme,lapalissade,banalité,axiome,clarté,justesse,convenance,exactitude,précision,rectitude,tautologie,réel,fait,matérialité,nature,existence,sincérité,franchise
+verlan|Nom:argot,jargon,slang,langue verte,javanais
+ver luisant|?:lampyre
+vermeil|Adjectif Nom:pourpre,rouge,carmin,incarnat,écarlate,vermillon,grenat,rougeaud,bolchevik
+vermiculaire|Adjectif:vermiforme
+vermiforme|Adjectif:vermiculaire
+vermifuge|Adjectif Nom Verbe:antihelminthique
+vermiller|Verbe:fouiller,vermillonner
+vermillon|Adjectif Nom:rouge,vermeil,écarlate,pourpre,grenat,rougeaud,bolchevik
+vermillonner|Verbe:vermiller,fouiller
+vermine|Nom:pou,lente,parasite,racaille,populace,plèbe,peuple,roturier,fripouille,lie,meute,troupeau,tourbe,vulgaire,vaurien,garnement,dévoyé,arsouille,chenapan,crapule,nervi,coquin,fripon,bandit,poux,puces,punaises,saleté
+vermines|Nom:poux,lentes,parasites
+vermisseau|Nom:ver,lombric,ascaride,ténia,chenille,larve,asticot
+vermoulu|Adjectif:piqué,vexé,enfoncé,parsemé,cousu,éveillé,arrêté,rongé
+vermouth|Nom:bitter,amer
+vernaculaire|Adjectif:dialectal
+vernal|Adjectif:de printemps
+vernation|Nom:préfoliation
+verni|Adjectif Nom Verbe:lisse,poli,égal,lustré,glacé,satiné,longeron,chanceux
+vernir|Verbe:cirer,enduire,glacer,laquer,lisser,lustrer,peindre,vernisser
+vernis|Adjectif Nom Verbe:enduit,apprêt,couche,crépi,dépôt,galipot,gunite,incrustation,mastic,peinture,protection,revêtement,résine,gomme,laque,baume,émail,teinture
+vernissage|Nom:exposition,étalage,exhibition,galerie,salon,rétrospective,inauguration,baptême,commencement,dédicace,début,étrenne,ouverture,première,présentation
+vernissé|Adjectif Verbe:brillant,luisant,lustré
+vernisser|Verbe:vernir
+vérole|Nom Verbe:syphilis
+vérolé|Adjectif Nom Verbe:syphilitique
+verrat|Nom:cochon,porc,goret,pourceau,truie,porcelet,cochonnet
+verre|Nom Verbe:bocal,pot,récipient,glass,rasade,gorgée,goulée,tesson,morceau,bout,cristal,coupe
+verre de contact|?:lentille,ers,éphélide
+verrerie|Nom:cristallerie,gobeleterie,glacerie,miroiterie,verroterie,pacotille,bimbeloterie,clinquant
+verrier|Adjectif Nom:souffleur de verre
+verrière|Adjectif Nom:vitrage,marquise,vitrine,châssis,vitrail,rosace,rose,panneau
+verroterie|Nom:pacotille,camelote,marchandise,bimbeloterie,clinquant,verrerie
+verrou|Nom:fermoir,agrafe,attache,boucle,fermail,fibule,fermeture,crochet,loquet,serrure,loqueteau,clenche,targette,bobinette,pêne,ardillon,gâche,cheville,cadenas,sûreté
+verrouillage|Nom:blocage,condamnation,fermeture
+verrouiller|Verbe:claustrer,cloîtrer,isoler,confiner,enfermer,séquestrer,emprisonner,renfermer,claquemurer,calfeutrer,consigner,fermer,serrer,emmurer,interner,écrouer,détenir,clore,enclore,clôturer,barrer,barricader,murer,boucher,bloquer,aveugler,grillager,cadenasser,condamner
+verrucaire|?:lichen,lécanore,parmélie,rocelle,usnée
+verrue|Nom:pois,gesse,pastille,tumeur,excroissance,fic,protubérance,chancre
+vers|Nom Preposition:alentours,abords,environs,voisinage,proximité,pied,patte,poésie,lyrisme,inspiration,art,beauté,envoûtement,pour,contre,moyennant,comme,quant à,afin,de,parce que,par,aussi,quelque,pendant,environ
+versant|Nom Verbe:pente,raillère,ubac,adret,face
+versatile|Adjectif:changeant,variable,incertain,mobile,capricieux,transitoire,éphémère,volage,lunatique,cyclothymique,instable,flottant,indécis
+versatilité|Nom:instabilité,déséquilibre,précarité,incertitude,inconstance,mobilité,volatilité
+versé|Adjectif Verbe:connaisseur,expert,collectionneur,amateur,curieux,chercheur,compétent,expérimenté,exercé,éprouvé,chevronné,adroit,émérite,rompu,habile,averti,fort,capable,savant,payé,acquitté,réglé,rémunéré,soldé,déboursé,rétribué,appointé,financé
+versement|Nom:déversement,épandage,vidage,écoulement,épanchement,évacuation,financement,paiement,placement,soutien,subvention
+verser|Verbe:culbuter,renverser,basculer,dégringoler,tomber,capoter,chavirer,déverser,répandre,épandre,épancher,évacuer,éparpiller,infuser,tremper,instiller,inspirer,payer,acquitter,régler,rémunérer,solder,débourser,rétribuer,appointer,financer,disperser,propager,transfuser,transvaser,transférer,transvider,transposer,soutirer,décanter,servir,remplir,arroser
+verset|Nom:paragraphe,antienne,couplet,sourate
+versicolore|?:multicolore
+versificateur|Nom:poète,aède,rhapsode,chantre,chansonnier,auteur,barde,félibre,chanteur,troubadour,trouvère,ménestrel,rimeur
+versification|Nom:métrique,poésie,prosodie
+versificatrice|Nom:poétesse,poète,chansonnière
+versifier|Verbe:rimer,poétiser,scander,cadencer,ponctuer,rythmer,souligner,battre,marquer,accentuer
+version|Nom:mouture,état,reprise,traduction,interprétation,transposition,translation,transcription,thème,variété,subdivision,type,forme,sorte,manière,diversité,quantité,mélange,variante
+verso|Nom:envers,pour,avec,dos,revers,pile,derrière
+versus|Conjonction Preposition:opposé à,a contrario,par opposition à
+vert|Adjectif Nom:aigrelet,aigre,suret,piquant,amer,acide,âpre,âcre,sur,astringent,saumâtre,acariâtre,acrimonieux,fiel,gaillard,alerte,allègre,dispos,fringant,vigoureux,vif,valide,ingambe,guilleret,costaud,lascar,compère,drille,dunette,roof,vibord,glauque,verdâtre,green,pelouse,herbeux,herbé,herbu,verdoyant,pers
+vert-de-gris|Adjectif Nom:érugineuse,érugineux,patine
+vert-de-grisé|Adjectif:patiné,érugineux
+verte|Adjectif Nom:herbeuse,herbée,herbue,verdoyante
+vertébral|Adjectif:rachidien,spinal
+vertement|Adverbe:crûment
+vertical|Adjectif:perpendiculaire,orthogonal,droit,dressé
+verticaux|Adjectif Nom:droits
+vertige|Nom:enivrement,ivresse,exaltation,trouble,transport,excitation,plaisir,enthousiasme,bonheur,volupté,étourdissement,évanouissement,collapsus,coma,défaillance,éclampsie,faiblesse,pâmoison,syncope,malaise,dérangement,nausée,vapeur,maladie,indisposition,tournis,déséquilibre
+vertigineuse|Adjectif:démesurée
+vertigineusement|Adverbe:considérablement,énormément
+vertigineux|Adjectif:démesuré
+vertu|Nom:continence,abstinence,ascétisme,chasteté,modération,mortification,privation,pudeur,pudicité,pureté,sagesse,sobriété,tempérance,devoir,nécessiter,redevoir,obligation,responsabilité,charge,tâche,rôle,travail,corvée,impératif,fonction,service,dette,mérite,valeur,qualité,honneur,avantage,sainteté,béatitude,gloire,salut,perfection
+vertueuse|Adjectif:chaste
+vertueusement|Adverbe:chastement,pudiquement,exemplairement,parfaitement,moralement,honnêtement,psychologiquement,fidèlement
+vertueux|Adjectif:chaste,continent,pur,vierge,pudique,prude,angélique,tempérant,digne,honnête,méritant,respectable,sérieux,noble,juste,louable,honorable,méritoire,grave,distant,fier,droit,intègre,loyal,probe,irréprochable,incorruptible,correct,impeccable,scrupuleux,délicat
+vertugadin|Nom:pelouse,gazon,herbe,prairie
+verve|Nom:éloquence,loquacité,volubilité,faconde,atticisme,rhétorique,bagout,bavardage,emportement,exubérance,logorrhée,prolixité,verbiage,humour,esprit,ironie,malice,légèreté,inspiration,souffle,idée,intuition,grâce,délire,respiration,sel
+verveux|Adjectif Nom:brillant,vivace,fougueux
+vésanie|Nom:aliénation,démence,déséquilibre,folie
+vésicant|Adjectif Nom:révulsif,vésicatoire,irritant,sinapisme
+vésicatoire|Adjectif Nom:révulsif,vésicant,irritant,sinapisme
+vespa|Nom:scooter
+vespasienne|Nom:urinoir,toilettes
+vespasiennes|Nom:water-closet,cabinet,commodités,latrines,lavabo,sanitaires,toilettes
+vespéral|Adjectif Nom:crépusculaire,déclinant,décroissant,du soir
+vesse-de-loup|Nom:lycoperdon
+vestale|Nom:prêtresse,pythie,druidesse,pucelle,vierge,rosière,chaste,virginal,innocent,intact,pur,blanc,net,puceau,madone,marie
+veste|Nom:blazer,flanelle,veston,blouson,battle-dress,perfecto,boléro,danse,jaquette,couverture,tunique,dolman,redingote,kimono,chiton,laticlave,caban,canadienne,saharienne,smoking,paletot,vareuse,pardessus
+vestiaire|Nom:garde-robe,penderie,placard
+vestibule|Nom:antichambre,entrée,hall,approche,accès,seuil,orée,prologue,admission,arrivée,début,exorde,galerie,narthex,porche,cabinet,passage
+vestige|Nom:sillage,passage,sillon,brisée,trace,ruine
+veston|Nom:blazer,flanelle,veste,enchifrené,rase-pet
+vêtement|Nom:costume,habit,habillement,tenue,complet,tailleur,uniforme,gilet,pull-over,chandail,effets,mise,accoutrement,déguisement,harnachement,robe,enveloppe,fourrure,couleur,toilette,bain,défroque,affaires,haillon,vêture
+vétéran|Nom:ancien,antique,antédiluvien,préhistorique,doyen,passé,révolu,vieillot,élève,écolier,collégien,lycéen,étudiant,disciple,condisciple,potache,apprenti,aspirant,cancre,redoublant,poilu,velu,pubescent,moustachu,barbu,chevelu,briscard,combattant,soldat,militaire,recrue,conscrit,guerrier,engagé,volontaire,bleu,troupier,vieux,vieillard,patriarche
+vétillard|Adjectif:vétilleux
+vétille|Nom Verbe:babiole,jouet,amusette,gadget,broutille,frivolité,futilité,affiquet,bagatelle,bibelot,breloque,fanfreluche,brimborion,chipoterie,fifrelin,rien
+vétiller|Verbe:chicaner,ergoter,objecter,discuter,épiloguer,contester,argumenter
+vétilleux|Adjectif:chicaneur,argumentateur,chipoteur,ergoteur,vétillard,pointilleux
+vêtir|Verbe:accoutrer,fagoter,harnacher,affubler,costumer,déguiser,couvrir,recouvrir,fermer,abriter,bâcher,protéger,barder,blinder,enduire,caparaçonner,revêtir,envelopper,fringuer,nipper,habiller,équiper,travestir,endimancher,parer,pourvoir,tapisser,rhabiller
+veto|Nom:refus,négation,dénégation,récusation,inacceptation,abandon,rejet,renvoi,rebuffade,blackboulage,dédit,démenti,résistance,opposition
+vêtu|Adjectif Verbe:accoutré,fagoté,harnaché,couvert,abrité,défendu,garanti,préservé,sauvegardé,abri,ombrage,protection,recouvert,bâché,protégé,caparaçonné,revêtu,enveloppé,caché,habillé,chic,élégant,pourvu,tapissé,affublé
+vêtue|Adjectif Verbe:couverte,abritée,défendue,garantie,préservée,sauvegardée
+vêture|Nom:habillement,vêtement
+vétuste|Adjectif:séculaire,ancien,centenaire,antique,antédiluvien,vieux
+vétusté|Nom:ancienneté,vieillesse,antiquité,antériorité,antécédent,préséance,vieillerie,brocante,occasion,fripe,sénescence,déclin,décrépitude
+veule|Adjectif:influençable,faible,indécis,mou,suggestible
+veulerie|Nom:pleutrerie,poltronnerie,lâcheté,couardise,peur,pusillanimité
+veuvage|Nom:solitude,viduité
+vexant|Adjectif Verbe:blessant,désobligeant,offensant,injurieux,mortifiant,déplaisant,froissant,arrogant,acerbe,méchant,cinglant,irritant,sec,méprisant,cruel,battant,voguant,choquant,offusquant,humiliant,dégradant,avilissant,abaissant,honteux,écrasant,agaçant,désagréable,provocant,énervant,enrageant,échauffant,suffocant,contrariant,rageant
+vexation|Nom:affront,humiliation,camouflet,avanie,raillerie,offense,indignité,outrage,soufflet,gifle,brimade,bizutage,méchanceté,injustice,mortification,dégradation,avilissement,abaissement,honte,aplatissement,confusion,persécution,supplice,tourment,rebuffade,refus,mépris,insulte
+vexatoire|Adjectif:humiliant
+vexé|Verbe:fâché,navré,désolé,irrité,affligé,piqué,vermoulu,enfoncé,parsemé,cousu,éveillé,arrêté,froissé,humilié,mortifié,offensé
+vexer|Verbe:bisquer,taquiner,ennuyer,choquer,heurter,offusquer,froisser,blesser,scandaliser,offenser,déplaire,effaroucher,rebuter,indigner,contrarier,humilier,abaisser,abattre,mortifier,avilir,confondre,cingler,gifler
+via|Preposition:par,à travers
+viabilité|Nom:praticabilité
+viable|Adjectif:durable,vivant
+viaduc|Nom:passerelle,pont,ponceau,pontil,aqueduc,appontement,gaillard
+viande|Nom Verbe:chair,sensualité,venaison,pâture
+viander|Verbe:pâturer,accidenter
+viatique|Nom:argent,monnaie,ressources,fonds,finances,capital,richesse,pécule,caisse,recette,aide,secours,soutien
+vibice|?:vergeture,purpura
+vibord|Nom:gaillard,alerte,allègre,dispos,fringant,vigoureux,vif,valide,ingambe,vert,guilleret,costaud,lascar,compère,drille,dunette,roof
+vibrant|Adjectif Verbe:sonore,ronflant,retentissant,résonnant,tonnant,tonitruant,éclatant,bruyant,carillonnant,tremblant,tremblotant,effrayé,ardent,émotif,sensible
+vibraphone|Nom:métallophone,xylophone
+vibration|Nom:ébranlement,secousse,choc,tremblement,bouleversement,commotion,battement,vrombissement,bourdonnement,ronflement,rugissement,son
+vibrato|Nom:trémolo,tremblement,chevrotement
+vibrer|Verbe:frissonner,trembler,frémir,trembloter,palpiter,pervibrer,résonner,retentir,bruire,renvoyer,tinter
+vibrion|Nom:bactérie,bacille
+vibrionner|Verbe:papillonner,virevolter,tournicoter,tourner
+vicaire|Nom:abbé,curé,ecclésiastique,prêtre,pasteur,recteur,desservant,officiant,doyen,évêque,monseigneur,pontife,prélat,primat,prince,gouverneur,administrateur,proconsul,légat,satrape,pacha,bey,pape,sainteté,ministre,aumônier,père,chapelain,coadjuteur,révérend
+vicaire général|?:archidiacre,diacre
+vicariant|Adjectif:permutable,commutable,remplaçable
+vice|Nom:corruption,décadence,déliquescence,dérèglement,dissolution,désagrégation,pourriture,débauche,perversité,bassesse,impureté,dévergondage,libertinage,immoralité,licence,perversion,impudicité,dépravation,débordement,égarement,exubérance,amoralité,cynisme,stupre,obscénité,lubricité,imperfection,défaut,défectuosité,malfaçon,médiocrité,intempérance,abus,excès,malformation,anomalie,difformité,infirmité,déformation,tare
+vice-amiral|Nom:amiral,chef,contre-amiral
+vice versa|?:réciproquement,mutuellement,en retour,en revanche
+vice-versa|Adverbe Nom:inversement,réciproquement
+viciation|Nom:corruption,pollution
+vicié|Adjectif Verbe:pestilentiel,fétide,pernicieux,corrupteur,infect,malsain,puant,putride,altéré,pollué
+vicier|Verbe:corrompre,altérer,avarier,putréfier,gâter,pourrir,décomposer,infecter,souiller,moisir,faisander,empoisonner,infester,esquinter,détériorer,dégrader,délabrer,casser,détraquer,amocher,saboter,endommager,ruiner,pervertir,salir,profaner,sombrer,fatiguer,crever,surmener,frelater,adultérer,affaiblir,appauvrir,avilir
+vicieusement|Adverbe:perversement,méchamment,immoralement
+vicieux|Adjectif Nom:crapuleux,débauché,bas,malhonnête,immoral,amoral,déréglé,corrompu,dépravé,impur,cynique,honteux,malsain,licencieux,scandaleux,immoraux,amoraux,déréglés,corrompus,débauchés,dépravés,impurs,cyniques,malhonnêtes,malsains,pervers,dissolu,obscène,perverti,inverti,bestial,méchant,sadique,satyre,cruel,tortionnaire,mauvais,libidineux,libertin,luxurieux
+vicinal|Adjectif:communal
+vicissitude|Nom:évènement,fait,incident,accident,aventure,coïncidence,catastrophe,cataclysme,circonstance,péripétie,mésaventure,actualité,crise,événement,malchance,malheur,infortune,instabilité,changement
+victimaire|Nom:sacrificateur,immolateur
+victime|Adjectif Nom Verbe:disparu,mort,décédé,dépouille,défunt,martyr,martyre,torture,calvaire,supplice,souffrance,persécution,crucifixion,tourment,souffre-douleur,proie,cible,patient,tué,blessé
+victoire|Nom:conquête,prise,domination,gain,assujettissement,soumission,capture,crapette,succès,triomphe,bonheur,réussite,patience,sans-faute,perfection,prospérité,fortune,performance,prouesse,exploit,palmes,lauriers,avantage,avènement,établissement,comble,consécration
+victorieuse|Adjectif:triomphatrice,gagnante,championne,lauréate
+victorieusement|Adverbe:triomphalement,solennellement
+victorieux|Adjectif:triomphant,radieux,assuré,content,heureux,gagnant,jubilant,vainqueur,triomphateur,dominateur,champion,lauréat
+victuailles|Nom:denrées
+vidage|Nom:déversement,épandage,versement,écoulement,épanchement,évacuation
+vidange|Nom Verbe:épandage,amendement,décharge,ordure,détritus,immondice,excrément,déjection,fange,débris,déchet,balayure,rebut,gadoue,purge,purgatif,épuration,élimination,décimation
+vidanger|Verbe:purger,purifier,vider
+vidangeur|Nom:purgeur
+vide|Adjectif Nom Verbe:creuse,concave,encaissée,évidée,rentrante,excavation,antre,aven,caverne,cavité,concavité,trou,fente,évidement,puits,souterrain,fosse,grotte,futile,frivole,creux,vain,léger,puéril,superficiel,nul,futilité,frivolité,vanité,insignifiance,nullité,enfantillage,puérilité,niaiserie,inutilité,légèreté,broutille,bagatelle,inexistence,absence
+vidé|Adjectif Verbe:rétamé,ivre,ruiné,crevé,épuisé,exténué,dépouillé
+vidéo|Adjectif Nom:vidéocassette,vidéodisque,vidéofréquence
+vidéocassette|Nom:vidéo,vidéodisque,vidéofréquence
+vidéoconférence|Nom:visioconférence
+vidéodisque|Nom:vidéo,vidéocassette,vidéofréquence
+vidéofréquence|Nom:vidéo,vidéocassette,vidéodisque
+vidéophone|Nom:visiophone
+vide-ordures|Nom:poubelle
+vider|Verbe:assécher,sécher,dessécher,assainir,drainer,pomper,tarir,boire,creuser,excaver,approfondir,miner,fouiller,forer,tarauder,évider,curer,défoncer,trouer,chercher,épuiser,étriper,éventrer,tuer,évacuer,partir,revider,reverser,vidanger,renvoyer,résoudre
+vidimus|Nom:attestation,certificat
+viduité|Nom:veuvage,solitude
+vie|Nom:animation,activité,affairement,passage,excitation,ardeur,fièvre,fougue,vivacité,exaltation,existence,être,destin,fortune,création,évolution
+vieillard|Nom:patriarche,chef,ancien,sachem,sage,vieux,barbon,centenaire,vétéran,ancêtre,agé
+vieillerie|Nom:antiquité,brocante,occasion,fripe,vétusté,antiquaille,friperie
+vieilleries|Nom:brocante,antiquités,friperie,ferraille,chine,fripes,occasions
+vieillesse|Nom:âge,époque,ancienneté,période,temps,vétusté,antiquité,antériorité,antécédent,préséance,sénescence,affaiblissement,sénilité,vieillissement,déclin,décrépitude
+vieilli|Adjectif Verbe:fané,abîmé,altéré,décati,décoloré,défraîchi,délavé,flétri,pâli,terni,usagé,méconnaissable,changé,transformé,modifié,différent,rajeuni,négligeant,dépassé,décliné
+vieillir|Verbe:décliner,affiner
+vieillissant|Adjectif Verbe:sénescent,affaibli,déclinant,décrépit,sénile
+vieillissement|Nom:sénescence,affaiblissement,sénilité,vieillesse,déclin,décrépitude,sclérose
+vieillot|Adjectif:ancien,antique,antédiluvien,préhistorique,vétéran,doyen,passé,révolu,obsolète,désuet,périmé,suranné,vieux
+vierge|Adjectif Nom:chaste,continent,vertueux,pur,pudique,prude,angélique,tempérant,terre,madone,puceau,innocent,intact,pucelle,rosière,vestale,prêtresse,virginal,blanc,net,marie,candide
+vierges|Adjectif Nom:virginaux,candides,pudiques,purs
+vietnamien|Adjectif Nom:annamite,indochinois
+vieux|Adjectif Nom:âgé,ancestral,immémorial,archaïque,ancien,démodé,suranné,fossile,arriéré,géronte,antique,séculaire,immémoriaux,ancestraux,anciens,antiques,séculaires,invétéré,endurci,impénitent,incorrigible,chronique,obstiné,ancré,fortifié,déterminé,préhistorique,antédiluvien,rance,âcre,moisi,gâté,fort,rassis,dur,durci,sénile,affaibli,déchu,décrépit
+vif|Adjectif:acéré,aiguisé,actif,bien,avoir,capital,ressources,affairé,entreprenant,diligent,travailleur,empressé,agile,leste,prompt,rapide,preste,alerte,mobile,souple,délié,adroit,branle-bas,éveil,alarme,fringant,éveillé,animé,vivant,agité,excité,boulevardier,mondain,primesautier,railleur,satirique,chaleureux,amical,enthousiaste,fervent
+vif-argent|Nom:mercure
+vigie|Nom:sentinelle,factionnaire,guetteur,garde,vedette,guet,gardien,surveillant,veilleur,épieur,vigile
+vigilance|Nom:attention,concentration,application,circonspection,soin,précaution,accaparement,réflexion,méditation,empressement,éveil,alarme,alerte,méfiance,suspicion,défiance,doute,prudence,sollicitude,affection,souci,surveillance,garde,inspection,contrôle
+vigilant|Adjectif Verbe:attentif,concentré,absorbé,appliqué,préoccupé,observateur,curieux,assidu,zélé,circonspect,alerte
+vigile|Adjectif Nom Verbe:appariteur,huissier,gardien,surveillant,conservateur,dépositaire,consignataire,geôlier,sentinelle,prétorien,cerbère,concierge,portier,guichetier,veilleur,guetteur,épieur,factionnaire,vigie
+vigiles|Adjectif Nom Verbe:mâtines
+vigne|Nom:raisin,treille,grappe,cep,pampre,souche,sarment,cépage,vignoble,vin,cru,marc,moût
+vigneau|Nom:guignette,littorine,bigorneau
+vigneron|Adjectif:viticulteur,vendangeur,œnologue
+vigne sauvage|?:lambrusque
+vignette|Nom Verbe:cul-de-lampe,timbre,son,affranchit,frontispice,gravure
+vignettes|Nom Verbe:timbres-poste,timbres
+vignoble|Nom:plantation,boisement,plantage,repiquage,semis,verger,potager,vigne,raisin,cep,souche,pampre,sarment,cépage,clos,coteau,cru,château,vin,marc,moût
+vignot|Nom:bigorneau,littorine,coquillage
+vignots|?:bigorneaux,littorines,coquillages
+vigogne|Nom:lama,alpaga,guanaco
+vigoureuse|Adjectif:expressive,animée,vive,bavarde,énergique,démonstrative,mobile,colorée,éloquente,manifeste,significative,forte
+vigoureusement|Adverbe:énergiquement,résolument,fortement,fermement,très,nerveusement
+vigoureux|Adjectif:expressif,animé,vif,bavard,énergique,démonstratif,mobile,coloré,éloquent,manifeste,significatif,parlant,touchant,fort,fortin,forteresse,robuste,puissant,herculéen,ferme,résistant,solide,dur,athlétique,trapu,trempé,capable,doué,habile,intelligent,invincible,gaillard,alerte,allègre,dispos,fringant,valide,ingambe,vert,guilleret
+vigueur|Nom:énergie,résolution,détermination,volonté,vitalité,dynamisme,poigne,audace,ardeur,hardiesse,constance,puissance,force,contrainte,oblige,ouvre,abuse,intrépidité,risque,courage,cœur,assurance,bravoure,fermeté,témérité,imprudence,aplomb,jeunesse,enfance,adolescence,fraîcheur,jouvence,sève,activité,sang,verdeur
+viking|Adjectif Nom:normand
+vil|Adjectif:abject,avili,bas,honteux,ignoble,ignominieux,infâme,sordide,sale,ordurier,bref,abrégé,diminué,courtaud,petit,commun,vulgaire,collant,chaussette,indigne,coupable,méchant,méprisable,avilissant,révoltant,scandaleux,odieux,inqualifiable,déshonorant,laid,affreux,hideux,abominable,vilain,disgracieux,déplaisant,désagréable,inesthétique,inélégant,repoussant
+vilain|Adverbe Adjectif Nom:laid,affreux,hideux,abominable,disgracieux,déplaisant,désagréable,inesthétique,inélégant,repoussant,répugnant,enlaidi,difforme,monstrueux,abject,honteux,vil,bas,immoral,monstre,horreur,épouvantail,horrible,mauvais,sale,incommode
+vilaine|Adjectif:laide,affreuse,hideuse,ignoble,abominable,disgracieuse,déplaisante,désagréable,inesthétique,inélégante,dégoûtante,repoussante,répugnante
+vilainement|Adverbe:honteusement,méchamment
+vilebrequin|Nom:chignole,perceuse,foret,fraise,perçoir,taraud,vrille,manivelle,foreuse,perforatrice,trépan,drille,mèche,filière
+vilement|Adverbe:petitement,chichement,mesquinement,parcimonieusement,bassement,servilement
+vilenie|Nom:abjection,bassesse,avilissement,honte,déshonneur,ignominie,infamie,déchéance,souillure,turpitude,injure,offense,insulte,affront,outrage,invective,attaque,avanie,impolitesse,insolence,sarcasme,camouflet,saleté,malpropreté,impureté,obscénité,cochonnerie,saloperie,laideur,crasse,méchanceté,vacherie
+vilipendé|Verbe:bafoué,outragé,ridiculisé,trompé,berné,humilié,raillé,persiflé,moqué,honni,injurié
+vilipender|Verbe:bafouer,outrager,ridiculiser,tromper,berner,humilier,railler,persifler,moquer,engueuler,insulter,invectiver,agonir,offenser,salir,maudire,honnir,détester,répudier,mépriser,vomir,haïr,huer,conspuer,siffler,injurier
+villa|Nom:bungalow,chartreuse,véranda,chalet,cottage,maison,pavillon,drapeau,oreille
+village|Nom:bourg,bourgade,hameau,agglomération,localité,paroisse,clocher,circonscription,commune,cité
+villages|Nom:hameaux,bourgs,bourgades,localités
+ville|Nom:agglomération,agrégation,cité,état,nation,patrie,république,mentionné,convoqué,commune,collective,ordinaire,conurbation,localité,lieu,coin,emplacement,endroit,contrée,secteur,parage,voisinage,zone,site,métropole
+villégiateur|Nom:estivant,vacancier
+villégiature|Nom Verbe:séjour,demeure,arrêt,pause,stage,vacance
+villégiatures|Nom Verbe:vacances,congés,repos,ponts
+villeux|Adjectif:poilu,velu,tomenteux
+vin|Nom:picrate,pinard,vinasse,vignoble,clos,coteau,cru,château,vigne,marc,moût,xérès
+vinaigré|Verbe:acétique
+vinaigrer|Verbe:acidifier,acétifier,aciduler
+vinaigrette|Nom:ravigote
+vinasse|Nom Verbe:picrate,pinard,vin
+vindas|?:pas-de-géant,treuil
+vindicatif|Adjectif Nom:rancunier,prévenu,rancuneux,hostile,haineux
+vindicative|Adjectif Nom:haineuse,rancunière
+vindicte|Nom:vengeance
+vingt-et-un|?:black-jack
+vinification|Nom:cuvage,cuvaison,fermentation
+viol|Nom:attentat,attaque,agression,crime,outrage,sacrilège,explosion,profanation,blasphème,irrespect,irrévérence,sévices,brutalités,coups,violences,dommages,blessures,violence,défloraison
+violacé|Adjectif Verbe:violâtre,violet,lilas,mauve,parme,aubergine,prune,violine,pourpre
+violacée|Adjectif Nom Verbe:aubergine,lilas,mauve,violine,morelle,violette,parme,prune
+violateur|Adjectif:profanateur,violeur
+violation|Nom:incursion,attaque,invasion,descente,ingression,agression,irruption,infraction,transgression,manquement,contravention,faute,délit,inobservation,inexécution,parjure,faux,lâcheur,renégat,traître,infidèle,sacrilège,profanation,impiété,blasphème,outrage,désobéissance,atteinte,dérogation
+violâtre|Adjectif:violacé
+violatrice|Adjectif Nom:profanatrice
+viole|Nom Verbe:violon,outrage,alto,Stradivarius,Amati
+violé|Verbe:abusé,trompé,exagéré,fracturé,cassé,brisé,ouvert,rompu
+violemment|Adverbe:brutalement,cruellement,férocement,impétueusement,ardemment,fougueusement,vivement,méchamment,durement,hargneusement,agressivement,salement,odieusement,beaucoup,très,outrageusement,excessivement,âprement
+violence|Nom:agression,attaque,assaut,invasion,effraction,intrusion,ardeur,chaleur,enthousiasme,ferveur,exaltation,vitalité,emportement,empressement,emballement,courage,brutalité,barbarie,bestialité,brusquerie,cruauté,férocité,grossièreté,inhumanité,sauvagerie,coup,choc,heurt,atteinte,horion,tape,gifle,soufflet,calotte,claque,chiquenaude,pichenette,éréthisme,colère,courroux
+violences|Nom:sévices,brutalités,coups,viol,dommages,blessures
+violent|Adjectif Nom Verbe:agressif,combatif,offensif,provocant,provocateur,querelleur,batailleur,menaçant,tapageur,brutal,emporté,enragé,acharné,furieux,fou,explosif,ardent,fougueux,déchaîné,vif,volcanique,bouillant,endiablé,détonateur,amorce,enthousiaste,impétueux,pétulant,vaillant,indocile,enflammé,exubérant,effervescent,véhément,furibond,forcené,exalté,prompt,fort,torrentueux
+violente|Adjectif Nom Verbe:agressive,combative,offensive,provocante,provocatrice,querelleuse,batailleuse,menaçante,tapageuse,impétueuse,ardente,fougueuse,déchaînée,vive,volcanique,bouillante,endiablée,prompte,forte,torrentueuse,véhémente,effrénée,impulsive,emportée,irréfléchie,spontanée,orageuse,houleuse,tumultueuse,torrentielle,diluvienne,précipitée,abondante,considérable,énorme,agitée,bruyante,désordonnée,trépidante,bouillonnante
+violenter|Verbe:contraindre,forcer,obliger,presser,imposer,astreindre,opprimer,assujettir,violer
+violer|Verbe:abuser,tromper,exagérer,braver,affronter,défier,provoquer,narguer,mépriser,oser,offenser,enfreindre,désobéir,contrevenir,transgresser,forcer,fracturer,casser,rompre,ouvrir,outrager,blesser,profaner,souiller,dégrader,polluer,salir,torturer,supplicier,tourmenter,questionner,violenter,obliger,contraindre
+violet|Adjectif Nom:améthyste,quartz,lilas,buddleia,mauve,violacé,parme,aubergine,prune,violine,pourpre
+violette|Adjectif Nom Verbe:violacée,lilas,mauve,parme,aubergine,prune,violine
+violeur|Nom:profanateur,sacrilège,blasphémateur,irrévérencieux,violateur
+violier|Nom:matthiole
+violine|Adjectif Nom:aubergine,violacée,lilas,mauve,morelle,violet,violacé,parme,prune,pourpre,violette
+violon|Nom:viole,outrage,alto,Stradivarius,Amati
+vipère|Nom:aspic,péliade,céraste,vouivre,guivre
+vipérin|Adjectif:malveillant,aigre,désobligeant,agressif,malintentionné,méchant,hostile,venimeux,cruel,dur,malfaisant,odieux,malin,démoniaque,brutal,hargneux,scélérat,diabolique,satanique,détestable
+virage|Nom:courbe,concave,convexe,cycloïdal,parabolique,hyperbolique,arc,méandre,sinuosité,volute,tournant,graphique,slalom,détour,crochet,lacet,zigzag
+viral|Adjectif:infectieux,bactérien
+virale|Adjectif:infectieuse,bactérienne
+virant|Verbe:pivotant,tournant,tournoyant,rotatif
+virée|Nom Verbe:balade,promenade,excursion,sortie,voyage,randonnée,tournée,tour,circuit,pivotée,vadrouille
+virement|Nom:conversion,changement,mutation,modification,transformation,transfert,paiement
+virer|Verbe:braquer,diriger,tourner,obliquer,pointer,dévier,pivoter,biaiser,tournoyer,pirouetter,tourniquer,tournicoter,virevolter,toupiller,graviter,licencier
+virescence|Nom:verdissement
+vireuse|Adjectif:venimeuse
+vireux|Adjectif:venimeux
+virevoltant|Adjectif Verbe:tourbillonnant,tournoyant
+virevolte|Nom:rotation,giration,révolution,circonvolution,orbite,tour,roulement,pirouette,conversion,alternance,assolement,roulement
+virevolter|Verbe:pirouetter,tourner,tournoyer,tourbillonner,toupiller,braquer,éviter,filmer,changer,tournicoter,pivoter,virer,graviter,vibrionner,papillonner
+virginal|Adjectif:clavecin,épinette,clavicorde,vierge,chaste,innocent,intact,pur,blanc,net,pucelle,rosière,vestale,puceau,madone,marie,candide,pudique
+virginaux|Adjectif:candides,pudiques,purs,vierges
+virginité|Nom:innocence,pureté,candeur,ingénuité,fraîcheur,naïveté,simplicité,ignorance,pucelage,hymen
+viril|Adjectif:mâle,homme,géniteur,reproducteur,garçon,masculin
+virilisation|Nom:hirsutisme
+viriliser|Verbe:masculiniser
+virilité|Nom:masculinité,puissance,sexe
+virilocal|Adjectif:patrilocal
+virocide|?:antiviral
+virole|Nom Verbe:anneau,bague,alliance,boucle,attache,annelet,collier,chaînon,maillon
+virtualité|Nom:possibilité,éventualité,potentialité,alternative,cas,occasion,chance,vraisemblance,capacité,faculté,permission,droit,moyen
+virtuel|Adjectif:potentiel,possible,probable
+virtuellement|Adverbe:potentiellement,pratiquement,probablement
+virtuose|Nom:acrobate,gymnaste,équilibriste,funambule,voltigeur,trapéziste,casse-cou,cascadeur,artiste,acteur,créateur,interprète,comédien,peintre,dessinateur,sculpteur,vedette,fantaisiste,champion,vainqueur,gagnant,leader,habile,adroit,compétent,capable,émérite,malin,débrouillard,avisé,futé,madré,retors,diplomate,maître,enseignant,propriétaire,musicien,compositeur,exécutant
+virtuosité|Nom:agilité,adresse,vivacité,souplesse,aisance,mobilité,brio,panache,entrain,fougue,talent,pétulance,facilité,maestria,dextérité,légèreté,habileté,art,précision,savoir-faire,maîtrise,perfection,vélocité,vocalise,entraînement,exercice,trilles
+virulence|Nom:intensité,accentuation,acmé,acuité,amplitude,puissance,véhémence,force,grandeur,violence
+virulent|Adjectif:corrosif,corrodant,acerbe,brûlant,caustique,mordant,aigre,venimeux,violent,âpre,envenimé,cuisant
+virus|Nom:microbe,micro-organisme,germe,bacille,bactérie,avorton,poison,venin,toxique,toxine,drogue,arsenic,ciguë,curare,strychnine
+vis|Nom Verbe:es,existes,subsistes,trouves,incarnes,rencontres,présentes,vois,accomplis,réalises,tire-fond,anneau,boulon,manillon,respires
+visa|Nom Verbe:autorisation,permission,accord,approbation,acquiescement,agrément,consentement,habilitation,licence,permis,émargement,acquit,quittance,décharge,récépissé,reçu,signature,laissez-passer,sauf-conduit,passeport,passavant,coupe-file,passe-droit,attestation,sceau,validation
+visage|Nom:apparence,aspect,air,allure,mine,extérieur,physionomie,attitude,contenance,maintien,faciès,face,figure,tête,frimousse,effigie,traits,portrait,minois,masque,loup,abri,museau,truffe,groin,physique,caractère,expression,profil,contour,côté,silhouette,coupe,représentation,galbe,section
+visagiste|Nom:esthéticien,esthéticienne
+vis-à-vis|?:ci-contre,en face,devant,face à,avant,regard,vue,attention,comparaison,lucarne,en face de,tête-à-tête
+viscéral|Adjectif:instinctif,inconscient,naturel,originel,inné,splanchnique
+viscéralement|Adverbe:instinctivement,spontanément
+viscère|Nom:intestin,intérieur,interne,privé,entrailles,boyau,côlon,duodénum,jéjunum,cæcum,rectum,boyaux,tripes,organe
+viscères|Nom:entrailles,ventres,intestins,tripes,boyaux
+viscosité|Nom:épaisseur,consistance,grosseur,largeur,étendue,abondance,compacité,densité,lourdeur
+visé|Nom Verbe:ajusté,collant,moulant,étroit,juste,serré,assemblé,pointé,contrôlé
+visée|Nom Verbe:but,fin,objectif,cible,dessein,intention,mission,achèvement,résultat,rêve,impartial,neutre,juste,mirée
+viser|Verbe:ajuster,assembler,axer,orienter,diriger,aiguiller,gouverner,conduire,guider,braquer,bornoyer,briguer,intriguer,conspirer,solliciter,comploter,ambitionner,convoiter,poursuivre,cibler,positionner,pointer,contrôler,apparaître,mirer,concerner,apostiller
+viseur|Nom:œilleton,judas
+visibilité|Nom:flagrance,évidence,clarté,limpidité,netteté
+visible|Adjectif Nom:apercevable,appréciable,notable,perceptible,sensible,estimable,important,clair,lumineux,éclatant,transparent,pur,distinct,net,audible,intelligible,sûr,manifeste,évident,certain,extérieur,externe,apparent,dehors,périphérie,apparence,aspect,extérieure,apparente,observable,identifiable,ostensible,ostentatoire,public,palpable,discernable,présentable,convenable,sortable,acceptable
+visiblement|Adverbe:indiscrètement,ouvertement,ostensiblement,publiquement,clairement,sensiblement,notablement,tangiblement,réellement,manifestement,évidemment,visuellement,de visu,graphiquement
+visière|Nom:garde-vue
+visioconférence|?:vidéoconférence
+vision|Nom:apparition,arrivée,berlue,hallucination,éblouissement,chimère,illusion,imagination,folie,rêve,rêvasserie,songe,mirage,phantasme,utopie,extase,transport,ravissement,contemplation,béatitude,exaltation,félicité,émerveillement,fantasme,divagation,élucubration,extravagance,hantise,obsession,fantôme,spectre,esprit,revenant,ombre,vampire,farfadet,elfe,simulacre,apparence,délire
+visionnaire|Adjectif Nom:devin,prophète,augure,aruspice,mage,magicien,oracle,sibylle,sorcier,voyant,chiromancien,nécromancien,cartomancien,devineresse,magicienne,pythie,pythonisse,sorcière,voyante,chiromancienne,halluciné,délirant,hagard,épouvanté,médusé,terrifié,égaré,prescient,illuminé,rêveur,songe-creux,utopiste,visible
+visionner|Verbe:examiner,visualiser
+visiophone|Nom:vidéophone
+visite|Nom Verbe:arraisonnement,abordage,examen,inspection,perquisition,fouille,recherche,investigation,entrevue,démarche,tournée,ronde,consultation,fréquente
+visité|Verbe:hanté,habité
+visiter|Verbe:arraisonner,aborder,examiner,explorer,parcourir,reconnaître,voyager,prospecter,perquisitionner,rechercher,fouiller,enquêter,scruter,approfondir,chercher,pénétrer,sonder,inspecter,observer,fréquenter
+visiteur|Adjectif Nom:hôte,invité,représentant,voyageur,touriste,vacancier,estivant,campeur,vagabond,passager,pèlerin,migrateur,nomade
+visqueuse|Adjectif:épaisse,dense,grosse,forte,solide,consistante,pâteuse,gluante,grossière,lourde,pesante,ramassée,drue,glaireuse,huileuse,grasse,graisseuse,onctueuse,poisseuse
+visqueux|Adjectif:épais,dense,gros,fort,solide,consistant,pâteux,gluant,grossier,lourd,pesant,ramassé,dru,glaireux,poisseux,collant,gras,dodu,bouffi,corpulent,charnu,étoffé,obèse,plantureux,replet,rond,ventru,huileux,fertile,fécond,obscène,licencieux,graveleux,graisse,graisseux,onctueux,sirupeux,doucereux,fade,glutineux
+vissage|Nom:resserrage,serrage
+vissé|Verbe:resserré,étroit,encaissé,limité,serré,diminué
+visser|Verbe:boulonner,assujettir,assurer,attacher,fixer,lier,maintenir,river,souquer,bloquer,serrer,ramer,immobiliser,tourner
+visualisation|Nom:affichage
+visualiser|Verbe:visionner,examiner,voir,afficher
+visuel|Adjectif Nom:oculaire,oculomoteur,optique,visible,graphique
+visuellement|Adverbe:de visu,graphiquement,visiblement
+vital|Adjectif:essentiel,indispensable,nécessaire,obligatoire,fondamental,capital,principal,constitutif,radical,foncier
+vitale|Adjectif:essentielle,indispensable,nécessaire,obligatoire,fondamentale,capitale,péninsule
+vitalisme|Nom:animisme,paganisme
+vitalité|Nom:ardeur,chaleur,enthousiasme,ferveur,exaltation,emportement,empressement,emballement,violence,courage,énergie,résolution,détermination,volonté,dynamisme,poigne,audace,hardiesse,vigueur,constance,puissance,pétulance,fougue,exubérance,impétuosité,vivacité,tempérament,caractère,personnalité,naturel,constitution,complexion,esprit,disposition,santé,trempe,sensualité
+vitamine A|?:rétinol
+vite|Adverbe:brusquement,soudain,soudainement,promptement,instantanément,précipitamment,hâtivement,incessamment,sitôt,subitement,sur-le-champ,expéditivement,rapidement,tôt,prématurément,auparavant,avant,rondement
+vitesse|Nom:erre,allure,gomme,caoutchouc,colle,hâte,impatience,empressement,presse,précipitation,promptitude,rapidité,diligence,soudaineté,brusquerie,irréflexion,impétuosité,frénésie,affolement,vivacité,régime,pouvoir,gouvernement,cure,tempo,rythme,vélocité,célérité
+viticulteur|Nom:vigneron,vendangeur,œnologue
+vitiligo|Nom:achromie,albinisme,dyschromie,dépigmentation
+vitrage|Nom:verrière,marquise,vitrine,châssis,vitrail,rosace,rose,panneau
+vitrail|Nom:gemmail,rosace,rose,verrière,châssis,panneau,vitrage
+vitre|Nom:carreau,glace,vitrine
+vitreux|Adjectif:blafard,blême,décoloré,éteint,livide,pâle,terne,terreux,voilé
+vitrifier|Verbe:glacer,pelliculer
+vitrine|Nom:devanture,étalage,montre,façade,étal,éventaire,exposition,démonstration,exhibition,présentoir,gondole,vitrage,verrière,marquise,châssis,vitre,carreau,glace
+vitrioleur|Nom:critique
+vitupérateur|Adjectif Nom:critique
+vitupération|Nom:réprobation
+vitupérer|Verbe:blâmer,condamner,désapprouver,critiquer,anathématiser,accuser,attaquer,reprocher,réprouver,flétrir,stigmatiser,flageller,désavouer,rouspéter,protester,contester,invectiver,pester
+vivable|Adjectif:habitable,pratique,supportable
+vivace|Adverbe Adjectif:verveux,brillant,fougueux,résistant,robuste,dur,vivant,vif,fort,expressif,animé,organisé,respirant
+vivacité|Nom:agilité,adresse,virtuosité,souplesse,aisance,mobilité,animation,activité,vie,affairement,passage,excitation,ardeur,fièvre,fougue,exaltation,empressement,avidité,presse,zèle,promptitude,hâte,élan,attention,impatience,soin,enjouement,entrain,allant,brio,enthousiasme,impétuosité,bouillonnement,déchaînement,déferlement,violence,véhémence,tourbillon,frénésie,furie
+vivaient|Verbe:étaient,existaient,subsistaient,trouvaient,incarnaient,rencontraient,présentaient,voyaient,accomplissaient,réalisaient
+vivait|Verbe:était,existait,subsistait,trouvait,incarnait,rencontrait,présentait,voyait,accomplissait,réalisait
+vivant|Adjectif Nom Verbe:animé,agité,excité,mobile,vif,étant,existant,subsistant,trouvant,incarnant,rencontrant,présentant,voyant,accomplissant,réalisant,parlant,bavard,loquace,éloquent,exubérant,expressif,exprimant,avouant,viable,durable,ardent,fort,organisé,vivace,respirant
+vivarium|Nom:terrarium
+vivat|Interjection Nom:acclamation,ovation,applaudissement,bravo,transport,délire,hourra,ban,spadassin,youpi
+vive|Interjection Adjectif Nom Verbe:active,affairée,entreprenante,remuante,laborieuse,travailleuse,occupée,empressée,expressive,animée,bavarde,énergique,démonstrative,mobile,colorée,éloquente,vigoureuse,manifeste,significative,impétueuse,ardente,fougueuse,déchaînée,violente,volcanique,bouillante,endiablée,prompte,forte,torrentueuse,véhémente,effrénée
+vivement|Adverbe:activement,diligemment,énergiquement,rapidement,ardemment,dynamiquement,intensément,infatigablement,intensivement,alertement,lestement,agilement,allegretto,joyeusement,chaleureusement,chaudement,impétueusement,fougueusement,violemment,fixement,profondément,fortement,extrêmement,âprement,brutalement,prestement,promptement,sensiblement
+viveur|Nom:fêtard,débauché,noceur,noctambule,bambocheur,play-boy,séducteur,enjôleur,tombeur,amant
+vivier|Nom:banneton,panier,boutique,alevinier,réserve,clayère
+viviez|Verbe:étiez,existiez,subsistiez,trouviez,incarniez,rencontriez,présentiez,voyiez,accomplissiez,réalisiez
+vivifiant|Adjectif Verbe:sain,revigorant,reconstituant,stimulant,exaltant,vivificateur
+vivificateur|Adjectif:revigorant,vivifiant
+vivifier|Verbe:ranimer,revivifier,ressusciter,réanimer,revigorer,ragaillardir,réveiller,rétablir,réchauffer,exciter,rallumer,attiser,augmenter,activer,animer,créer,encourager,inspirer,réconforter,tonifier
+vivions|Verbe:étions,existions,subsistions,trouvions,incarnions,rencontrions,présentions,voyions,accomplissions,réalisions
+vivoir|Nom:living,living-room,salon
+vivoter|Verbe:subsister,durer,rester,surnager,persister,demeurer,survivre,tenir,végéter
+vivre|Nom Verbe:aliment,mets,nourriture,subsistance,pitance,soupe,pain,provende,manne,approvisionnement,provision,ravitaillement,fourniture,réserve,stock,être,créature,personne,individu,personnalité,âme,entité,homme,exister,subsister,habiter,résider,loger,demeurer,nicher,percher,séjourner,gîter,camper,coucher,occuper,peupler,respirer
+vivré|Adjectif:ondulé
+vivres|Nom:provende,provisions,aliments,nourritures
+vocable|Nom:mot
+vocabulaire|Nom:dictionnaire,glossaire,nomenclature,lexique,code,thesaurus,répertoire,encyclopédie,abécédaire,mot,terme,terminologie,jargon
+vocal|Adjectif:phonique,acoustique,sonore,oral
+vocalement|Adverbe:oralement
+vocalise|Nom Verbe:entraînement,exercice,trilles,virtuosité
+vocaliser|Verbe:iodler,chanter
+vocation|Nom:prédestination,prédétermination,destin,appel,disposition,engagement,penchant,tendance,destinée,mission
+vociférant|Verbe:fulminant,foudroyant,tonitruant,furibond,menaçant,grondant
+vocifération|Nom:cri,appel,hurlement,exclamation,protestation,clameur,acclamation,tollé,haro,vagissement,avertissement,criaillerie,piaillerie,plainte,braillement
+vociférer|Verbe:aboyer,crier,gueuler,hurler,glapir,brailler,rugir,bramer,beugler,japper,tempêter,tonitruer
+vœu|Nom:malédiction,imprécation,promesse,serment,engagement,déclaration,parole,convention,protestation,annonce,espérance,jurement,foi,souhait,désir,aspiration,envie,desiderata,convoitise
+voguant|Verbe:cinglant,blessant,offensant,irritant,vexant,mortifiant,acerbe,sec,méprisant,cruel,battant
+vogue|Nom Verbe:gloire,célébrité,renom,honneurs,lauriers,éclat,immortalité,popularité,illustration,notoriété,retentissement,engouement,glorification,mode,couture,pratique,style,guide,coutume,réputation,renommée,estime,audience
+voguer|Verbe:cingler,battre,naviguer,caboter,bourlinguer,croiser
+voici|Adverbe Preposition:revoici,revoilà,voilà
+voie|Nom Verbe:avenue,route,accès,boulevard,allée,rue,arrivée,survenue,chemin,piste,sentier,layon,entremise,intercession,intermédiaire,truchement,arbitrage,médiation,moyen,canal,ruelle,artère,passage,galerie
+voie lactée|?:galaxie,nébuleuse,nuageuse,brumeuse,vaporeuse,obscure,confuse,fumeuse,trouble,inintelligible
+voie sans-issue|?:cul-de-sac,impasse
+voilà|Adverbe:revoilà,revoici,voici
+voilage|Nom:rideau,store,banne,étoffe,tenture,voile,voilement,voilure,gréement
+voile|Nom Verbe:bateau,barque,canot,chaloupe,embarcation,esquif,radeau,chaland,péniche,vaisseau,cargo,éclipse,disparition,déchéance,décadence,cache,obscurcit,linceul,suaire,drap,linge,litham,litsam,mantille,coiffure,carré,fichu,foulard,mousseline,gaze,singalette,tarlatane,rideau,store,banne,étoffe,tenture,voilage,ris,plaisir
+voilé|Adjectif Verbe:allusif,indirect,enroué,rauque,éraillé,sourd,terne,estompé,flou,imprécis,inconnu,ignoré,inexploré,caché,secret,mystérieux,occulte,incognito,anonyme,étranger,nouveau,méconnu,indifférent,insensible,caverneux,sépulcral,creux,indistinct,étouffé,mat,vitreux,blafard,blême,décoloré,éteint,livide,pâle,terreux
+voilement|Nom:voilage,rideau
+voiler|Verbe:assombrir,obscurcir,cacher,couvrir,ternir,rembrunir,embrumer,brouiller,éclipser,intercepter,embuer,ennuager,attrister,chagriner,masquer,dissimuler,travestir,recouvrir,déguiser,farder,ensevelir,envelopper,gauchir,atténuer
+voilette|Nom:voile
+voilier|Nom:barque,embarcation,bateau,bac,toue,traille,barge,canot,birème,barcasse,bélandre,chaland,pirogue,brick,beignet,goélette,schooner,yacht
+voilure|Nom:gréage,agrès,gréement,voilage
+voir|Verbe:apercevoir,percevoir,discerner,distinguer,saisir,comprendre,remarquer,repérer,aviser,deviner,avertir,cf,confer,référer à,se référer à,constater,enregistrer,établir,noter,vérifier,observer,consigner,contacter,approcher,prévenir,rencontrer,sonder,dévisager,fixer,contempler,regarder,examiner,détailler,identifier,reconnaître,sentir,ressentir,découvrir,isoler,différencier
+voire|Adverbe:même,identique,semblable,analogue,comme,égal,propre,et même,vraiment
+voirie|Nom:voie,entretien
+vois|Verbe:es,existes,subsistes,vis,trouves,incarnes,rencontres,présentes,accomplis,réalises
+voisin|Adjectif Nom:abordable,accessible,accueillant,proche,accostable,adjacent,contigu,attenant,mitoyen,limitrophe,avoisinant,touchant,tangent,affin,parent,ambiant,environnant,analogique,associatif,correspondant,similaire,approchant,approximatif,ressemblant,comparable,avançant,abordant,autrui,prochain,semblable,circonvoisin,concomitant,simultané,parallèle,coïncident,occurrent,connexe,adhérent,analogue,dépendant
+voisinage|Nom:affinité,attirance,sympathie,conformité,analogie,proximité,ressemblance,parenté,association,similitude,alentours,abords,environs,vers,rapport,lien,relation,correspondance,cohabitation,promiscuité,coexistence,connexité,dépendance,entour,abord,entourage,milieu,cercle,compagnie,environ,approximativement,presque,grossièrement,alentour,fréquentation,contact,pratique,assiduité,familiarité,usage
+voisine|Adjectif Nom Verbe:contiguë,adjacente,proche,attenante,accolée
+voisiner|Verbe:coexister,cohabiter,fréquenter,commercer,frayer,pratiquer,hanter,côtoyer,approcher
+voiture|Nom Verbe:automobile,auto,véhicule,coupé,roadster,décapotable,phaéton,machine,bagnole,caisse,clou,tacot,berline,break,écart,coche,carrosse,chaise,courrier,diligence,malle,patache,fiacre,guimbarde,jeep,quatre-quatre,tramway,tram,omnibus,attelage,camion,carriole,chariot,charrette,fardier,cabriolet,fourgon,wagon,train,plateau
+voiture-bar|?:wagon-bar
+voiturer|Verbe:transporter,véhiculer
+voitures-bars|?:wagons-bars
+voiturier|Nom:charretier,cocher,roulier,conducteur,transporteur,routier,camionneur,coursier,messager,transitaire
+voix|Nom:porte-parole,représentant,truchement,organe,entremetteur,son,gorge,cri,chant,ton,parole,vote,suffrage,avis,opinion,scrutin,élection,consultation,référendum,plébiscite,dépouillement
+vol|Nom:brigandage,banditisme,déprédation,exaction,fripouillerie,gangstérisme,pillage,piraterie,terrorisme,vandalisme,effraction,forcement,enlèvement,rapt,kidnapping,prise,razzia,ravissement,escroquerie,filouterie,friponnerie,malversation,tromperie,prévarication,abus,excès,extorsion,rançonnement,concussion,grivèlerie,larcin,maraudage,chapardage,maraude,grappillage,sac,saccage,curée,rapine,forfaiture
+volage|Adjectif:changeant,variable,incertain,mobile,capricieux,transitoire,éphémère,versatile,lunatique,cyclothymique,instable,flottant,indécis,frivole,inconstant,léger,infidèle
+volaille|Nom:oiseau,volatile,poule,chapon,coq,poulet
+volailleur|Nom:aviculteur
+volant|Adjectif Nom Verbe:badminton,falbala,fanfreluche,babiole,roue,engrenage,poulie,moulinet,direction,marge,enlevant
+volante|Adjectif:aérienne,itinérante,mobile
+volatil|Adjectif:évaporable,éphémère,fragile
+volatile|Adjectif Nom:oiseau,volaille,évaporable,éphémère,fragile
+volatiles|Adjectif Nom:oiseaux
+volatilisable|Adjectif:évaporable
+volatilisation|Nom:sublimation,distillation,vaporisation,exaltation,purification,évaporation,pulvérisation
+volatiliser|Verbe:évaporer,dissiper,vaporiser,sublimer
+volatilité|Nom:instabilité,versatilité
+volcanique|Adjectif:explosif,ardent,fougueux,déchaîné,violent,vif,bouillant,endiablé,détonateur,amorce,explosive,fougueuse,impétueuse,ardente,déchaînée,violente,vive,bouillante,endiablée,prompte,forte,torrentueuse,véhémente,effrénée,impétueux,prompt,fort,torrentueux,véhément,effréné,magmatique
+volé|Adjectif Nom Verbe:détourné,dévié,gauchi,déjeté,dérouté,indirect,évasif,piraté,dépouillé,démuni,enlevé
+volée|Adjectif Nom Verbe:peignée,raclée,châtiment,correction,gifle
+voler|Verbe:chaparder,subtiliser,soustraire,escamoter,détourner,marauder,choper,prendre,arrêter,saisir,attraper,contracter,confisquer,accaparer,enlever,ravir,spolier,dévier,déconseiller,dissuader,distraire,éloigner,débaucher,pirater,détrousser,dévaliser,dépouiller,plagier,escroquer,piller,extorquer,filouter,faucher,tricher,flouer,tromper,duper,gruger,égruger,kidnapper
+volerie|Nom:fauconnerie,affaitement
+volet|Nom:contrevent,persienne,jalousie,envie,vantail,battant,panneau,fermeture,mantelet,rideau
+voleter|Verbe:voltiger,planer
+voleur|Adjectif Nom:chapardeur,escamoteur,filou,coquin,gredin,faquin,fripon,bélître,maraud,vaurien,pendard,gueux,garnement,canaille,scélérat,crocheteur,cambrioleur,anguille de sable,détrousseur,plagiaire,entôleur,escroc,trompeur,aigrefin,pirate,fraudeur,trafiquant,larron,acolyte,compère,associé,aide,auxiliaire,malandrin,bandit,brigand,malfaiteur,criminel,gangster,assassin
+volière|Nom:gloriette,pavillon,tonnelle,oisellerie,pigeonnier,colombier,fuie,grenier,mansarde,cage,basse-cour
+volige|Nom Verbe:planche,ais,latte,bardeau,sapine,planchette,tablette
+voliger|Verbe:latter,planchéier
+volition|Nom:volonté,détermination,résolution,intention,dessein,désir,souhait,exigence,ténacité,opiniâtreté,caractère,énergie,fermeté
+volontaire|Adjectif Nom:bénévole,gratuit,spontané,complaisant,désintéressé,gracieux,énergique,actif,décidé,résolu,ferme,courageux,déterminé,intentionnel,calculé,conscient,préparé,délibéré,étudié,prémédité,voulu,projeté,intentionnelle,calculée,consciente,décidée,préparée,délibérée,étudiée,préméditée,voulue,projetée,soldat,militaire,recrue,conscrit,combattant,guerrier,engagé,vétéran
+volontairement|Adverbe:bénévolement,complaisamment,gracieusement,gratuitement,spontanément,consciemment,sciemment,exprès,explicite,formel,impératif,net,positif,clair,précis,délibérément,intentionnellement,spécialement,volontiers
+volontarisme|Nom:bénévolat,désintéressement,mécénat
+volonté|Nom:arbitre,médiateur,constance,persévérance,résolution,assiduité,obstination,énergie,régularité,opiniâtreté,fidélité,permanence,stabilité,durabilité,fiabilité,détermination,décision,limitation,caractérisation,définition,fermeté,spécification,ténacité,vitalité,dynamisme,poigne,audace,ardeur,hardiesse,vigueur,puissance,entêtement,gré,aise,initiative,assurance,courage,caractère,patience,persistance
+volontiers|Adverbe:aisément,facilement,simplement,commodément,naturellement,couramment,volontairement,délibérément,intentionnellement,exprès,bénévolement,gracieusement,habituellement,ordinairement
+voltage|Nom:tension
+volte|Nom:pirouette,demi-tour
+volte-face|Nom:palinodie,désaveu,reniement,rétractation,revirement,tête-à-queue,virevolte,retournement,dérapage,conversion,changement,pirouette
+voltige|Nom Verbe:foisonnement,persécuter,continuer,poursuivre,adroit,délicat,acronyme,mot-valise,persévérer,acrobatie,expédient,saut
+voltiger|Verbe:papillonner,batifoler,éparpiller,folâtrer,changer,voler,marivauder,voleter,planer
+voltigeur|Adjectif Nom:acrobate,gymnaste,virtuose,équilibriste,funambule,trapéziste,casse-cou,cascadeur
+volubile|Adjectif:bavard,loquace,discoureur,phraseur,prolixe,causant,disert,éloquent,péroreur,phraseuse,bavarde,discoureuse
+volubilis|Nom:ipomée,liseron,salsepareille,belle-de-jour
+volubilité|Nom:bagout,faconde,bavardage,boniment,verbiage,parlote,loquacité,éloquence,verve,atticisme,rhétorique,expansivité,exubérance,abondance,surabondance,débordement,luxuriance,plénitude,épanouissement,fécondité,richesse,opulence,exagération,prolixité,verbosité
+volume|Nom:cubage,capacité,gabarit,modèle,type,tonnage,dimension,forme,livre,écrit,ouvrage,œuvre,brochure,fascicule,imprimé,livret,opuscule,plaquette,publication,édition,album,tome,partie,division
+volumineux|Adjectif:ample,large,spacieux,étendu,grand,vaste,abondant,copieux,pluridimensionnel,multidimensionnel,divers,gros,enflé,encombrant,embarrassant,énorme,épais,profond
+volupté|Nom:enivrement,ivresse,exaltation,trouble,transport,excitation,plaisir,enthousiasme,bonheur,vertige,érotisme,sensualité,lasciveté,libertinage,polissonnerie,suavité,concupiscence,satisfaction,joie,contentement,jouissance,euphorie,triomphe,aise,sexualité,libido,reproduction,mollesse,sybaritisme
+voluptueuse|Adjectif Nom:langoureuse,alanguie,languide,languissante,amoureuse,lascive,doucereuse,indolente,charnelle,érotique,caressante,légère,polissonne,sensuelle,suave
+voluptueusement|Adverbe:érotiquement,sensuellement,lascivement,charnellement
+voluptueux|Adjectif Nom:épicurien,sensuel,hédoniste,heureux,érotique,sexuel,amoureux,excitant,libre,libertin,licencieux,luxurieux,stimulant,langoureux,alangui,languissant,languide,lascif,doucereux,sentimental,charnel,caressant,concupiscent,leste,léger,suave,incroyant,sybarite,esthète,jouisseur,agréable,doux
+volute|Nom:arabesque,ornement,dessin,broderie,moresque,courbe,concave,convexe,cycloïdal,parabolique,hyperbolique,arc,méandre,sinuosité,virage,tournant,graphique,enroulement,circonvolution,coquille,spirale,vrille,hélice,tigette
+vomi|Nom Verbe:vomissure,souillure,rendu,vomissement
+vomique|Adjectif Nom:vomitif,émétique,vomitive
+vomir|Verbe:honnir,détester,répudier,vilipender,mépriser,haïr,régurgiter,dégorger,dégurgiter,rejeter,jeter,repousser,rendre,redonner,exprimer,cracher
+vomissement|Nom:excrétion,expulsion,crachement,défécation,expectoration,vomissure,vomi
+vomissure|Nom:vomi,souillure,rendu,vomissement
+vomitif|Adjectif Nom:émétique,émétisant,vomique
+vomitive|Adjectif:émétique,vomique
+vorace|Adjectif Verbe:boulimique,exigeant,difficile,pointilleux,minutieux,tyrannique,insatiable,sévère,dur,intraitable,intéressé,glouton,goinfre,goulu,avide,gloutonne,goulue,inassouvi,insatisfait,inapaisé,dévorant,inextinguible,inapaisable,affamé,mécontent
+voracement|Adverbe:avidement,gloutonnement,goulûment
+voracité|Nom:avidité,rapacité,soif,appétit,âpreté,envie,désir,passion,concupiscence,ardeur,boulimie,gloutonnerie,goinfrerie,gourmandise,insatiabilité
+votant|Nom Verbe:électeur,voteur
+votante|Nom:électrice
+votation|Nom:référendum,vote,scrutin,suffrage,consultation,élection,plébiscite
+vote|Nom Verbe:élection,suffrage,scrutin,choix,désignation,nomination,consultation,cooptation,plébiscite,référendum,votation,avis,opinion,voix,dépouillement
+voter|Verbe:décider,plébisciter,élire
+voteur|?:votant,électeur
+voué|Nom Verbe:prédestiné,destiné,consacré,promis,offert,dédié,condamné
+vouer|Verbe:consacrer,dédier,sacrer,sacrifier,affecter,destiner,appliquer,réserver,dévouer,offrir,donner,abandonner,livrer,maudire,abominer,anathématiser,haïr,réprouver,exécrer,prédestiner,prédéterminer,marquer,protéger,promettre,engager,jurer,assurer,obliger,certifier,affirmer,dire,espérer,compter,présager,prédire,condamner
+vouge|Nom:serpe,faucille,hachette,serpette,ébranchoir
+vouivre|Nom:vipère,aspic,péliade,céraste,guivre,serpent
+vouloir|Nom Verbe:convoiter,désirer,envier,ambitionner,briguer,souhaiter,soupirer,exiger,demander,commander,ordonner,sommer,imposer,réclamer,requérir,contraindre,obliger,accepter,daigner
+voulu|Adjectif Verbe:intentionnel,calculé,conscient,décidé,préparé,délibéré,étudié,prémédité,volontaire,projeté,prescrit,requis,commandé
+voulue|Adjectif Verbe:intentionnelle,calculée,consciente,décidée,préparée,délibérée,étudiée,préméditée,volontaire,projetée
+vous|Pronom:tu,toi,toi-même,vous-même
+vous-même|?:tu,toi,toi-même,vous
+voussoiement|Nom:vouvoiement
+voussoir|Nom:claveau
+voussoyer|Verbe:vouvoyer
+voussure|Nom:courbure,arc,voûte,claveau,berceau,coupole,dôme,arche,arcade,dais,calotte,couronne
+voûte|Nom Verbe:arc,courbe,arcade,arceau,cintre,anneau,arche,bateau,ciel,firmament,calotte,dôme,nues,éther,zénith,courbure,plafond,lambris,caisson,solive,coupole,poterne,porte,claveau,voussure,berceau,dais,couronne
+voûté|Adjectif Verbe:courbé,arqué,rond,bossu,cintré
+voûter|Verbe:courber,arrondir,bomber,recourber,cintrer,arquer,plier,tordre,cambrer,infléchir,chantourner,busquer,gauchir
+vouvoiement|Nom:voussoiement
+vouvoyer|Verbe:voussoyer
+voyage|Nom Verbe:balade,promenade,excursion,sortie,randonnée,virée,circuit,tour,périple,contour,pourtour,croisière,errance,aventure,égarement,instabilité,flânerie,nomadisme,pérégrination,vagabondage,course,tournée,expédition,ascension,alpinisme,exploration,itinéraire,parcours,cheminement,odyssée,pèlerinage,pardon,culte,jubilé,circumnavigation,pivotée,trajet,traite,traversée,distance
+voyager|Verbe:errer,divaguer,rôder,traîner,vagabonder,vadrouiller,flâner,explorer,parcourir,reconnaître,visiter,prospecter,nomadiser,transhumer,migrer,déplacer,naviguer,sillonner,bourlinguer,marcher,aller
+voyageur|Adjectif Nom:explorateur,chercheur,prospecteur,navigateur,découvreur,globe-trotter,bourlingueur,routard,itinérant,nomade,bohémien,ambulant,errant,vagabond,tsigane,gitan,bédouin,targui,passager,éphémère,transitoire,momentané,provisoire,temporaire,fugitif,touriste,vacancier,juillettiste,aoûtien,estivant,plaisancier,visiteur,hôte,invité,représentant,campeur,pèlerin,migrateur
+voyageuse|Adjectif Nom:exploratrice,chercheuse,prospectrice,navigatrice,découvreuse
+voyagiste|?:tour-opérateur
+voyaient|Verbe:étaient,existaient,subsistaient,vivaient,trouvaient,incarnaient,rencontraient,présentaient,accomplissaient,réalisaient
+voyait|Verbe:était,existait,subsistait,vivait,trouvait,incarnait,rencontrait,présentait,accomplissait,réalisait
+voyance|Nom:prévision,spiritisme
+voyant|Adjectif Nom Verbe:devin,prophète,augure,aruspice,mage,magicien,oracle,sibylle,sorcier,visionnaire,chiromancien,nécromancien,cartomancien,étant,existant,subsistant,vivant,trouvant,incarnant,rencontrant,présentant,accomplissant,réalisant,extralucide,pétant,éclatant,brillant,éblouissant,hier,criard,outrancier,indiscret,provocateur,visible,perceptible,percevable,appréciable,apparent,ostensible,distinct
+voyante|Adjectif Nom:devineresse,prophète,augure,aruspice,mage,magicienne,oracle,sibylle,pythie,pythonisse,sorcière,visionnaire,chiromancienne,prophétesse
+voyeur|Nom:indiscret,curieux,fâcheux,intrus,importun,mateur,observateur,témoin,assistant,spectateur
+voyeuse|?:indiscrète,curieuse,fâcheuse,intruse,importune,observatrice,assistante,spectatrice,témoin
+voyiez|Verbe:étiez,existiez,subsistiez,viviez,trouviez,incarniez,rencontriez,présentiez,accomplissiez,réalisiez
+voyions|Verbe:étions,existions,subsistions,vivions,trouvions,incarnions,rencontrions,présentions,accomplissions,réalisions
+voyou|Nom:arsouille,vaurien,mécréant,galopin,chenapan,drôle,galapiat,gamin,garnement,polisson
+vrai|Adverbe Adjectif Nom:authentique,légal,original,avéré,crédible,vraisemblable,effectif,réel,certain,tangible,positif,efficace,solide,établi,sûr,assuré,confirmé,incontestable,exact,indéniable,indiscutable,indubitable,inévitable,fondé,flagrant,manifeste,décisif,apodictique,reconnu,prouvé,garanti,formel,inattaquable,irrécusable,officiel,notoire,certifié,placé,installé,véridique
+vraie|Adjectif:effective,réelle,certaine,tangible,positive,efficace,solide
+vraiment|Adverbe:authentiquement,incontestablement,réellement,véritablement,franchement,directement,brutalement,simplement,ouvertement,clairement,nettement,évidemment,carrément,résolument,hardiment,certainement,positivement,matériellement,effectivement,sérieusement,tragiquement,véridiquement,sincèrement,voire,et même,sûrement,fidèlement,assurément
+vraisemblable|Adjectif Nom:crédible,vrai,officieux,possible,privé,plausible,probable,croyable,admissible,acceptable,prévisible,envisageable
+vraisemblablement|Adverbe:apparemment,sans doute,extérieurement,plausiblement,probablement
+vraisemblance|Nom:crédibilité,plausibilité,probabilité,véracité,possibilité,éventualité,potentialité,alternative,cas,occasion,chance,virtualité,capacité,faculté,permission,droit,moyen,prévisibilité,conjecture,apparence,présomption
+vrille|Nom:enroulement,circonvolution,volute,coquille,spirale,foret,fraise,perçoir,taraud,vilebrequin,attache,forêt
+vrillé|Adjectif Verbe:tordu
+vriller|Verbe:pénétrer,percer,tarauder
+vrombir|Verbe:bourdonner,bruire,fredonner,froufrouter,murmurer,ronfler,ronronner,rugir
+vrombissement|Nom:bourdonnement,bruit,ronflement,rumeur,son,murmure,tintement,bruissement,fredonnement,vibration,rugissement
+vroum|?:broum
+V.T.T.|Nom:bicross,bicyclette,vélo,bi,célérifère,vélocipède,cycle,cross,cross-country,jogging,cyclo-cross,motocross
+vu|Adjectif Preposition Verbe:compris,admis,assimilé,enregistré,interprété,reçu,saisi,conçu,inclus,parce,étant donné
+vue|Adjectif Nom Verbe:horizon,distance,étendue,champ,panorama,paysage,perspective,œil,globe,vision,regard,optique,spectacle,tableau,site,rétrospective,étude,aspect,ouverture,attention,comparaison,vis-à-vis,lucarne,situation,scène,apparition,représentation,séance,exhibition,divertissement,yeux,mirettes
+vulcain|Nom:vanesse,paon de jour
+vulgaire|Adjectif Nom:bas,bref,abrégé,diminué,courtaud,petit,vil,abject,commun,collant,chaussette,collectif,ordinaire,irrévérencieuse,irrespectueuse,grossière,impertinente,incongrue,impolie,injurieuse,insolente,insultante,irrévérencieux,irrespectueux,grossier,impertinent,incongru,impoli,injurieux,insolent,insultant,populacier,populaire,plébéien,porno,obscène,indécent,impudique,X,pornographie
+vulgairement|Adverbe:communément,trivialement,vulgo
+vulgarisateur|Adjectif Nom:diffuseur,promoteur,propagateur
+vulgarisation|Nom:diffusion,émission,propagation
+vulgarisé|Verbe:popularisé,propagé,prêché,prôné,divulgué,diffusé
+vulgariser|Verbe:galvauder,gaspiller,dégrader,déprécier,avilir,perdre,populariser,propager,prêcher,prôner,divulguer,diffuser,répandre,colporter,communiquer,enseigner,disséminer
+vulgarisme|Nom:barbarisme,faute,impropriété,incorrection,solécisme
+vulgarité|Nom:banalité,cliché,évidence,poncif,platitude,stéréotype,truisme,médiocrité,insignifiance,facilité,grossièreté,trivialité,obscénité,grivoiserie,goujaterie,insolence,rusticité,insulte,injure,saleté,ordure,cochonnerie,roture,populace,plèbe,peuple,prosaïsme,bassesse,muflerie,canaillerie,impolitesse
+vulgo|Adverbe:vulgairement
+vulnérabilité|Nom:fragilité,tendreté,faiblesse,délicatesse,débilité
+vulnérable|Adjectif:attaquable,faible,critiquable,discutable,réfutable,condamnable,fragile,délicat,frêle,précaire,altérable,périssable,chétif,mièvre,éphémère,passager,instable,changeant,sensible
+vulnéraire|Adjectif Nom:charitable,généreux,humain,serviable,philanthropique,cordial
+vulnérant|Adjectif Verbe:blessant
+vultueux|?:bouffi,boursouflé,gonflé
+vulve|Nom:sexe
+vu qu|?:puisqu,parce qu,attendu qu,comme
+vu que|?:puisque,parce que,attendu que,comme

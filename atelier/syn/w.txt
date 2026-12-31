@@ -1,0 +1,37 @@
+wagon|Nom:fourgon,pique-feu,voiture,véhicule,attelage,camion,carriole,chariot,charrette,fardier,berline,cabriolet,coupé,train,plateau,wagonnet
+wagon-bar|Nom:voiture-bar
+wagon-citerne|Nom:wagon-réservoir
+wagon-lit|Nom:pullman,sleeping
+wagonnet|Nom:benne,comporte,hotte,panier,récipient,chariot,banne,berline,lorry,wagon,voiture,fourgon,plateau
+wagon-réservoir|Nom:wagon-citerne
+wagon-salon|Nom:pullman
+wagons-bars|Nom:voitures-bars
+wagons-citernes|Nom:wagons-réservoirs
+wagons-lits|Nom:pullmans,sleepings
+wagons-réservoirs|Nom:wagons-citernes
+wagons-salons|Nom:pullmans
+walkie-talkie|Nom:émetteur-récepteur
+walkman|Nom:baladeur,promeneur
+wallaby|Nom:kangourou
+wallonisme|Nom:belgicisme,flandricisme
+wargame|Nom:jeu de guerre,jeu de simulation
+warning|?:feu de détresse,avertissement
+warrant|Nom:nantissement,antichrèse,gage,caution
+warranter|Verbe:gager
+wassingue|Nom:serpillière,chiffon,toile,torchon,panosse
+water-closet|Nom:cabinet,commodités,latrines,lavabo,sanitaires,toilettes,vespasiennes
+water-closets|Nom:latrines
+wateringue|Nom:moere
+waterproof|Adjectif Nom:étanche,imperméable
+waters|Nom:toilettes
+week-end|Nom:fin de semaine,période de repos,vacances
+wellingtonia|Nom:séquoia
+whiskies|Nom:whiskys
+whisky|Nom:rye,scotch,adhésif,bourbon
+whiskys|?:whiskies
+whist|Nom:bridge,prothèse
+wigwam|Nom:hutte,tente,tipi
+winch|Nom:cabestan
+winchester|Nom:carabine
+wombat|Nom:phascolome
+woofer|Nom:haut-parleur,baffle,enceinte,tweeter
