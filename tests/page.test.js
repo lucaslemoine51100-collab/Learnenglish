@@ -69,7 +69,12 @@ function faux() {
   assert.ok((await paras(p))[0].includes('Le immense hall'));
   await p.click('#toast button'); assert.ok((await paras(p))[0].includes('Le grand hall'), 'annuler le remplacement');
 
+  // Ranger les côtés, texte seul
+  await photo(p, 'large'); await p.click('#bChap'); assert.ok(!await p.isVisible('#v-chapitres')); await p.click('#bSeul'); await photo(p, 'seul');
+  assert.ok(!await p.isVisible('#barre')); await p.keyboard.press('Escape'); assert.ok(await p.isVisible('#barre')); await p.click('#bChap');
+
   // Relecture
+  await p.click('#onglets [data-v=relire]');
   await p.click('#relire'); await p.waitForSelector('.rem'); assert.strictEqual(await p.locator('.rem').count(), 1, 'remarque inventée écartée');
   await photo(p, 'ordinateur'); await p.click('.rem button:has-text("Remplacer")');
   assert.ok((await paras(p))[0].startsWith('L’averse durait.'));
@@ -117,10 +122,15 @@ function faux() {
   await t.keyboard.type('Elle marchait vite. '.repeat(12)); await photo(t, 'tel-ecrire');
   await t.touchscreen.tap(...await mot(t, 'marchait')); await t.tap('#puce button'); await t.waitForSelector('#bulle .mots button'); await photo(t, 'tel-synonymes');
   await t.tap('#bulle header button');
-  for (const v of ['chapitres', 'relire', 'persos', 'style']) {
-    await t.tap(`#onglets [data-v=${v}]`); await photo(t, 'tel-' + v);
+  await t.tap('#bChap'); await photo(t, 'tel-chapitres'); await t.tap('[data-range=gauche]'); assert.ok(!await t.isVisible('#v-chapitres'));
+  await t.tap('#bOutils');
+  for (const v of ['relire', 'persos', 'style']) {
+    await t.tap(`#onglets2 [data-v=${v}]`); await photo(t, 'tel-' + v);
     assert.ok(await t.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'débordement ' + v);
   }
+  await t.tap('[data-range=droite]'); assert.ok(!await t.isVisible('#panneau'));
+  await t.setViewportSize({ width: 820, height: 1100 }); await photo(t, 'tablette'); await t.setViewportSize({ width: 1180, height: 800 }); await photo(t, 'tablette-large');
+  assert.ok(await t.evaluate(() => document.documentElement.scrollWidth <= innerWidth));
   assert.deepStrictEqual(erreurs, []);
   await nav.close(); serveur.close(); console.log('page : ok');
 })().catch(e => { console.error(e); process.exit(1); });

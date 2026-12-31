@@ -54,20 +54,42 @@
 
   function compte() {
     const d = chap && M.lire(chap); if (!d) return;
-    const c = compter(d); let t = 0; for (const x of chapitres()) t += compter(M.lire(x.id)).mots;
-    $('compte').textContent = `${pl(c.mots, 'mot')}, ${pl(c.signes, 'signe')} dans ce chapitre. Livre : ${pl(t, 'mot')}.`;
+    const c = compter(d); let t = 0, s = 0; for (const x of chapitres()) { const k = compter(M.lire(x.id)); t += k.mots; s += k.signes; }
+    $('compte').textContent = `${pl(c.mots, 'mot')}, ${pl(c.signes, 'signe')}`;
+    $('total').textContent = `Tout le livre : ${pl(t, 'mot')}, ${pl(s, 'signe')}.`;
   }
 
   /* ---------- navigation ---------- */
   const large = matchMedia('(min-width:1040px)');
-  function vue(v) {
-    if (large.matches && (v === 'ecrire' || v === 'chapitres')) v = 'relire';
-    ui.v = v; garderUi(); document.body.dataset.v = v; fermerBulle(); cacherPuce();
-    for (const b of $('onglets').children) b.setAttribute('aria-current', b.dataset.v === v);
-    if (v === 'persos') peindrePersos();
+  // Les côtés : ui.gauche (chapitres) et ui.droite (relire, persos, style ou rien).
+  function cotes(champs = {}) {
+    Object.assign(ui, champs); garderUi();
+    const d = document.body.dataset;
+    if (ui.gauche) d.gauche = '1'; else delete d.gauche;
+    if (ui.droite) d.droite = ui.droite; else delete d.droite;
+    $('bChap').setAttribute('aria-expanded', !!ui.gauche); $('bOutils').setAttribute('aria-expanded', !!ui.droite);
+    for (const b of $('onglets').children) b.setAttribute('aria-expanded', b.dataset.v === ui.droite);
+    for (const b of $('onglets2').children) b.setAttribute('aria-current', b.dataset.v === ui.droite);
+    if (ui.droite) ui.outil = ui.droite;
+    if (ui.droite === 'persos') peindrePersos();
+    fermerBulle(); cacherPuce();
   }
-  $('onglets').onclick = e => { const v = e.target.closest('button')?.dataset.v; if (v) { sauver(); vue(v); } };
-  large.addEventListener('change', () => vue(large.matches ? ui.v : 'ecrire'));
+  const texteDevant = () => { if (!large.matches) cotes({ gauche: false, droite: null }); };
+  const ouvrirG = () => { sauver(); cotes(large.matches ? { gauche: !ui.gauche } : { gauche: !ui.gauche, droite: null }); };
+  const ouvrirD = v => { sauver(); cotes(large.matches ? { droite: v } : { droite: v, gauche: false }); };
+  $('bChap').onclick = ouvrirG;
+  $('bOutils').onclick = () => ouvrirD(ui.droite ? null : ui.outil || 'relire');
+  $('onglets').onclick = e => { const v = e.target.closest('button')?.dataset.v; if (v) ouvrirD(ui.droite === v ? null : v); };
+  $('onglets2').onclick = e => { const v = e.target.closest('button')?.dataset.v; if (v) ouvrirD(v); };
+  for (const b of document.querySelectorAll('[data-range]')) b.onclick = () => cotes({ [b.dataset.range]: b.dataset.range === 'gauche' ? false : null });
+  $('voile').onclick = texteDevant;
+  large.addEventListener('change', () => large.matches ? cotes({ gauche: true }) : texteDevant());
+  function seul(on) {
+    document.body.classList.toggle('seul', on); fermerBulle(); cacherPuce();
+    if (on) texteDevant();
+  }
+  $('bSeul').onclick = $('seul2').onclick = () => { seul(true); E.el.focus({ preventScroll: true }); };
+  $('quitterSeul').onclick = () => seul(false);
 
   function ouvrirChapitre(id) {
     sauver(); chap = id; ui.chap = id; garderUi();
@@ -87,7 +109,7 @@
   function peindreListe() {
     const L = chapitres();
     $('listeCh').replaceChildren(...L.map((c, i) => el('li', { className: c.id === chap ? 'ici' : '' },
-      el('button', { type: 'button', className: 'nom', onclick: () => { ouvrirChapitre(c.id); if (!large.matches) vue('ecrire'); } },
+      el('button', { type: 'button', className: 'nom', onclick: () => { ouvrirChapitre(c.id); texteDevant(); } },
         c.titre || 'Sans titre', el('small', { textContent: pl(compter(M.lire(c.id)).mots, 'mot') })),
       i ? el('button', { type: 'button', className: 'act', textContent: '↑', title: 'Monter', ariaLabel: `Monter ${c.titre}`, onclick: () => echanger(L, i, i - 1) }) : null,
       i < L.length - 1 ? el('button', { type: 'button', className: 'act', textContent: '↓', title: 'Descendre', ariaLabel: `Descendre ${c.titre}`, onclick: () => echanger(L, i, i + 1) }) : null,
@@ -107,7 +129,7 @@
     if (id === chap) { chap = null; const L = chapitres(); ouvrirChapitre(L[0]?.id || nouveauChapitre()); } else { peindreListe(); compte(); }
     toast('Chapitre mis à la corbeille', 'Annuler', () => { modifier(id, { jete: false }); ouvrirChapitre(id); });
   }
-  $('ajoutCh').onclick = () => { ouvrirChapitre(nouveauChapitre()); if (!large.matches) vue('ecrire'); E.el.focus(); };
+  $('ajoutCh').onclick = () => { ouvrirChapitre(nouveauChapitre()); texteDevant(); E.el.focus(); };
 
   $('importer').onclick = () => $('fichier').click();
   $('fichier').onchange = async e => {
@@ -120,7 +142,7 @@
         const id = nouveauChapitre({ ...(c.titre ? { titre: c.titre } : {}), paras: c.paras.map(Typo.nettoyerHtml).filter(x => Typo.nu(x).trim()) });
         premier ??= id;
       }
-      ouvrirChapitre(premier); if (!large.matches) vue('ecrire');
+      ouvrirChapitre(premier); texteDevant();
       toast(`${pl(L.length, 'chapitre')} ajouté${L.length > 1 ? 's' : ''}, tirets et espaces corrigés.`);
     } catch { toast('Impossible de lire ce fichier. Il faut un document Word en .docx.'); }
   };
@@ -182,7 +204,7 @@
     } else E.el.blur();
     return corps;
   }
-  addEventListener('keydown', e => { if (e.key === 'Escape') { fermerBulle(); cacherPuce(); } });
+  addEventListener('keydown', e => { if (e.key === 'Escape') { if ($('bulle').hidden && document.body.classList.contains('seul')) seul(false); fermerBulle(); cacherPuce(); } });
   document.addEventListener('pointerdown', e => { if (!$('bulle').hidden && !$('bulle').contains(e.target) && !$('puce').contains(e.target)) fermerBulle(); });
 
   function poser(c, idChap, texte) {
@@ -251,7 +273,7 @@
         el('div', { className: 'ligne' },
           el('button', { type: 'button', textContent: 'Voir', onclick: () => {
             const z = trouver(r.extrait); if (!z) return toast('Ce passage n’est plus dans le chapitre.');
-            if (!large.matches) vue('ecrire');
+            texteDevant();
             E.choisir({ p: z.p, o: z.a }, { p: z.p, o: z.b }); E.el.children[z.p].scrollIntoView({ block: 'center' });
           } }),
           r.proposition ? el('button', { type: 'button', textContent: 'Remplacer', onclick: () => {
@@ -356,7 +378,7 @@
     e.preventDefault(); const t = $('nTitre').value.trim(); if (!t) return;
     const id = M.nouvelId('L');
     M.mettre(id, { kind: 'livre', titre: t, auteur: $('nAuteur').value.trim(), cree: Date.now() });
-    ui.chap = null; ouvrirLivre(id); vue('ecrire'); E.el.focus();
+    ui.chap = null; ouvrirLivre(id); texteDevant(); E.el.focus();
   };
 
   /* ---------- export ---------- */
@@ -365,7 +387,7 @@
   $('xFormat').append(...Object.entries(Docx.FORMATS).map(([k, f]) => el('option', { value: k, textContent: f.nom })));
   const optExport = () => { const m = $('xManus').checked; $('optRoman').hidden = m; $('optManus').hidden = !m; };
   $('xRoman').onchange = $('xManus').onchange = optExport;
-  $('exporter').onclick = () => {
+  $('exporter').onclick = $('exporter2').onclick = () => {
     sauver(); zip().catch(() => {}); const l = M.lire(livre);
     $('xAuteur').value = l.auteur || ''; $('xContact').value = l.contact || ''; $('msgExport').textContent = ''; optExport(); $('dlgExport').showModal();
   };
@@ -392,14 +414,14 @@
   /* ---------- démarrage ---------- */
   function demarrer(raison) {
     const L = livres();
-    if (!livre && L.length) { ouvrirLivre(L.find(l => l.id === ui.livre)?.id || L[0].id); vue(large.matches ? ui.v || 'relire' : 'ecrire'); }
+    if (!livre && L.length) { ouvrirLivre(L.find(l => l.id === ui.livre)?.id || L[0].id); }
     else if (!livre) {
       if (raison === 'lent') $('attente').textContent = 'Tes textes mettent du temps à arriver. La page continue d’essayer.';
       else if (raison === 'compte' || raison === 'local') { $('attente').hidden = true; $('champsNouveau').hidden = false; }
     }
     peindreFiche();
   }
-  vue('ecrire');
+  cotes(large.matches ? { gauche: ui.gauche ?? true } : { gauche: false, droite: null });
   M.ouvrir({
     surEtat: t => $('etat').textContent = t,
     surPret: demarrer,
@@ -420,7 +442,7 @@
         if (d) $('titreCh').value = d.titre;
       }
       peindreListe(); compte(); peindreFiche(); if (ids.includes(cleR())) peindreRemarques();
-      if (ui.v === 'persos') peindrePersos();
+      if (ui.droite === 'persos') peindrePersos();
     },
   });
 }

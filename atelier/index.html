@@ -3,34 +3,38 @@
 <head>
 <meta charset="utf-8">
 <title>Atelier de roman</title>
-<meta name="claude:search" content="Atelier d’écriture en français pour romans et nouvelles. On y écrit par chapitres, les tirets de dialogue, guillemets et espaces se placent tout seuls, un mot touché donne ses synonymes, et Claude relit selon une fiche de style. Export Word en mise en page roman ou manuscrit. Page blanche sur fond rose buvard, encre bleue. Traitement de texte, logiciel d’écriture façon Scrivener.">
+<meta name="claude:search" content="Atelier d’écriture en français pour romans et nouvelles. On y écrit par chapitres, les tirets de dialogue, guillemets et espaces se placent tout seuls, un mot touché donne ses synonymes, et Claude relit selon une fiche de style. Export Word en mise en page roman ou manuscrit. Page blanche au centre, chapitres à gauche et outils à droite qui se rangent, mode texte seul. Traitement de texte, logiciel d’écriture façon Scrivener.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Instrument+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
 </head>
-<body data-v="ecrire" class="vide">
+<body class="vide">
 
-<claude-header>
+<header id="barre">
+  <button id="bChap" type="button" aria-controls="v-chapitres" title="Montrer ou ranger les chapitres">Chapitres</button>
   <button id="livreBtn" type="button"><span id="livreNom">Atelier de roman</span> <span aria-hidden="true">▾</span></button>
-  <span id="etat" role="status"></span>
+  <nav id="onglets" aria-label="Outils à droite">
+    <button type="button" data-v="relire">Relecture</button>
+    <button type="button" data-v="persos">Personnages</button>
+    <button type="button" data-v="style">Style</button>
+  </nav>
+  <button id="bOutils" type="button">Outils</button>
+  <button id="bSeul" type="button" title="Ne garder que le texte à l’écran">Texte seul</button>
   <button id="exporter" type="button" class="plein">Exporter</button>
-</claude-header>
-
-<nav id="onglets" aria-label="Vues">
-  <button type="button" data-v="ecrire" class="petit">Écrire</button>
-  <button type="button" data-v="chapitres" class="petit">Chapitres</button>
-  <button type="button" data-v="relire">Relecture</button>
-  <button type="button" data-v="persos">Personnages</button>
-  <button type="button" data-v="style">Style</button>
-</nav>
+</header>
+<button id="quitterSeul" type="button">Réafficher les outils</button>
 
 <main>
+  <div id="voile"></div>
   <section id="v-chapitres" aria-label="Chapitres">
-    <h2>Chapitres</h2>
+    <div class="haut"><h2>Chapitres</h2><button type="button" data-range="gauche">Ranger</button></div>
     <ol id="listeCh"></ol>
     <button id="ajoutCh" type="button" class="plein">Ajouter un chapitre</button>
     <button id="importer" type="button">Importer un fichier Word</button>
     <input id="fichier" type="file" accept=".docx" hidden>
+    <button id="seul2" type="button">Texte seul</button>
+    <button id="exporter2" type="button">Exporter vers Word</button>
+    <p id="total" class="note"></p>
     <details id="corbeille"><summary>Corbeille</summary><ul id="listeCorb"></ul></details>
   </section>
 
@@ -40,7 +44,7 @@
       <button type="button" data-o="retablir" title="Rétablir" aria-label="Rétablir">↷</button>
       <button type="button" data-o="dialogue" title="Mettre ou retirer le tiret de dialogue">— Dialogue</button>
       <button type="button" data-o="italique" title="Italique"><i>Italique</i></button>
-      <button type="button" data-o="scene" title="Changement de scène">* * *</button>
+      <button type="button" data-o="scene" title="Changement de scène">Scène</button>
       <button type="button" data-o="nettoyer" title="Corriger tirets, guillemets et espaces dans tout le chapitre">Nettoyer</button>
     </div>
     <div id="defile">
@@ -50,10 +54,13 @@
         <div id="puce" hidden></div>
       </div>
     </div>
-    <p id="compte"></p>
+    <p id="pied"><span id="etat" role="status"></span><span id="compte"></span></p>
   </section>
 
   <div id="panneau">
+    <div class="haut"><nav id="onglets2" aria-label="Outils">
+      <button type="button" data-v="relire">Relecture</button><button type="button" data-v="persos">Personnages</button><button type="button" data-v="style">Style</button>
+    </nav><button type="button" data-range="droite">Ranger</button></div>
     <section id="v-relire" aria-label="Relecture">
       <h2>Relecture</h2>
       <p>Claude relit le chapitre ouvert en tenant compte de ta fiche de style. Rien ne change sans ton accord.</p>
