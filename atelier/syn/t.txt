@@ -1,0 +1,1682 @@
+t|Nom Pronom:tau
+ta|Determinant:tienne,à toi,ait,contienne
+tabac|Adjectif Nom:brun,sombre,châtain,brunâtre,bistre,marron,chocolat,terreux,bronzé,hâlé,perlot,huître,pétun,nicotine,havane,caporal,gris,cigarette,cigare,pipe,chique,prise
+tabac indien|?:lobélie
+tabacomanie|Nom:nicotinisme,tabagisme
+tabagisme|Nom:nicotinisme,tabacomanie
+tabassage|?:tabassée
+tabassée|Nom Verbe:tabassage
+tabasser|Verbe:rosser,cogner,battre,frapper
+tabatière|Nom:blague,plaisanterie,erreur,fenêtre,jour,ouverture,baie,croisée,lucarne,vasistas,lunette,soupirail,judas,guichet,hublot,sabord,imposte,œil-de-bœuf,faîtière,oculus
+tabès|Nom:ataxie,incoordination
+tablar|Nom:tablard,étagère
+tablard|?:tablar,étagère
+table|Nom Verbe:autel,laraire,tertre,piédestal,barème,échelle,recueil,répertoire,tarif,comptoir,établissement,cuistance,gastronomie,chère,menu,mets,repas,office,cuisine,étal,étalage,éventaire,magasin,guéridon,index,catalogue,glossaire,inventaire,liste,bureau,tableau,tablée
+tableau|Nom:barbouille,toile,aquarelle,gouache,pastel,écriteau,pancarte,placard,enseigne,affiche,avis,plaque,inscription,étiquette,graphique,courbe,dessin,diagramme,tracé,image,représentation,reproduction,effigie,gravure,portrait,photographie,cliché,illustration,caricature,icône,estampe,inventaire,nomenclature,récapitulation,répertoire,recensement,catalogue,liste,évaluation,statistique
+tableaux|Nom:écriteaux,pancartes,placards,enseignes,affiches,avis,plaques,inscriptions,étiquettes,peintures,représentations,listes
+tablée|Nom:table
+tabler|Verbe:espérer,attendre,escompter,aspirer,présumer,souhaiter,penser,prévoir,baser,compter
+tablette|Nom:étagère,pastille,pâte,comprimé,cachet,bonbon,planche,ais,volige,latte,bardeau,sapine,planchette,rayonnage,rayon,plaque
+tablier|Nom:blouse,vareuse,chemisier,blouson,bourgeron,sarrau,corsage,marinière,échiquier,damier,surtout,plastron
+tabloïd|Adjectif Nom:quotidien
+tabou|Adjectif Nom:fétiche,amulette,gri-gri,idole,sacré,saint,inviolable,liturgique,vénérable,respectable,consacré,béni,sacro-saint,intouchable,intangible,interdit
+tabouret|Nom:siège,banc,chaise,divan,fauteuil,sofa,trône,strapontin,sellette,pliant,escabeau
+tabulation|Nom:indentation,échancrure,espacement,décalage
+tache|Nom:altération,détérioration,dégradation,dégât,avarie,pourriture,putréfaction,rouille,défaut,dégénérescence,bavure,trace,salissure,barbe,macule,marque,crasse,saleté,encrassement,malpropreté,souillure,impureté,ordure,éclaboussure,péché,transgression,faute,manquement,faiblesse,sacrilège,errements,pigment,pigmentation,couleur,grain,contamination,pollution,avilissement,corruption,flétrissure
+tâche|Nom Verbe:devoir,nécessiter,redevoir,obligation,responsabilité,charge,vertu,rôle,travail,corvée,impératif,fonction,service,dette,activité,occupation,ministère,mission,office,état,emploi,engagement,exigence,nécessité,promesse,serment,prescription,commandement,pâté,îlot,terrine
+taché|Adjectif Verbe:barbouillé,maculé,sali,noirci,peinturé,souillé,badigeonné,zébré,bigarré,marbré,rayé,tigré,veiné,vergeté
+tâché|Verbe:tigré,moucheté,tacheté,bigarré,truité,marqueté,tavelé,ocellé
+tache de rousseur|?:éphélide,rousseur
+tacher|Verbe:barbouiller,maculer,salir,noircir,peinturer,souiller,badigeonner,encrasser,polluer,poisser,abîmer,ternir,troubler,croupir,marquer,éclabousser,colorer,tacheter,taveler,marbrer,veiner,moirer
+tâcher|Verbe:essayer
+tâcheron|Nom:salarié,ouvrier,travailleur,employé,journalier,manœuvre
+tâches|Nom Verbe:devoirs,obligations,prescriptions,impératifs,principes,charges,offices,fonctions,travaux,services,rôles,dettes,épreuves,labeurs,besognes,œuvres,actions,ouvrages,corvées,études,exercices,pratiques,opérations
+tacheté|Adjectif Verbe:diapré,chatoyant,bariolé,varié,grivelé,marqueté,bigarré,moucheté,tacheté
+tacheter|Verbe:jasper,bigarrer,marbrer,marqueter,moucheter,marquer,éclabousser
+tachette|?:piquette,bibine,défaite
+tachisme|Nom:pointillisme,néo-impressionnisme
+tachycardie|Nom:palpitation,battement,frémissement,convulsion,contraction
+tachymètre|Nom:compte-tours
+tacite|Adjectif:implicite,convenu,inexprimé,informulé,latent,non dit,sous-entendu
+tacitement|Adverbe:implicitement
+taciturne|Adjectif:silencieux,muet,réticent,réservé,calme,discret,secret,morne
+tacon|Nom:saumoneau
+tacot|Nom:bagnole,auto,caisse,clou,voiture,guimbarde
+tact|Nom:courtoisie,politesse,civilité,affabilité,distinction,bienséance,attention,élégance,grâce,beauté,charme,harmonie,raffinement,goût,dandysme,aisance,savoir-vivre,retenue,sobriété,pudeur,barrage,éducation,urbanité,sociabilité
+tactique|Adjectif Nom:stratégie,manœuvre,diplomatie,ruse,stratégique,militaire
+tactiquement|Adverbe:stratégiquement
+taffetas|Nom:soie,organsin,grège,brocard,pékin,satin
+tag|?:bombage,graffiti,inscription
+taggueur|?:bombeur,graffiteur
+taggueuse|?:bombeuse,graffiteuse
+taguer|?:graffiter,bomber
+taie|Nom:fourre,housse,garnit,enfonce
+taillable|Adjectif:corvéable,assujetti
+taillade|Nom Verbe:balafre,cicatrice,coupure,entaille,estafilade
+taillader|Verbe:balafrer,couper,entailler,tailler
+taillage|Nom:ébranchage,élagage,émondage,ébranchement,étêtage,écrêtement
+taille|Nom:dimension,grandeur,grosseur,proportion,mesure,mensuration,largeur,longueur,hauteur,profondeur,épaisseur,importance,format,élagage,ébranchage,ampleur,élévation,étendue,excellence,force,gloire,honneur,immensité,mérite,puissance,stature,impôt,charge,taxe,tribut,imposition,contribution,fisc,octroi,dîme,prestation,cens,gabelle,redevance,pointure
+taillé|Adjectif Verbe:ébranché,élagué,émondé,coupé,écimé,étêté,évidé,creusé,tondu,rasé,ébarbé
+tailler|Verbe:balafrer,couper,entailler,taillader,ciseler,parfaire,achever,diviser,sectionner,découper,morceler,trancher,débiter,fractionner,tronçonner,scinder,partager,disséquer,écourter,ébrancher,élaguer,émonder,éclaircir,écimer,étêter,nettoyer,échancrer,entamer,décolleter,écrêter,épanneler,évider,creuser,fendre,cliver,disjoindre,entrouvrir,fêler,craqueler,crevasser
+tailleur|Nom:costume,habit,vêtement,habillement,tenue,complet,uniforme,coupeur,découpeur,couturier,modéliste,deux-pièces,bikini,maillot de bain,giletier,habilleur,essayeur
+taillis|Nom:boqueteaux,bosquets,bois,buissons,fourrés,bosquet,boqueteau,bouquet,fourré,broussaille,buisson,hallier,maquis,futaie
+tailloir|Nom:tranchoir
+taire|Verbe:dissimuler,cacher,masquer,étouffer,déguiser,estomper,omettre,négliger,oublier,manquer
+talc|Nom:lubrifiant,huile,vaseline,graisse,cire,graphite,graissant,huilant
+talé|Adjectif Verbe:abîmé,altéré,avarié,corrompu,gâté,pourri,sombré,blet,détérioré,décomposé,faisandé,putréfié,putride
+talée|Adjectif Verbe:blette
+talent|Nom Verbe:aptitude,disposition,prédisposition,penchant,goût,capacité,compétence,génie,habileté,adresse,brio,panache,entrain,fougue,aisance,pétulance,facilité,maestria,virtuosité,dextérité,agilité,légèreté,art,précision,savoir-faire
+talisman|Nom:amulette,gri-gri,fétiche,mascotte,porte-bonheur
+tallipot|Nom:palmier,arec,chamérops,cocotier,dattier,doum,kentia,latanier,palmiste,sagoutier
+talonnant|Verbe:poursuivant,suivant,traquant,recherchant,pourchassant
+talonner|Verbe:harceler,assaillir,poursuivre,aiguillonner,presser,houspiller,tourmenter,agacer,tarabuster,ennuyer,embêter,asticoter,pourchasser,traquer,chasser,serrer,briguer,rechercher,suivre,accompagner,escorter,convoyer,pister,filer
+talure|Nom:tavelure,meurtrissure
+talus|Adjectif Nom:ados,accotoir,butte,monticule,mamelon,tertre,colline,motte,mont,ballon,dune,chaussée,digue,levée,remblai,route,escarpe,glacis,rempart,remblayage,parapet,pente
+tamandua|Nom:fourmilier,tamanoir
+tamanoir|Nom:fourmilier,tamandua
+tambouille|Nom Verbe:cuisine,bouffe,rata,popote
+tambour|Nom:percussion,caisse,darbouka,tambourin,tam-tam,timbale,batterie
+tambourin|Nom:tambour,percussion,caisse,darbouka,tam-tam,timbale,batterie
+tambourinage|Nom:roulement,battement,tambourinement
+tambourinement|Nom:tambourinage
+tambouriner|Verbe:boxer,marteler,taper,battre,frapper,cogner,brutaliser,assener,porter,toucher,donner,heurter,atteindre,pianoter,jouer,tapoter
+tamia|Nom:écureuil,jacquet,petit-gris
+tamis|Nom:blutoir,chinois,asiatique,crible,batée,calibreur,claie,grille,passoire,sas,trieur,transperce,tamise,filtre,égouttoir,écumoire,passette,passe-thé,van
+tamisage|Nom:blutage,tri,vannage,criblage,purification
+tamise|?:crible,batée,calibreur,claie,grille,passoire,sas,tamis,trieur,transperce
+tamisé|Adjectif Verbe:criblé,sassé,trié,bluté,purifié,vanné,fatigué
+tamiser|Verbe:adoucir,atténuer,corriger,lénifier,édulcorer,modérer,tempérer,diminuer,baisser,attiédir,bluter,cribler,transpercer,trouer,filtrer,clarifier,couler,épurer,passer,purifier,circuler,arriver,mourir,sasser,trier,choisir,sélectionner,distinguer,séparer,répartir,classer,calibrer,arranger,démêler,éliminer,émonder,vanner,fatiguer
+tampon|Nom:bâillon,muselière,bandeau,bonde,bouchon,bondon,ouverture,trou,cabochon,fermeture,cachet
+tamponnade|Nom:tamponnement,tamponnage
+tamponnage|?:tamponnade,tamponnement,scellement,oblitération,choc
+tamponné|Verbe:timbré,oblitéré,affranchi
+tamponnement|Nom:tamponnade,tamponnage,télescopage,heurt,choc
+tamponner|Verbe:heurter,choquer,cogner,percuter,emboutir,achopper,buter,télescoper,casser,froisser,oblitérer,boucher,affranchir,frapper,taper,caramboler,frotter,timbrer
+tam-tam|Nom:tambour,percussion,caisse,darbouka,tambourin,timbale,batterie
+tanagra|Nom:statuette,figurine,biscuit,chine,sèvres,figuline
+tanaisie|Nom:barbotine,herbe aux coqs,herbe aux mites
+tancer|Verbe:admonester,réprimander,gronder,blâmer,semoncer,sermonner,moraliser,chapitrer,remontrer,raisonner,gourmander,quereller,disputer,houspiller,chamailler,batailler,chicaner,critiquer,reprocher,attraper,rabrouer,condamner
+tanche|Nom:carpe
+tandem|Nom:bicyclette,duo
+tandis|?:alors,donc,lors,pendant,cependant,lorsque,comme
+tangage|Nom:balancement,alternance,bascule,dandinement,flottement,fluctuation,vacillation,houle,roulis,vague,remous,agitation,mouvement,trouble,variation,évolution,tourbillon,tournoiement,tourbillonnement,bouillonnement,va-et-vient,ondoiement,oscillation,ondulation,secouement
+tangence|Nom:contact,attouchement,contiguïté,jonction,mitoyenneté,proximité
+tangent|Adjectif:adjacent,contigu,proche,attenant,mitoyen,limitrophe,voisin,avoisinant,touchant,approchant,approximatif,ressemblant,comparable,avançant,abordant
+tangente|Adjectif Nom Verbe:contiguë,approchante,adjacente,attenante,fuite
+tangibilité|Nom:réalité,matérialité,sensibilité,authenticité,sérieux
+tangible|Adjectif Nom:effectif,réel,certain,positif,efficace,solide,vrai,effective,réelle,certaine,positive,vraie,matériel,concret,physique,palpable,matériau,outillage,mobilier,équipement,machine,matos,évident,réalité,patent,visible,indiscutable,indubitable,sérieux,certain
+tangiblement|Adverbe:réellement,visiblement
+tangue|Nom Verbe:alluvion,limon
+tanguer|Verbe:balancer,bercer,branler,dandiner,rouler,battre,ballotter,brimbaler,bringuebaler,osciller,remuer,agiter,vaciller
+tanière|Nom:abri,asile,refuge,retraite,cachette,gîte,antre,toit,repaire,casemate,terrier,caverne,aire,bauge,nid,étape,liteau,tasseau,raie,solitude,isolement,déréliction,cocon,désert,soue,breuil
+tanières|Nom:liteaux,tasseaux,raies
+tank|Nom:blindé,char,half-track,endurci,cuirassé,chariot,quadrige,réservoir
+tanker|Nom:pétrolier,citerne,bateau-citerne,navire-citerne
+tannage|Nom:maroquinerie,tannerie,chamoisage,mégisserie
+tannant|Adjectif Verbe:ennuyant
+tanne|Nom Verbe:loupe,ennuie
+tanné|Adjectif Nom Verbe:basané,bistré,brun,ennuyé
+tannée|Adjectif Nom Verbe:ennuyée,hâlée,battue
+tanner|Verbe:cuivrer,brunir,bronzer,hâler,ennuyer,battre
+tannerie|Nom:maroquinerie,tannage,mégisserie,peausserie
+tanneur|Adjectif Nom:peaussier,mégissier
+tansad|?:selle
+tant|Adverbe:tellement,autant,beaucoup,aussi
+tante|Nom:tantine,tata
+tant et plus|?:envi,à qui mieux-mieux
+tantième|Adjectif Nom:énième,ixième,unième
+tantine|Nom:tante,tata
+tantinet|Nom:peu
+tantôt|Adverbe Nom:après-midi,matinée,parfois,quelquefois,occasionnellement,rarement,bientôt,incessamment,récemment
+tantrisme|Nom:bouddhisme,lamaïsme,zen
+tapage|Nom Verbe:barouf,boucan,bruit,vacarme,raffut,chahut,désordre,tumulte,tohu-bohu,charivari,hourvari,pétard,scandale,sensation,rumeur,racontar
+tapageur|Adjectif Nom:agressif,combatif,offensif,provocant,provocateur,querelleur,batailleur,violent,menaçant,bruyant,assourdissant,criard,hurleur,rugissant,sonore,tonitruant,tumultueux,turbulent,discordant,perçant,aigu,désagréable,criant,choquant,âcre,évident,manifeste,agité,braillard
+tapageuse|Adjectif Nom:agressive,combative,offensive,provocante,provocatrice,querelleuse,batailleuse,violente,menaçante,bruyante,agitée,braillarde,sonore,tonitruante,rugissante,turbulente
+tapageusement|Adverbe:bruyamment,exagérément
+tapant|Adjectif Verbe:exact,juste,sonnant,frappant
+tapas|Verbe:hâtier,amuse-bouche,entrée,zakouski,smorrebrod,canapé,pan-bagnat,sandwich,entrées,frappas
+tape|Nom Verbe:coup,choc,heurt,brutalité,atteinte,violence,horion,gifle,soufflet,calotte,claque,chiquenaude,pichenette,frappe,tapement,tapette
+tapée|Adjectif Nom Verbe:flopée,paquet,ribambelle,tripotée,frappée
+tapement|Nom:tape
+taper|Verbe:bagarrer,frapper,cogner,batailler,battre,administrer,appliquer,infliger,châtier,corriger,malmener,maltraiter,assommer,bâtonner,boxer,calotter,tambouriner,marteler,brutaliser,brusquer,houspiller,molester,rosser,rudoyer,tourmenter,entrechoquer,choquer,heurter,buter,assener,porter,toucher,donner,atteindre,gifler,claquer,souffleter,percuter,tamponner,caramboler
+tapette|Nom:pichenette,chiquenaude,nasarde,tape,coup,gifle
+tapeur|Nom:quémandeur
+tapeuse|Nom:quémandeuse
+taphophilie|Nom:nécrophilie
+tapi|Adjectif Verbe:blotti,pelotonné,recroquevillé,accroupi,embusqué,caché,rhinanthe
+tapioca|Nom:fécule,sagou
+tapir|Nom Verbe:abriter,couvrir,réfugier,protéger,cacher,garer,garantir,terrer,dissimuler,blottir,recroqueviller,accroupir,replier,rencogner
+tapis|Adjectif Nom Verbe:paillasson,carpette
+tapissé|Verbe:revêtu,habillé,vêtu,pourvu,couvert,recouvert
+tapisser|Verbe:revêtir,vêtir,habiller,pourvoir,couvrir,recouvrir,rhabiller
+tapisserie|Nom:écran,abri,cloison,éventail,filtre,panneau,paravent,portière,protection,rideau,séparation,store,tenture
+tapoter|Verbe:pianoter,jouer,tambouriner,frapper
+taquin|Adjectif Nom:agaçant,irritant,embêtant,énervant,exaspérant,crispant,désagréable,insupportable,contrariant,titillant,espiègle,malicieux,vif,malin,coquin,narquois,astucieux,futé,roué,goguenard,gouailleur,moqueur,railleur,lutin,esprit,génie,persifleur,blagueur,farceur,daubeur
+taquiner|Verbe:agacer,irriter,énerver,exciter,harceler,tracasser,tourmenter,titiller,contrarier,provoquer,asticoter,embêter,interroger,plaisanter,aguicher,badiner,jouer,batifoler,rigoler,folâtrer,marivauder,bisquer,vexer,ennuyer,blaguer,mentir,moquer,railler,hâbler
+tarabiscoté|Adjectif Verbe:byzantin,raffiné,subtil,compliqué,entortillé,farfelu,futile,oiseux,pédant,chargé,plein,excessif,lourd,empilé
+tarabuster|Verbe:harceler,assaillir,poursuivre,aiguillonner,talonner,presser,houspiller,tourmenter,agacer,ennuyer,embêter,asticoter
+taraud|Nom:foret,fraise,perçoir,vrille,vilebrequin,perceuse,chignole,foreuse,perforatrice
+taraudage|Nom:ajustage,alésage,limage,polissage,montage,perçage,perforation,perforage,pénétration,ouverture
+taraudant|Adjectif Verbe:perforant,perçant,pénétrant
+tarauder|Verbe:creuser,excaver,approfondir,miner,vider,fouiller,forer,évider,curer,défoncer,trouer,chercher,vriller,pénétrer,percer
+taraudeur|Adjectif Nom:perceur,foreur
+tardant|Verbe:traînant,lent,languissant,monotone
+tarde|Verbe:traîne,queue,fin,suite
+tarder|Verbe:lambiner,traîner,flâner,traînasser,traînailler,lanterner,errer,vagabonder,muser,durer,languir,tirer
+tardif|Adjectif:lent,long,apathique,alangui,indolent,inerte,mou,nonchalant,paresseux,retardataire,endormi,engourdi,indécis,attardé
+tare|Nom Verbe:malformation,anomalie,difformité,infirmité,défaut,déformation,vice
+tarente|Nom:gecko,lézard
+tarentule|Nom:araignée,arachnide,argyronète,épeire,faucheux,lycose,mygale,tégénaire
+tarer|Verbe:avarier,abîmer,détériorer,endommager,corrompre,gâter,altérer,pourrir,dévoyer,pervertir,détourner,entraîner,dépraver,dévergonder,perdre,gangrener,dérouter
+targe|Nom:bouclier,écu,pavois,rondache,rondelle,égide
+targette|Nom Verbe:loquet,loqueteau,clenche,serrure,verrou,bobinette,fermeture
+targui|Adjectif Nom:nomade,bohémien,ambulant,errant,vagabond,voyageur,tsigane,gitan,bédouin,globe-trotter
+tari|Adjectif Verbe:sec,aride,desséché,anhydre,stérile,dur,bref,froid,indifférent,insensible,pincé
+tarière|Nom:sonde,trépan,drain,tube,carotte
+tarif|Nom:barème,échelle,recueil,répertoire,table
+tarin|Nom:blair,blase,pif
+tarir|Verbe:assécher,sécher,dessécher,assainir,drainer,pomper,vider,boire,épuiser,racornir,déshydrater,étancher,dépérir,languir,flétrir,faner,éponger
+tarissement|Nom:amenuisement,amincissement,affaiblissement,allégement,diminution,rapetissement,évaporation,assèchement,séchage,déshydratation,raréfaction,épuisement,amoindrissement,appauvrissement,déperdition
+tarlatane|Nom:mousseline,voile,gaze,singalette
+tarmac|?:taxiway
+tartare|Adjectif Nom:mongol
+tartarin|Nom:esquif,tarte,tartelette,tartempion,tartine,tartiner,tartir,tarzan,tas,tassage
+tarte|Adjectif Nom:esquif,tartarin,tartelette,tartempion,tartine,tartiner,tartir,tarzan,tas,tassage,gâteau,galette,pâtisserie,bavaroise,brioche,croissant,chou,feuilleté,meringue,madeleine,gaufre,plaisir,savarin
+tartelette|Nom:esquif,tartarin,tarte,tartempion,tartine,tartiner,tartir,tarzan,tas,tassage
+tartempion|Nom:esquif,tartarin,tarte,tartelette,tartine,tartiner,tartir,tarzan,tas,tassage
+tartes|Adjectif Nom:gâteaux,galettes,pâtisseries
+tartine|Nom Verbe:esquif,tartarin,tarte,tartelette,tartempion,tartiner,tartir,tarzan,tas,tassage,toast,discours,tranche,rondelle,darne,tronçon,coupe,côte,partie,part,portion,morceau,quartier,décide
+tartiner|Verbe:esquif,tartarin,tarte,tartelette,tartempion,tartine,tartir,tarzan,tas,tassage
+tartir|Verbe:esquif,tartarin,tarte,tartelette,tartempion,tartine,tartiner,tarzan,tas,tassage
+tartre|Nom Verbe:incrustation,dépôt,lie,précipité,vase,calamine,inlay
+tartufe|Nom:bigot,croyant,superstitieux,calotin,dévot
+tartuferie|Nom:hypocrisie,duplicité,fausseté,dissimulation,fourberie,imposture,pharisaïsme,simagrée,mensonge,tromperie,mascarade,feinte,comédie
+tarzan|Nom:esquif,tartarin,tarte,tartelette,tartempion,tartine,tartiner,tartir,tas,tassage,athlète,culturiste
+tas|Nom:accumulation,entassement,amoncellement,amas,empilement,cumul,trust,monceau,pile,ramassis,agrégat,masse,collection,agglomérat,recueil,assortiment,rassemblement,assemblage,ensemble,réunion,foule,groupement,quantité,superposition,agglomération,encombrement,chantier,capharnaüm,esquif,tartarin,tarte,tartelette,tartempion,tartine,tartiner,tartir,tarzan,tassage,fatras,fouillis
+tassage|Nom:esquif,tartarin,tarte,tartelette,tartempion,tartine,tartiner,tartir,tarzan,tas,compression,pressage,entassement
+tasse|Nom Verbe:jatte,bol,coupe,récipient,gobelet,presse
+tassé|Adjectif Verbe:alcoolisé,raide,fort,compact,dense,pressé,serré,épais,comprimé,cachet,pastille,pilule,capsule,compacté,entassé,recroquevillé
+tasseau|Nom:liteau,raie,tanière,support,cale,crémaillère
+tasseaux|Nom:liteaux,raies,tanières,supports,cales,crémaillères
+tassement|Nom:bourrage,chargement,remplissage,garnissage,empilage,compression
+tasser|Verbe:diminuer,amoindrir,réduire,raccourcir,écourter,abréger,rapetisser,rogner,couper,tronquer,serrer,atténuer,affaiblir,emplir,remplir,garnir,combler,bourrer,saturer,truffer,encombrer,farcir,fourrer,entrelarder,boucher,gaver,entasser,amasser,réunir,épargner,presser
+tasser(se)|?:affaisser,faire fléchir,boursicoteur,plier(se),faire,conduire,employer,agissant
+tata|Nom:tante,tantine
+tatane|Nom:chaussure
+tâter|Verbe:palper,toucher,manipuler,masser,examiner,sonder
+tâte-vin|Nom:pipette,compte-gouttes,tube,dégustateur,œnologue,gastronome
+tatillon|Adjectif:administratif,officiel,réglementaire,bureaucratique,formaliste,consciencieux,scrupuleux,attentif,assidu,méticuleux,travailleur,responsable,obstiné,honnête,exact,soigneux,appliqué,méthodique,minutieux,ordonné,sérieux
+tatillonne|Adjectif Nom Verbe:minutieuse
+tâtonnant|Adjectif Verbe:hésitant,touchant
+tâtonnement|Nom:hésitation,incertitude,indécision,doute,balancement,flottement,embarras,atermoiement,tergiversation,errements,réticence,scrupule,résistance
+tâtonner|Verbe:efforcer,tenter,éprouver,entreprendre,aborder,sonder,attaquer,débuter,commencer,hasarder,lancer,exercer,évertuer,essayer,toucher,hésiter
+tâtons|Verbe:touchons
+tatou|Nom:priodonte
+tatoué|Verbe:marqué,orné
+tatouer|Verbe:marquer,orner
+tau|Nom:t
+taudis|Nom:bouge,galetas,réduit,bauge,mansarde,soupente,masure,turne,cambuse
+taupe|Nom:lamie,touille,casanier,sous-marin
+taupe-grillon|Nom:courtilière
+taupin|Nom:agriote
+taupinière|Nom:égout,galerie,souterrain
+taure|Nom:génisse,vache
+tautologie|Nom:lapalissade,vérité,évidence,périssologie,pléonasme,redondance,répétition,cheville
+tautologique|Adjectif:pléonastique,répétitif,analytique
+taux|Nom:fur,pourcentage,rapport,proportion,marge,intérêt,montant,taxe,cours,prix
+tavelé|Adjectif Verbe:tacheté,piqueté,moucheté,truité,tâché,marqueté,ocellé
+taveler|Verbe:tacher,marquer,salir,souiller,éclabousser,maculer,colorer,tacheter,marbrer,veiner,moirer
+tavelure|Nom:meurtrissure,talure
+taverne|Nom:auberge,guinguette,hôtel,restaurant,pension,palace,hôtellerie,cabaret,café,estaminet,bar,bistrot,bouchon,tripot,buvette,gargote,boîte,boui-boui
+tavernier|Nom:aubergiste,hôtelier,restaurateur,cabaretier,limonadier,cafetier,mastroquet,pleutre,lâche,poltron,gargotier
+tavernière|Nom:cabaretière
+tavillon|Nom:aisseau,bardeau,asseau
+tavillons|?:aisseaux,bardeaux,asseaux
+taxable|Adjectif:imposable,assujetti
+taxation|Nom:imposition,impôt
+taxe|Nom Verbe:cote,impôt,note,dîme,racket,gabelle,charge,tribut,imposition,contribution,fisc,octroi,prestation,cens,taille,redevance,taux,rapport,pourcentage,proportion,montant,intérêt,cours,prix,impose
+taxé|Verbe:imposé,accusé
+taxer|Verbe:fiscaliser,imposer,accuser
+taxidermie|Nom:naturalisation,acclimatement,empaillage
+taxidermiste|Nom:empailleur,naturaliste
+taxinomie|Nom:classification,hiérarchie,zootaxie,classement,terminologie
+taxinomiste|Nom:classificateur,systématicien
+taxiphone|Nom:cabine téléphonique
+taxiway|Nom:tarmac
+taxodium|Nom:cyprès chauve,cyprès de la Louisiane
+taylorisation|Nom:rationalisation,normalisation,standardisation,planification,optimisation,organisation,productivisme
+tayloriser|Verbe:rentabiliser,amortir,optimiser,organiser
+tchador|Nom:tcharchaf,voile,foulard
+tchao|Interjection:bye-bye,bye,salut,adieu
+tcharchaf|Nom:tchador,voile,foulard
+tchatche|?:bagout
+tchatcher|?:bavarder
+té|Interjection Nom:équerre,graphomètre
+technicien|Nom:ingénieur,constructeur,scientifique,professionnel,spécialiste
+technicien de surface|?:nettoyeur,cireur,laveur
+technique|Adjectif Nom:art,habileté,faire,créer,fabriquer,exécuter,produire,accomplir,effectuer,façon,manière,style,savoir-faire,adresse,qualification,système,enseignement,règle,doctrine,principe,théorie,dogme,école,moyen,plan,procédé
+technocrate|Nom:énarque
+technocratie|Nom:énarchie
+teddy-bear|?:peluche,velours
+tee-shirt|Nom:maillot,débardeur,deux-pièces,bikini,monokini,tricot,chandail
+tégénaire|Nom:araignée,arachnide,argyronète,épeire,faucheux,lycose,mygale,tarentule
+tégument|Nom:peau,derme,épiderme,cuir,couenne,pelage,pelure,écorce,zeste
+téguments|Nom:peaux,dermes,épidermes,cuirs,couennes,pelages,pelures,zestes
+teignant|Verbe:colorant,tinctorial,couleur,coloriant,teintant,fardant
+teigne|Nom Verbe:alopécie,calvitie,pelade,hyponomeute,dermatose
+teindre|Verbe:colorer,colorier,peindre,teinter,rehausser,enluminer,noircir,brunir,bronzer,hâler,assombrir,obscurcir,salir
+teintant|Adjectif Verbe:colorant,tinctorial,couleur,coloriant,teignant,fardant
+teinte|Adjectif Nom Verbe:couleur,peinture,nuance,ton,tonalité,coloration,coloris
+teinter|Verbe:colorer,colorier,peindre,teindre,rehausser,enluminer,nuancer,rectifier,réviser
+teinture|Nom:vernis,enduit,laque,émail
+teinturerie|Nom:pressing,nettoyage,dégraissage
+télamon|Nom:atlante,cariatide
+télécommunication|Nom:télétransmission
+télécopie|Nom Verbe:fax,télécopieur,téléfax
+télécopier|Verbe:faxer
+télécopieur|Nom:fax,télécopie,téléfax
+télédiffusé|Verbe:télévisé
+télédiffuser|Verbe:émettre,exhaler,répandre,diffuser,radiodiffuser,darder,lancer,proférer,lâcher,dégager,téléviser
+téléfax|?:fax,télécopie,télécopieur
+télégestion|Nom:télétraitement,téléinformatique
+télégramme|Nom:pneu,pneumatique,radiogramme
+télégraphe|Nom:sémaphore
+téléguidage|Nom:pilotage,conduite,navigation,guidage,direction,radioguidage
+téléguider|Verbe:radioguider
+téléimprimeur|Nom:télescripteur,télex,télétype,imprimante
+téléinformatique|Adjectif Nom:télétraitement,télégestion
+télématique|Adjectif:informatique,robotique,bureautique,infographie,télétraitement
+téléologie|Nom:finalité,but,dessein,destination,fin,intention,motivation,orientation,tendance
+télépathe|Adjectif Nom:médium,devin,support
+téléphérique|Adjectif Nom:funiculaire,télésiège,téléski,remonte-pentes
+téléphone|Nom Verbe:bigophone,interphone,hygiaphone
+téléphoniste|Nom:standardiste
+téléphotographie|Nom:bélinographie
+télescopage|Nom:collision,accident,choc,heurt,tamponnement
+télescope|Nom Verbe:lunette,lorgnette,microscope,jumelle,longue-vue,lorgnon,pince-nez,monocle,face-à-main
+télescoper|Verbe:heurter,choquer,cogner,percuter,emboutir,achopper,buter,tamponner,casser,froisser,frapper,taper,caramboler
+télescripteur|?:téléimprimeur,télex,télétype,imprimante
+télésiège|Nom:téléski,remonte-pentes,téléphérique
+téléski|Nom:remonte-pente,tire-fesses,télésiège,remonte-pentes,téléphérique
+télésouffleur|Nom:prompteur
+télétraitement|Nom:informatique,robotique,bureautique,infographie,télématique,télégestion,téléinformatique
+télétransmission|Nom:télécommunication
+télétype|Nom:télescripteur,téléimprimeur,télex,imprimante
+télévisé|Adjectif Verbe:télédiffusé
+téléviser|Verbe:télédiffuser
+téléviseur|Nom:récepteur,poste,radio
+télévision|Nom:poste,tube,récepteur
+télex|Nom:télescripteur,téléimprimeur,télétype,imprimante
+telle|Determinant Adjectif Pronom:pareille,semblable,analogue,similaire,conforme,équivalente
+tellement|Adverbe:tant,autant,beaucoup
+telles|Determinant Adjectif Pronom:pareilles,semblables,analogues,similaires,équivalentes
+tellurien|Adjectif:terrestre,tellurique,matériel,physique,temporel,séculier,profane,charnel,humain,corporel
+tellurique|Adjectif:terrestre,tellurien,matériel,physique,temporel,séculier,profane,charnel,humain,corporel
+tel quel|?:sic,ainsi
+tels|Determinant Adjectif Pronom:littéraux,textuels,exacts,pareils,semblables,analogues,similaires,conformes,équivalents
+téméraire|Adjectif Nom:aventureux,hasardeux,audacieux,hardi,intrépide,risqué,imprudent,dangereux,casse-cou,courageux,brave,valeureux,crâne,vaillant,résolu,éprouvé,décidé,aguerri,indomptable,héroïque,entreprenant,déterminé,énergique,assuré,osé,hardie,audacieuse,courageuse,aventureuse,entreprenante,résolue,décidée,déterminée,assurée,osée,hasardé,aléatoire,aventuré,exposé,fortuit
+témérairement|Adverbe:aventureusement
+témérité|Nom:courage,bravoure,résolution,cran,sang-froid,énergie,vaillance,valeur,crânerie,fermeté,hardiesse,héroïsme,intrépidité,audace,risque,cœur,assurance,imprudence,aplomb,vigueur,imprévoyance,négligence,irréflexion,légèreté
+témoignage|Nom:affirmation,allégation,assertion,déclaration,dire,assurance,thèse,démonstration,preuve,attestation,certificat,certification,diplôme,recommandation,garantie,satisfecit,hommage,vénération,culte,adoration,piété,tribut,argument,confirmation,conviction,caution,gage,signe,motif,critère,indice
+témoigner|Verbe:affirmer,assurer,attester,certifier,avancer,soutenir,garantir,alléguer,arguer,prétendre,confirmer,authentifier,jurer,promettre,prouver,démontrer,illustrer,établir,montrer,justifier,annoncer,manifester,indiquer,déceler,comparaître,révéler
+témoin|Adjectif Nom:observateur,assistant,spectateur,voyeur,observatrice,assistante,spectatrice,voyeuse,parrain,tuteur,repère,tiers,troisième,autre,étranger,inconnu,intermédiaire,arbitre
+tempérament|Nom:complexion,constitution,nature,caractère,humeur,tendances,naturel,univers,personnalité,esprit,disposition,santé,trempe,vitalité,sensualité,trempage,mouille
+tempérance|Nom:abstinence,jeûne,carême,ramadan,privation,diète,manque,sobriété,continence,ascétisme,chasteté,modération,mortification,pudeur,pudicité,pureté,sagesse,vertu,frugalité
+tempérant|Adjectif Nom Verbe:adoucissant,émouvant,touchant,désarmant,adoucisseur,assouplisseur,atténuant,édulcorant,modérant,attiédissant,chaste,continent,vertueux,pur,vierge,pudique,prude,angélique,sobre,frugal
+température|Nom:climat,temps,fièvre,hyperthermie,malaria,paludisme,émotion,régime,atmosphère
+tempéré|Adjectif:modéré,mesuré,raisonnable,sage,sobre,progressif,graduel,ascendant,croissant,adapté,rythmé,régulier,modulé
+tempérer|Verbe:adoucir,atténuer,corriger,lénifier,édulcorer,modérer,diminuer,tamiser,baisser,attiédir,amoindrir,affaiblir,réduire,alléger,soulager,minimiser,excuser,tiédir,réchauffer,refroidir
+tempête|Nom Verbe:bourrasque,grain,orage,risée,rafale,tornade,trombe,tourbillon,cyclone,tourmente,typhon,ouragan,intempérie,rigueur,raz-de-marée,houle,tonnerre,foudre,éclair,déluge,cataracte,torrent
+tempêter|Verbe:fulminer,exploser,éclater,tonner,pester,invectiver,gueuler,beugler,crier,tonitruer,vociférer,brailler,piailler,piauler,égosiller,hurler,vagir,gémir,pépier,jaser
+tempétueuse|Adjectif:tumultueuse
+tempétueux|Adjectif:tumultueux
+temple|Nom:pagode,sanctuaire,église,asile,fanum,ziggourat,loge
+tempo|Nom:rythme,cadence,mesure,mouvement,balancement,bercement,harmonie,allure,vitesse
+temporaire|Adjectif:discontinu,interrompu,coupé,intermittent,alternatif,momentané,irrégulier,endémique,saccadé,chronique,larvé,éphémère,bref,passager,fugitif,provisoire,périssable,rapide,fugace,précaire,transitoire,voyageur,touriste
+temporairement|Adverbe:occasionnellement,parfois,épisodiquement,passagèrement,momentanément,provisoirement
+temporel|Adjectif:profane,laïque,novice,ignorant,séculier,laïc,spatio-temporel,terrestre,tellurien,tellurique,matériel,physique,charnel,humain,corporel
+temporelle|Adjectif:séculière,spatio-temporelle
+temporellement|Adverbe:chronologiquement,historiquement,réellement,séculairement
+temporisateur|Adjectif:dilatoire,évasif
+temporisation|Nom:ajournement,renvoi,remise,report,retard,sursis,prorogation,atermoiement,différé,refus,procrastination,délai,décalage,attente,attentisme
+temporisatrice|Adjectif:dilatoire
+temporiser|Verbe:retarder,ajourner,reporter,repousser,atermoyer,différer,surseoir
+temps|Nom:âge,époque,ancienneté,période,vieillesse,climat,température,moment,ère,siècle,règne,date,étape,heure,durée,instant,circonstance,occasion,saison,cycle,de saison,hors de saison,ans,régime,atmosphère
+temps complet|?:full-time
+tenable|Adjectif:supportable,tolérable,passable,endurable
+tenace|Adjectif:accrocheur,combatif,fâcheux,collant,farouche,sauvage,indompté,ombrageux,fier,timide,asocial,misanthrope,dur,torve,ferme,inextirpable,ancré,enraciné,fixé,indéracinable,invincible,infatigable,inlassable,robuste,résistant,fort,costaud,vigoureux,irrésistible,impérieux,irrépressible,concluant,tyrannique,implacable,foudroyant,inéluctable,imbattable,envoûtant,persuasif,séduisant
+tenacement|Adverbe:durablement,obstinément
+ténacité|Nom:acharnement,entêtement,obstination,persévérance,insistance,zèle,ardeur,fureur,rage,cruauté,assiduité,régularité,ponctualité,constance,exactitude,continuité,adulation,attention,détermination,résolution,décision,limitation,volonté,caractérisation,définition,fermeté,spécification,endurance,patience,résistance,dureté,invulnérabilité,solidité,rénitence,trempe,force,opiniâtreté,assurance,énergie,cran
+tenaillant|Adjectif Verbe:lancinant,obsédant
+tenaille|Nom Verbe:pince,fronce,crochet,griffe,pincette,morailles,tricoises,tire-clou,arrache-clou
+tenaillé|Verbe:tourmenté,torturé,persécuté,empoigné
+tenaillement|Nom:remords,torture,tourment
+tenailler|Verbe:tourmenter,torturer,poursuivre,persécuter,étreindre,empoigner
+tenancier|Nom:gérant,gestionnaire,administrateur,mandataire,délégué,agent,directeur,patron,fermier
+tenancière|Nom:gérante,patronne,fermière
+tenant|Adjectif Nom Verbe:ayant,possédant,disposant,obtenant,détenant,gardant,renfermant,contenant,boîte,cadre,cageot,caisse,cantine,emballage,enveloppe,container,malle,valise,récipient,détenteur,possesseur,propriétaire,receleur,disciple,élève,écolier,adepte,catéchumène,partisan,héritier
+tenante|Adjectif Verbe:détentrice,possesseur,propriétaire
+tend|Verbe:bande,bandage,pellicule,groupe,gîte,serre
+tendance|Nom:direction,administration,chemin,gouvernail,pilotage,influence,gestion,disposition,agencement,mesure,précaution,propension,aptitude,don,service,finalité,but,dessein,destination,fin,intention,motivation,orientation,téléologie,penchant,pente,inclinant,préférant,prédisposition,atavisme,prédétermination,pulsion,libido,vocation,appel,engagement,destinée,mission
+tendances|Nom:humeur,caractère,tempérament,naturel,complexion
+tendancieux|Adjectif:partial,partisan,préconçu,abusif,injuste,subjectif,partiaux,partisans,préconçus,abusifs,injustes,subjectifs
+tendeur|Adjectif Nom:corde,cordelette,cordon,cordelière,ficelle,lacet,laisse,lien,longe,cordage,raidisseur,sandow,pieuvre
+tendon|Nom:ligament,attache,nerf,énergie
+tendre|Adjectif Nom Verbe:affectueuse,affectionnée,amicale,câline,caressante,hypocoristique,amoureuse,chaleureuse,affectueux,affectionné,amical,doux,câlin,cajoleur,caressant,amoureux,chaleureux,affable,allonger,rallonger,prolonger,étendre,étirer,augmenter,ajouter,proroger,surseoir,donner,passionné,entiché,épris,amant,ami,bien-aimé,galant,soupirant,appliquer,apposer,utiliser,administrer
+tendrement|Adverbe:affectueusement,amoureusement,passionnément,chèrement
+tendresse|Nom:amour,penchant,sentiment,affection,béguin,passion,ardeur,ferveur,flamme,adoration,dilection,amour spirituel
+tendreté|Nom:fragilité,faiblesse,délicatesse,débilité,vulnérabilité
+tendron|Nom:rejeton,rejet,bourgeon,pousse,bouture,drageon,coulant,œilleton,scion
+tendu|Adjectif Verbe:ballonné,distendu,enflé,flatulent,gonflé,venteux,contracté,crispé,nerveux,inquiet,resserré,acquis,intense,intensif,extrême,fort,vif,grand,violent,continu,soutenu,compact,acharné,tiré,ajusté,remorqué
+ténèbres|Nom:nuit,obscurité,crépuscule
+ténébreuse|Adjectif Nom:ombreuse,abritée,couverte,protégée
+ténébreux|Adjectif Nom:incompréhensible,inconcevable,impénétrable,insondable,inintelligible,inexplicable,indéchiffrable,obscur,confus,nébuleux,amphigourique,noir,ébène,noirci,basané,bronzé,sombre,ombreux,abrité,couvert,protégé,foncé,triste,maussade,mélancolique,morne,morose
+ténébrion|Nom:escarbot,bousier,cétoine
+ténesmes|?:épreintes,coliques
+ténia|Nom:ver,lombric,vermisseau,ascaride,chenille,larve,asticot
+tenir|Verbe:adhérer,consentir,avoir,détenir,disposer,garder,renfermer,actif,bien,possession,richesse,crédit,contenir,maintenir,étreindre,embrasser,enlacer,empoigner,serrer,presser,étouffer,eue,posséder,disposée,obtenue,gardée,eues,obtenir,eus,conserver,jauger,cuber,juger,porter,soutenir,transporter,véhiculer,supporter,exhiber,arborer
+tenon|Nom:languette,patte
+ténor|Nom:chanteur,chantre,chansonnier,choriste,basse,aède,barde,ménestrel,troubadour,trouvère
+tension|Nom:condensation,accumulation,pression,congestion,apoplexie,hyperémie,fluxion,turgescence,effort,concentration,attention,poussée,peine,difficulté,lutte,travail,électricité,induction,circuit,charge,fluide,électrisation,éréthisme,colère,courroux,énervement,exaltation,fièvre,violence,stress,agression,angoisse,voltage
+tentant|Adjectif Verbe:alléchant,attirant,séduisant,appétissant,attrayant,engageant,prometteur,affriolant,enviable,désirable,souhaitable,invitant,encourageant,incitant,flatteur,aguichant,aimable,avenant,charmant
+tentateur|Adjectif Nom:diable,chariot,démon,diablotin,maudit,misérable,diantre
+tentation|Nom:attirance,attrait,attraction,appétit,envie,penchant,propension,désir,fascination,préférence,obsession,monomanie,hantise,tracas,angoisse,manie,crainte,souci,soif,altération,faim,curiosité,sollicitation,invitation,appel,demande,instance,démarche,requête,supplique,prière
+tentative|Nom:esquisse,aperçu,plan,canevas,projet,idée,ébauche,essai,crayonne,épreuve,expérience,vérification,expérimentation,commencement,apprentissage,application,recherche,test,contrôle,démonstration,constatation,observation,poker,va-tout
+tentatrice|Adjectif Nom:allumeuse,séductrice,charmeuse
+tente|Nom Verbe:chapiteau,cirque,guitoune,guérite,tipi,wigwam,hutte,yourte
+tenter|Verbe:attirer,captiver,charmer,séduire,affrioler,appâter,entraîner,convier,inviter,plaire,aventurer,hasarder,risquer,exposer,essayer,aller,progresser,chercher,quérir,efforcer,éprouver,entreprendre,tâtonner,aborder,sonder,attaquer,débuter,commencer,lancer,exercer,évertuer,engager,entamer,déclencher,oser,expérimenter,étudier,constater,vérifier,voir
+tenthrède|Nom:sirex
+tenture|Nom:écran,abri,cloison,éventail,filtre,panneau,paravent,portière,protection,rideau,séparation,store,tapisserie,banne,étoffe,voilage,voile
+tenu|Adjectif Nom Verbe:contenu,renfermé,maintenu,eu,possédé,disposé,obtenu,gardé,conservé,exploité,cultivé,trompé,soutenu,entretenu,attaché,retenu,fixé,pris,occupé,affairé,absorbé,chargé,saisi,accaparé
+ténu|Adjectif:menu,élancé,mince,fin,fluet,délicat,délié,gracile,frêle,grêle
+tenue|Adjectif Nom Verbe:costume,habit,vêtement,habillement,complet,tailleur,uniforme,dignité,distinction,élégance,classe,panache,éclat,éducation,décence,fierté,honneur,effets,mise,accoutrement,déguisement,harnachement,toilette,défroque,affaires,haillon
+tequila|Nom:agave,pite,sisal,mescal
+tequilas|?:agaves,pites,sisals,mescals
+terbe|?:monotone,ennuyeux,uniforme,monocorde
+tercet|Nom:couplet,stance,strophe,quatrain,poème,pièce,ode,chanson,cantique,élégie,ballade,sonnet,épigramme,épître,psaume
+térébinthacée|Nom:anacardiacée
+tergiversation|Nom:atermoiement,ajournement,délai,remise,retard,hésitation,faux-fuyant,attente,expectative,pause,sursis,suspension,espoir,souhait,crainte,incertitude,indécision,doute,balancement,flottement,embarras,errements,tâtonnement,réticence,scrupule,résistance
+tergiverser|Verbe:biaiser,obliquer,fuir,louvoyer,gauchir,discutailler,argumenter,atermoyer,raisonner,radoter,pérorer,discourir,chicaner,ergoter,épiloguer,disputer,disserter,ratiociner,hésiter,délibérer,douter,balancer,flotter,barguigner,attendre,osciller,pinailler,pignocher,polémiquer
+terme|Nom:aboutissement,fin,issue,bout,terminaison,résultat,conclusion,réussite,borne,limite,bornage,frontière,repère,solution,dénouement,épilogue,péroraison,moralité,leçon,enseignement,confins,extrémité,terminus,lisière,échéance,expiration,expression,locution,mot,tour,tournure,formule,euphémisme,idiotisme,trait,pointe,figure,métaphore,symbole,fermage
+terme conseillé|?:scalp,sélecter
+terminaison|Nom:aboutissement,fin,issue,bout,terme,résultat,conclusion,réussite,achèvement,finition,couronnement,clôture,clausule,morale,complétion,solution,dénouement,épilogue,péroraison,moralité,leçon,enseignement,limite,terminus,queue,mort,délicat,joli,plaisant,ravissant,mince,élancé,émincé,filiforme,étroit,svelte,règlement,suffixe,ajout
+terminal|Adjectif:final,extrême,ultime,excessif,suprême,comble,fermant,finissant,dernier|Nom:aérogare,aéroport|Nom:ordinateur,station,décodeur
+terminé|Verbe:accompli,fini,achevé,réalisé,révolu,passé,consommé,parfait,idéal,effectué,exécuté,complet,aguerri,expérimenté,entier,intégral,total,rempli,exhaustif,in extenso,radical,borné,défini,limité,interrompu,rompu,arrêté,coupé,brisé,cassé,suspendu,cessé
+terminer|Verbe:aboutir,finir,conclure,parvenir,réussir,accomplir,réaliser,exécuter,effectuer,achever,opérer,procéder,parachever,parfaire,compléter,consommer,couronner,clore,borner,limiter,marquer,délimiter,localiser,barrer,border,arrêter,séparer,circonscrire,restreindre,fixer,établir,fermer,entourer
+terminologie|Nom:taxinomie,classification,vocabulaire,glossaire,abécédaire,lexique,dictionnaire,mot,terme,jargon
+terminologique|Adjectif:lexical,lexicographique
+terminologiques|?:lexicaux,lexicographiques
+terminologue|Nom:lexicographe,lexicologue,dictionnariste
+terminus|Nom:confins,frontière,limite,borne,extrémité,terme,lisière,aboutissement,fin,terminaison,queue,mort,issue,épilogue,conclusion,dénouement,délicat,joli,plaisant,ravissant,mince,élancé,émincé,filiforme,étroit,svelte,gare,station,halte,embarcadère,aéroport
+termite|Nom:archiptère,éphémère,libellule
+terne|Adjectif Nom:amorti,affaibli,atténué,rentabilisé,blafard,pâle,blanc,incolore,blême,livide,exsangue,triste,hâve,terreux,délavé,crayeuse,blafarde,blanche,cireuse,terreuse,délavée,crayeux,cireux,effacé,falot,modeste,insignifiant,ignoré,discret,humble,quelconque,enroué,rauque,éraillé,voilé,sourd,éteint,décoloré,apathique,morne
+terni|Verbe:embu,fané,abîmé,altéré,décati,décoloré,défraîchi,délavé,flétri,pâli,vieilli,usagé
+ternir|Verbe:assombrir,obscurcir,cacher,couvrir,voiler,rembrunir,embrumer,brouiller,embouer,ennuager,attrister,chagriner,faner,altérer,décolorer,défraîchir,gâter,rider,sécher,défleurir,flétrir,froisser,salir,souiller,tacher,encrasser,maculer,polluer,poisser,abîmer,troubler,croupir
+ternissement|Nom:flétrissure,flétrissement,ternissure
+ternissure|Nom:flétrissure,flétrissement,ternissement
+terrain|Nom:emplacement,lieu,place,position,situation,secteur,sol,occasion
+terrain loti|?:lotissement,morceau
+terrarium|Nom:vivarium
+terrasse|Nom Verbe:belvédère,mirador,tour,kiosque,pavillon,plate-forme,plateau,estrade,palier,plancher,esplanade,levée,terre-plein
+terrassé|Verbe:atterré,consterné,stupéfié,accablé,affligé,attristé,abattu,foudroyé,battu,vaincu,perdant,capot,déconfit,dominé,enfoncé,étrillé,maîtrisé,réduit,ruiné,renversé,eu
+terrassement|Nom:creusement,excavation,nivellement,remblai
+terrasser|Verbe:atterrer,consterner,stupéfier,accabler,affliger,attrister,abattre,foudroyer,vaincre,renverser,dompter
+terrassier|Nom:piocheur
+terre|Nom Verbe:continent,écoumène,œkoumène,glaise,argile,marne,kaolin,glèbe,labour,labourage,façonnage,champ,monde,univers,planète,foule,abîme,sol,plancher,pays,propriété,lieu,Univers,terroir,origine
+Terre|?:univers,Monde,Cosmos,Galaxie,nature,tout,macrocosme,création,ciel,espace
+terre-à-terre|?:concret,matériel
+terreau|Nom:compost,débris,engrais,fumier,humus,mélange,amendement,apport,fertilisant,fertilisation,fumure,guano,limon,marne,poudrette,purin
+terreauter|Verbe:amender,fertiliser
+terreaux|Nom:humus,engrais
+terre-plein|Nom:terrasse,plate-forme,esplanade,belvédère,levée,estrade
+terrer|Verbe:abriter,couvrir,réfugier,protéger,cacher,garer,garantir,tapir,dissimuler,isoler,blottir,enfouir
+terre rare|?:lanthanide
+terrestre|Adjectif:tellurique,tellurien,matériel,physique,temporel,séculier,profane,charnel,humain,corporel,terrien,agrarien,foncier,paysan,terrienne,humaine,foncière,paysanne
+terreur|Nom:affolement,frayeur,effroi,inquiétude,peur,panique,égarement,désarroi,folie,déraison,croquemitaine,croque-mitaine,ogre,père fouettard,épouvantail,crainte,anxiété,trouble,alarme,épouvante,horreur,appréhension,angoisse,affres,consternation,fouettard,sauve-qui-peut,répression,terrorisme,subversion,violence,intimidation
+terreuse|Adjectif:crayeuse,blafarde,blanche,cireuse,incolore,blême,livide,exsangue,terne,triste,hâve,délavée,boueuse
+terreux|Adjectif:blafard,pâle,blanc,incolore,blême,livide,exsangue,terne,triste,hâve,délavé,brun,sombre,châtain,brunâtre,bistre,marron,chocolat,tabac,bronzé,hâlé,cireux,cadavérique,plombé,crayeux,olivâtre,verdâtre,boueux,vitreux,décoloré,éteint,voilé
+terrible|Adverbe Adjectif:affreux,effrayant,effroyable,monstrueux,abominable,épouvantable,horrible,cruel,mercenaire,reître,atroce,catastrophique,infernal,formidable,redoutable,extraordinaire,considérable,étonnant,imposant,fantastique,colossal,horrifiant,impitoyable,féroce,insensible,inexorable,inflexible,inhumain,rigoureux,acharné,intraitable,endurci,accablant,irrésistible,dangereux,violent,terrorisant,terrifiant
+terriblement|Adverbe:diablement,bougrement,excessivement,rudement,épouvantablement,atrocement,formidablement,très,effroyablement,superbement
+terrien|Adjectif Nom:terrestre,humain,agrarien,foncier,paysan
+terrienne|Adjectif Nom:humaine,mortelle,bonne,terrestre,foncière,paysanne
+terrier|Adjectif:antre,repaire,tanière,caverne,abri,gîte,aire,bauge,nid,refuge,retraite,étape,rabouillère,souterrain,tunnel,galerie,grotte,excavation,cave,catacombe,crypte,soue,breuil
+terrifiant|Adjectif Verbe:effroyable,effrayant,affreux,épouvantable,horrible,atroce,monstrueux,dantesque,tragique,patibulaire,sinistre,inquiétant,terrorisant,terrible
+terrifié|Verbe:craintif,angoissé,anxieux,effarouché,effrayé,inquiet,épouvanté,méfiant,peureux,sauvage,timide,timoré,effaré,alarmé,apeuré,halluciné,délirant,hagard,visionnaire,médusé,égaré,horrifié,affolé,atterré,consterné,inquiété,stupéfié,terrorisé,pétrifié,interdit,saisi,paralysé,ébahi,glacé,paniqué
+terrifiée|Verbe:craintive,angoissée,anxieuse,effarouchée,effrayée,inquiète,épouvantée,méfiante,peureuse,sauvage,timide,timorée
+terrifier|Verbe:affoler,paniquer,effrayer,apeurer,épouvanter,égarer,terroriser,bouleverser,déboussoler,enflammer,alarmer,alerter,inquiéter,émouvoir,ennuyer,effaroucher,effarer,angoisser,tourmenter,traumatiser,horrifier,atterrer,consterner,stupéfier,pétrifier,méduser,interdire,saisir,paralyser,ébahir,glacer
+terril|Nom:crassier
+terrine|Nom Verbe:pâté,îlot,tâche
+territoire|Nom:province,région,généralité,division,circonscription,pays,contrée,terroir,coin,zone,endroit,lieu,parage
+territorial|Adjectif Nom:national
+territoriaux|Adjectif Nom:nationaux
+terroir|Nom:région,pays,contrée,province,territoire,coin,zone,endroit,lieu,parage,origine,terre
+terrorisant|Adjectif Verbe:angoissant,inquiétant,affolant,effrayant,alarmant,atterrant,préoccupant,terrible,terrifiant
+terrorisé|Verbe:horrifié,épouvanté,affolé,alarmé,angoissé,apeuré,atterré,consterné,effaré,effrayé,inquiété,stupéfié,terrifié,paniqué,inquiet,craintif
+terroriser|Verbe:affoler,paniquer,effrayer,apeurer,épouvanter,égarer,terrifier,bouleverser,déboussoler,enflammer,horrifier,alarmer,angoisser,atterrer,consterner,effarer,inquiéter,stupéfier,intimider,menacer,impressionner,troubler,effaroucher,glacer,paralyser
+terrorisme|Nom:brigandage,banditisme,déprédation,exaction,fripouillerie,gangstérisme,pillage,piraterie,vandalisme,vol,subversion,terreur,violence,intimidation
+tertiaire|Adjectif Nom:cénozoïque,services
+tertio|Adverbe:troisièmement
+tertre|Nom:autel,laraire,table,piédestal,butte,monticule,mamelon,colline,motte,mont,ballon,dune,talus,hauteur,altitude,élévation,surélévation,éminence,sommet,cime,faîte,bosse,crête,arête,pinacle,tumulus,cairn
+tertres|Nom:coteaux,hauteurs,élévations,éminences,sommets,bosses,mamelons,crêtes
+tessiture|Nom:ambitus,registre
+tesson|Nom:morceau,bout,verre
+test|Nom:critère,épreuve,critérium,preuve,référence,signe,jauge,fondement,modèle,compétition,copie,expérience,pratique,apprentissage,habitude,expérimentation,essai,observation,étude,démonstration,recherche,vérification,contrôle,application,tentative,constatation,questionnaire,formulaire,enquête,sondage
+testable|Adjectif:analysable,décomposable,mesurable,calculable,évaluable
+testament|Nom:legs,don,héritage,volonté
+tester|Verbe:auditionner,examiner,écouter,questionner,interroger,consulter,demander,sonder,enquêter,interviewer,scruter,éprouver,vérifier,contrôler,constater,expérimenter,confirmer,justifier,prouver
+testeur|Nom:essayeur,expérimentateur,contrôleur,vérificateur
+testicule|Nom:gonade,glande,ovaire,bourse
+testologie|Nom:psychométrie
+têt|?:coupelle
+tétanie|Nom:spasmophilie
+tétaniser|Verbe:paralyser
+tête|Nom:faciès,face,visage,figure,frimousse,physionomie,effigie,traits,portrait,minois,mine,haut,élevé,grand,dominant,culminant,supérieur,éminent,cime,faîte,crête,pointe,éminence,flèche,leader,chef,premier,meilleur,important,crâne,intelligence,début,ogive,tirelire,cagnotte,trombine
+tête-à-queue|?:volte-face,virevolte,retournement,dérapage,conversion,pirouette
+tête-à-tête|?:dialogue,conversation,colloque,interview,duo,joute,échange,entrevue,discussion,pour-parlers,entretien,conciliabule,vis-à-vis,en face de
+tête-bêche|Adverbe:opposé,inversé
+tète-chèvre|?:engoulevent
+tête de lit|?:chevet
+tête-de-loup|Nom:balai,brosse,plumeau,balayette,écouvillon,essuie-glace
+tête-de-moineau|Nom:jacée
+tétée|Nom Verbe:allaitement,lactation,alimentation,nourriture,succion,aspiration
+tête nue|?:nu-tête,découvert,en cheveux
+téter|Verbe:sucer,suçoter,aspirer,lécher,tirer
+têtière|Nom:appuie-tête,repose-tête,frontail
+tétine|Nom:mamelle,sein,pis,mauvais,téton,biberon,sucette
+téton|Nom:pis,mauvais,mamelle,tétine,sein
+tétraèdre|Nom:pyramide
+tétragone|Adjectif Nom:épinard,baselle,pariétaire,chénopode
+tétrahydronaphtalène|Nom:tétraline
+tétraline|Nom:tétrahydronaphtalène
+tétras|Nom:grouse,lagopède,perdreau,gélinotte,poule,perdrix
+tétrasyllabe|Adjectif:quadrisyllabe
+tétravalent|?:quadrivalent
+têtu|Adjectif Nom:acharné,animé,coriace,obstiné,opiniâtre,buté,entêté,incorrigible,impénitent,irrécupérable,incurable,indocile,désobéissant,dissipé,récalcitrant,rebelle,indomptable,indiscipliné,insoumis,réfractaire,révolté,subversif,tenace,persévérant,adhérent,durable
+têtue|Adjectif Nom:butée,achoppée
+texte|Nom:législation,droit,loi,parlement,libellé,écrit,formule,papier,feuille,titre,prose,rédaction,dissertation
+textile|Adjectif Nom:tissu,suite
+textuel|Adjectif:exact,vrai,véridique,correct,juste,véritable,réel,strict,certain,conforme,parfait,littéral,certifié
+textuellement|Adverbe:strictement,uniquement
+textuels|Adjectif:littéraux,exacts,tels
+thalassothérapie|Nom:balnéothérapie,hydrothérapie
+thalle|Nom:hyphe
+thanatopraxie|Nom:embaumement,momification
+thaumaturge|Adjectif Nom:sorcier,magicien,mage,nécromancien,devin
+thaumaturgie|?:magie,sorcellerie,divination,géomancie,fantasmagorie,occultisme,spiritisme,théurgie,charme,enchantement,ensorcellement,envoûtement,diablerie,incantation
+théâtral|Adjectif:scénique
+théâtre|Nom:amphithéâtre,arène,hémicycle,cirque,littérature,belles-lettres,prose,poésie,édition,roman
+thé du Mexique|?:ambrine,ambroisie
+thème|Nom:leitmotiv,antienne,refrain,rengaine,sujet,enclin,porté,susceptible,matière,point,fond,propos,question,traduction,interprétation,transposition,translation,transcription,version
+théorbe|Nom:luth,mandoline,guitare,cistre,mandore
+théoricien|Nom:philosophe,penseur,esprit,logicien,dialecticien,métaphysicien,sage,calme,placide
+théorie|Nom:cortège,escorte,suite,cour,procession,défilé,cavalcade,mascarade,ribambelle,méthode,logique,procédé,façon,formule,art,système,mode,recette,philosophie,sagesse,spéculation,principe,doctrine,école,postulat,axiome,convention,hypothèse,agiotage,calcul,projet,raisonnement,opération,enseignement,règle,dogme,moyen,plan,technique
+théorique|Adjectif:idéale,rêvée,imaginaire,modèle,pure,parfaite,suprême,immatérielle,incorporelle,métaphysique,platonique,idéologique,doctrinal,livresque,scolaire,abstrait,formel,spirituel,spéculatif,conjectural,hypothétique,philosophique
+théoriquement|Adverbe:abstraitement,irréellement,obscurément,idéalement
+théorisation|Nom:axiomatisation,formalisation
+théoriser|Verbe:axiomatiser,formaliser
+thérapeute|Nom:médecin,praticien,omnipraticien,clinicien,généraliste,spécialiste,accoucheur,allopathe,anesthésiste,cancérologue,cardiologue,chirurgien,dentiste
+thérapeutique|Adjectif Nom:curatif,soignant,curative,soignante,cure,presbytère,médical,médicinal,médicament,remède,médication,traitement,pharmacie,pharmacopée,ampoule,breuvage,cachet,capsule,cataplasme,comprimé,crème,honoraires,accueil
+thérapeutiques|Adjectif Nom:médicaux,médicinaux
+thérapie|Nom:médication,soins,médicament
+thermal|Adjectif:balnéaire,hydrominéral
+thermaux|Adjectif:hydrominéraux
+thermes|Nom:bain,baignade,immersion,ablution,douche,toilette,sauna,hammam,piscine,bassin,réservoir
+thermobrossage|?:brushing,coiffage,mise en plis
+thermocollant|?:adhésif,adhérent,agglutinant,autocollant,collant,sparadrap
+thésaurisateur|?:épargnant,économe,économisant
+thésaurisation|Nom:pécule,économie,épargne,rente,matelas
+thésauriser|Verbe:amasser,accumuler,amonceler,collectionner,assembler,attrouper,réunir,emmagasiner,accaparer,économiser,épargner,ménager,compter,capitaliser
+thesaurus|?:dictionnaire,glossaire,nomenclature,lexique,vocabulaire,code,répertoire,encyclopédie
+thèse|Nom:affirmation,allégation,assertion,déclaration,dire,assurance,démonstration,témoignage,preuve,attestation
+théurgie|Nom:magie,sorcellerie,divination,géomancie,fantasmagorie,occultisme,spiritisme,thaumaturgie,charme,enchantement,ensorcellement,envoûtement
+thiamine|Nom:aneurine
+thiosulfate|?:hyposulfite
+thiosulfurique|Adjectif:hyposulfureuse,hyposulfureux
+thlaspi|Nom:ibéris
+thon|Nom:albacore,germon,bonite,pélamide
+thorax|Nom:poitrine,buste,gorge,poitrail,coffre,pectoraux,décolleté,balcon,seins,torse,tronc
+thrombose|Nom Verbe:embolie,congestion,phlébite,inflammation
+thune|Nom:monnaie,brique
+thuriféraire|Nom:adorateur,adulateur,louangeur,complimenteur,courtisan,encenseur,flagorneur,flatteur,glorificateur,laudatif,loueur,admirateur,approbateur,louangeuse,complimenteuse,courtisane,encenseuse,flagorneuse,flatteuse,glorificatrice,laudative,loueuse,admiratrice,adulatrice,approbatrice
+thyade|?:bacchante
+thylacine|Nom:loup de Tasmanie
+thym|Nom:farigoule,serpolet
+thymie|Nom:humeur
+thymoanaleptique|Adjectif Nom:antidépresseur,énergisant,psychotrope,psychotonique
+thymus|Nom:ris
+thymus de veau|?:ris,plaisir,rire,voile
+tiare|Nom:couronne,diadème,nimbe,bandeau,auréole,guirlande
+tic|Nom:manie,habitude,marotte,frénésie,obsession,hantise,monomanie,automatisme,rictus,grimace
+ticket|Nom:billet,argent,lettre,attestation,bulletin,acte,certificat,reçu,récépissé,bordereau,ordre,communiqué,annonce,journal,revue,cote,coupon,entrée,carte
+tie-break|?:jeu décisif
+tiédasse|Adjectif:tiède
+tiède|Adjectif:tiédasse,doux,amolli,moite,adouci,refroidi,réchauffé
+tièdement|Adverbe:poliment,indifféremment
+tiédeur|Nom:chaleur,touffeur,canicule,moiteur,douceur,amollissement,adoucissement
+tiédir|Verbe:réchauffer,attiédir,échauffer,chauffer,dégeler,tempérer,adoucir,refroidir,modérer
+tiédissement|Nom:réchauffement,réchauffage,redoux,dégel,adoucissement,amollissement,refroidissement
+tien|Adjectif Nom Pronom:à toi,ton
+tienne|Adjectif Pronom Verbe:à toi,ta,ait,contienne
+tiennent|Verbe:ont,détiennent,disposent,gardent,renferment
+tierce|Adjectif Nom Verbe:troisième,autre,étrangère,inconnue
+tiercelet|Nom:sacret
+tiers|Adjectif Nom:troisième,autre,étranger,inconnu,intermédiaire,arbitre,témoin
+tiers-point|Nom:triangle,trigone,delta
+tif|Nom:cheveu,chevelure
+tifosi|?:fan,fanatique,supporter
+tige|Nom:balustre,colonnette,barre,baguette,barreau,tringle,levier,axe,épar,traverse,bâton,ferme,bielle,arbre,balancier,bras,embiellage,manivelle,transmission,branchage,ramure,rameau,ramille,ramée,branchette,brindille,pousse,rejet,rejeton,surgeon,bois,pampre,plant,plantation,semis,pied,cep,souche,racine,tronc
+tigette|Nom:volute,spirale,enroulement,arabesque,hélice
+tiglon|Nom:tigron
+tignasse|Nom:chevelure
+tigre|Nom Verbe:fauve,carnassier,félidé,félin,léopard,lion,panthère
+tigré|Adjectif Verbe:tacheté,marqueté,moucheté,tâché,bigarré,zébré,marbré,rayé,taché,veiné,vergeté
+tigridie|Nom:œil-de-paon
+tigron|Nom:tiglon
+tilleul|Nom:vert,verdâtre,glauque,émeraude,verdoyant,olive,jade,sinople
+tilt|Nom:déclic
+timbale|Nom:gobelet,godet,quart,chope,tambour,percussion,caisse,darbouka,tambourin,tam-tam,batterie
+timbalier|Nom:percussionniste
+timbrage|Nom:affranchissement,émancipation
+timbre|Nom Verbe:grelot,cloche,clochette,sonnaille,sonnette,clarine,sceau,marque,cachet,estampille,poinçon,griffe,label,empreinte,signature,son,tonalité,bruit,éclat,ton,sonorité,résonance,sien,à lui,à elle,sonnerie,appel,hallali,carillon,avertisseur,timbre-poste,vignette,affranchit,accent,intonation,langage,expression,note,frontispice,gravure
+timbré|Adjectif Nom Verbe:affranchi,libéré,émancipé,racheté,libre,éclairé,tamponné,oblitéré,toqué
+timbre-poste|Nom:timbre
+timbrer|Verbe:affranchir,émanciper,éclairer,estampiller,poinçonner,imprimer,tamponner,frotter,choquer
+timbres|Nom Verbe:timbres-poste,vignettes
+timbres-poste|Nom:timbres,vignettes
+timide|Adjectif Nom:craintif,angoissé,anxieux,effarouché,effrayé,inquiet,épouvanté,méfiant,peureux,sauvage,terrifié,timoré,craintive,angoissée,anxieuse,effarouchée,effrayée,inquiète,épouvantée,méfiante,peureuse,terrifiée,timorée,farouche,indompté,ombrageux,fier,asocial,misanthrope,dur,torve,tenace,ferme,frileux,pusillanime,inhibé,refoulé,rougissant,troublé,érubescent
+timidement|Adverbe:craintivement,maladroitement
+timidité|Nom:frilosité,pusillanimité,gaucherie,embarras,confusion,malaise,gêne,trouble,humilité,componction,modestie,soumission,crainte,appréhension
+timing|Nom:calendrier,minutage,programme
+timon|Nom:gouvernail,barre,gouverne,palonnier
+timonier|Nom:marin,navigateur,pêcheur,matelot,mousse,batelier,caboteur,soutier,canotier,cap-hornier,pilote,aviateur,conducteur,nautonier,barreur,capitaine,guide,mentor
+timoré|Adjectif Nom:craintif,angoissé,anxieux,effarouché,effrayé,inquiet,épouvanté,méfiant,peureux,sauvage,terrifié,timide,frileux,pusillanime,froussard,couard,poltron,lâche,indécis,hésitant,flottant,perplexe,désorienté,embarrassé,vacillant,irrésolu,aboulique,ondoyant,faible,fuyant,flou
+timorée|Adjectif Nom:craintive,angoissée,anxieuse,effarouchée,effrayée,inquiète,épouvantée,méfiante,peureuse,sauvage,terrifiée,timide
+tin|Nom:béquille,canne,support,soutien,cale,étai,étançon,billot
+tincal|Nom:borax
+tinctorial|Adjectif:colorant,couleur,coloriant,teintant,teignant,fardant
+tinctoriaux|Adjectif:colorants
+tinette|Nom:toilette,tonneau,tonne,barrique,fût,pièce,tonnelet,baril,muid,chape
+tinettes|?:tonneaux,tonnes,barriques,tonnelets,fûts,pièces,barils,muids,chapes
+tintamarre|Nom Verbe:tapage,bruit,vacarme,fracas,chahut,tumulte,cacophonie,éclat,esclandre,désordre,scandale,clameur,confusion,tintouin
+tintement|Nom:acouphène,bourdonnement,cornement,murmure,bruit,ronflement,vrombissement,rumeur,son,bruissement,fredonnement,résonnement,résonance,carillon
+tinter|Verbe:résonner,retentir,bruire,renvoyer,vibrer,sonnailler,sonner,tintinnabuler,bourdonner,carillonner,corner,jouer
+tintinnabulant|Adjectif Verbe:grelottant,frissonnant,tremblant,tremblotant
+tintinnabuler|Verbe:sonnailler,sonner,tinter,bourdonner,carillonner,corner,jouer,résonner
+tintouin|Nom:tintamarre,tapage
+tipi|?:tente,wigwam,hutte
+tique|Nom Verbe:acare,acarien,acarus,aoûtat,arachnide,gale,sarcopte,araignée,demodex,trombidion,ixode
+tiquer|Verbe:ciller,cligner,clignoter,papilloter,broncher,rechigner,renâcler,résister,répugner,rouspéter,grogner,sourciller,sursauter,sauter,tressaillir,soubresauter,trembler
+tiqueté|Adjectif Verbe:moucheté
+tir|Nom:mitraillade,salve,décharge,bordée,fusillade,feu,coup
+tirade|Nom:phrase,lexie,formule,locution,sentence,énoncé,discours,sermon,diatribe,harangue,couplet
+tirage|Nom:édition,publication,impression,parution,halage,remorquage,imprimerie,typographie,xylographie,lithographie,phototypie,offset,clichage,linotypie,loterie,loto,tombola,arlequin,bingo,sweepstake,hasard,jeu,photographie,cliché,épreuve,négatif,positif,instantané,image,photomaton,diapositive,portrait,étirage,problème,tiraillement,difficulté,accroc,obstacle,embarras,résistance
+tiraillé|Verbe:ballotté,hésitant,indécis,tourmenté,écartelé,harcelé
+tiraillement|Nom:écartèlement,déchirement,tirage,problème,difficulté,accroc,obstacle,embarras,résistance,incident,tiraillerie
+tirailler|Verbe:convulser,contracter,tordre,mitrailler,tirer,bombarder,arroser,tourmenter,harceler,remorquer,extraire,reproduire
+tiraillerie|Nom:tiraillement
+tirailleur|Nom:franc-tireur
+tirailleurs|Nom:infanterie,fantassins,piétons,chasseurs,fusiliers
+tirant|Nom Verbe:ganse,ruban,cordonnet,cordon,passement,nervure,galon,chevron,bande,faveur,bride,signet,calaison,remorquant,tirette
+tiré|Adjectif Nom Verbe:arraché,ôté,déraciné,extrait,déterré,enlevé,détaché,sorti,bombardé,canonné,écrasé,mitraillé,ajusté,tendu,remorqué,tracté
+tiré à part|?:hors-texte
+tire-au-flanc|Nom:paresseux
+tire-bouchon|Nom:ouvre-bouteille,décapsuleur
+tirebouchonner|Verbe:tordre
+tire-bouchonner|Verbe:tordre
+tire-clou|Nom:arrache-clou,tenaille
+tire-fesses|Nom:remonte-pente,téléski
+tire-fond|Nom:anneau,vis,boulon,manillon,respires
+tirelire|Nom:cagnotte,tête,tronc,bois,torse,tronçon
+tirer|Verbe:arracher,ôter,déraciner,extraire,déplanter,déterrer,enlever,détacher,sortir,bombarder,canonner,écraser,mitrailler,éditer,publier,imprimer,diffuser,étirer,étendre,distendre,haler,inférer,arguer,conclure,déduire,dégager,induire,raisonner,tirailler,arroser,ouvrir,défaire,déboucher,déboutonner,débrider,décacheter,déclouer,découvrir,desserrer,forcer
+tiret|Nom:trait,barre,ligne
+tirette|Nom:tirant
+tireur|Nom:émetteur,amplificateur,sujet,fusilier,soldat,haleur,remorqueur,mitrailleur,pickpocket
+tireuse|Nom:émettrice,sujet
+tire-veine|Nom:stripper
+tiroir|Nom:compartiment,case,casier,alvéole,cellule,caisse,caisson,division,séparation
+tisane|Nom:boisson,breuvage,liquide,liqueur,rafraîchissement,consommation,apéritif,digestif,élixir,philtre,nectar,potion,décoction,infusion,macération,bouillon
+tison|Nom:braise,brandon,charbon,escarbille,étincelle,flambeau,torche,feu,flammes,flambée,flammèche,combustion,incendie,sinistre,embrasement,brasier,fournaise,ardeur
+tisonné|Adjectif Verbe:tacheté
+tisonner|Verbe:fourgonner
+tisonnier|Nom:pique-feu,pincettes,fourgon,ringard
+tissage|Nom:entrecroisement,entrelacs,nattage,réseau,nouage,ourdissage,tressage,tramage
+tissé|Verbe:brodé,tressé,broché
+tisser|Verbe:ourdir,tramer,broder,tresser,brocher,tricoter,marcher
+tisserand|Nom:tisseur,licier
+tisseur|Adjectif Nom:tisserand,licier
+tissu|Adjectif:alpaga,lama,crêpe,blinis,ruban,étoffe,fibre,fibrille,fil,filament,ligament,linéament,réseau,entrelacement,filet,lacis,textile,suite,toile,tableau,trame,croisement,entremêlement
+titan|Nom:mammouth,géant,colosse,monstre,hercule,champion
+titanesque|Adjectif:colossal,gigantesque,monumental,immense,énorme,démesuré,formidable,extraordinaire,exagéré,herculéen,monstrueux,grand,géant,éléphantesque,prodigieux,cyclopéen,étonnant
+titanique|Adjectif:colossal
+titi|Nom:gamin,enfant,garnement,gavroche,gosse,poulbot,fille de joie
+titillant|Verbe:agaçant,irritant,embêtant,énervant,exaspérant,crispant,désagréable,insupportable,contrariant,taquin
+titillation|Nom:chatouillement
+titiller|Verbe:agacer,irriter,énerver,exciter,harceler,tracasser,tourmenter,taquiner,contrarier,provoquer,chatouiller,picoter,flatter,caresser
+titrage|Nom:titre,charge,brevet,action,intitulé
+titre|Nom Verbe:blason,armes,armoiries,sceau,écusson,écu,emblème,cartouche,panonceau,devise,pennon,charte,règlement,accord,traité,convention,diplôme,grade,brevet,certificat,attestation,récompense,médaille,prix,baccalauréat,licence,doctorat,intitulé,en-tête,manchette,poignet,papier,feuille,texte,qualification,qualité,appréciation,épithète,appellation,dénomination
+titrer|Verbe:intituler,qualifier,dénommer,nommer,présenter
+titubant|Adjectif Verbe:chancelant,trébuchant,chavirant,vacillant,tombant,tremblant,zigzagant
+tituber|Verbe:chanceler,vaciller,flageoler,branler,basculer,osciller,slalomer,louvoyer,trébucher,chavirer,buter,tomber,choir,zigzaguer
+titulaire|Adjectif Nom:fonctionnaire,employé,administrateur,commis,intérimaire,suppléant,surnuméraire,dignitaire,magistrat,possesseur,propriétaire,détenteur
+titularisation|Nom:homologation,validation,installation,officialisation,nomination,affectation
+titularisé|Verbe:homologué,validé,installé,officialisé,nommé,affecté
+titulariser|Verbe:pérenniser,perpétuer,continuer,durer,homologuer,valider,installer,officialiser,nommer,affecter
+toast|Nom:tartine,discours
+toasteur|Nom:grille-pain
+toboggan|Nom:traîneau,bobsleigh,glissière,luge,schlitte,troïka
+toboggans|Nom:traîneaux,luges,schlittes,troïkas
+toc|Interjection Adjectif Nom:clinquant,brillant,strass,faux,camelote,stuc
+tocade|Nom:amourette,aventure,flirt,bluette,caprice,passade,fantaisie,liaison,badinage,fleurette,engouement,enthousiasme,entichement,passion,toquade,penchant,attirance
+tocante|Nom:montre,toquante
+tocard|Adjectif Nom:laid,mauvais,toquard
+tocsin|Nom:alarme,signal
+toffee|Nom:caramel
+toge|Nom:robe
+tohu-bohu|Nom:billebaude,remue-ménage,désordre,chahut,bruit,tapage,tumulte,vacarme,chaos,bouleversement,confusion,trouble,cataclysme,incohérence,fatras,mêlée,cohue,agitation,animation,branle-bas,effervescence,tourmente,tourbillon,turbulence,va-et-vient,pagaille
+toi|Nom Pronom:toi-même,tu,vous,vous-même
+toile|Nom:alaise,alèse,planche,bâche,banne,capote,couverture,prélart,barbouille,tableau,aquarelle,gouache,pastel,batiste,lin,linon,serpillière,chiffon,torchon,panosse,wassingue,tissu,filet
+toilettage|Nom:lifting,déridage,lissage,remodelage,nettoyage
+toilette|Nom:ablution,lavage,débarbouillage,bain,baignade,immersion,douche,sauna,hammam,thermes,piscine,tinette,vêtement,habit,costume,accoutrement,tenue,mise,uniforme,défroque,affaires,effets,haillon
+toiletter|Verbe:pomponner,bichonner,bouchonner,farder,astiquer,soigner,nettoyer
+toilettes|Nom Verbe:aise,facilité,naturel,désinvolture,souplesse,grâce,cabinet,latrines,content,heureux,édicule,urinoir,vespasienne,water-closet,commodités,lavabo,sanitaires,vespasiennes,waters
+toiletteur|?:tondeur
+toi-même|Pronom:toi,tu,vous,vous-même
+toise|Nom Verbe:mesure,mensuration,estimation,métré
+toisé|Nom Verbe:métré,mesure,évaluation,mesuré,évalué,jaugé,considéré,apprécié,examiné,regardé,observé,scruté,dévisagé
+toiser|Verbe:mesurer,évaluer,métrer,jauger,considérer,apprécier,examiner,regarder,observer
+toison|Nom:chevelure,coiffure,crinière,crins,perruque,postiche,boucles,chignon,fourrure,poil,pelage,pelleterie,peau,pelisse,manteau,étole,parement,manchon,hermine,laine,robe,crin,duvet,cil,sourcil,moustache,cheveu,lainage
+toit|Nom:abri,asile,refuge,retraite,cachette,gîte,tanière,antre,repaire,casemate,bercail,appentis,bergerie,hangar,parc,chez-soi,foyer,maison,couverture,toiture,couvercle,capote,banne,bâche,plaid,édredon,housse,caparaçon,protection,habitation,logis,demeure,logement,habitat,domicile,résidence,appartement,habitacle,home,nid
+toiture|Nom:couverture,toit,couvercle,capote,banne,bâche,plaid,édredon,housse,caparaçon,protection,abri
+tolérable|Adjectif:admissible,recevable,acceptable,valable,passable,plausible,possible,approuvable,probatoire,présentable,convenable,correct,potable,satisfaisant,supportable,endurable,excusable,tenable,pardonnable
+tolérance|Nom:admissibilité,acceptabilité,indulgence,bienveillance,bonté,clémence,compréhension,douceur,longanimité,magnanimité,faveur,grâce,pardon,libéralisme,individualisme,liberté,acceptation,acquiescement
+tolérant|Adjectif Verbe:compréhensif,indulgent,bienveillant,souple,compatissant,bon,doux,bénin,charitable,clément,généreux,magnanime,miséricordieux,libéral,non-directif,large
+tolérants|Adjectif:libéraux,non-directifs,larges,généreux,compréhensifs
+toléré|Verbe:admis,reçu,accepté,pris,permis,accueilli,pardonné,supposé,autorisé,compétent,qualifié,capable,officiel
+tolérer|Verbe:digérer,assimiler,endurer,méditer,souffrir,supporter,porter,subir,pâtir,éprouver,languir,permettre,accepter
+tôlerie|Nom:carrosserie
+tôlier|Nom:carrossier
+tolite|Nom:trinitrotoluène
+tollé|Nom:blâme,reproche,désapprobation,réprimande,critique,anathème,condamnation,répréhension,remontrance,admonestation,grief,objurgation,plainte,clameur,bruit,tumulte,vacarme,cris,hurlement,cri,appel,vocifération,exclamation,protestation,acclamation,haro,vagissement,avertissement,criaillerie,piaillerie,gueulante,hurlements,huée,chahut
+tomahawk|Nom:hache,cognée,merlin,erminette,machette,francisque
+tombal|Adjectif:tumulaire
+tombant|Adjectif Nom Verbe:pendant,retombant,trébuchant,chancelant,chavirant,vacillant,titubant
+tombante|Adjectif:pendante,instante,imminente,pressante,ballante
+tombe|Nom:sarcophage,cercueil,bière,tombeau,caveau,sépulcre,sépulture,mausolée,choit,stèle,monument,cénotaphe,urne,dalle,catacombes,charnier
+tombeau|Nom:mausolée,monument,édifice,bâtiment,construction,sarcophage,cercueil,bière,tombe,caveau,sépulcre,sépulture,stèle,choit,cénotaphe,urne,dalle,catacombes,charnier
+tombeaux|Nom:tombes,caveaux,sépulcres,stèles,mausolées,monuments,sépultures,cénotaphes,sarcophages,urnes,dalles,catacombes,charniers
+tombée|Adjectif Nom Verbe:chute,chue
+tombelle|Nom:tumulus
+tomber|Nom Verbe:affaler,bouler,débouler,dégringoler,dévaler,écrouler,effondrer,rouler,choir,abandonner,renoncer,plaquer,chuter,échouer,diminuer,crouler,périr,culbuter,renverser,basculer,capoter,chavirer,verser,descendre,ébouler,abattre,affaisser,échoir,advenir,incomber,obvenir,survenir,glisser,couler,patiner,skier,déraper,coulisser,filer,riper
+tombereau|Nom:charrette,char,chariot,carriole,banne
+tombereaux|Nom:bannes
+tombes|Nom:tombeaux,caveaux,sépulcres,stèles,mausolées,monuments,sépultures,cénotaphes,sarcophages,urnes,dalles,catacombes,charniers
+tombeur|Adjectif Nom:play-boy,séducteur,enjôleur,viveur,amant,charmeur
+tombola|Nom:loterie,loto,tirage,arlequin,bingo,sweepstake,hasard,jeu
+tome|Nom Verbe:volume,partie,division,livre
+tomenteuse|Adjectif:velue
+tomenteux|Adjectif:velu
+tomette|Nom:brique,aggloméré,briquette,chantignole,carreau
+tomodensitomètre|?:scanner,numériseur
+tomodensitométrie|?:scanographie
+tomographie|Nom:stratigraphie,scanographie
+ton|Determinant Nom:accent,intonation,inflexion,cri,couleur,peinture,teinte,nuance,tonalité,coloration,coloris,diapason,accord,niveau,registre,accentuation,répertoire,son,timbre,bruit,éclat,sonorité,résonance,sien,à lui,à elle,style,forme,écriture,plume,élocution,expression,langage,tour,tournure,tien,à toi,note,voix,organe
+tonal|Adjectif:polytonal
+tonalité|Nom:couleur,peinture,teinte,nuance,ton,coloration,coloris,modulation,inflexion,intonation,son,timbre,bruit,éclat,sonorité,résonance,sien,à lui,à elle,accent,langage,expression,note
+tondage|Nom:tonte,tondaison,taille,tonture
+tondaison|Nom:tondage,tonte,taille,tonture
+tondant|Adjectif Verbe:rasant,frisant,ennuyeux
+tondeur|Nom:toiletteur
+tondre|Verbe:brouter,pacager,gagner,manger,peler,éplucher,écorcer,écosser,décortiquer,dépouiller,gratter,raser,ennuyer,démolir,frôler,tailler,couper,ébarber
+tondu|Adjectif Nom Verbe:nu,dénudé,déshabillé,dévêtu,dépouillé,dévoilé,découvert,glabre,désertique,ras,égal,plein,rasé,taillé,coupé,ébarbé
+tong|?:sandale
+tonic|?:soda
+tonicardiaque|Adjectif:cardiotonique
+tonicité|Nom:force,tonus,dynamisme,punch
+tonifiant|Adjectif Nom Verbe:fortifiant
+tonifier|Verbe:fortifier,renforcer,consolider,raffermir,retremper,développer,conforter,ragaillardir,réconforter,étayer,soutenir,affermir,durcir,vivifier,activer,animer,créer,encourager,exciter,inspirer,ranimer
+tonique|Adjectif Nom:énergisant,analeptique,dynamisant,stimulant,fortifiant,réconfortant,reconstituant,cordial,remontant,lotion,ablution,revigorant,sain,salubre,valide,droit,hygiénique,ingambe
+tonitruant|Adjectif Verbe:bruyant,assourdissant,criard,hurleur,rugissant,sonore,tapageur,tumultueux,turbulent,fulminant,foudroyant,vociférant,furibond,menaçant,grondant,ronflant,retentissant,résonnant,vibrant,tonnant,éclatant,carillonnant,agité,braillard
+tonitruante|Adjectif:tapageuse,bruyante,agitée,braillarde,sonore,rugissante,turbulente
+tonitruer|Verbe:gueuler,beugler,crier,tempêter,vociférer,brailler
+tonnage|Nom:gabarit,modèle,type,dimension,volume,forme,contenance,jauge
+tonnant|Adjectif:sonore,ronflant,retentissant,résonnant,vibrant,tonitruant,éclatant,bruyant,carillonnant
+tonne|Nom Verbe:baril,barrique,feuillette,foudre,fût,futaille,muid,quartaut,tonneau,tonnelet,poids,pièce,tinette,chape
+tonneau|Nom:baril,barrique,feuillette,foudre,fût,futaille,muid,quartaut,tonne,tonnelet,fulguration,futaie,poids,pièce,tinette,chape
+tonneaux|Nom:tonnes,barriques,tonnelets,fûts,pièces,tinettes,barils,muids,chapes
+tonnelet|Nom:baril,barrique,feuillette,foudre,fût,futaille,muid,quartaut,tonne,tonneau,pièce,tinette,chape
+tonnelets|Nom:tonneaux,tonnes,barriques,fûts,pièces,tinettes,barils,muids,chapes
+tonnelle|Nom Verbe:gloriette,pavillon,volière,kiosque,belvédère,mirador,édicule,pergola,charmille,berceau
+tonner|Verbe:éclater,exploser,sauter,crever,retentir,crépiter,fulminer,tempêter,pester,invectiver,menacer,agresser,intimider,inquiéter,effrayer,avertir,crier
+tonnerre|Nom:foudre,orage,éclair,tempête
+tonnes|Nom Verbe:tonneaux,barriques,tonnelets,fûts,pièces,tinettes,barils,muids,chapes
+tonsure|Nom Verbe:calvitie
+tonte|Nom:tondage,tondaison,taille,tonture
+tonton|Nom:oncle
+tonture|Nom:tondage,tonte,tondaison,taille
+tonus|Nom:pep,allant,dynamisme,énergie,punch,tonicité,force
+topaze|Nom:jaune,ambré,doré,blond,chrysolithe
+toper|Verbe:contracter,accorder,accepter,acquiescer
+topette|Nom:prévu,attendu,conjecturé,deviné,imaginé,anticipé,entrevu
+topinambour|Nom:artichaut,cardon,carline,joubarbe
+topique|Adjectif Nom:caractéristique
+topo|Nom:croquis,plan,esquisse,abrégé,exposé,notice
+topographe|Nom:géomètre,arpenteur,métreur
+topographie|Nom:arpentage,aréage,mesurage,bornage,géodésie,triangulation,relevé,planimétrie,cadastre,cartographie
+topographique|Adjectif:planimétrique,cadastral,cartographique,géodésique
+toponyme|Nom:nom de lieu
+toponymie|Nom:onomastique,anthroponymie
+toquade|Nom:tocade,penchant,attirance
+toquante|Nom:tocante,montre
+toquard|Adjectif Nom:benêt,sot,niais,nigaud,naïf,balourd,dadais,simplet,innocent,nouille,tocard
+toque|Nom Verbe:béret,calot,coiffure,faluche,bombe,bonnet,chapka,coiffe
+toqué|Adjectif Nom Verbe:timbré
+toquer|Verbe:engouer,enticher,passionner,amouracher
+torche|Nom:brandon,braise,charbon,escarbille,étincelle,flambeau,tison,bougie,candélabre,chandelier,cierge,fanal,lampe,lumière,luminaire,chandelle,torchère,torsade,tresse,rouleau,natte,chignon
+torché|Adjectif Verbe:nettoyé
+torchée|Adjectif Nom Verbe:raclée
+torcher|Verbe:nettoyer
+torchère|Nom:torche,flambeau,luminaire,brandon,chandelle
+torchis|Nom:bousillage,bauge,mortier,pisé
+torchon|Nom:serpillière,chiffon,toile,panosse,wassingue,essuie-mains,essuie-verres,touaille
+tordant|Adjectif Verbe:roulant,amusant,transporteur,drôle,torsadant
+tord-boyaux|Nom:gnôle,alcool,goutte,schnaps,casse-pattes,eau-de-vie,pousse-au-crime,marc
+tordeuse de la grappe|?:cochylis,tordeuse de la vigne,conchylis
+tordeuse de la vigne|?:cochylis,tordeuse de la grappe,conchylis
+tord-nez|?:morailles
+tordre|Verbe:bidonner,rire,marrer,poiler,boudiner,serrer,comprimer,convulser,contracter,tirailler,corder,cordeler,cordonner,tortiller,courber,arrondir,bomber,recourber,cintrer,arquer,voûter,plier,cambrer,infléchir,chantourner,busquer,gauchir,essorer,centrifuger,sécher,tire-bouchonner,tirebouchonner,torsader
+tordu|Adjectif Nom Verbe:biscornu,bizarre,boudiné,comprimé,étouffé,étriqué,saucissonné,serré,tortillé,difforme,contrefait,informe,déformé,disgracié,disproportionné,estropié,défiguré,monstrueux,affreux,phénoménal,éclopé,dégingandé,entortillé,embarrassé,obscur,enveloppé,noueux,tors,dévié,sinueux,courbe,cagneux,déjeté,tortueux,bancal,torsadé,tortu,gauche,ondoyant,ondulant
+tordue|Adjectif Nom Verbe:tortueuse,sinueuse,courbe,gauche,ondoyante,ondulante,zigzagante
+tore|Nom:boudin,saucisson,bourrelet,bobine,scotie
+toréador|Nom:torero,matador,picador
+torero|Nom:toréador,matador,picador
+torgnole|Nom Verbe:coup,gifle
+tornade|Nom:bourrasque,grain,orage,risée,rafale,tempête,trombe,tourbillon,cyclone,tourmente,typhon,ouragan,houle,déluge,cataracte,torrent
+torpédo|Nom:décapotable
+torpeur|Nom:apathie,inertie,atonie,indolence,aboulie,mollesse,insensibilité,indifférence,abattement,somnolence,assoupissement,endormissement,sommeil,engourdissement,léthargie,appesantissement,flemme,fainéantise,oisiveté,paresse,passivité,inaction,quiétisme,somme,sieste,repos,inactivité,calme,demi-sommeil
+torpide|Adjectif:assoupi,engourdi,stationnaire
+torpillage|Nom:sabordage,étouffement,avortement,suppression
+torpille|Nom:obus,projectile,munition,boulet,bombe,fusée
+torpillé|Verbe:sabordé,coulé,enterré,étouffé,brisé,supprimé
+torpiller|Verbe:saborder,couler,enterrer,étouffer,avorter,briser,supprimer
+torréfacteur|Nom:brûloir,crématoire,fourneau,foyer,incinérateur,réchaud
+torréfier|Verbe:brûler,calciner,carboniser,incinérer,griller,incendier,embraser,consumer,rôtir,roussir,cautériser,allumer,cuire
+torrent|Nom:affluent,rivière,ruisseau,gave,fleuve,ru,ravine,cours,voie,rapide,flot,déluge,cataracte,débordement,trombe,rafale,cyclone,tempête,tornade,bourrasque
+torrentiel|Adjectif:diluvial,diluvien,torrentueux,impétueux,précipité,déchaîné,abondant,violent,considérable,énorme
+torrentielle|Adjectif:diluvienne,diluviale,torrentueuse,impétueuse,précipitée,déchaînée,abondante,violente,considérable,énorme
+torrentiels|Adjectif:diluviaux,diluviens
+torrentueuse|Adjectif:impétueuse,ardente,fougueuse,déchaînée,violente,vive,volcanique,bouillante,endiablée,prompte,forte,véhémente,effrénée,torrentielle,diluvienne,précipitée,abondante,considérable,énorme
+torrentueux|Adjectif:impétueux,ardent,fougueux,déchaîné,violent,vif,volcanique,bouillant,endiablé,prompt,fort,véhément,effréné,torrentiel,diluvien,précipité,abondant,considérable,énorme
+torride|Adjectif:suffocant,accablant,asphyxiant,étouffant,brûlant,cuisant,tropical,saharien,desséchant,chaud
+torrides|Adjectif:tropicaux,caniculaires
+tors|Adjectif Nom:noueux,tordu,dévié,sinueux,courbe,cagneux,difforme,déjeté,tortueux,bancal,torsadé
+torsadant|Verbe:tordant,drôle
+torsade|Nom Verbe:feston,bordure,frange,garniture,guirlande,ornement,passementerie,spirale,enroulement,spire,boucle,tresse,rouleau,torche,natte,chignon,tortillage,embrouillamini,tortillement,tortillon,entortillement
+torsadé|Adjectif Verbe:tordu,dévié,sinueux,courbe,cagneux,tors,difforme,déjeté,tortueux,bancal
+torsader|Verbe:lover,enrouler,tordre
+torse|Adjectif Nom:buste,corsage,gorge,poitrine,sein,poitrail,tronc,thorax,bois,tronçon,tirelire
+torseur|Nom:glisseur,patineur
+torsion|Nom:contorsion,convulsion,contraction,distorsion,courbure,gauchissement,tortillement,déformation
+tort|Nom:détriment,préjudice,dommage,désavantage,dépens,injustice,iniquité,arbitraire,partialité,abus,inégalité,illégalité,empiétement,usurpation,persécution,cruauté,dol,atteinte,perte,lésion,mal,dam
+tortillage|Nom:torsade,embrouillamini
+tortillard|Adjectif Nom:train
+tortillé|Verbe:boudiné,comprimé,étouffé,étriqué,saucissonné,serré,tordu
+tortillement|Nom:torsion,distorsion,courbure,gauchissement,contorsion,déformation,torsade,trémoussement,frétillement,dandinement,agitation
+tortiller|Verbe:corder,cordeler,cordonner,tordre,trémousser,frétiller,dandiner,sautiller,agiter,remuer
+tortillon|Nom:entortillement,torsade
+tortionnaire|Adjectif Nom:sadique,vicieux,obscène,satyre,dépravé,pervers,dissolu,méchant,cruel,bourreau,persécuteur,tourmenteur
+tortore|?:bouffe,bouffetance,rata
+tortorer|Verbe:bouffer,manger
+tortu|Adjectif:sinueux,courbe,tordu
+tortue|Adjectif Nom:caouane,caret,cistude,trionyx
+tortueuse|Adjectif:sinueuse,courbe,gauche,ondoyante,ondulante,tordue,zigzagante
+tortueux|Adjectif:inextricable,embrouillé,enchevêtré,indébrouillable,complexe,dédaléen,serpentin,ondoyant,sinueux,spirale,cotillon,courbe,tordu,dévié,cagneux,tors,difforme,déjeté,bancal,torsadé,gauche,ondulant
+torture|Nom:bourrèlement,tourment,remords,géhenne,enfer,limbes,martyre,question,martyr,calvaire,supplice,souffrance,persécution,crucifixion,victime,peine,tenaillement,punition
+torturé|Verbe:alambiqué,compliqué,amphigourique,embrouillé,incompréhensible,contourné,précieux,embarrassé,raffiné,subtil,tenaillé,tourmenté,persécuté,empoigné,supplicié,questionné
+torturer|Verbe:bourreler,tourmenter,crucifier,martyriser,mortifier,supplicier,persécuter,questionner,tuer,tenailler,poursuivre,étreindre,empoigner,violer
+torve|Adjectif:farouche,sauvage,indompté,ombrageux,fier,timide,asocial,misanthrope,dur,tenace,ferme,louche,douteux,suspect,trouble,ambigu,étrange,inquiétant,cuillère,menaçant,oblique
+tory|Adjectif Nom:conservateur
+tôt|Adverbe:rapidement,vite,promptement,prématurément,auparavant,avant,incessamment
+total|Adjectif:complet,entier,intégral,rempli,fini,achevé,terminé,parfait,exhaustif,in extenso,accompli,radical,intact,plénier,absolu,plein,général,habituel,ordinaire,commun,constant,courant,collectif,universel,global,unanime,vague,indécis,montant,ascendant,somme,jambage,portant,foncier,fondamental,extrême,drastique
+totale|Nom:entière,intacte,intégrale,plénière,complète,absolue,achevée,pleine,exhaustive
+totalement|Adverbe:absolument,sûrement,tout à fait,exactement,précisément,entièrement,foncièrement,pleinement,parfaitement,complètement,intégralement,fondamentalement,essentiellement,unanimement,généralement,collectivement,universellement
+totalisable|?:sommable,calculable,intégrable
+totalisant|Adjectif Verbe:synthétique,artificiel
+totalisateur|Adjectif:accumulateur,unificateur,réunificateur,intégrateur
+totalisation|Nom:somme,total
+totalisé|Verbe:additionné,assemblé,rassemblé,groupé
+totaliser|Verbe:additionner,assembler,rassembler,grouper,réunir
+totalitaire|Adjectif:absolu,achevé,autoritaire,catégorique,entier,inconditionnel,parfait,radical,dictatorial,autocratique,despotique,tyrannique,hégémonique,discrétionnaire,arbitraire,jupitérien,exclusif,total
+totalitarisme|Nom:dictature,absolutisme,autocratie,despotisme,tyrannie
+totalité|Nom:absoluité,autorité,souveraineté,hégémonie,perfection,entièreté,intégralité,globalité,ensemble,masse,bloc,poids,peuple,assemble,plénitude,ampleur,épanouissement,intégrité,satisfaction,maturité,réunion,somme,généralité,tout,total,universalité
+totaux|Adjectif Nom:généraux,habituels,ordinaires,communs,constants,courants,collectifs,universels,globaux,unanimes,vagues,indécis,complets,entiers,intégraux,sommes,sommeils
+totem|Nom:symbole,fétiche,amulette,marque,représentation
+totémisme|Nom:fétichisme,animisme,idolâtrie,adoration
+totipotent|Adjectif:indifférencié,polyvalent,indistinct
+toto|Nom:pou
+toton|Nom:toupie,moine,sabot
+touage|Nom:traction,halage,remorquage
+touaille|Nom:torchon,essuie-mains,essuie-verres
+touareg|Adjectif Nom:berbère,kabyle,homme bleu,nomade
+touchant|Adjectif Preposition Verbe:adjacent,contigu,proche,attenant,mitoyen,limitrophe,voisin,avoisinant,tangent,adoucissant,émouvant,désarmant,adoucisseur,assouplisseur,atténuant,édulcorant,modérant,tempérant,attiédissant,attachant,captivant,prenant,intéressant,fascinant,attirant,séduisant,attrayant,curieux,reliant,attendrissant,amollissant,concernant,relatif à,à propos de,au sujet de,impressionnant,bouleversant,poignant,troublant,saisissant
+touche|Nom Verbe:œillade,clignement,coquetterie,contact,allure,palpe,tournure,tour,port,forme,maintien,aspect,manière,façon,air,apparence,taille,caractère
+touché|Verbe:atteint,abouti,accédé,frappé,ému,affecté,alarmé,agité,troublé,remué,retourné,émotionné,ébranlé,consterné,bouleversé,attristé,apitoyé,palpé
+touche-à-tout|?:mêle-tout
+toucher|Nom Verbe:atteindre,accéder,attouchement,palpation,chatouille,effleurement,frôlement,contact,caresse,concerner,intéresser,regarder,émarger,apostiller,émouvoir,attendrir,remuer,impressionner,affecter,troubler,attrister,saisir,exciter,enflammer,alarmer,retourner,frapper,taper,cogner,battre,brutaliser,assener,porter,donner,heurter,marteler,tambouriner,captiver,retenir,attacher
+touchons|Verbe:tâtons
+toue|?:barque,embarcation,bateau,bac,traille,barge,canot,birème,voilier,barcasse,bélandre,chaland,pirogue
+touer|Verbe:haler
+toueur|Adjectif Nom:remorqueur,haleur
+touffe|Nom Verbe:aigrette,huppe,plumet,flocon,floche,houppe,houppette,pompon,panache,bouquet,pinceau,brosse,blaireau,faisceau,toupet,perruque,mèche,crinière,épi,toupillon
+touffes|Nom Verbe:pinceaux,brosses,blaireaux,faisceaux
+touffeur|Nom:chaleur,tiédeur,canicule,moiteur
+touffu|Adjectif:feuillu,feuillé,ombragé,hirsute,ébouriffé,échevelé,hérissé,luxuriant,abondant,surabondant,riche,exubérant,compliqué,dru
+touffue|Adjectif:feuillée,ombragée,feuillue
+touillage|Nom:brassage,remuement
+touille|?:lamie,taupe,roussette,saumonette,chauve-souris
+touillé|Verbe:agité,brassé,remué
+touiller|Verbe:agiter,brasser
+toujours|Adverbe:constamment,continuellement,assidûment,invariablement,régulièrement,sans cesse,éternellement,interminablement,généralement,infiniment
+toulousain|Adjectif:occitan
+toundra|Nom:plaine,bassin,campagne,steppe,piémont,pampa,surface,étendue,lande,prairie
+toupet|Nom:culot,fond,effronterie,hardiesse,audace,impudence,outrecuidance,impertinence,sans-gêne,touffe,houppe,perruque,mèche,crinière,épi,toupillon,aigrette
+toupie|Nom:toton,moine,sabot
+toupiller|Verbe:pirouetter,tourner,tournoyer,virevolter,tourbillonner,tournicoter,pivoter,virer,graviter
+toupillon|Nom:touffe,toupet,houppe,perruque,mèche,crinière,épi,aigrette
+tour|Nom:alternance,ordre,flux,rythme,succession,fréquence,cadence,période,variation,bascule,beffroi,campanile,clocher,jaquemart,belvédère,mirador,terrasse,kiosque,pavillon,plate-forme,berne,brimade,tromperie,bord,bordure,côté,rebord,pourtour,banlieue,périphérie,contour,liseré,orée,limite,rive,côte,circonférence,rond,cercle,périmètre
+touranien|Adjectif:ouralien
+touranienne|Adjectif Nom:ouralienne
+tour à tour|?:alternativement,successivement,discrétion
+tourbe|Nom:boue,fange,gadoue,bourbe,vase,limon,dépôt,sédiment,bousin,cabaret,boucan,racaille,populace,plèbe,peuple,roturier,fripouille,lie,meute,troupeau,vulgaire,vermine
+tourbière|Adjectif Nom:marais,étang,marécage,palude,palus,saline,polder,gâtine
+tourbillon|Nom:bourrasque,grain,orage,risée,rafale,tornade,tempête,trombe,cyclone,tourmente,typhon,impétuosité,ardeur,bouillonnement,déchaînement,déferlement,vivacité,violence,véhémence,fougue,frénésie,furie,emportement,exaltation,maelström,ouragan,remous,agitation,mouvement,trouble,variation,évolution,tournoiement,tourbillonnement,va-et-vient,ondoiement,roulis,tangage,remue-ménage,animation
+tourbillonnant|Adjectif Verbe:tournoyant,tournicotant,virevoltant
+tourbillonnement|Nom:poudroiement,étincellement,remous,agitation,mouvement,trouble,variation,évolution,tourbillon,tournoiement,bouillonnement,va-et-vient,ondoiement,roulis,tangage
+tourbillonner|Verbe:pirouetter,tourner,tournoyer,virevolter,toupiller,poudroyer,étinceler
+tour de cou|?:collerette
+tourelle|Nom:clocheton,clocher
+tourie|Nom:bouteille,litre,flacon,fiole,magnum,carafe,fillette,canette,gourde,bonbonne,dame-jeanne,fiasque,calebasse
+tourillon|Nom:pivot,axe
+touriste|Nom:estivant,aoûtien,curiste,juillettiste,vacancier,passager,éphémère,transitoire,momentané,provisoire,temporaire,fugitif,voyageur,promeneur,flâneur,badaud,passant,piéton,campeur,visiteur,vagabond,pèlerin,représentant,migrateur,nomade
+tourment|Nom:affliction,chagrin,tristesse,deuil,déchirement,souffrance,abattement,désespoir,douleur,alarme,alerte,agitation,effroi,peur,épouvante,émotion,frayeur,angoisse,appréhension,crainte,anxiété,détresse,désarroi,inquiétude,fébrilité,préoccupation,souci,bourrèlement,torture,remords,difficulté,gêne,embarras,mal,peine,complication,obstacle,corvée,tracas,crise
+tourmente|Nom Verbe:bourrasque,grain,orage,risée,rafale,tornade,tempête,trombe,tourbillon,cyclone,typhon,ouragan,remue-ménage,agitation,animation,branle-bas,effervescence,tohu-bohu,tumulte,turbulence,va-et-vient,confusion,pagaille,désordre,houle
+tourmenté|Adjectif Nom Verbe:bourrelé,accablé,fébrile,fiévreux,énervé,nerveux,agité,excité,inquiet,passionné,anxieux,soucieux,chagrin,troublé,embarrassé,perplexe,insatisfait,impatient,jaloux,envieux,défiant,soupçonneux,exclusif,montueux,montagneux,accidenté,obsédé,monomane,obnubilé,envoûté,harcelé,préoccupé,tracassé,angoissé,ennuyé,tenaillé,torturé,persécuté,empoigné,tiraillé
+tourmentée|Adjectif Verbe:inquiète,anxieuse,soucieuse,chagrinée,agitée,troublée,embarrassée,perplexe,insatisfaite,impatiente
+tourmenter|Verbe:agacer,irriter,énerver,exciter,harceler,tracasser,taquiner,titiller,contrarier,provoquer,bourreler,torturer,brutaliser,battre,brusquer,cogner,corriger,frapper,houspiller,malmener,maltraiter,molester,rosser,rudoyer,taper,dévorer,manger,anéantir,annihiler,consumer,engloutir,engouffrer,lire,dévisager,dilapider,ronger,convoiter,ravager,effrayer,effaroucher
+tourmenteur|Adjectif Nom:tortionnaire,bourreau,persécuteur
+tournage|Nom:filmage
+tournant|Adjectif Nom Verbe:courbe,concave,convexe,cycloïdal,parabolique,hyperbolique,arc,méandre,sinuosité,virage,volute,graphique,détour,boucle,angle,coude,zigzag,circonvolution,crochet,déviation,lacet,dédale,labyrinthe,raccourci,écart,biais,digression,circonlocution,diversion,périphrase,ruse,subterfuge,subtilité,pivotant,virant,tournoyant,rotatif,rotatoire,giratoire,circulaire
+tourné|Adjectif Verbe:acide,aigre,aigrelet,âcre,acidulé,piquant,sur,suret
+tournebroche|Nom:barbecue,grill,fourneau,rôtissoire,gâte-sauce
+tourne-disque|Nom:électrophone,pick-up,phonographe,mange-disque,phono,gramophone
+tournée|Adjectif Nom Verbe:excursion,promenade,course,voyage,balade,expédition,ascension,alpinisme,randonnée,périple,circumnavigation,tour,roulée,raclée,circuit,virée,pivotée,visite,entrevue,démarche,ronde,consultation,perquisition,fréquente,déplacement,croisière,pérégrination,traversée,navigation,pèlerinage
+tournemain|Nom:en un instant,très vite
+tourner|Verbe:aigrir,altérer,gâter,corrompre,envenimer,attiser,aggraver,irriter,aviver,indisposer,alterner,relayer,échanger,remplacer,succéder,braquer,diriger,virer,obliquer,pointer,cinématographier,filmer,contourner,éviter,détourner,dévier,enregistrer,graviter,orbiter,pivoter,biaiser,pirouetter,tournoyer,virevolter,tourbillonner,toupiller,tourniquer,rouler,berner,abuser
+tourner rond|?:ronfler,bourdonner
+tournesol|Nom:girasol,hélianthe,soleil,astre,jour,girandole
+tournette|Nom:roulette
+tourneur|Adjectif Nom:potier,céramiste,faïencier,porcelainier
+tournicotant|?:tournoyant,tourbillonnant
+tournicoter|Verbe:toupiller,tournoyer,virevolter,pivoter,virer,pirouetter,graviter,tourniquer,biaiser,vibrionner,papillonner
+tourniole|Nom Verbe:panaris
+tourniquer|Verbe:pivoter,tourner,virer,tournoyer,pirouetter,tournicoter
+tourniquet|Nom:bourriquet,ânon,moulinet,dévidoir,présentoir
+tournis|Nom:vertige,étourdissement,déséquilibre
+tournoi|Nom:carrousel,combat,assaut,défi,concours,épreuve,match,partie,challenge
+tournoiement|Nom:remous,agitation,mouvement,trouble,variation,évolution,tourbillon,tourbillonnement,bouillonnement,va-et-vient,ondoiement,roulis,tangage
+tournoyant|Adjectif Verbe:pivotant,tournant,virant,rotatif,tourbillonnant,tournicotant,virevoltant
+tournoyer|Verbe:pirouetter,tourner,virevolter,tourbillonner,toupiller,pivoter,virer,tourniquer,tournicoter,graviter,biaiser
+tournure|Nom:attitude,posture,comportement,contenance,air,style,allure,maintien,démarche,configuration,forme,conformation,figure,aspect,expression,locution,terme,mot,tour,formule,euphémisme,idiotisme,trait,pointe,métaphore,symbole,prestance,solennité,port,mine,apparence,écriture,plume,élocution,langage,ton,manière,façon,taille,touche
+touron|Nom:nougat
+tour-opérateur|?:voyagiste
+tourte|Nom:flamiche,quiche
+tourteau|Nom:crabe,brachyoure,étrille,araignée de mer
+tourteaux|Nom:crabes,dormeurs
+tourtereau|Nom:amant,amoureux,galant,soupirant,sigisbée,ami,compagnon,copain,chéri,régulier,tourterelle
+tourtereaux|Nom:tourterelles
+tourterelle|Nom:tourtereau
+tourterelles|Nom:tourtereaux
+tous|Determinant Pronom:complets,entiers,intégraux
+touselle|Nom:blé,céréale,froment,sarrasin
+toussailler|Verbe:tousser,toussoter,expectorer
+toussaint|Nom:féralies
+tousser|Verbe:toussailler,toussoter,expectorer
+tousseur|Nom:enrhumé,grippé
+toussotement|Nom:toux,quinte,expectoration
+toussoter|Verbe:tousser,toussailler,expectorer
+tout|Adverbe Determinant Nom:chaque,quelque,continuum,ensemble,totalité,réunion,somme,généralité,globalité,intégrité,total,complet,entier,plein,intégral,très,beaucoup,bien,fort,trop,énormément,excessivement,parfaitement,généralement,fortement,hautement,infiniment,univers,Monde,Cosmos,Terre,Galaxie,nature,macrocosme,création,ciel,espace
+tout à fait|?:absolument,sûrement,exactement,précisément,entièrement,foncièrement,totalement,pleinement,parfaitement,complètement
+tout autour|?:alentour,autour
+toutefois|Adverbe:mais,néanmoins,cependant,pourtant,seulement,uniquement,exclusivement,simplement,malheureusement,purement,nonobstant
+toute-puissance|Nom:omnipotence
+toute-puissante|Adjectif:omnipotente,puissante
+tout-fou|Nom:écervelé,étourdi
+toutim|Nom:reste
+tout-petit|Nom:bébé,nourrisson
+tout-puissant|Adjectif:omnipotent,puissant
+tout-terrain|?:buggy,boghei,jeep,quatre-quatre
+toux|Nom:bronchite,inflammation,broncho-pneumonie,quinte,caprice,toussotement,expectoration
+toxémie|Nom:empoisonnement,intoxication
+toxicité|Nom:nocivité
+toxicomane|Adjectif Nom:drogué,intoxiqué,opiomane,héroïnomane,morphinomane,cocaïnomane,éthéromane,alcoolique
+toxicomanie|Nom:assuétude,accoutumance,dépendance,pharmacomanie
+toxine|Nom:poison,venin,toxique,virus,drogue,arsenic,ciguë,curare,strychnine
+toxique|Adjectif Nom:méphitique,puant,poison,venin,toxine,virus,drogue,arsenic,ciguë,curare,strychnine,dangereux,mauvais,nuisible
+traboule|Nom Verbe:venelle,ruelle
+trac|Nom:frousse,appréhension,inquiétude,peur,anxiété,effroi,frayeur,épouvante,phobie,crainte
+traçage|Nom:dessin,marquage,esquisse,inscription
+tracas|Nom:difficulté,gêne,embarras,mal,peine,complication,obstacle,corvée,tourment,crise,problème,question,impasse,empêchement,embêtement,souci,contrariété,ennui,casse-tête,préoccupation,désagrément,embûche,mélancolie,désœuvrement,dégoût,tristesse,morosité,lassitude,fatigue,abattement,obsession,monomanie,hantise,angoisse,manie,tentation,crainte,inquiétude,sollicitude,agitation
+tracassant|Adjectif Verbe:préoccupant,absorbant,angoissant,inquiétant,dévorant
+tracassé|Nom Verbe:préoccupé,inquiet,soucieux,tourmenté,angoissé,ennuyé,agité
+tracasser|Verbe:agacer,irriter,énerver,exciter,harceler,tourmenter,taquiner,titiller,contrarier,provoquer,obséder,hanter,obnubiler,envoûter,poursuivre,posséder,travailler,lanciner,importuner,accabler,agiter,préoccuper,angoisser,inquiéter,ennuyer,absorber,chiffonner,soucier,embarrasser
+tracasserie|Nom:chicane,dispute,altercation,procédure,ergotage,souci,gêne
+tracassier|Adjectif Nom:querelleur,chicaneur,chicanier,batailleur,agressif,hargneux
+tracassière|Adjectif Nom:querelleuse
+tracassin|Nom:pessimisme,souci
+trace|Nom Verbe:bavure,salissure,barbe,macule,tache,marque,empreinte,stigmate,impression,griffe,signature,estampille,cachet,seing,sceau,foulée,pas,enjambée,marche,effet,émotion,trouble,étonnement,saisissement,influence,sensation,perception,sentiment,opinion,piste,chemin,pointe,clou,aiguille,carré,pique,contrôle,réminiscence,souvenir,résurgence
+tracé|Nom:aligné,rangé,arrangé,ordonné,enfilé,énuméré,fourni,présenté,graphique,courbe,dessin,diagramme,tableau,gravé,buriné,ciselé,incrusté,empreint,jalonné,borné,délimité,limité,repéré,jalonnement,bornage,délimitation,limite,repérage,silhouette,allure,aspect,contour,forme,galbe,ligne,port,profil,graphisme,plan
+trace de coup|?:poque
+tracer|Verbe:aligner,ranger,arranger,ordonner,enfiler,énumérer,fournir,présenter,baliser,flécher,indiquer,marquer,signaler,frayer,percer,ouvrir,entrouvrir,graver,buriner,ciseler,incruster,lithographier,empreindre,jalonner,profiler,découper,dessiner,caréner,projeter,silhouetter,esquisser,ébaucher,circonscrire,délinéer,retracer,décrire,montrer
+traceret|Nom:traçoir
+traceur|Adjectif:dessinateur,marqueur
+trachéotomie|Nom:intubation,tubage
+trachyte|Nom:obsidienne
+traçoir|Nom:traceret
+tract|Nom:brochure,opuscule,prospectus,pamphlet,libelle,livret,bulletin,imprimé,écrit,livre,réclame,annonce,avis,papillon,publicité,dépliant,programme
+tractation|Nom:brigue,intrigue,manœuvre,négociation,discussion,conversation,transaction,pourparler
+tracté|Adjectif Verbe:remorqué,tiré
+tractée|Adjectif Verbe:trotte,remorquée,traînée,halée,attirée,amenée,trottine,marche
+tracter|Verbe:remorquer,tirer
+tracteur|Adjectif Nom:mototracteur
+traction|Nom:remorquage,dépannage,remorque,roulotte,halage,touage
+trader|?:broker,courtier,opérateur
+tradition|Nom:coutume,habitude,usage,règle,us,mode,mœurs,routine,rite,rituel,manie,marotte,penchant,automatisme,accoutumance,orthodoxie,survivance,conservation,continuation,survie,souvenir,rémanence,reste,persistance,réveil,permanence,suite,folklore
+traditionalisme|Nom:classicisme,conformisme,conservatisme,orthodoxie,immobilisme,intégrisme,fondamentalisme
+traditionaliste|Adjectif Nom:conformiste,conservateur,orthodoxe,discipliné,gardien
+traditionnel|Adjectif:bien-pensant,conformiste,bienséant,classique,folklorique,populaire,habituel,coutumier,ordinaire,quotidien,normal,familier,machinal,rituel,courant,consacré,usuel,commun,accoutumé,institutionnel,orthodoxe,usité,usé
+traditionnelle|Adjectif:habituelle,coutumière,ordinaire,quotidienne,normale,familière,machinale,rituelle,courante,consacrée,usuelle,commune,accoutumée,institutionnelle,classique,usitée,orthodoxe,usée
+traditionnellement|Adverbe:classiquement,habituellement,couramment,conventionnellement,rituellement,généralement
+traducteur|Adjectif:compilateur,interprète,transcodeur
+traduction|Nom:interprétation,transposition,translation,transcription,version,thème,transfert,variante
+traduire|Verbe:exprimer,dire,manifester,expliquer,extérioriser,énoncer,interpréter,exécuter,transcrire,transposer,déchiffrer
+traduisible|Adjectif:exprimable
+traduit|Verbe:interprète,truchement,exécutant
+trafic|Nom:agiotage,spéculation,boursicotage,tripotage,commerce,négoce,business,débit,contrebande,fraude,malversation,escroquerie,concussion,corruption,détournement,exaction,forfaiture,maquillage,fard,roulage,roulement,transport,ameublissement,tripatouillage,fricotage,combine,manœuvre,micmac,manigance,manipulation
+trafiquant|Nom Verbe:fraudeur,escroc,voleur,interlope,spéculateur,accapareur,agioteur,joueur,commerçant,tripatouilleur
+trafiquante|Nom:tripatouilleuse
+trafiqué|Verbe:frelaté,impur,altéré,gâté,falsifié,sophistiqué,pourri,truqué,maquillé
+trafiquer|Verbe:bidouiller,arranger,truquer,boursicoter,agioter,hasarder,jouer,miser,spéculer,bricoler,décorer,commercer,négocier,combiner,manigancer,truander,voler,escroquer,tromper
+tragédie|Nom:drame
+tragédien|Nom:comédien,artiste,acteur,figurant
+tragique|Adjectif:effroyable,effrayant,affreux,épouvantable,horrible,atroce,monstrueux,dantesque,terrifiant,funeste,fatal,mortel,meurtrier,sinistre,catastrophique,navrant,malheureux,affligeant,calamiteux,nocif,néfaste,nuisible,pathétique,émouvant,dramatique
+tragiquement|Adverbe:pathétiquement,dramatiquement,sérieusement,vraiment
+trahi|Verbe:dénoncé,livré,divulgué,vendu,trompé,révélé,montré
+trahir|Verbe:parjurer,renier,dénoncer,livrer,divulguer,vendre,tromper,desservir,lâcher,révéler,montrer,manifester,céder
+trahison|Nom:félonie,forfaiture,fourberie,hypocrisie,duplicité,escobarderie,sournoiserie,fausseté,tromperie,artifice,mensonge,escroquerie,traîtrise,ruse,déloyauté,infidélité,inconstance,perfidie,adultère,abandon,erreur,inexactitude,dénonciation,divulgation
+traille|Nom Verbe:barque,embarcation,bateau,bac,toue,barge,canot,birème,voilier,barcasse,bélandre,chaland,pirogue
+train|Nom:bagage,équipage,fourniment,paquetage,malle,valise,colis,coffre,ballot,caisse,cantine,attirail,sac,galop,allure,canter,galopade,course,rail,tortillard,convoi,voiture,véhicule,attelage,camion,carriole,chariot,charrette,fardier,berline,cabriolet,coupé,fourgon,wagon
+traînailler|Verbe:lambiner,traîner,flâner,tarder,traînasser,lanterner,errer,vagabonder,muser,durer,languir
+traînant|Adjectif Verbe:lent,languissant,monotone,tardant
+traînard|Adjectif Nom:feignant,mou,oisif,fainéant,indolent,négligent,nonchalant,simulant,flemmard,lambin,lent,paresseux,retardataire
+traînasser|Verbe:lambiner,traîner,flâner,tarder,traînailler,lanterner,errer,vagabonder,muser,durer,languir
+traîne|Nom Verbe:queue,appendice,bout,file,fin,suite,tarde
+traîneau|Nom:glisse,luge,bobsleigh,toboggan,glissière,schlitte,troïka
+traîneaux|Nom:luges,schlittes,toboggans,troïkas
+traîne-buisson|Nom:fauvette
+traînée|Nom Verbe:trace,sillage,étendue,trotte,remorquée,tractée,halée,attirée,amenée,trottine,marche
+traîne-misère|Nom:misérable
+traîner|Verbe:attarder,retarder,attendre,lambiner,musarder,errer,divaguer,rôder,vagabonder,vadrouiller,flâner,voyager,baguenauder,muser,lanterner,flemmarder,sommeiller,tarder,traînasser,traînailler,durer,languir,stagner,végéter,dépérir,décliner,désirer,soupirer,différer,balader,paresser,remorquer,haler,tirer,promener
+traîne-savate|?:oisif,traîne-semelles
+traîne-semelles|Nom:traîne-savate,oisif
+training|Nom:jogging
+train-train|Nom:routine,habitude
+traire|Verbe:tirer,aspirer
+trait|Adjectif Nom Verbe:boutade,mot,saillie,plaisanterie,paradoxe,fantaisie,caprice,expression,locution,terme,tour,tournure,formule,euphémisme,idiotisme,pointe,figure,métaphore,symbole,flèche,javelot,dard,carreau,javeline,sagaie,aiguille,gorgée,lampée,coup,gorgeon,hachure,entaille,raie,rayure,zébrure,linéament,ébauche,esquisse,raillerie,égratignure
+traitable|Adjectif:accommodant,maniable,conciliant,sociable
+traite|Adjectif Nom Verbe:esclavage,servitude,asservissement,assujettissement,dépendance,captivité,contrainte,sujétion,soumission,mulsion,proxénétisme,prostitution,billet,commerce,trajet,appelle,voyage,itinéraire,traversée,circuit,distance,espace
+traité|Nom Verbe:charte,titre,règlement,accord,convention,concordat,contrat,pacte,engagement,protocole,compromis,entente,arrangement,dispositions,stipulations,acte,dissertation,rédaction,discussion,étude,article,exercice,attention,agence,recherche,mémoire,souvenir,facture,monographie,alliance,stipulation,clause,condition,appelé,accueilli,recueil,désigné
+traitée|Verbe:appelée,accueillie,désignée
+traitement|Nom:appointements,rétribution,rémunération,solde,salaire,paiement,émoluments,continuité,continuation,enchaînement,pérennité,permanence,persistance,persévérance,constance,cohésion,liaison,scénario,émolument,paie,cachet,honoraires,indemnité,vacation,revenu,gain,médicament,remède,médication,thérapeutique,pharmacie,pharmacopée,ampoule,breuvage,capsule,cataplasme,comprimé,crème,mois,paye
+traiter|Verbe:conditionner,déterminer,fixer,emballer,convier,appeler,convoquer,demander,inviter,mander,prier,discuter,parler,conférer,débattre,négocier,parlementer,marchander,épiloguer,batailler,ergoter,palabrer,bavarder,controverser,mener,amener,emmener,piloter,conduire,diriger,commercer,échanger,vendre,acheter,composer,pactiser,fraterniser,argumenter,agir,accueillir
+traiteur|Nom:charcutier,cuisinier,chef,maître queux,rôtisseur,saucier,coq,marmiton,cordon bleu,gâte-sauce
+traître|Adjectif Nom:félon,infidèle,déloyal,parjure,renégat,hypocrite,sournois,fourbe,judas,grimacier,comédien,imposteur,dissimulé,perfide,double,artificieux,menteur,mielleux,violation,faux,lâcheur,apostat,scélérat,coquin,bandit,fripon,délateur,transfuge,dissident,déserteur
+traîtresse|Adjectif Nom:renégate,délatrice,félonne,infidèle
+traîtreusement|Adverbe:perfidement,sournoisement,méchamment
+traîtrise|Nom:fourberie,hypocrisie,duplicité,escobarderie,sournoiserie,fausseté,tromperie,artifice,mensonge,escroquerie,trahison,ruse,déloyauté,perfidie,scélératesse,félonie,infidélité
+traits|Adjectif Nom Verbe:faciès,face,visage,figure,tête,frimousse,physionomie,effigie,portrait,minois,mine
+trajectoire|Nom:trajet,orbite,parabole,courbe,chemin,ligne
+trajet|Nom:route,chaussée,voie,chemin,avenue,autoroute,traite,billet,commerce,appelle,trajectoire,orbite,parabole,courbe,ligne,voyage,itinéraire,traversée,circuit,distance,espace,navigation,transbordement,passage,franchie
+trajets|Nom:allers,billets
+tralala|Nom:fla-fla,frime
+tram|Nom:tramway,voiture,omnibus
+tramage|?:ourdissage,tissage,tressage
+trame|Nom Verbe:complot,attentat,cabale,coalition,conjuration,conspiration,faction,intrigue,menée,ruse,sédition,linéature,définition,maillage,scénario,canevas,anecdote,découpage,livret,déroulement,pièce,synopsis,tissu,croisement,entremêlement
+tramé|Verbe:noué,attaché,contracté
+tramer|Verbe:combiner,arranger,accorder,disposer,associer,composer,assembler,allier,assortir,marier,ourdir,agencer,calculer,comploter,conspirer,projeter,intriguer,manigancer,tisser
+trampoline|Nom:tremplin,plongeoir
+tramway|Nom:tram,voiture,omnibus
+tranchage|Nom:coupage,dilution
+tranchant|Adjectif Nom Verbe:aiguisé,acéré,affilé,affûté,émorfilé,repassé,émoulu,coupant,aigu,émoussé,contondant,fil,ficelle,lien,impérieux,tyrannique,dictatorial,cassant,dominateur,magistral,irrésistible,impératif,pressant,indispensable,primordial,urgent,inévitable,incisif,acerbe,mordant,piquant,vif,concis,intolérant,autoritaire,doctrinaire,dogmatique,exalté,fanatique,intransigeant
+tranchante|Adjectif:impérieuse,tyrannique,dictatoriale,cassante,dominatrice,magistrale,irrésistible,impérative,pressante,indispensable,primordiale,urgente,inévitable
+tranche|Nom:houe,binette,bineuse,déchaussoir,fossoir,bêche,lamelle,rondelle,part,portion,lot,quotité,contingent,morceau,fraction,prorata,ration,dose,darne,tartine,tronçon,coupe,côte,partie,quartier,décide,tronc
+tranché|Adjectif Verbe:contrasté,différent,différentié,net,propre,immaculé,pur,nettoyé,soigné,clair,distinct,précis,régulier,formel,explicite,lumineux,sectionné,coupé,divisé,décidé,détonné
+tranchée|Adjectif Nom Verbe:conduit,canal,canalisation,tube,tuyau,boyau,conduite,gouttière,écoulement,chéneau,buse,égout,passage,collecteur,pipe-line,aqueduc,oléoduc,fouille,excavation,fossé,rigole,fosse,cherche,sape,mine,sillon,trace,raie,sillage,pli,ride,fissure,rainure,strie,fente,cavité,trou,fortification,chemin,coupée
+tranche-montagne|?:fanfaron
+trancher|Verbe:contraster,ressortir,détonner,jurer,couper,diviser,sectionner,découper,morceler,débiter,tailler,fractionner,tronçonner,scinder,partager,disséquer,écourter,émincer,juger,décider,statuer,conclure,apprécier,mesurer,peser,évaluer,jauger,estimer,connaître,examiner,soupeser,massicoter,rogner
+tranchoir|Nom:hachoir,couperet,hache-viande,hansart,tailloir
+tranquille|Adjectif:coi,muet,sidéré,stupéfait,pantois,époustouflé,abasourdi,coite,muette,sidérée,stupéfaite,pantoise,époustouflée,abasourdie,inoffensif,anodin,bénin,pacifique,doux,calme,innocent,bon,inoffensive,anodine,bénigne,douce,innocente,bonne,olympien,majestueux,serein,confiant,olympienne,majestueuse,sereine,confiante,peinard,paisible,quiet,béat
+tranquillement|Adverbe:peinardement,plan-plan,doucement,posément,calmement,mûrement,sereinement,paisiblement,placidement
+tranquillisant|Adjectif:anxiolytique,barbiturique,hypnotique,sédatif,somnifère,neurodépresseur,neuroleptique,rassurant,apaisant
+tranquillisé|Verbe:rasséréné,calmé,rassuré
+tranquilliser|Verbe:apaiser,adoucir,attendrir,calmer,modérer,rasséréner,amadouer,consoler,soulager,guérir,réconforter,conforter,distraire,égayer,remonter,pacifier,rassurer,sécuriser
+tranquillité|Nom:accalmie,apaisement,pause,sérénité,embellie,éclaircie,quiétude,rémission,soulagement,consolation,guérison,calme,bien-être,douceur,paix,repos,béatitude,sécurité,sûreté,assurance,confiance,abri,ordre,silence,mutisme,discrétion,arrêt
+transaction|Nom:compromis,arrangement,accord,composition,concordat,arbitrage,convention,marché,halle,négociation,tractation,discussion,conversation,pacte,accommodement,négoce,échange,affaire,commerce,transfert
+transactionnel|Adjectif:interpersonnel
+transactionnelle|Adjectif:interpersonnelle
+transalpin|Adjectif:italien,ultramontain
+transalpine|Adjectif:italienne,ultramontaine
+transat|Nom:chaise longue,transatlantique
+transatlantique|Adjectif Nom:transat,chaise longue
+transbahuter|Verbe:trimbaler,transporter,porter
+transbordement|Nom:transport,traversée,trajet,navigation,passage,voyage,franchie
+transborder|Verbe:transporter,porter
+transbordeur|Adjectif Nom:ferry-boat,bac,car-ferry,traversier
+transcendance|Nom:sublimité,beauté,perfection,dépassement,excellence,supériorité
+transcendant|Adjectif Nom Verbe:supérieur,magistral,excellent,incomparable,fameux,distingué,émérite,éminent,élevé,abstrait
+transcender|Verbe:transposer,dépasser,outrepasser,déborder
+transcodage|Nom:codage
+transcoder|Verbe:encoder,coder
+transcodeur|Nom:traducteur,interprète,codeur,convertisseur
+transconteneur|Nom:porte-conteneurs
+transcription|Nom:copie,double,reproduction,duplicata,calque,contretype,décalque,épreuve,carbone,fac-similé,réplique,imitation,photocopie,graphie,recopiage,traduction,interprétation,transposition,translation,version,thème
+transcrire|Verbe:écrire,consigner,correspondre,rédiger,noter,inscrire,marquer,calligraphier,griffonner,exprimer,exposer,composer,libeller,recopier,copier,reporter,retarder,référer,reverser,journaliste,traduire,interpréter,transposer,déchiffrer,expliquer,enregistrer,relever,reproduire
+transcrite|Verbe:écrite,consignée,rédigée,notée,inscrite,marquée,calligraphiée,griffonnée,exprimée,exposée,composée,libellée
+transdisciplinaire|?:interdisciplinaire
+transducteur|Nom:capteur,effecteur
+transe|Nom:appréhension,crainte,inquiétude,peur,frayeur,alarme,pressentiment,prémonition,doute,angoisse,anxiété,effroi,épouvante,émoi,phobie,émotion,trouble,impression,sentiment,excitation,saisissement,bouleversement,désarroi,commotion,enthousiasme,ébranlement,affolement,transport
+transférable|Adjectif:aliénable,cessible,vendable,négociable,valable,transportable,transplantable,portable,portatif,commercialisable
+transfèrement|Nom:transport
+transférer|Verbe:transporter,porter,transiter,transvaser,déplacer,reporter,projeter,transfuser,verser,transmettre,donner,déléguer,léguer,fournir,passer,diffuser,communiquer,enseigner,révéler,propager,véhiculer,conduire,transvider,transposer,soutirer,décanter
+transfert|Nom:redistribution,répartition,report,renvoi,transaction,pacte,convention,accommodement,arrangement,accord,compromis,marché,négoce,échange,affaire,commerce,transport,translation,traduction,enthousiasme,virement,paiement
+transfiguration|Nom:transformation,métamorphose,transmutation
+transfigurer|Verbe:embellir,transformer,métamorphoser
+transformable|Adjectif:convertible,modifiable,convertissable,rectifiable,métamorphosable,changeable,transmuable,transmutable,transposable,extrapolable
+transformateur|Adjectif Nom:modificateur
+transformation|Nom:anamorphose,métamorphose,avatar,incarnation,changement,modification,mutation,transmutation,évolution,variation,bouleversement,renouvellement,rectification,retournement,révolution,amélioration,renversement,conversion,virement,développement,amplification,dissertation,croissance,épanouissement,essor,expansion,exposé,aggravation,progrès,différenciation,distinction,division,séparation,digestion,absorption,assimilation,déglutition,ingestion,nutrition,rumination
+transformé|Nom Verbe:changé,modifié,converti,méconnaissable,différent,vieilli,rajeuni,négligeant
+transformer|Verbe:changer,modifier,échanger,troquer,convertir,remplacer,bouleverser,réformer,renouveler,rénover,métamorphoser,substituer,déranger,rectifier,manufacturer,produire,usiner,réincarner,muter,corriger,réviser,altérer,muer,réitérer,recommencer,répéter,refaire,ranimer,rajeunir,réveiller,remanier,raviver,chambouler,transfigurer,embellir,transmuer,transmuter,transposer,intervertir,permuter
+transformisme|Nom:biogenèse,évolutionnisme,darwinisme,mutationnisme
+transformiste|Adjectif Nom:évolutionniste,darwiniste,mutationniste
+transfuge|Nom:dissident,déserteur,traître
+transfuser|Verbe:perfuser,transvaser,transférer,verser
+transfusion|Nom:perfusion,injection,transvasement
+transgressant|Verbe:contrevenant,coupable,fautif,transgresseur,désobéissant
+transgresser|Verbe:contrevenir,désobéir,enfreindre,violer,forcer
+transgresseur|Nom:contrevenant,coupable,fautif,transgressant,désobéissant
+transgression|Nom:infraction,violation,manquement,contravention,faute,délit,péché,faiblesse,sacrilège,tache,errements,souillure,désobéissance
+transhumance|Nom:remue,estivage,migration,déplacement
+transhumer|Verbe:migrer,nomadiser,voyager,déplacer
+transi|Adjectif Nom Verbe:alangui,languissant,nonchalant,langoureux,énamouré,figé,contraint,glacé,immobile,paralysé,pétrifié,raide,sclérosé,statufié,stéréotypé,frissonnant,frémissant,gelé,grelottant,morfondu,tremblant,engourdi,refroidi,froid,glacial,frappé
+transigeant|Verbe:composant,élément,agençant
+transiger|Verbe:composer,agencer
+transir|Verbe:engourdir,paralyser,endormir,ankyloser,étourdir,geler,glacer,givrer,réfrigérer,refroidir
+transistor|Nom:radio
+transit|Nom Verbe:exportation,commerce,expatriation,expédition,passage,transport
+transitaire|Adjectif Nom:commerçant,négociant,marchand,détaillant,fournisseur,représentant,grossiste,importateur,concessionnaire,revendeur,distributeur,consignataire,commissionnaire,mandataire,courtier,intermédiaire,transporteur,voiturier,camionneur,coursier,messager
+transiter|Verbe:transférer,transporter,porter,transvaser,déplacer,reporter,projeter,passer
+transition|Nom:raccord,joint,transformation,conversion,changement,amélioration,rénovation,métamorphose,altération,évolution,développement,passage,pont,liaison,raccordement,modification
+transitionnel|Adjectif:transitoire,passager
+transitionnelle|?:transitoire,passagère
+transitoire|Adjectif:changeant,variable,incertain,mobile,capricieux,éphémère,versatile,volage,lunatique,cyclothymique,instable,flottant,indécis,court,bref,fugace,concis,laconique,momentané,passager,abrégé,sommaire,lapidaire,succinct,précaire,temporaire,fugitif,provisoire,périssable,rapide,kaléidoscopique,voyageur,touriste,transitionnel,transitionnelle,passagère
+transitoirement|Adverbe:passagèrement
+translation|Nom:interprétation,explication,exégèse,glose,commentaire,critique,herméneutique,paraphrase,traduction,transposition,transcription,version,thème,transfert
+translucide|Adjectif:diaphane,transparent,clair,limpide,opalescent,maigre,hyalin,pellucide
+transmetteur|Adjectif Nom:communicateur
+transmettre|Verbe:contaminer,infecter,salir,diffuser,dispenser,répartir,répandre,disperser,envoyer,dépêcher,détacher,nommer,expédier,mander,mandater,adresser,immortaliser,éterniser,conserver,pérenniser,perpétuer,fixer,inoculer,immuniser,piquer,vacciner,laisser,abandonner,négliger,omettre,consentir,confier,remettre,donner,léguer,maintenir,lâcher,perdre,répercuter,réfléchir
+transmigration|Nom:métempsycose,renaissance,réincarnation
+transmis|Verbe:communiqué,présenté,donné,répercuté,conduit
+transmise|Verbe:communiquée,présentée,donnée,répercutée,conduite
+transmissibilité|Nom:communicabilité,héritabilité,phénotype,contagion,hérédité
+transmissible|Adjectif:atavique,héréditaire,congénital,communicable,exprimable,contagieux,communicatif,épidémique,corrupteur,délétère,ancestral,génétique,successible,inoculable
+transmission|Nom:bielle,arbre,axe,balancier,bras,embiellage,manivelle,tige,contagion,contamination,infection,communication,courroie,lanière,sangle,bretelle,attache,dévolution,attribution,dissémination,dispersion,propagation,diffusion,généralisation,héritage,succession,patrimoine,legs,douaire,espérances,passation,cession,circulation,hérédité,expansion,progression,marche,extension
+transmuable|Adjectif:transmutable,transformable,transposable
+transmuer|Verbe:transmuter,transformer,transposer,modifier
+transmutable|Adjectif:transmuable,transformable,transposable
+transmutation|Nom:changement,modification,mutation,transformation,évolution,variation,bouleversement,renouvellement,rectification,retournement,révolution,amélioration,renversement,métamorphose,réincarnation,avatar,transfiguration
+transmuter|Verbe:transmuer,transformer,transposer,modifier
+transnational|Adjectif:multinational
+transnationaux|Adjectif:multinationaux
+transparaître|Verbe:apparaître
+transparence|Nom:clarté,lumière,lueur,embrasement,éclat,illumination,nitescence,rayon,réverbération,aurore,aube,halo,diffraction,diaphanéité,limpidité,glasnost,invisibilité,imperceptibilité,pureté,netteté,propreté,franchise,précision,perméabilité,sensibilité,authenticité
+transparent|Adjectif Nom:arachnéen,fin,dentelé,ourlé,aérien,vaporeux,clair,lumineux,éclatant,pur,distinct,net,visible,audible,intelligible,sûr,manifeste,évident,certain,cristallin,limpide,argentin,diaphane,translucide,opalescent,maigre,patent,criant,sensible,creusent,hyalin,pellucide,éthéré,immatériel,léger,flou
+transperce|Verbe:crible,batée,calibreur,claie,grille,passoire,sas,tamis,trieur,tamise
+transpercé|Verbe:empalé,percé,perforé,troué,poinçonné
+transpercée|Verbe:percée,trouée,brèche,ouverture,déchirure,passage,chemin,décelée,réussie,poinçonnée
+transpercement|Nom:perçage
+transpercer|Verbe:cribler,tamiser,trouer,empaler,embrocher,percer,encorner,poignarder,darder,larder,tuer
+transpirant|Adjectif Verbe:humide,mouillé,humecté,humidifié,suintant,moite,imbibé,imprégné,embué,embrumé
+transpiration|Nom:exsudation,extravasation,suintement,perspiration,sudation,sueur,buée,écume,excrétion,humeur,vapeur,suée,moiteur,sécrétion,émanation,transsudation,exosmose
+transpiré|Verbe:sué,peiné,exsudé,suinté
+transpirer|Verbe:exsuder,couler,suinter,distiller,fluer,sécréter,émettre,exprimer,suer,peiner,travailler,dégoutter,exhaler,secréter,transsuder,perler,goutter,mouiller,dégouliner
+transplant|Nom:greffon,greffe
+transplantable|?:transportable,transférable,portable,portatif
+transplantation|Nom:émigration,expatriation,migration,exode,repiquage,reboisement,plantage,plantation,transplantement,replantation,transport
+transplanté|Nom Verbe:repiqué,replanté,transporté,greffé
+transplantement|Nom:transplantation,repiquage,replantation,transport
+transplanter|Verbe:repiquer,reboiser,planter,replanter,transporter,greffer
+transport|Nom:acclamation,ovation,applaudissement,bravo,délire,hourra,vivat,ban,acheminement,envoi,progression,amenée,batellerie,marine,navigation,emportement,ardeur,emballement,élan,fougue,exaltation,impétuosité,frénésie,enivrement,ivresse,trouble,excitation,plaisir,enthousiasme,bonheur,vertige,volupté,inspiration,extase,lyrisme,chaleur,engouement,vision,ravissement,contemplation
+transportable|Adjectif:portable,portatif,mobile,commode,transférable,cessible,transplantable
+transportation|Nom:déportation,exil
+transporté|Adjectif Verbe:bagnard,détenu,forçat,galérien,relégué,enthousiaste,emporté,ravi,excité,passionné,fervent,chaleureux,enflammé,ardent,soulevé,levé,ameuté,agité,déchaîné,entraîné,exalté,transplanté,repiqué,replanté,greffé,porté,bouleversé
+transporter|Verbe:charrier,charroyer,emporter,emmener,enlever,entraîner,soustraire,enthousiasmer,enflammer,embraser,électriser,exalter,galvaniser,exciter,passionner,ravir,enivrer,enfiévrer,porter,soutenir,tenir,véhiculer,supporter,exhiber,arborer,produire,soulever,lever,ameuter,agiter,déchaîner,transbahuter,trimbaler,transborder,transférer,transiter,transvaser,déplacer,reporter,projeter
+transporteur|Adjectif Nom:convoyeur,escorteur,roulant,amusant,tordant,roulier,routier,voiturier,stéréoduc,camionneur,coursier,messager,transitaire,charretier,cocher
+transports|Nom:exultation,allégresse,emballement,jubilation,débordement,éclatement,gaieté,joie
+transposable|Adjectif:extrapolable,généralisable,transmuable,transmutable,transformable,convertible,modifiable
+transposer|Verbe:extrapoler,imaginer,intervertir,inverser,traduire,interpréter,transcrire,déchiffrer,expliquer,transcender,dépasser,outrepasser,déborder,transmuer,transmuter,transformer,modifier,convertir,permuter,transvaser,transvider,transférer,soutirer,décanter,verser
+transposition|Nom:adaptation,accoutumance,arrangement,anagramme,extrapolation,application,déduction,hypothèse,calcul,imagination,supposition,interversion,renversement,contrepèterie,permutation,retournement,inversion,traduction,interprétation,translation,transcription,version,thème,changement,transvasement,remplacement,décantation
+transsubstantiation|Nom:eucharistie
+transsudation|Nom:transpiration,sudation,sueur,suée,moiteur,sécrétion,émanation,exsudation,suintement,exosmose
+transsuder|Verbe:transpirer,suer,secréter,exsuder,exhaler,suinter,perler,goutter,mouiller,couler,dégouliner,filtrer
+transvasement|Nom:transfusion,perfusion,injection,transposition,remplacement,décantation
+transvaser|Verbe:transférer,transporter,porter,transiter,déplacer,reporter,projeter,transfuser,verser,transvider,transposer,soutirer,décanter,répandre,épandre,servir,remplir,arroser,renverser
+transversal|Adjectif:latéral,horizontal,longitudinal,fléchi,oblique
+transversalement|Adverbe:obliquement,latéralement
+transversaux|Adjectif:latéraux,horizontaux,longitudinaux,fléchis,obliques
+transvider|Verbe:transvaser,transférer,transposer,soutirer,décanter,verser
+trapèze|Nom:quadrilatère,carré,rectangle,losange,quadrangle,parallélogramme
+trapéziste|Nom:acrobate,gymnaste,virtuose,équilibriste,funambule,voltigeur,casse-cou,cascadeur
+trapézoïdal|Adjectif:quadrangulaire,carré,rectangulaire
+trappe|Nom Verbe:écoutille,piège,appât,attrape,collet,lacet,lacs,traquenard,appeau,chausse-trappe,hameçon,gluau,souricière,ratière,porte
+trappeur|Nom:chasseur
+trapu|Adjectif:bréviligne,courtaud,ramassé,fort,fortin,forteresse,vigoureux,robuste,puissant,herculéen,ferme,résistant,solide,dur,athlétique,énergique,trempé,capable,doué,habile,intelligent,invincible,massif,épais,plein,pur,lourd,gros,pesant,râblé,musclé,court,large
+traquant|Verbe:poursuivant,suivant,talonnant,recherchant,pourchassant
+traque|Nom Verbe:chasse,battue,affût,poursuite,pistage,filature
+traquenard|Nom:embûche,piège,embuscade,machination,filets,guet-apens,attaque,attentat,appât,attrape,collet,lacet,lacs,trappe,appeau,chausse-trappe,hameçon,gluau,souricière,ratière
+traquenards|Nom:guets-apens,attaques,attentats,embûches,embuscades,pièges
+traquer|Verbe:pourchasser,poursuivre,talonner,chasser,serrer,harceler,tourmenter,briguer,rechercher,suivre,accompagner,escorter,convoyer,pister,filer,forcer
+traquet|Nom:cul-blanc,motteux
+traqueur|Nom:chasseur,braconnier,domestique,rabatteur,poursuivant
+trauma|Nom:blessure,traumatisme
+traumatisant|Adjectif Verbe:choquant
+traumatisé|Adjectif Nom Verbe:hébété,abêti,abruti,ahuri,sidéré,troublé,stupide,bête,abasourdi,engourdi,ensommeillé
+traumatiser|Verbe:effrayer,effaroucher,effarer,alarmer,angoisser,inquiéter,tourmenter,terrifier,affoler,apeurer,épouvanter,choquer
+traumatisme|Nom:maladie,affection,atteinte,indisposition,mal,malaise,trouble,dérangement,crise,attaque,épreuve,infirmité,rechute,trauma,blessure,lésion,choc
+travail|Nom:accouchement,enfantement,parturition,couches,délivrance,procréation,gésine,besogne,boulot,boum,bal,corvée,service,obligation,ennui,devoir,nécessiter,redevoir,responsabilité,charge,vertu,tâche,rôle,impératif,fonction,dette,effort,concentration,attention,tension,poussée,peine,difficulté,lutte,exercice,activité,fermentation,ébullition,échauffement,occupation
+travaillant|Adjectif Verbe:gondolant,cocasse,comique,amusant,plaisant,facétieux,gai,ondulant,jouant
+travaillé|Adjectif Verbe:gondolé,ondulé,gonflé,bombé,déformé,courbé,ouvrable,ouvragé,ciselé,fouillé,turbiné,trimé,écrémer le lait
+travailler|Verbe:besogner,bosser,étudier,apprendre,analyser,observer,considérer,rechercher,approfondir,fouiller,fermenter,bouillir,chauffer,lever,gonfler,mijoter,gondoler,onduler,jouer,labourer,sillonner,retourner,façonner,remuer,gratter,obséder,hanter,obnubiler,envoûter,poursuivre,posséder,lanciner,tracasser,importuner,accabler,agiter,œuvrer,ouvrager,ciseler,suer
+travailleur|Adjectif Nom:actif,bien,avoir,capital,ressources,affairé,entreprenant,diligent,vif,empressé,bosseur,gratteur,bûcheur,consciencieux,scrupuleux,attentif,tatillon,assidu,méticuleux,responsable,obstiné,honnête,exact,journalier,quotidien,laborieux,difficile,lutteur,antagoniste,pugiliste,jouteur,athlète,judoka,combatif,attaquant,accrocheur,courageux,battant,ouvrier,salarié
+travailleurs|Adjectif Nom:croasser,employés,salariés
+travailleuse|Adjectif Nom:active,affairée,entreprenante,remuante,laborieuse,vive,occupée,empressée,bûcheuse,bosseuse,gratteuse,journalière,quotidienne,difficile,ouvrière,salariée,manœuvre
+travailloter|Verbe:vaquer,travailler
+travaux|Nom:devoirs,obligations,tâches,prescriptions,impératifs,principes,charges,offices,fonctions,services,rôles,dettes,épreuves,labeurs,besognes,œuvres,actions,ouvrages,corvées,études,exercices,pratiques,opérations
+travaux forcés|?:bagne,pénitencier,galère,chiourme
+travée|Nom:portée,tribune
+travers|Nom:flanc,défaut
+traversable|Adjectif:franchissable,guéable
+traverse|Nom Verbe:barre,tige,baguette,barreau,tringle,levier,axe,épar,bâton,ferme,arc-boutant,montant,croisillon,meneau,entretoise,épart,raccourci,abrégé,passage,obstacle,franchit
+traversé|Verbe:franchi,croisé
+traversée|Nom Verbe:franchissement,escalade,saut,passage,trajet,voyage,itinéraire,traite,circuit,distance,espace,navigation,transbordement,franchie,déplacement,tournée,excursion,balade,croisière,périple,expédition,pérégrination,randonnée,pèlerinage
+traverser|Verbe:franchir,sauter,passer,escalader,enjamber,outrepasser,parcourir,infiltrer,noyauter,feuilleter,croiser
+traverses|Nom Verbe:barreaux,arcs-boutants,barres,montants,parcours,chemin
+traversier|Adjectif:ferry-boat,bac,car-ferry,transbordeur
+traversin|Nom:coussin,bourrelet,coussinet,oreiller,polochon,pouf
+travesti|Adjectif Nom Verbe:costumé,déguisé,masqué,dissimulé,caché
+travestir|Verbe:falsifier,altérer,fausser,maquiller,dénaturer,défigurer,corrompre,truquer,déformer,farder,fabriquer,contrefaire,pervertir,habiller,vêtir,costumer,équiper,endimancher,parer,déguiser,masquer,dissimuler,voiler,cacher,recouvrir,parodier,caricaturer,imiter,pasticher
+travestissement|Nom:parodie,imitation,représentation,pastiche,caricature,singerie,charge,déguisement
+traviole|?:de travers
+trébuchant|Adjectif Verbe:chancelant,branlant,faible,hésitant,incertain,oscillant,vacillant,chavirant,tombant,titubant
+trébuchement|Nom:vacillement,oscillation
+trébucher|Verbe:broncher,achopper,buter,chanceler,tituber,vaciller,osciller,chavirer,tomber,choir
+tréfilage|Nom:filetage
+tréfiler|Verbe:fileter
+tréflé|?:trilobé
+tréfonds|Nom Verbe:arrière-fond,arrière-plan,intimité,cœur,sous-sol
+treillage|Nom Verbe:claire-voie,claustra,claie,espalier,cordon,palissade,palmette,candélabre,grillage,treillis,clôture
+treille|Nom:raisin,vigne,grappe,cep,pampre
+treillis|Nom:armature,ossature,charpente,squelette,carcasse,échafaudage,bâti,support,soutien,base,grillage,claire-voie,moucharabieh,treillage,clôture
+trekking|Nom:randonnée
+trélingage|Nom:cordage,corde,câble,filin,grelin,lusin,ralingue,merlin
+tremblant|Adjectif Verbe:branlant,instable,chancelant,hochant,vacillant,chevrotant,bêlant,frémissant,frissonnant,gelé,glacé,grelottant,morfondu,transi,tremblotant,tintinnabulant,pantelant,haletant,palpitant,ému,effrayé,vibrant,tremblé,trembloté,titubant
+tremble|Nom Verbe:peuplier,ypréau,grisard,liard,tremblote
+tremblé|Adjectif Nom Verbe:tremblant,trembloté
+tremblement|Nom:chevrotement,bêlement,ébranlement,secousse,choc,vibration,bouleversement,commotion,frisson,tressaillement,frémissement,crispation,soubresaut,sursaut,crainte,émoi,émotion,frissonnement,froissement,bruissement,grelottement,séisme,cataclysme,tremblotement,spasme,convulsion,oscillation,vacillement,trépidation,mouvement,tremblote,trémolo,vibrato,trémulation,vacillation,hésitation,battement
+trembler|Verbe:chevroter,bêler,défier,frémir,frissonner,vibrer,trembloter,palpiter,grelotter,paniquer,craindre,panteler,haleter,suffoquer,redouter,appréhender,sursauter,sauter,tressaillir,soubresauter,tiquer,trémuler,trépider,vaciller,chanceler,chavirer
+trembleur|Adjectif Nom:craintif
+trembleuse|Adjectif Nom:craintive
+tremblotant|Adjectif:grelottant,frissonnant,tremblant,tintinnabulant,effrayé,vibrant
+tremblote|Nom Verbe:tremble,peuplier,tremblement,chevrotement,frissonnement,grelottement,ébranlement
+trembloté|Verbe:tremblé,tremblant
+tremblotement|Nom:tremblement,frissonnement,frémissement,spasme,convulsion,frisson,oscillation,vacillement,tressaillement,trépidation,ébranlement,mouvement,secousse
+trembloter|Verbe:frissonner,trembler,frémir,vibrer,palpiter,grelotter,paniquer
+trémie|Adjectif Nom:auge,mangeoire,bac,abreuvoir,bassin,auget,musette,entonnoir
+trémière|Adjectif:passerose,primerose,rose
+trémolo|Nom:tremblement,chevrotement,vibrato
+trémoussement|Nom:frétillement,tortillement,dandinement,agitation
+trémousser|Verbe:gambiller,gigoter,gesticuler,sautiller,danser,gambader,sauter,frétiller,tortiller,dandiner,agiter,remuer
+trempage|Nom:mouillement,humidification,aspersion,trempe,tempérament,mouille
+trempe|Nom:acabit,calibre,espèce,genre,sorte,type,endurance,patience,résistance,dureté,ténacité,fermeté,invulnérabilité,solidité,rénitence,force,manière,forme,classe,ordre,façon,variété,tempérament,caractère,personnalité,naturel,constitution,complexion,esprit,disposition,santé,vitalité,sensualité,trempage,mouille,tripotée,multitude,tripatouillée
+trempé|Adjectif:fort,fortin,forteresse,vigoureux,robuste,puissant,herculéen,ferme,résistant,solide,dur,athlétique,trapu,énergique,capable,doué,habile,intelligent,invincible,imbibé,imprégné,humecté,détrempé,pénétré,mouillé,baigné,humide,humidifié,compromis,ruisselant,dégouttant,inondé
+trempée|Adjectif Nom Verbe:imbibée,mouillée,douchée,échaudée,détrempée
+tremper|Verbe:arroser,asperger,irriguer,doucher,bassiner,mouiller,inonder,baigner,imbiber,humecter,immerger,plonger,laver,nettoyer,barboter,patauger,éclabousser,imprégner,détremper,pénétrer,infuser,verser,macérer,mariner,fortifier
+tremplin|Nom:batoude,plongeoir,trampoline
+trémulation|Nom:tremblement
+trémuler|Verbe:trembler
+trench-coat|Nom:imperméable,étanche,hydrofuge,impénétrable,inaccessible,insensible,ciré,gabardine,caoutchouc
+trépan|Nom:sonde,tarière,drain,tube,carotte,drille,vilebrequin,mèche,foret,foreuse,filière
+trépaner|Verbe:percer,forer
+trépas|Nom:mort
+trépassé|Nom:mort,décédé,disparu,défunt,tué,feu,passé
+trépassée|Nom:morte,décédée,défunte,disparue,passée,tuée,inanimée,feue
+trépasser|Verbe:mourir,décéder,expirer,périr,passer,disparaître,succomber
+trépidant|Adjectif Verbe:saccadé,discontinu,haché,heurté,spasmodique,irrégulier,convulsif,agité
+trépidante|Adjectif:tumultueuse,agitée,bruyante,désordonnée,bouillonnante,violente
+trépidation|Nom:secousse,saccade,ébranlement,agitation,soubresaut,cahot,choc,commotion,tremblement,frissonnement,tremblotement,frémissement,spasme,convulsion,frisson,oscillation,vacillement,tressaillement,mouvement
+trépider|Verbe:gesticuler,remuer,sauter,onduler,trembler
+trépied|Nom:support,colonne,pylône,socle,piédestal,chevalet,armature,soutien,siège
+trépignant|Verbe:hyperactif,remuant,pétulant,zélé,piaffant,piétinant,impatient,écrasant,agité,animé,excité,instable,mobile,nerveux,sautillant,turbulent,actif,déchaîné,frétillant,rapide
+trépignement|Nom:piétinement,piaffement,écrasement
+trépigner|Verbe:piaffer,piétiner,impatienter,fouler,piler
+tréponème|Nom:spirochète,leptospire
+très|Adverbe:énormément,beaucoup,extraordinairement,extrêmement,exceptionnellement,follement,éperdument,excessivement,trop,passionnément,formidablement,terriblement,fortement,fermement,vigoureusement,méchamment,durement,cruellement,hargneusement,agressivement,salement,odieusement,violemment,bien,fort,tout,parfaitement,généralement,hautement,infiniment,abusivement
+très doucement|?:piane-piane,piano
+très fin|?:extra-fin
+très fort|?:fortissimo
+trésor|Nom:fisc,finances,fiscalité,percepteur,magot,singe,économie,pactole,fortune,richesse,argent,or,ressources,abondance,perle,grain,boule,goutte,bêtise,bévue,bijou,joyau,lapsus,larme,marguerite,merveille,modèle,perfection,perlouse,phénix,génie,idéal,parangon,prodige,as,aigle,relique,restes,ossement,cendres
+trésorerie|Nom:paierie,trésor,finances,liquide,liquidités,disponibilité
+trésorier|Nom:argentier,caissier,payeur,financier,comptable,facturier,receveur,garant,responsable,économe,épargnant,parcimonieux,prévoyant,mesuré,avare,intendant,régisseur,gestionnaire,questeur,administrateur,buraliste
+trésorière|Nom:comptable,financière,payeuse,caissière
+tressage|Nom:nattage,ourdissage,tissage,tramage
+tressaillement|Nom:frisson,tremblement,frémissement,crispation,soubresaut,sursaut,crainte,émoi,émotion,frissonnement,froissement,bruissement,haut-le-corps,bond,tremblotement,spasme,convulsion,oscillation,vacillement,trépidation,ébranlement,mouvement,secousse,tressautement
+tressaillir|Verbe:sursauter,sauter,soubresauter,tiquer,trembler,rechigner,sourciller,renâcler,tressauter,frissonner
+tressautement|Nom:tressaillement,frémissement,frisson,sursaut
+tressauter|Verbe:tressaillir,sursauter,frissonner
+tresse|Nom Verbe:baderne,cordage,macaron,insigne,pâtisserie,natte,passement,dragonne,broderie,chamarrure,garniture,cordon,ruban,ganse,guipure,torsade,rouleau,torche,chignon,noue
+tressé|Nom Verbe:entrelacé,entrecroisé,tissé,brodé,broché
+très sec|?:extra-dry
+tresser|Verbe:entrelacer,natter,tisser,broder,brocher,combiner
+tresseur|?:vannier
+tresseuse|?:vannière
+très vite|?:tournemain,en un instant
+tréteau|Nom:chevalet,banc,chevalement,chèvre,support,échafaudage,scène
+tréteaux|Nom:estrade,tribune,scène,ring,podium,chaire,chevalets,scènes
+treuil|Nom:palan,cabestan,chèvre,cric,élévateur,vindas
+treuillage|Nom:halage,remorquage
+treuiller|?:tirer,haler,amener,remorquer
+trêve|Nom:armistice,cessez-le-feu,suspension,arrêt,interruption,pause
+tri|Nom:classement,ordre,rangement,classification,arrangement,répartition,triage,nomenclature,hiérarchisation,sélection,choix,élection,écrémage,assortiment,collection,éventail,tamisage,blutage,vannage,criblage,purification,calibrage
+triade|Nom:trinité,trois,trio
+triage|Nom:classement,ordre,rangement,classification,arrangement,répartition,tri,nomenclature,hiérarchisation,criblage,calibrage,sélection,choix
+trial|Nom:moto,motocyclette,enduro,motocross
+triangle|Nom:trigone,delta,tiers-point
+triangulaire|Adjectif:trilatéral
+triangulaires|Adjectif:trilatéraux
+triangulation|Nom:arpentage,aréage,mesurage,bornage,géodésie,relevé,topographie
+triatomique|Adjectif:trivalent
+tribal|Adjectif:clanique
+tribaux|Adjectif:claniques
+tribord|Nom:droite
+tribu|Nom:clan,horde,caste,coterie,parti,ethnie,groupe,association,union,réunion,attroupement,essaim,grappe,paquet,peloton,collectif,famille,communauté,collège,nation,peuple,race,peuplade,pays,patrie,population,smala
+tribulations|Nom:mésaventures,épreuves,échecs,avanies
+tribun|Nom:orateur,conférencier,communicant,speaker,prédicateur,déclamateur,discoureur
+tribunal|Nom:aréopage,assemblée,cénacle,cour,cortège,préau,juridiction,compétence,ressort,siège,chambre,conseil,instance,jury,palais,château,palace,castel,résidence,édifice,parquet,plancher,prétoire,assises,cassation,justice
+tribunaux|Nom:cours,chambres
+tribune|Nom:ambon,chaire,estrade,pupitre,siège,scène,tréteaux,ring,podium,forum,réunion,colloque,symposium,rostre,éperon,stylet,travée,portée
+tribut|Nom:contribution,impôt,hommage,vénération,témoignage,culte,adoration,piété,charge,taxe,imposition,fisc,octroi,dîme,prestation,cens,taille,gabelle,redevance,participation,apport,récompense,punition
+tributaire|Adjectif:assujetti,dépendant,soumis,obligé,imposable,lié
+triche|Nom Verbe:tromperie
+tricher|Verbe:filouter,chaparder,escroquer,faucher,voler,flouer,tromper,duper,frouiller,frauder,maquiller,grimer,farder,déguiser,falsifier,camoufler,truquer,fausser,dissimuler,abuser,berner,baratiner,mystifier,leurrer,attraper,enjôler,jouer,déjouer,égarer
+tricherie|Nom:filouterie,escroquerie,larcin,tromperie,duperie,mensonge,falsification,artifice,attrape,mystification,blague,farce,feinte,leurre,niche,tour
+tricheur|Adjectif Nom:malhonnête,déloyal,voleur,incorrect,resquilleur,fraudeur,filou,écornifleur,falsificateur,trompeur,faussaire,menteur,truqueur,truquiste
+tricheuse|Adjectif Nom:fraudeuse,falsificatrice,trompeuse,faussaire,menteuse,truqueuse
+trichoma|Nom:plique
+tricoises|Nom:tenaille,pince,crochet,griffe,pincette,morailles
+tricolore|Adjectif:français,gaulois,hexagonal
+tricot|Nom:bonneterie,jersey,sous-vêtements,chandail,pull,maillot,lainage,laine,tee-shirt,débardeur,deux-pièces,bikini,monokini,pull-over,gilet,paletot,cardigan,sweater
+tricoter|Verbe:tisser,marcher,trotter,trottiner,enjamber,arquer
+trictrac|Nom:jacquet,backgammon,écureuil
+tricycle|Nom:triporteur
+trident|Nom:fourche,bident,foëne,fourchette,fuscine
+trié|Verbe:tamisé,criblé,sassé,bluté,purifié
+triée|Verbe:rangée,alignée,classée,ordonnée,groupée,classifiée,casée,placée,aménagée,arrangée,agencée,organisée
+trier|Verbe:classer,arranger,assigner,attribuer,cataloguer,classifier,diviser,grouper,ordonner,placer,ranger,répartir,répertorier,disposer,aligner,caser,aménager,agencer,organiser,sélectionner,choisir,tamiser,cribler,sasser,bluter,purifier,distinguer,séparer,calibrer,démêler,éliminer,émonder
+trière|Nom:galère,birème,galion,galiote,réale,trirème
+trieur|Nom:crible,batée,calibreur,claie,grille,passoire,sas,tamis,transperce,tamise,sélecteur,sélectionneur
+trieuse|Nom:sélectionneuse,crible
+trifouiller|Verbe:farfouiller,fureter,fourrager,fouiller,tripatouiller,tripoter,bouleverser,manier
+trigle|Nom:grondin
+trigone|Adjectif Nom:triangle,delta,tiers-point
+trigonelle|Nom:fenugrec,mélilot
+trilatéral|Adjectif:triangulaire
+trilatéraux|Adjectif:triangulaires
+trilingue|Adjectif:polyglotte,multilingue,plurilingue,bilingue
+trilles|Nom Verbe:vocalise,entraînement,exercice,virtuosité
+trilobé|Adjectif:tréflé
+trilogie|Nom:triptyque
+trimard|Nom:clochard,mendiant,vagabond
+trimarder|Verbe:trimer,travailler
+trimardeur|Nom:chemineau,vagabond
+trimbalage|Nom:transport
+trimbalement|Nom:transport
+trimbaler|Verbe:balader,errer,baguenauder,lanterner,musarder,vadrouiller,transbahuter,transporter,porter
+trimballage|Nom:transport
+trimballement|Nom:transport
+trimballer|Verbe:transporter
+trimé|Verbe:turbiné,travaillé,écrémer le lait
+trimer|Verbe:galérer,marner,trimarder,travailler,turbiner
+tringle|Nom Verbe:barre,tige,baguette,barreau,levier,axe,épar,traverse,bâton,ferme,broche
+trinité|Nom:triade,trinôme
+trinitrotoluène|Nom:tolite
+trinôme|Nom:trinité
+trinquer|Verbe:boire,avaler,lamper,absorber,laper,déguster,siroter,sabler
+trinquette|Nom:foc,génois
+trio|Nom:orchestre,ensemble,formation,groupe,quatuor,quintette,sextuor,fanfare,harmonie,trois,triade
+triomphal|Adjectif:solennel,éclatant
+triomphalement|Adverbe:solennellement,victorieusement
+triomphalisme|Nom:autosatisfaction,contentement,suffisance,vanité,orgueil
+triomphant|Adjectif Verbe:victorieux,radieux,assuré,content,heureux,gagnant,jubilant
+triomphateur|Adjectif Nom:vainqueur,victorieux,gagnant,dominateur,champion,lauréat
+triomphatrice|Adjectif Nom:gagnante,championne,lauréate,victorieuse
+triomphaux|Adjectif:solennels,éclatants
+triomphe|Nom Verbe:crapette,succès,victoire,gain,bonheur,réussite,patience,sans-faute,perfection,satisfaction,plaisir,joie,contentement,jouissance,euphorie,volupté,aise,prospérité,fortune,performance,prouesse,apothéose,gagne,jubile,conquête,exploit,palmes,lauriers,avantage,avènement,établissement,comble,consécration
+triompher|Verbe:exceller,briller,surclasser,surpasser,gagner,jubiler,vaincre,battre,défaire,abattre,écraser,anéantir,déconfire,dominer
+trionyx|Nom:tortue,caouane,caret,cistude
+tripal|?:abdominal,ventral
+tripang|Nom:holothurie,concombre de mer
+tripatouillage|Nom:tripotage,fricotage,combine,manœuvre,trafic,micmac,manigance,manipulation,escroquerie,malversation
+tripatouillée|?:tripotée,multitude,trempe
+tripatouiller|Verbe:trifouiller,fouiller,farfouiller,fourrager,tripoter,bouleverser,manier
+tripatouilleur|Nom:trafiquant
+tripatouilleuse|?:trafiquante
+tripe|Nom:estomac,bonnet,caillette,feuillet,gésier,jabot,panse,boyau,gras-double,intestin,entrailles,ventre
+tripes|Nom:entrailles,ventres,viscères,intestins,boyaux,viscère,intestin,organe
+tripoli|Nom Verbe:kieselguhr
+triporteur|Nom:tricycle
+tripot|Nom:cabaret,café,estaminet,bar,bistrot,bouchon,taverne,buvette,gargote,boîte,saloon,bouge,guinguette
+tripotage|Nom:agiotage,spéculation,boursicotage,trafic,fricotage,grenouillage,magouille,tripatouillage,combine,manœuvre,micmac,manigance,manipulation,escroquerie,malversation
+tripotée|Nom Verbe:tapée,flopée,paquet,ribambelle,frappée,multitude,trempe,tripatouillée
+tripoter|Verbe:trifouiller,fouiller,farfouiller,fourrager,tripatouiller,bouleverser,manier
+triptyque|Nom:trilogie
+trique|Nom Verbe:bâton,gourdin,matraque,pieu,canne,béquille,piolet,manche,hampe,verge,férule,règle,sceptre,massue,masse,casse-tête,rondin
+triqueballe|Nom:fardier
+trirème|Nom:galère,birème,galion,galiote,réale,trière
+trisaïeuls|?:aïeux,ascendants,ancêtres,grands-parents,bisaïeuls
+trisomie|Nom:mongolisme
+trisomique|Adjectif Nom:mongolien
+trisser|Verbe:barrer,casser,débiner
+triste|Adjectif:affligeant,attristant,navrant,désolant,déplorable,déchirant,poignant,décourageant,désespérant,douloureux,bilieux,soucieux,pessimiste,morose,mélancolique,sombre,acariâtre,coléreux,irascible,blafard,pâle,blanc,incolore,blême,livide,exsangue,terne,hâve,terreux,délavé,chagrin,affligé,attristé,morne,contrit,abattu,amer,peine,déplaisir,affliction
+tristement|Adverbe:amèrement,péniblement,lugubrement,sinistrement,malheureusement
+tristesse|Nom:affliction,chagrin,deuil,déchirement,souffrance,tourment,abattement,désespoir,douleur,amertume,fiel,bile,dégoût,rancœur,écœurement,découragement,mélancolie,dépit,triste,affligé,attristé,morose,morne,mélancolique,contrit,abattu,amer,sombre,peine,déplaisir,cafard,spleen,componction,contrition,repentir,solennité,malheur,ennui,désœuvrement,morosité
+tristounet|Adjectif:triste
+tristounette|?:triste
+triturateur|Nom:broyeur
+trituration|Nom:broiement,broyage,concassage,malaxage,pilage,pulvérisation,émiettement,écrasement,mastication
+trituré|Verbe:broyé,écrasé,moulu,concassé,brisé,croqué,pulvérisé
+triturer|Verbe:broyer,écraser,moudre,concasser,briser,croquer,pulvériser,mâcher,mastiquer,manger,piler,corroyer,égruger,désagréger
+triumvirat|Nom:troïka
+trivalent|Adjectif:triatomique
+trivial|Adjectif:croustilleux,croustillant,cru,égrillard,grivois,leste,poissard,grossier,populacier,rebattu,usé,connu,éculé,ressassé,fatigué,réchauffé,banal,commun,vulgaire,obscène,canaille,courant,effronté,épais,ordinaire
+triviale|Adjectif:croustilleuse,croustillante,crue,égrillarde,grivoise,leste
+trivialement|Adverbe:banalement,communément,vulgairement
+trivialité|Nom:grossièreté,vulgarité,obscénité,grivoiserie,goujaterie,insolence,rusticité,insulte,injure,saleté,ordure,cochonnerie,prosaïsme,monotonie,banalité,bassesse,muflerie,canaillerie,impolitesse
+triviaux|Adjectif:communs,obscènes
+troc|Nom:change,échange,permutation,commission,courtage,spéculation,clearing,compensation,interversion,remplacement,changement
+trochile|Nom:colibri,oiseau-mouche
+troglodyte|Adjectif Nom:mur,muret,murette,muraille,rempart,fortification,cloison,paroi,rudiment,embryon,germe,linéament,commencement,principe
+trogne|Nom:figure
+trognon|Nom:résidu,os
+troïka|Nom:traîneau,luge,schlitte,toboggan,triumvirat
+troïkas|Nom:traîneaux,luges,schlittes,toboggans
+trois|Determinant Nom:trio,triade
+troisième|Adjectif Nom:tierce,autre,étrangère,inconnue,tiers,étranger,inconnu,intermédiaire,arbitre,témoin
+troisièmement|Adverbe:tertio
+trois-mâts|Nom:clipper
+trois-points|Adjectif:franc-maçon
+troll|Nom:lutin
+trolley|Nom:caténaire
+trombe|Nom:bourrasque,grain,orage,risée,rafale,tornade,tempête,tourbillon,cyclone,tourmente,typhon,ouragan,houle,déluge,cataracte,torrent
+trombidion|Nom:acarien,acarus,aoûtat,araignée,demodex,sarcopte,tique,acare,rouget,vendangeon
+trombine|Nom Verbe:tête
+tromblon|Nom:arquebuse,escopette,espingole,fusil
+trombone|Nom:agrafe,attache
+trompant|Verbe:confondant,ahurissant,étonnant,mélangeant,démasquant,surprenant,mystifiant,abusant,bernant,dupant,faisant marcher,leurant,possédant
+trompe|Nom:avertisseur,sonnerie,corne,klaxon,sirène,feinte,fausse,fictive,imaginaire,simulée,ruse,berne,dupe,gaffe,perche,bévue,olifant,cor,trompette,cornet,clairon,bugle
+trompé|Verbe:abusé,violé,exagéré,bafoué,outragé,ridiculisé,berné,humilié,raillé,persiflé,vilipendé,moqué,exploité,cultivé,tenu,joué,eu,refait,recommencé,trahi,dénoncé,livré,divulgué,vendu,révélé,montré
+tromper|Verbe:abuser,violer,exagérer,accroire,bafouer,outrager,ridiculiser,berner,humilier,railler,persifler,vilipender,moquer,blouser,égarer,bluffer,épater,intimider,leurrer,circonvenir,séduire,confondre,mélanger,démasquer,surprendre,dindonner,mystifier,amuser,rouler,embobiner,perdre,enfiler,prendre,passer,entôler,entourlouper,feinter,duper,flouer,escroquer
+tromperie|Nom:attrape,farce,blague,bateau,leurre,malice,piège,ruse,mystification,duperie,attrape-nigaud,baraterie,berne,brimade,tour,bluff,intimidation,esbroufe,épate,battage,vantardise,chantage,surenchère,escalade,charlatanisme,charlatanerie,affabulation,invention,mensonge,forfanterie,escroquerie,filouterie,friponnerie,vol,malversation,prévarication,falsification,altération,déformation,trucage
+trompes|Nom Verbe:fanfare,clique,cuivres,harmonie,orchestre,orphéon
+trompeter|Verbe:claironner,corner,bourdonner,annoncer,colporter
+trompette|Nom Verbe:buccinateur,trompettiste,bugle,clairon,cornet,clique,fanfare,trompe,corne
+trompette-de-la-mort|?:chanterelle,girolle,craterelle,moirage
+trompettiste|Nom:buccinateur,trompette
+trompeur|Adjectif Nom:artificieux,hypocrite,captieux,rusé,emberlificoteur,escroc,entôleur,voleur,fallacieux,insidieux,mensonger,fourbe,perfide,faux,spécieux,illusoire,chimérique,vain,sournois,menteur,blagueur,mystificateur,imposteur,tricheur,fraudeur,falsificateur,filou,faussaire,félon,déloyal
+trompeuse|Adjectif Nom:insidieuse,sournoise,captieuse,fallacieuse,rusée,mystificatrice,imposteuse,tricheuse,fraudeuse,falsificatrice,faussaire,menteuse,fourbe,perfide,félonne,déloyale
+trompeusement|Adverbe:illusoirement,insidieusement,sournoisement,faussement,perfidement
+tronc|Nom:boîte,récipient,contenant,boîtier,coffre,cassette,caisse,emballage,carton,écrin,étui,trousse,nécessaire,souche,racine,tige,descendance,sang,famille,lignée,lignage,maison,dynastie,branche,torse,buste,thorax,bois,tronçon,tirelire,partie,tranche,portion
+troncation|Nom:abrègement,diminution,réduction,siglaison,aphérèse,apocope,syncope,mot-valise
+tronche|Nom:gueule (familier),bouille,groin,face,figure|Nom:visage,figure
+tronçon|Nom:bout,morceau,part,section,segment,élément,division,fraction,fragment,quartier,portion,bouchée,parcelle,tranche,rondelle,darne,tartine,coupe,côte,partie,décide,tronc,bois,torse,tirelire
+tronçonnage|Nom:découpage
+tronçonnement|?:découpage
+tronçonner|Verbe:charcuter,sectionner,découper,morceler,disséquer,opérer,couper,diviser,trancher,débiter,tailler,fractionner,scinder,partager,écourter,scier,fendre,refendre
+trône|Nom Verbe:fauteuil,siège,bergère,canapé,causeuse,cabriolet,berceuse,chaire,royauté,monarchie,couronne,sceptre,banc,chaise,divan,sofa,tabouret,dynastie
+trôner|Verbe:pontifier,poser,parader,pavaner,discourir,dominer
+tronqué|Adjectif Verbe:amputé,coupé,estropié,mutilé
+tronquer|Verbe:amputer,mutiler,couper,enlever,diminuer,censurer,retrancher,amoindrir,réduire,raccourcir,écourter,abréger,rapetisser,rogner,tasser,serrer,atténuer,affaiblir
+trop|Adverbe:exagérément,excessivement,démesurément,outrageusement,surabondamment,follement,éperdument,extrêmement,très,passionnément,immodérément,marre,assez,beaucoup,bien,fort,tout,énormément,parfaitement,généralement,fortement,hautement,infiniment,abusivement
+trophée|Nom:butin
+tropical|Adjectif:créole,colonial,insulaire,béké,mulâtre,métis,exotique,étranger,lointain,torride,brûlant,cuisant,étouffant,saharien,desséchant,chaud
+tropicaux|Adjectif:caniculaires,torrides
+trop-perçu|Nom:excès,superflu
+trop-plein|Nom:excédent,surabondance,excès
+troquer|Verbe:brocanter,acheter,brader,chiner,échanger,marchander,vendre,revendre,changer,modifier,convertir,remplacer,bouleverser,transformer,réformer,renouveler,rénover,métamorphoser,substituer,déranger,commercer,permuter,intervertir
+troquet|Nom:bistrot,bar
+trot|Nom:allure,démarche,rythme
+trotte|Nom Verbe:remorquée,tractée,traînée,halée,attirée,amenée,trottine,marche
+trotter|Nom Verbe:courir,galoper,filer,bondir,décamper,détaler,poursuivre,pourchasser,marcher,cheminer,avancer,trottiner,clopiner,errer,flâner,vagabonder,précéder,suivre,défiler,venir,passer,tricoter,enjamber,arquer
+trottin|Nom:cousette,couturière,arpette
+trottine|Verbe:trotte,remorquée,tractée,traînée,halée,attirée,amenée,marche
+trottiner|Verbe:jogger,chaussure,marcher,cheminer,avancer,trotter,clopiner,errer,flâner,vagabonder,précéder,suivre,défiler,venir,passer,tricoter,enjamber,arquer
+trottinette|Nom:patinette
+trottoir|Nom:accotement,bord,bordure,côté,bas-côté,quai,débarcadère,bitume,asphalte,pavé
+trou|Nom:bled,brousse,patelin,bonde,bouchon,tampon,bondon,ouverture,excavation,antre,aven,caverne,cavité,concavité,vide,fente,évidement,puits,souterrain,fosse,grotte,ornière,fondrière,oubli,absence,lacune,amnésie,inadvertance,inattention,distraction,étourderie,négligence,amnistie,pardon,pore,orifice,interstice,fissure,tranchée,fossé
+trouant|Verbe:perçant,pénétrant,décelant,réussissant
+troubadour|Adjectif Nom:chanteur,chantre,chansonnier,choriste,ténor,basse,aède,barde,ménestrel,trouvère,jongleur,bateleur,saltimbanque,acrobate,escamoteur,poète,rhapsode,versificateur,auteur,félibre
+troublant|Adjectif Verbe:émouvant,touchant,attendrissant,impressionnant,bouleversant,poignant,saisissant,pathétique,éloquent,navrant,attachant,déchirant,frappant,excitant,alléchant,provocant,appétissant,émoustillant,aguichant,piquant,agaçant,engageant,exaltant,entraînant,attrayant,confondant,déroutant,étonnant,étourdissant,incroyable,inimaginable,renversant,surprenant,perturbant,dérangeant,ahurissant,retournant,suggestif,allusif,charmeur
+trouble|Adjectif Nom Verbe:anarchique,désordonné,confus,bouderie,brouille,dépit,désaccord,différend,discorde,dispute,fâcherie,humeur,malentendu,moue,querelle,brouillage,perturbation,confusion,désordre,parasite,bruit,brouillerie,mésentente,désunion,contestation,dissension,chaos,bouleversement,tohu-bohu,cataclysme,incohérence,fatras,mêlée,cohue,erreur,disfonctionnement,dysfonctionnement,difficulté,affection,effroi
+troublé|Adjectif Verbe:embarrassé,confus,penaud,indécis,inquiet,gêné,désorienté,interdit,honteux,perplexe,emprunté,contraint,empoté,embrumé,assombri,éclipsé,enténébré,ému,affecté,alarmé,agité,touché,remué,retourné,émotionné,ébranlé,consterné,bouleversé,attristé,apitoyé,hagard,ahuri,absent,délirant,dément,effaré,égaré,halluciné,saisi,hébété
+troublée|Adjectif Verbe:houleuse,agitée,orageuse,inquiète,anxieuse,soucieuse,tourmentée,chagrinée,embarrassée,perplexe,insatisfaite,impatiente
+trouble-fête|Nom:éteignoir,importun,chagrin,rabat-joie
+troubler|Verbe:affliger,attrister,accabler,affecter,atterrer,désoler,décourager,chagriner,déchirer,navrer,bafouiller,bredouiller,ânonner,bégayer,barboter,baragouiner,cafouiller,marmonner,compliquer,obscurcir,embrouiller,alambiquer,entortiller,emmêler,aggraver,embarrasser,embroussailler,détraquer,déranger,casser,dérégler,détériorer,démonter,disloquer,pervertir,brouiller,embrumer,assombrir,éclipser,enténébrer
+troubles|Adjectif Nom Verbe:émeute,insurrection,révolte,agitation,tumulte,sédition,mutinerie
+troué|Adjectif Verbe:perforé,percé,transpercé,poinçonné
+trouée|Adjectif Nom Verbe:brèche,clairière,éclaircie,embellie,accalmie,percée,ouverture,déchirure,passage,chemin,transpercée,décelée,réussie,ravin,abîme,ravine,val,vallée,vallon,entaille,calanque,cavité,sillon,crevasse,combe,poinçonnée,tunnel,souterrain,galerie,corridor
+trouer|Verbe:creuser,excaver,approfondir,miner,vider,fouiller,forer,tarauder,évider,curer,défoncer,chercher,cribler,transpercer,tamiser,percer,déceler,réussir
+troufion|Nom:bidasse,fantassin,soldat,griveton
+trouillard|Adjectif Nom:paniquard,lâche,pétochard,froussard,peureux
+trouille|Nom Verbe:pétoche,frousse,peur,crainte
+troupe|Nom:bataillon,compagnie,escouade,régiment,cohorte,brigade,équipe,formation,groupe,peloton,quart,commando,escadron,garnison,horde,peuplade,légion,multitude,meute,ramassis,phalange,parti,groupement,section,armée,attroupement,troupeau,cheptel,harde,troupeaux,meutes,hardes,unité,unanimité
+troupeau|Nom:bétail,cheptel,bestiaux,bêtes,animaux,élevage,racaille,populace,plèbe,peuple,roturier,fripouille,lie,meute,tourbe,vulgaire,vermine,harde,troupe
+troupeaux|Nom:cheptel,meutes,hardes,troupe
+troupier|Adjectif:soldat,militaire,recrue,conscrit,combattant,guerrier,engagé,volontaire,vétéran,bleu
+trousse|Nom Verbe:boîte,récipient,contenant,boîtier,coffre,cassette,caisse,emballage,carton,écrin,étui,nécessaire,tronc,plumier,poche,botte,accélère
+troussé|Verbe:relevé,redressé,retroussé,soulevé,accéléré
+trousseau|Nom:layette,bonneterie,linge,dessous,lingerie,chemiserie,clés,dot
+trousseaux|Nom:clés,dots
+trousse-galant|Nom:choléra
+troussequin|Nom:arçon,arcure
+trousser|Verbe:relever,guérir,dépendre,remplacer,lever,assaisonner,refaire,hausser,rétablir,retrousser,remonter,soulever,écarter,accélérer
+trouvaient|Verbe:étaient,existaient,subsistaient,vivaient,incarnaient,rencontraient,présentaient,voyaient,accomplissaient,réalisaient
+trouvaille|Nom:invention,création,découverte,imagination,nouveauté,fiction
+trouvait|Verbe:était,existait,subsistait,vivait,incarnait,rencontrait,présentait,voyait,accomplissait,réalisait
+trouvant|Verbe:étant,existant,subsistant,vivant,incarnant,rencontrant,présentant,voyant,accomplissant,réalisant
+trouver|Verbe:détecter,déceler,découvrir,percevoir,révéler,dévoiler,dépister,deviner,pénétrer,repérer,localiser,imaginer,augurer,prévoir,prédire,présager,prophétiser,entrevoir,discerner,pressentir,sentir,soupçonner,innover,inventer,changer,remarquer,voir,distinguer,observer,constater,aviser,relever,apercevoir,regarder,avertir,noter,résoudre,dénouer,solutionner,résorber
+trouvère|Nom:chanteur,chantre,chansonnier,choriste,ténor,basse,aède,barde,ménestrel,troubadour,poète,rhapsode,versificateur,auteur,félibre,jongleur
+trouves|Verbe:es,existes,subsistes,vis,incarnes,rencontres,présentes,vois,accomplis,réalises
+trouveur|Nom:découvreur,inventeur
+trouviez|Verbe:étiez,existiez,subsistiez,viviez,incarniez,rencontriez,présentiez,voyiez,accomplissiez,réalisiez
+trouvions|Verbe:étions,existions,subsistions,vivions,incarnions,rencontrions,présentions,voyions,accomplissions,réalisions
+truand|Adjectif:malfaiteur,criminel,gangster,assassin,scélérat,bandit,brigand,voleur,malfrat,rossard,rosse,cancre,coquin,clochard,mendiant,vagabond,chemineau
+truander|Verbe:voler,escroquer,tromper,trafiquer
+truanderie|Nom:milieu
+truble|Nom:crevettier,haveneau,caudrette,épuisette
+trublion|Nom:agitateur,excitateur,contestataire,provocateur,mutin,insurgé,émeutier,factieux,séditieux,comploteur,rebelle,révolté,perturbateur
+truc|Nom:bidule,chose,tour,truquage,tromperie,zinzin
+trucage|Nom:bidonnage,bluff,falsification,altération,déformation,dénaturation,tromperie,truquage
+truchement|Nom:entremise,intercession,intermédiaire,arbitrage,médiation,moyen,canal,voie,médiateur,entremetteur,négociateur,commissionnaire,mandataire,représentant,courtier,interprète,exécutant,traduit,liaison,lien,relation,jonction,alliance,association,attache,dépendance,union,affinité,enchaînement,continuité,porte-parole,organe,voix
+trucider|Verbe:assassiner,tuer,zigouiller,liquider
+trucmuche|Nom:machin,untel
+truculence|Nom:pitrerie,drôlerie,pittoresque
+truculent|Adjectif Verbe:rabelaisien,gaulois,picaresque,pittoresque,comique,original,hardi,excessif,cru,déconcertant,singulier
+truelle|Nom Verbe:pelle,spatule
+truffe|Nom:museau,groin,visage,minois,nez,naseaux,mufle
+truffé|Adjectif Verbe:bourré,plein,empli,farci,rempli
+truffer|Verbe:emplir,remplir,garnir,combler,bourrer,saturer,encombrer,tasser,farcir,fourrer,entrelarder,boucher,gaver
+truie|Nom:cochonne,porc,cochon,verrat,goret,porcelet,pourceau,cochonnet
+truisme|Nom:banalité,cliché,évidence,poncif,platitude,stéréotype,médiocrité,insignifiance,vulgarité,facilité,vérité,certitude,réalité,lapalissade,authenticité,axiome,clarté,généralité,lieu commun,véracité,exactitude,justesse,dogme,principe
+truité|Adjectif Verbe:tâché,marqueté,tacheté,tavelé,ocellé,moucheté
+truiticulture|Nom:salmoniculture
+trumeau|Nom:jarret
+trumeaux|Nom:jarrets
+truquage|Nom:prestidigitation,illusion,passe-passe,escamotage,magie,trucage,truc,tromperie
+truqué|Verbe:artificiel,simulé,fabriqué,feint,factice,faux,imité,contrefait,inventé,affecté,littéraire,contraint,altéré,falsifié,maquillé,trafiqué
+truquer|Verbe:bidouiller,arranger,trafiquer,falsifier,altérer,fausser,maquiller,dénaturer,travestir,défigurer,corrompre,déformer,farder,fabriquer,contrefaire,pervertir,grimer,déguiser,tricher,camoufler,frauder,dissimuler,tromper,abuser,berner,baratiner,mystifier,duper,leurrer,filouter,attraper,enjôler,jouer,déjouer,égarer
+truqueur|Nom:prestidigitateur,illusionniste,manipulateur,escamoteur,magicien,tricheur,truquiste
+truqueuse|Nom:tricheuse
+truquiste|Nom:truqueur,tricheur
+trust|Nom:accumulation,entassement,amoncellement,amas,tas,empilement,cumul,consortium,cartel,holding,société,association,compagnie,pool,humanité,ordre,civilisation,monopole,omnium
+truster|Verbe:monopoliser,accaparer,rafler,emporter,acheter,gagner,prendre,enlever,accumuler
+trusteur|Nom:accapareur
+tsar|Nom:empereur,souverain,monarque,chef,kaiser,mikado,autocrate,césar
+tsarine|Nom:impératrice
+tsigane|Adjectif:bohémien,rom,romanichel,nomade,gitan,zingaro,manouche,bohémienne,romanichelle,gitane,ambulant,errant,vagabond,voyageur,bédouin,targui,globe-trotter,tzigane
+tsunami|Nom:lame de fond,raz de marée
+tu|Pronom Verbe:toi,toi-même,vous,vous-même
+tuage|Nom:abattage
+tuant|Adjectif Verbe:assommant,embêtant,casse-pieds,fatigant,ennuyeux,fastidieux,accablant,désagréable,cognant,abasourdissant,crevant,désopilant,épuisant,éreintant,exténuant,harassant,vannant,abrutissant,lassant,déprimant,énervant,usant,abîmant,consommant,agissant
+tub|Nom:cuvette,bock,bassinet,bidet,lavabo,siège,bassin
+tubage|Nom:intubation,trachéotomie
+tubaire|Adjectif:extra-utérin,ectopique
+tubard|Adjectif Nom:tuberculeux,phtisique,poitrinaire
+tubarde|?:tuberculeuse,phtisique,poitrinaire
+tube|Nom Verbe:chanson,air,romance,couplet,complainte,litanie,aubade,ritournelle,rengaine,refrain,comptine,ballade,chenal,canal,passe,détroit,tuyau,aqueduc,goulet,fossé,rigole,conduit,canalisation,boyau,conduite,gouttière,écoulement,chéneau,buse,égout,passage,tranchée,collecteur,pipe-line,oléoduc,cylindre,meule,rouleau,haut-de-forme,claque
+tube à essai|?:éprouvette,échantillon
+tubercule|Nom:tubérosité,apophyse
+tuberculeuse|Adjectif Nom:phtisique,poitrinaire,tubarde
+tuberculeux|Adjectif Nom:phtisique,poitrinaire,étique,tubard
+tuberculose|Nom:bacillose,phtisie,étisie,consomption,coxalgie
+tubérosité|Nom:apophyse,tubercule,tumeur,tuméfaction,enflure,excroissance,ampoule,loupe,kyste,abcès,furoncle,orgelet,fibrome,cancer
+tubes|Nom Verbe:tuyaux,canalisations,tubulures,tuyauteries
+tubipore|Nom:orgue de mer
+tubulaire|Adjectif:cylindrique,tubuleux,tubulé,tubuliflore,tubuleuse
+tubulé|Adjectif:tubuliflore,tubulaire
+tubuleuse|Adjectif:tubulaire,cylindrique
+tubuleux|Adjectif:tubulaire,cylindrique
+tubuliflore|Adjectif:tubulé,tubulaire
+tubulure|Nom:tube
+tubulures|Nom:tuyaux,canalisations,tubes,tuyauteries
+tudesque|Adjectif:germanique,allemand
+tué|Adjectif Nom Verbe:assassiné,massacré,accablé,fusillé,exécuté,trépassé,mort,décédé,disparu,défunt,feu,passé,victime,martyr,souffre-douleur,blessé
+tuée|Adjectif Nom Verbe:morte,décédée,défunte,disparue,passée,trépassée,inanimée,feue
+tue-loup|Nom:aconit
+tue-mouche|Adjectif Nom:fausse oronge,insecticide
+tuer|Verbe:abattre,abaisser,anéantir,assommer,démolir,décourager,renverser,raser,terrasser,assassiner,égorger,saigner,immoler,sacrifier,étriper,éventrer,vider,exécuter,faire,exterminer,détruire,massacrer,éteindre,fusiller,lapider,attaquer,liquider,vendre,lyncher,pendre,esquinter,abîmer,saccager,bousiller,noyer,submerger,inonder,engloutir,immerger,asphyxier
+tuerie|Nom:abattage,coupe,dynamisme,abattoir,assommoir,équarrissoir,égorgement,massacre,carnage,hécatombe,extermination,génocide,holocauste,boucherie,décimation,ravage
+tueur|Adjectif Nom:assassin,meurtrier,homicide,criminel,égorgeur,éventreur,parricide,infanticide,fratricide,régicide,écorcheur,fusilleur,exécuteur,sicaire
+tueuse|Adjectif Nom:meurtrière,assassin
+tuile|Nom Verbe:mésaventure,accident,catastrophe,malchance,aléa,incident
+tuile faîtière|?:enfaîteau,faîtière
+tuiles faîtières|?:enfaîteaux,faîtières
+tulle|Nom:gaze,voile,mousseline,velum
+tuméfaction|Nom:enflure,grosseur,gonflement,œdème,dilatation,tumeur,bosse,boursouflure,bouffissure,ballonnement,bombement,grossissement,intumescence,fluxion,distension,météorisme,turgescence,inflammation,phlébite,tumescence,lésion,excroissance,tubérosité,ampoule,loupe,kyste,abcès,furoncle,orgelet,fibrome,cancer
+tuméfier|Verbe:gonfler
+tumescence|Nom:tuméfaction,gonflement,enflure,turgescence,lésion,tumeur
+tumescent|Adjectif:turgescent,érectile,gonflé,turgide,boursouflé
+tumeur|Nom:adénome,bosse,gibbosité,cyphoscoliose,cyphose,protubérance,saillie,enflure,ecchymose,proéminence,convexité,renflement,colline,bosselure,boursouflure,ballonnement,bouffissure,boursouflement,bubon,bulle,cloque,gonflement,grosseur,œdème,turgescence,chancre,lésion,ulcération,bouton,abcès,dilatation,tuméfaction,épithélioma,cancer,excroissance,fibrome,kyste,loupe,lentille,gemme
+tumulaire|Adjectif:tombal
+tumulte|Nom:chahut,bruit,désordre,tapage,vacarme,tohu-bohu,clameur,cris,tollé,hurlement,émeute,insurrection,troubles,révolte,agitation,sédition,mutinerie,remue-ménage,animation,branle-bas,effervescence,tourmente,tourbillon,turbulence,va-et-vient,confusion,pagaille,tintamarre,fracas,cacophonie,éclat,esclandre,scandale
+tumultueuse|Adjectif:orageuse,houleuse,violente,tempétueuse,agitée,bruyante,désordonnée,trépidante,bouillonnante
+tumultueusement|Adverbe:en désordre,bruyamment,orageusement
+tumultueux|Adjectif:bruyant,assourdissant,criard,hurleur,rugissant,sonore,tapageur,tonitruant,turbulent,mouvementé,accidenté,agité,animé,orageux,houleux,trouble,tempétueux
+tumulus|Nom:tertre,butte,éminence,hauteur,colline,monticule,tombelle,cairn
+tuner|Nom:récepteur,radio,syntoniseur
+tunique|Nom:boubou,chasuble,cotte,chemise,armure,haubert,membrane,peau,muqueuse,pellicule,enveloppe,opercule,redingote,habit,jaquette,manteau,lévite,dolman,veste,kimono,chiton,laticlave
+tunnel|Nom:souterrain,galerie,grotte,excavation,caverne,cave,terrier,catacombe,crypte,passage,trouée,corridor
+tunnelier|Nom:excavateur,bouteur,pelle,pelleteuse,excavatrice,foreuse
+turban|Nom:bandeau,serre-tête,diadème,coiffure,chapeau,couvre-chef,bonnet,capuche,casque,casquette,cornette,foulard,képi,chèche
+turbans|Nom:bandeaux,serre-têtes,diadèmes
+turbellarié|?:planaire
+turbide|Adjectif:troublé,agité
+turbidimétrie|?:néphélométrie
+turbin|Nom:travail
+turbine|Nom Verbe:réacteur,propulseur,turbomoteur
+turbiné|Adjectif Verbe:travaillé,trimé,écrémer le lait
+turbiner|Verbe:bûcher,gratter,bosser,appentis,cave,resserre,travailler,trimer
+turbith|Nom:ipomée
+turbo|Adjectif Nom:turbocompresseur,turbocompressé
+turbocompressé|?:turbo,turbocompresseur
+turbocompresseur|Nom:turbo,turbocompressé
+turbomoteur|Nom:turbine
+turbotière|Nom:poissonnière,mareyeuse
+turbulence|Nom:remue-ménage,agitation,animation,branle-bas,effervescence,tohu-bohu,tourmente,tourbillon,tumulte,va-et-vient,confusion,pagaille,désordre,tapage
+turbulent|Adjectif:bruyant,assourdissant,criard,hurleur,rugissant,sonore,tapageur,tonitruant,tumultueux,dissipé,indocile,distrait,agité,pétulant,exubérant,fougueux,ardent,impétueux,vif,chaleureux,remuant,emporté,chahuteur,animé,excité,instable,mobile,nerveux,sautillant,trépignant,actif,déchaîné,frétillant,rapide,braillard,impatient
+turbulente|Adjectif:tapageuse,bruyante,agitée,braillarde,sonore,tonitruante,rugissante
+turc|Adjectif Nom:ottoman
+turfiste|Nom:pèlerinage,pèlerine,pelisse,pelle,pellet,pelletée,pelleterie,pelleteuse,pelletier,pellicule
+turgescence|Nom:boursouflure,ballonnement,bouffissure,boursouflement,bubon,bulle,cloque,enflure,gonflement,grosseur,œdème,tumeur,congestion,apoplexie,hyperémie,fluxion,tension,dilatation,augmentation,distension,élargissement,érection,expansion,extension,bombement,grossissement,intumescence,météorisme,tuméfaction,tumescence,lésion
+turgescent|Adjectif:proéminent,saillant,arrondi,renflé,tumescent,érectile,gonflé,turgide,boursouflé
+turgide|Adjectif:boursouflé,gonflé,turgescent,tumescent
+turion|Nom:bourgeon,bouton,chaton,œil,bulbe,pousse,rejet,stolon,écusson,bouture
+turlupiner|Verbe:tourmenter
+turlurette|Nom:biniou,cornemuse,musette,pibrock
+turlutaine|Nom:ritournelle
+turne|Nom:taudis,bouge,masure,réduit,galetas,cambuse,chambre
+turnep|Nom:navet,chou-rave,rutabaga
+turnover|?:turn-over,renouvellement,rotation
+turn-over|?:turnover,renouvellement,rotation
+turpide|Adjectif:honteux,abject
+turpitude|Nom:abjection,bassesse,vilenie,avilissement,honte,déshonneur,ignominie,infamie,déchéance,souillure
+tussor|Nom:shantung
+tutélaire|Adjectif:paternel,protecteur
+tutelle|Nom:auspice,égide,patronage,influence,direction,férule,protection,faveur,curatelle,garde,autorité,administration,contrôle,dépendance,surveillance,contrainte
+tuteur|Nom:curateur,échalas,pieu,piquet,parrain,témoin,perche,gaule,gaffe,croc,bâton,rame,juche,représentant
+tuteurer|Verbe:soutenir,protéger
+tutorat|?:aide,renfort,soutien
+tutrice|Nom:administratrice,liquidatrice,curatrice,gérante,gestionnaire,représentante,garante,responsable,marraine
+tuyau|Nom:boyau,intestin,chenal,canal,passe,détroit,tube,aqueduc,goulet,fossé,rigole,conduit,canalisation,conduite,gouttière,écoulement,chéneau,buse,égout,passage,tranchée,collecteur,pipe-line,oléoduc,canule,haut-de-forme
+tuyautage|Nom:tube
+tuyauter|Verbe:renseigner,informer
+tuyauterie|Nom:tube
+tuyauteries|Nom:tuyaux,canalisations,tubes,tubulures
+tuyauteur|Nom:informateur
+tuyaux|Nom:boyaux,intestins,canalisations,tubes,tubulures,tuyauteries
+tweeter|Nom:haut-parleur,baffle,enceinte,woofer
+tylenchus|Nom:anguillule
+tympan|Nom:fronton,pignon
+tympaniser|Verbe:critiquer,ridiculiser,bafouer
+tympanisme|Nom:gonflement,météorisme
+tympanon|Nom:cymbalum
+typage|?:layout,catégorisation,classification,typologie
+type|Adjectif Nom Verbe:acabit,calibre,espèce,genre,sorte,trempe,archétype,prototype,essence,modèle,original,principe,étalon,exemple,parangon,bonhomme,aimable,altruiste,bon,bonasse,brave,débonnaire,serviable,homme,gars,groupe,catégorie,variété,race,nature,gabarit,tonnage,dimension,volume,forme,gonze,individu,zigue,idéal,rêvé
+typé|Adjectif Verbe:marqué,caractéristique,typique,représentatif
+typer|Verbe:marquer,imprimer
+types|Adjectif Nom Verbe:bonshommes,hommes
+typha|Nom:roseau,massette,phragmite
+typhomycine|Nom:chloramphénicol
+typhon|Nom:bourrasque,grain,orage,risée,rafale,tornade,tempête,trombe,tourbillon,cyclone,tourmente,ouragan,houle
+typicité|?:exemplarité,représentativité
+typique|Adjectif Nom:allégorique,symbolique,parabolique,allusif,fictif,fabuleux,métaphorique,mythique,emblématique,exemplaire,bon,édifiant,parfait,représentatif,copie,échantillon,archétype,modèle,prototype,spécimen,épreuve,pittoresque,original,folklorique,originalité,caractère,style,coloris,significatif,spécifique,caractéristique,clair,éloquent,expressif,incontestable,marquant,notoire,révélateur,signifiant,distinct
+typiquement|Adverbe:spécifiquement,précisément
+typo|Nom:typographe,composeur
+typochromie|Nom:chromotypographie
+typographe|Nom:typo,composeur,imprimeur,prote
+typographie|Nom Verbe:imprimerie,xylographie,lithographie,phototypie,offset,impression,clichage,linotypie,tirage,composition,reproduction
+typologie|Nom:layout,catégorisation,classification,typage
+tyran|Nom:dictateur,autocrate,despote,oppresseur,autoritaire,dominateur,despotique,tyranneau
+tyranneau|Nom:tyran
+tyranneaux|Nom:autocrates,despotes,dictateurs,dominateurs,oppresseurs
+tyrannie|Nom:absolutisme,autoritarisme,autocratie,césarisme,dictature,hégémonie,cruauté,férocité,barbarie,inhumanité,sauvagerie,atrocité,dureté,brutalité,sadisme,bestialité,monstruosité,despotisme,totalitarisme
+tyrannique|Adjectif:absolutiste,autoritaire,autocrate,dictatorial,hégémonique,despotique,impérieux,dominateur,intransigeant,hautain,cassant,impératif,absolu,autocratique,totalitaire,exigeant,difficile,pointilleux,minutieux,insatiable,sévère,dur,intraitable,intéressé,vorace,impérieuse,dictatoriale,cassante,dominatrice,tranchante,magistrale,irrésistible,impérative,pressante,indispensable,primordiale,urgente,inévitable,tranchant,magistral
+tyranniquement|Adverbe:arbitrairement,autoritairement,despotiquement
+tyranniques|Adjectif:dictatoriaux,autocratiques,despotiques
+tyranniser|Verbe:asservir,assujettir,dominer,soumettre,subjuguer,enchaîner,opprimer,dompter,conquérir,exploiter
+tzigane|Adjectif Nom:manouche,bohémien,romanichel,gitan,nomade,tsigane

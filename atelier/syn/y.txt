@@ -1,0 +1,15 @@
+yacht|Nom:voilier,bateau
+yachting|Nom:régate,course,voile,plaisance
+yachtman|Nom:plaisancier
+yachtmen|Nom:plaisanciers
+yack|Nom:buffle,bœuf,karbau
+yatagan|Nom:cimeterre,sabre,épée,kriss,lame,fleuret,glaive,rapière
+y compris|?:inclusivement
+yearling|Nom:poulain,pur-sang
+yeuse|Nom:chêne,rouvre,chêne vert
+yeux|Nom:mirettes,vue
+yiddish|Adjectif Nom:judéo-allemand
+yogi|Nom:ascète,anachorète,stylite,cénobite,ermite,fakir,flagellant,gymnosophiste,derviche,mage,contemplatif,sage
+youpi|?:hourra,bravo,vivat
+yourte|Nom:tente
+ypréau|Nom:peuplier,tremble,grisard,liard

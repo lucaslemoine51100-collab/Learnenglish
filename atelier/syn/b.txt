@@ -1,0 +1,2015 @@
+baba|Adjectif Nom:savarin,gâteau
+baba cool|?:beatnik,hippie,anticonformiste
+babélisme|Nom:charabia,galimatias
+babeurre|Nom:petit-lait,lactosérum
+babeurres|?:petits-laits,lactosérums
+babil|Nom:babillage,ramage,chant,gazouillement,gazouillis,pépiement
+babillage|Nom:babil,gazouillis,bavardage,ramage,caquetage,caquet,murmure,babillement,gazouillement,bruissement,chuchotement,pépiement
+babillard|Adjectif Nom:bavard
+babillarde|Adjectif Nom:bafouille,lettre,poulet,jaseuse,bavarde,médisante
+babillement|Nom:babillage,babil,caquetage
+babiller|Verbe:bavarder,causer,parler,jaser,confabuler,papoter,discourir,jacasser,cancaner,déblatérer,gazouiller,chanter
+babine|Nom:lèvre,lippe,bouche,commissure
+babines|Nom:badigoinces,lèvres
+babiole|Nom:amusette,jouet,gadget,broutille,frivolité,futilité,vétille,affiquet,bagatelle,bibelot,breloque,fanfreluche,brimborion,baliverne,amourette,figurine,statuette,saxe,biscuit,chinoiserie,bricole,décore,colifichet,fantaisie,colin-tampon,rien,falbala,volant,inconstance,hochet,jeu,joujou,pretintaille,inanité,vanité,vide,insignifiance,nullité,enfantillage,puérilité
+babioles|Nom:joujoux,jeux,jouets
+bâbord|Nom:gauche
+babouche|Nom:chaussure,mule,pantoufle,savate,chausson,espadrille,charentaise
+babouin|Nom:cynocéphale,papion,drill,hamadryas,mandrill
+baby|Adjectif Nom:bébé,enfant,nourrisson,nouveau-né,poupon,petit
+baby-foot|Nom:football de table
+babylonien|Adjectif:gigantesque,pharaonique
+baby-sitter|Nom:gardienne
+baby-sitting|?:lanière
+bac|Nom:auge,mangeoire,abreuvoir,bassin,trémie,récipient,embarcation,baccalauréat,diplôme,parchemin,bachot,baquet,barque,bateau,toue,traille,barge,canot,birème,voilier,barcasse,bélandre,chaland,pirogue,cuve,bassine,cuvier,cuveau,cuvette,pétrin,baignoire,ferry-boat,car-ferry,transbordeur,traversier,navette,balancement
+baccalauréat|Nom:bac,récipient,embarcation,diplôme,parchemin,bachot,titre,grade,brevet,certificat,attestation,récompense,médaille,prix,licence,doctorat
+baccara|Nom:chemin de fer
+bacchanale|Nom:orgie,débauche,dionysiaque,dionysies,enthousiasmant,féerique,priapée
+bacchanales|Nom:dionysies
+bacchante|Nom:prêtresse,ménade,moustache,thyade
+bâchage|Nom:couverture
+bâche|Nom Verbe:banne,capote,couverture,prélart,toile,manne,toiture,toit,couvercle,plaid,édredon,housse,caparaçon,protection
+bâché|Verbe:couvert,recouvert,abrité,défendu,garanti,préservé,sauvegardé,vêtu,abri,ombrage,protection,protégé,caparaçonné,revêtu,enveloppé,caché
+bâcher|Verbe:couvrir,recouvrir,fermer,abriter,protéger,barder,blinder,enduire,caparaçonner,vêtir,revêtir,envelopper
+bachot|Nom:baccalauréat,diplôme,parchemin,bac
+bacillaire|Adjectif Nom:bactérien,microbien,parasite,bactérienne,microbienne
+bacille|Nom:microbe,ferment,levain,levure,moisissure,enzyme,micro-organisme,germe,virus,bactérie,avorton,vibrion
+bacillose|Nom:tuberculose,phtisie,coxalgie
+backgammon|?:jaquet,jacquet,écureuil,trictrac
+background|?:arrière-plan,contexte
+bâclage|Nom:sabotage,gâchage
+bâclé|Verbe:bousillé,gâché,abîmé,amoché,détérioré,hâtif,prématuré,précoce,pressé
+bâclée|Verbe:hâtive,prématurée,précoce,pressée
+bâclent|Verbe:expédient,moyen,ressource,échappatoire,accommodement,intrigue,envoient
+bâcler|Verbe:gâcher,saboter,expédier,liquider,bousiller,abîmer,amocher,détériorer,envoyer,gaspiller,gâter,perdre,galvauder,rater,barbouiller
+bâcleur|?:saboteur
+bacon|Nom:lard fumé,lard,lardon,couenne,graillon,crépine,panne
+bactéricide|Adjectif Nom:antibiotique,anti-inflammatoire,bactériostatique
+bactérie|Nom:microbe,micro-organisme,germe,virus,bacille,avorton,vibrion
+bactérien|Adjectif:bacillaire,microbien,parasite,infectieux,viral
+bactérienne|Adjectif:bacillaire,microbienne,parasite,infectieuse,virale
+bactériostatique|Adjectif:antibiotique,anti-inflammatoire,bactéricide
+badaboum|Interjection:patatras,boum,patapouf
+badaud|Adjectif Nom:flâneur,spectateur,gobe-mouche,oisif,curieux,promeneur,passant,piéton,touriste
+badauder|Verbe:flâner
+badauderie|Nom:flânerie
+bader|?:regarder,reluquer
+baderne|Nom:tresse,cordage
+badge|Nom Verbe:insigne,épinglette
+badigeon|Nom:enduit,peinture,apprêt
+badigeonnage|Nom:barbouillage,enduit
+badigeonné|Verbe:barbouillé,maculé,sali,noirci,peinturé,souillé,taché
+badigeonner|Verbe:enduire,peindre,barbouiller,maculer,salir,noircir,peinturer,souiller,tacher,recouvrir,oindre,étendre,plaquer,appliquer,couvrir,étaler,mastiquer,frotter,revêtir
+badigeonneur|Nom:barbouilleur,gribouilleur,griffonneur
+badigoinces|Nom:babines,lèvres
+badin|Adjectif Nom:espiègle,gai,léger,mutin,enjoué,folâtre,divertissant,aimable,détaché,folichon,drôle,réjouissant,content,allègre,réjoui,rieur,ravi,rayonnant,radieux,joyeux,jovial,riant,guilleret,content
+badinage|Nom:agacerie,provocation,coquetterie,minauderie,amourette,aventure,flirt,bluette,caprice,passade,tocade,fantaisie,liaison,fleurette,amusement,batifolage,bagatelle,marivaudage,jeu,divertissement,délassement,ludisme,plaisir,manège,plaisanterie,sport,match,interprétation,polissonnerie,espièglerie,puérilité,bouffonnerie,libertinage,gauloiserie,galanterie,paillardise
+badinages|Nom:jeux,amusements,divertissements,délassements,plaisirs,manèges,plaisanteries,sports,matchs,interprétations
+badine|Adjectif Nom Verbe:canne,cravache,baguette,verge,bâton,houssine,jonc,stick
+badiner|Verbe:jouer,plaisanter,batifoler,rigoler,folâtrer,marivauder,taquiner,courtiser,flatter,louanger,flagorner,aduler,esclaffer,pouffer,sourire,glousser,papillonner,flirter,minauder,roucouler,polissonner,faire des bêtises
+badinerie|Nom:blague,enfantillage,plaisanterie,amusement,folâtrerie
+badminton|Nom:volant
+baffe|Nom Verbe:gifle
+baffle|Nom:écran,haut-parleur,enceinte,tweeter,woofer
+bafoué|Verbe:outragé,ridiculisé,trompé,berné,humilié,raillé,persiflé,vilipendé,moqué,brocardé,honni,injurié
+bafouer|Verbe:outrager,ridiculiser,tromper,berner,humilier,railler,persifler,vilipender,moquer,conspuer,huer,manifester,honnir,siffler,plaisanter,blaguer,dédaigner,duper,mépriser,se foutre de,narguer,défier,provoquer,dauber,ironiser,brocarder,caricaturer,tympaniser,critiquer,injurier
+bafouillage|Nom:bégaiement,bredouillement,marmonnement,balbutiement,ânonnement
+bafouillant|Verbe:bégayant,bredouillant
+bafouille|Nom Verbe:lettre,poulet,babillarde
+bafouiller|Verbe:ânonner,épeler,bredouiller,balbutier,bégayer,troubler,barboter,baragouiner,cafouiller,marmonner,marmotter,murmurer,embrouiller
+bafouilleur|Adjectif Nom:bredouilleur,cafouilleur,baragouineur,bègue,bégayeur
+bafouilleuse|Adjectif Nom:bredouilleuse,cafouilleuse,baragouineuse
+bafouillis|?:bredouillement,baragouin,cafouillis
+bâfrer|Verbe:bouffer,avaler,manger,engloutir,dévorer,ballonner,boulotter
+bâfreur|Nom:glouton,goinfre,goulu,bouffeur,ogre,ripailleur
+bagad|Nom:ensemble,orchestre folklorique
+bagage|Nom:attaché-case,mallette,valise,attirail,harnachement,équipement,assortiment,appareil,outillage,équipage,fourniment,train,paquetage,malle,colis,coffre,ballot,caisse,cantine,sac,barda,bric-à-brac,bazar,fatras,fourbi,paquet,envoi,marchandise,fardeau,charge,apparat,balluchon
+bagages|Nom:impedimenta
+bagagiste|Nom:porteur
+bagarre|Nom:rixe,bataille,empoignade,combat,accrochage,altercation,querelle,échauffourée,grabuge,baroud,lutte,engagement,affaire,choc,mêlée,rencontre,attaque,conflit,duel,escarmouche,dispute,désordre,gâchis,bruit,margaille,pugilat,boxe,rif,feu,schproum
+bagarrer|Verbe:taper,frapper,cogner,batailler,barouder,combattre,foncer,guerroyer,lutter,escrimer,jouter,rivaliser,défendre,résister,disputer,découdre,attaquer,battre,affronter,mesurer,colleter,acharner
+bagarreur|Adjectif:batailleur,querelleur,agressif,combatif,baroudeur,aventurier,fonceur,guerrier,belliqueux,martial,accrocheur,lutteur,pugnace
+bagarreuse|Adjectif:batailleuse,querelleuse,agressive,combative,accrocheuse,active,ardente,fonceuse,lutteuse,belliqueuse,guerrière,martiale
+bagatelle|Nom:affiquet,bijou,bibelot,ornement,parure,babiole,jouet,amusette,gadget,broutille,frivolité,futilité,vétille,breloque,fanfreluche,brimborion,baliverne,amourette,sornette,niaiserie,sottise,faribole,billevesée,bourde,calembredaine,fadaise,puérilité,batifolage,amusement,badinage,caprice,marivaudage,figurine,statuette,saxe,biscuit,chinoiserie,bimbelot,chipoterie,colifichet
+bagnard|Nom:détenu,forçat,galérien,relégué,transporté,prisonnier,embastillé,arrêté,séquestré,captif,otage,interné,prévenu,déporté
+bagne|Nom:pénitencier,travaux forcés,galère,chiourme,prison,détention,préside,geôle,cellule,cachot,forteresse,centrale,relégation,bannissement,exil,déportation,internement
+bagnole|Nom:auto,caisse,clou,tacot,voiture
+bagou|Nom:bagout,bavardage,papotage,verbiage,confabulation,loquacité,bla-bla,parlote,cancan,potin,ragot
+bagout|Nom:bagou,volubilité,faconde,bavardage,boniment,verbiage,parlote,loquacité,baratin,éloquence,emportement,exubérance,logorrhée,prolixité,verve,tchatche
+bague|Nom:anneau,alliance,boucle,attache,annelet,collier,virole,chaînon,maillon,bijou,chevalière,jonc,brillant,diamant,solitaire,chaîne,lien,baguette,plante,butome
+baguenaude|Nom Verbe:flânerie,baguenaudier,faux séné,mâcheur
+baguenauder|Verbe:flâner,musarder,muser,balader,trimbaler,errer,lanterner,vadrouiller,traîner,lambiner
+baguenaudier|Nom:baguenaude,flânerie,faux séné,mâcheur
+baguette|Nom:archet,arceau,badine,canne,cravache,verge,bâton,houssine,jonc,stick,barre,tige,barreau,tringle,levier,axe,épar,traverse,ferme,encadrement,bordure,cadre,cartouche,chambranle,châssis,entourage,huisserie,listel,mandorle,férule,règle,bague,plante,butome,moulure,moule,pain,lingot,coup,sexe
+baguier|Nom:cassette,coffret
+bah|Interjection:baste,bof
+bahut|Nom:armoire,coffre,huche,maie,buffet,dressoir,vaisselier
+bai|Adjectif Nom:alezan,brun rouge
+baie|Adjectif Nom Verbe:anse,poignée,ouverture,fruit,crique,golfe,fenêtre,jour,croisée,lucarne,vasistas,tabatière,lunette,soupirail,judas,guichet,hublot,sabord,agrume,drupe,graine,échancrure,bassin,embouchure,estuaire,calanque,myrtille,airelle
+baignade|Nom:bain,immersion,ablution,douche,toilette,sauna,hammam,thermes,piscine,plonge,plongée,submersion
+baigné|Verbe:imprégné,détrempé,humecté,imbibé,trempé,pénétré
+baigner|Verbe:arroser,asperger,irriguer,doucher,bassiner,mouiller,tremper,inonder,imbiber,humecter,immerger,plonger,laver,nettoyer,imprégner,détremper,pénétrer,blanchir,lessiver,récurer,dégraisser,savonner,décrasser,frotter,lotionner,rincer,délaver,nager,flotter,naviguer,crawler,ramer,noyer,submerger,engloutir,asphyxier,tuer,introduire,précipiter,descendre
+baigneur|Nom:nageur,crawleur,poupée,pansement
+baigneuse|Nom:nageuse
+baignoire|Nom:piscine,loge,cuve,bac,bassine,cuvier,cuveau,cuvette,baquet,pétrin
+bail|Nom:affermage,location,contrat,convention,fermage,amodiation,commandite,loyer,cession,leasing,louage,réservation
+baille|Nom Verbe:cuve
+bâillement|Nom:échancrure,ouverture
+bâiller|Verbe:inspirer,entrouvrir
+bailleresse|Nom:propriétaire,commanditaire,prêteuse,créancière
+bailleur|Nom:amodiateur,propriétaire,commanditaire,prêteur,créancier,sponsor,mécène,locateur,loueur,banquier,actionnaire
+bailleuse|?:loueuse
+bailli|Nom:fonctionnaire,chevalier,maire,bourgmestre,édile
+bâillon|Nom:tampon,muselière,bandeau
+bâillonnement|Nom:musellement,censure,étouffement
+bâillonner|Verbe:museler,censurer,soumettre,paralyser,enchaîner,étouffer,dompter
+bain|Nom:ambiance,atmosphère,décor,milieu,climat,entourage,environnement,bruit,baignade,immersion,ablution,douche,toilette,sauna,hammam,thermes,piscine,plongeon,lavage,nettoyage,lessive,lavure,blanchissage,décantation,décantage,dégorgement,vêtement
+bain turc|?:hammam,sauna
+baïonnette|Nom:poignard
+baisemains|Nom:civilités
+baiser|Nom Verbe:embrasser,baisoter,embrassade,accolade,bécot,bise,bisou,vent,embrasse
+baisers|Nom:embrassades,accolades
+baisoter|Verbe:baiser,embrasser,embrassade,accolade
+baisse|Nom Verbe:affaiblissement,amollissement,amoindrissement,abaissement,abattement,affaissement,dépérissement,décadence,déclin,décrépitude,diminution,fléchissement,courbure,flexion,rabais,remise,ristourne,bonification,escompte
+baissé|Adjectif Verbe:incliné,penché,plié,courbé,fléchi
+baisser|Nom Verbe:abaisser,avilir,diminuer,humilier,accroupir,replier,ramasser,blottir,pelotonner,adoucir,atténuer,corriger,lénifier,édulcorer,modérer,tempérer,tamiser,attiédir,affaiblir,amollir,ramollir,amoindrir,décliner,faiblir,dépérir,débiliter,dégénérer,fatiguer,descendre,pencher,incliner,courber,rabattre,décroître,plier,fléchir,rétrograder,reculer,régresser
+baissier|Nom:spéculateur,boursicoteur,haussier
+bajoue|Nom:abajoue,joue,méplat,pommette,amuse,risque,abuse
+bakchich|Nom:gratification,pot-de-vin,arrosage,commission,libéralité,bonification,pourboire,don
+bakchichs|Nom:pots-de-vin,arrosages,commissions,libéralités,bonifications,gratifications,pourboires,dons
+bakélite|Nom:résine
+bal|Nom:dancing,boîte,bastringue,guinguette,musette,boum,travail,gargote,redoute,fortification,fête,sauterie,pince-fesses,réception,soirée,surprise-partie,populaire
+balade|Nom:promenade,excursion,sortie,voyage,randonnée,virée,course,tournée,expédition,ascension,alpinisme,cours,débouché,parution,incartade,vadrouille,tour,déplacement,circuit,croisière,périple,pérégrination,traversée,navigation,pèlerinage
+balader|Verbe:trimbaler,errer,baguenauder,lanterner,musarder,vadrouiller,lambiner,différer,flâner,traîner,promener
+baladeur|Adjectif Nom:ambulant,nomade,errant,mobile,changeant,forain,promeneur,walkman
+baladin|Nom:acteur,comédien,interprète,vedette,star,protagoniste,histrion,figurant,artiste,comparse,acrobate,bateleur,bouffon,clown,danseur,paillasse,saltimbanque,cabotin,équilibriste,funambule,jongleur,pitre
+balafre|Nom Verbe:cicatrice,coupure,entaille,estafilade,taillade,marque,stigmate,blessure,encoche,échancrure,fente,rainure,rayure,raie,sillon,brèche,incision
+balafrer|Verbe:couper,entailler,taillader,tailler,érafler,abîmer,blesser,déchirer,écorcher,égratigner,érailler,griffer,hachurer,rayer,sillonner,strier,scarifier,labourer
+balai|Nom:brosse,plumeau,balayette,tête-de-loup,écouvillon,essuie-glace,époussette,frottoir,blaireau,pinceau,saie,veinette,hérisson,goupillon,houssoir,plumet
+balan|?:balance
+balance|Nom:balan,bascule,comparaison,bilan,conclusion,état,inventaire,point,situation,budget,compte,comptabilité,crédit,dépense,gain,recette,moyens,plan,prévision,rentrée,revenu,salaire,équilibrage,compensation,contre-balancement,mouchard,indicateur,espion,délateur,dénonciateur,rapporteur,pèse-personne,solde,reliquat
+balancé|Adjectif Verbe:chaloupé,ébranlé,agité,secoué
+balancelle|Nom:balançoire,escarpolette
+balancement|Nom:alternance,bascule,dandinement,flottement,fluctuation,tangage,vacillation,ballottement,agitation,secousse,remuement,bercement,va-et-vient,branle,impulsion,mouvement,variation,variabilité,oscillation,changement,mobilité,hésitation,incertitude,indécision,doute,embarras,atermoiement,tergiversation,errements,tâtonnement,réticence,scrupule,résistance,navette,bac,battement,ballant,roulis,période,durée
+balancer|Verbe:bercer,branler,tanguer,dandiner,rouler,battre,ballotter,brimbaler,bringuebaler,baller,osciller,secouer,cahoter,remuer,dodeliner,endormir,rythmer,agiter,aviver,désabuser,brandir,élever,exposer,montrer,compenser,consoler,corriger,dédommager,égaliser,équilibrer,contrebalancer,indemniser,neutraliser,réparer,ébranler,mouvoir,affaiblir,attaquer,saper,flanquer
+balancier|Nom:pendule,contrepoids,bielle,arbre,axe,bras,embiellage,manivelle,tige,transmission,compensation,horloge,pendulette,cadran
+balançoire|Nom:balancelle,bascule,escarpolette
+balanite|Nom:gland,nœud
+balata|Nom:gutta-percha
+balayage|Nom:assainissement,décrassage,époussetage,brossage,ménage
+balayer|Verbe:brosser,disperser,disséminer,éparpiller,répandre,dissiper,chasser,diviser,émietter,purifier,nettoyer,épurer,dépurer,désinfecter,assainir,fumiger,laver,lessiver,déterger,purger,clarifier,souffler,respirer,expirer,exhaler,soupirer,haleter,panteler,attiser,éteindre
+balayette|Nom:balai,brosse,plumeau,tête-de-loup,écouvillon,essuie-glace,houssoir,plumet
+balayeur|Nom:boueur,boueux
+balayure|?:débris,ordure,détritus,immondice,excrément,déjection,fange,vidange,déchet,rebut,gadoue,poussière,cendre,poussier,escarbille,reste
+balbutiant|Adjectif Verbe:confus,imprécis,maladroit
+balbutiement|Nom:ânonnement,bafouillage,bégaiement,bredouillement,bredouillage
+balbutier|Verbe:ânonner,épeler,bredouiller,bafouiller,baragouiner,cafouiller,marmonner,marmotter,murmurer,embrouiller
+balcon|Nom:accoudoir,appuie-bras,accotoir,bras,balustrade,loggia,avancée,mezzanine,moucharabieh,corbeille,entresol,étage,poitrine,buste,gorge,poitrail,coffre,pectoraux,thorax,décolleté,seins
+balconnet|Nom:soutien-gorge,bustier
+baldaquin|Nom:dais,ciel
+baleine|Nom Verbe:cétacé,busc,cachalot,dauphin,marsouin,narval,rorqual,épaulard,orque,balenoptère
+baleine à bosse|?:jubarte,mégaptère
+baleinière|Adjectif Nom:embarcation,canot
+baleinoptère|Nom:rorqual
+balenoptère|?:rorqual,baleine,épaulard,orque
+balèvre|Nom:saillie,bavure,ébarbure
+balèze|Adjectif Nom:costaud,fort
+balisage|Nom:guidage,radioguidage,signalétique,signalisation,fléchage,marquage,signalement,éclairage,signal,indication
+balise|Nom:bouée,flotteur,phare,fanal,lanterne,feu,falot,signal,avertisseur,appel,signe
+baliser|Verbe:flécher,indiquer,marquer,signaler,tracer,signaliser
+balises|Nom:signaux,avertisseurs,appels,signes
+baliseur|Nom:marqueur,jalonneur,piqueteur
+baliste|Nom:arbalète,catapulte,onagre
+balistique|Adjectif Nom:cinématique,cinétique,dynamique,mécanique
+baliveau|Nom:arbrisseau,arbuste,scion,arbre
+baliveaux|Nom:arbres
+baliverne|Nom Verbe:bagatelle,babiole,amourette,sornette,niaiserie,sottise,faribole,billevesée,futilité,bourde,calembredaine,fadaise,puérilité,coquecigrue,absurdité,enfantillage,légèreté,frivolité,bêtise,naïveté,platitude,ineptie
+balkanisation|Nom:atomisation
+ballade|Nom:chanson,lied,refrain,poème,air,romance,couplet,complainte,litanie,aubade,ritournelle,rengaine,tube,comptine,pièce,ode,strophe,tercet,cantique,élégie,sonnet,épigramme,stance,épître,psaume
+ballant|Adjectif Nom Verbe:oscillant,pendant,oscillation,balancement,va-et-vient,mouvement,battement,roulis
+ballante|Adjectif:pendante,instante,imminente,pressante,tombante
+ballast|Nom:remblai,lest
+balle|Nom:paquet,ballon,projectile,aéronef,ballot,balluchon,colis,boule,sphère,globe,bille,boulet,pelote,munition,cartouche,fusée,obus,peloton,mitraille,bombe,roquette,pruneau,chevrotine
+balle à la main|?:handball,hand
+baller|Verbe:osciller,balancer
+ballerine|Nom:danseuse
+ballet|Nom:chorégraphie,danse,divertissement,intermède,entracte,interlude,intermezzo
+ballon|Nom:aéronef,aérodyne,aérostat,montgolfière,dirigeable,zeppelin,balle,paquet,projectile,baudruche,outre,boyau,pellicule,boule,sphère,globe,bille,boulet,pelote,butte,monticule,mamelon,tertre,colline,motte,mont,dune,talus,cumulus,nuage
+balloné|?:renflé,bouffi
+ballonnant|Verbe:bouffant,blousant,gonflant,ample,enflant
+ballonne|Verbe:bouffe
+ballonné|Adjectif Nom Verbe:distendu,enflé,flatulent,gonflé,tendu,venteux,bulbeux,renflé,bombé,bouffant,cloqué,gibbeux,mafflu,rebondi,rond,soufflé,bouffi,boursouflé,dilaté
+ballonnée|Adjectif Verbe:bouffée,émanation,exhalaison,souffle,vapeur
+ballonnement|Nom:enflure,flatulence,flatuosité,gonflement,météorisme,ventosité,boursouflure,bouffissure,boursouflement,bubon,bulle,cloque,grosseur,œdème,tumeur,turgescence,vent,dilatation,bombement,grossissement,intumescence,fluxion,distension,tuméfaction
+ballonner|Verbe:gonfler,bouffer,bâfrer,cloquer,gaufrer,dilater,bomber,enfler,distendre,bouffir,boursoufler,croître,grossir,augmenter,congestionner,météoriser,déborder,exagérer
+ballot|Adjectif Nom:bagage,équipage,fourniment,train,paquetage,malle,valise,colis,coffre,caisse,cantine,attirail,sac,balle,balluchon,paquet,envoi,marchandise,fardeau,charge
+ballote|Nom:marrube noir
+ballotin|Nom:emballage
+ballotté|Nom Verbe:hésitant,tiraillé,indécis,tourmenté,écartelé,harcelé
+ballottement|Nom:agitation,balancement,secousse,remuement
+ballotter|Verbe:balancer,bercer,branler,tanguer,dandiner,rouler,battre,brimbaler,bringuebaler,secouer,cahoter,remuer,ébranler,bousculer,harceler,agiter,hocher
+ballottine|Nom:rôti,galantine
+balluchon|Nom:ballot,balle,colis,paquet,baluchon,bagage
+balnéaire|Adjectif:thermal
+balnéothérapie|Nom:hydrothérapie,thalassothérapie
+balourd|Adjectif Nom:abruti,brute,ahuri,benêt,borné,bouché,idiot,imbécile,bête,gourde,lourdaud,fruste,gauche,grossier,maladroit,malappris,rustaud,stupide,obtus,rustre,butor,sot,niais,nigaud,naïf,dadais,simplet,innocent,nouille,toquard,inintelligent,animal,rude,sauvage,primitif,inculte,impoli,malpoli,gaffeur,lent
+balourde|Adjectif Nom Verbe:fruste,gauche,grossière,maladroite,stupide,obtuse,rustre,sotte,bête
+balourdise|Nom:sottise,stupidité,bêtise,gaucherie,maladresse,gaffe,bévue,ânerie,niaiserie,imbécillité,idiotie,inanité,absurdité,ineptie,bourde,inélégance,goujaterie,lourdeur
+balsamier|Nom:baumier
+balsamine|Nom:impatiens,noli me tangere
+balsamique|Adjectif Nom:apaisant
+balte|Adjectif Nom:estonien,letton,lithuanien
+baluchon|Nom:balluchon,colis
+balustrade|Nom:accoudoir,appuie-bras,accotoir,bras,balcon,parapet,rambarde,balustre,rampe,garde-corps,garde-fou,barrière,clôture,fermeture,barrage,palissade,haie,borne,obstacle,mur,fossé,séparation,grille,montée,pente
+balustre|Nom Verbe:balustrade,parapet,rambarde,rampe,garde-corps,garde-fou,colonnette,tige
+bambin|Nom:enfant,petit,gamin,rejeton,descendant,poupon,chérubin,ange,nourrisson,bébé,adolescent,nouveau-né
+bambins|Nom:enfants,petits,gamins,rejetons,descendants,poupons,chérubins,anges,nourrissons,bébés,adolescents
+bambochade|Nom:bamboche,débauche,noce,ripaille
+bamboche|Nom Verbe:bambochade,débauche,noce,ripaille,bamboula,festin,agape,banquet,bombance,fête,beuverie
+bambocher|Verbe:nocer,ripailler,banqueter,festoyer,régaler,gueuletonner
+bambocheur|Adjectif Nom:noceur,fêtard,débauché,viveur,noctambule
+bambocheuse|Adjectif Nom:fêtarde,noceuse
+bambou|Nom:vannerie,rotin,osier,paille,roseau,raphia
+bamboula|Nom:bamboche,fiesta,bringue,fête,noce
+ban|Nom:acclamation,ovation,applaudissement,bravo,transport,délire,hourra,vivat,publication,bannissement,exil,ostracisme,relégation,expulsion,expatriation,proscription,éloignement,séparation,isolement
+banal|Adjectif:communal,ordinaire,conventionnel,convenu,académique,conformiste,attendu,rituel,officiel,insignifiant,infime,négligeable,minime,mince,véniel,anodin,dérisoire,futile,vide,vain,frivole,commun,courant,habituel,usuel,public,manifeste,évident,ouvert,notoire,auditoire,audience,assistance,foule,spectateurs,quelconque,médiocre,rebattu,usé,connu
+banale|Adjectif:publique,manifeste,évidente,ouverte,commune,notoire,officielle
+banalement|Adverbe:ordinairement,communément,habituellement,couramment,impersonnellement,objectivement,platement,bassement,pauvrement,inélégamment,trivialement
+banalisation|Nom:uniformisation,dépersonnalisation
+banaliser|Verbe:dépersonnaliser
+banalité|Nom:cliché,évidence,poncif,platitude,stéréotype,truisme,médiocrité,insignifiance,vulgarité,facilité,image,vérité,certitude,réalité,lapalissade,authenticité,axiome,clarté,fadasserie,généralité,lieu commun,quotidienneté,trivialité
+banaux|Adjectif:communaux
+banc|Nom:banquette,banquise,pouf,siège,box,case,stalle,chevalet,chevalement,chèvre,support,tréteau,échafaudage,chaise,divan,fauteuil,sofa,tabouret,trône
+bancable|Adjectif:banquable,escomptable
+bancaire|Adjectif:financier,banquier,boursier,capitaliste,gestionnaire,régisseur,budgétaire,monétaire,pécuniaire
+bancal|Adjectif Nom:boiteux,branlant,claudicant,bancroche,éclopé,instable,blessé,accidenté,estropié,infirme,inégal,disproportionné,disparate,différent,irrégulier,déséquilibré,tordu,dévié,sinueux,courbe,cagneux,tors,difforme,déjeté,tortueux,torsadé
+bancale|Adjectif:boiteuse,éclopée,branlante,instable
+bancals|Adjectif Nom:inégaux,disproportionnés,disparates,différents,irréguliers,accidentés,déséquilibrés
+bancroche|Adjectif Nom:bancal
+bancs|Nom:hauts-fonds,récifs
+bandage|Nom:attelle,bande,écharpe,ligature,minerve,pansement,pellicule,groupe,gîte,tend,serre,corset,ceinture,gaine,attache,nœud,garrot,compresse,gaze,sangle,bandeau,ventrière,lanière,courroie
+bandagiste|Nom:orthopédiste
+bandana|?:carré,foulard
+bandant|Adjectif Verbe:craquant,croustillant,formidable,émoustillant
+bande|Nom:bandage,attelle,écharpe,ligature,minerve,pansement,pellicule,groupe,gîte,tend,serre,bandelette,infule,brassard,bandeau,crêpe,signe,clique,orchestre,sabot,enregistrement,archivage,inclinaison,déclivité,pente,penchant,descente,angle,obliquité,amplitude,ligue,coalition,lisière,orée,extrémité,bordure,bord,frontière,limite,liséré
+bandé|Adjectif Verbe:ligaturé,lié,attaché,garrotté
+bandeau|Nom:bâillon,tampon,muselière,serre-tête,diadème,turban,brassard,bande,crêpe,signe,couronne,tiare,nimbe,auréole,guirlande,sangle,bandage,attache,ventrière,lanière,courroie,chèche
+bandeaux|Nom:serre-têtes,diadèmes,turbans
+bande dessinée|?:bédé,fanzine,bd
+bandelette|Nom:bande,infule
+bander|Verbe:tendre,sangler
+banderole|Nom:calicot,oriflamme,bannière,couleurs,drapeau,enseigne,étendard,fanion,flamme,guidon,gonfanon
+bandit|Nom:brigand,cambrioleur,canaille,chenapan,coupe-jarret,crapule,crocheteur,écorcheur,écumeur,escarpe,escroc,filou,forban,vaurien,garnement,sacripant,gredin,galopin,coquin,clephte,coquillard,pirate,gangster,hors-la-loi,desperado,outlaw,malandrin,voleur,malfaiteur,criminel,assassin,scélérat,truand,malfrat,requin,squale,déloyal,infidèle,perfide,traître
+banditisme|Nom:brigandage,criminalité,gangstérisme,déprédation,exaction,fripouillerie,pillage,piraterie,terrorisme,vandalisme,vol
+bandonéon|Nom:accordéon,piano à bretelles
+bandoulière|Nom:en diagonale,au côté,baudrier,ceinture,écharpe,bretelle,brassière,courroie,lanière
+bang|Interjection Nom:déflagration,explosion,bing
+banian|Nom:figuier
+banjo|Nom:luth,guitare
+banlieue|Nom:environs,périphérie,alentours,faubourg,ceinture,bord,bordure,côté,rebord,pourtour,contour,tour,liseré,orée,limite,rive,côte,périmètre
+banlieusard|Adjectif Nom:navetteur,suburbain
+banne|Nom Verbe:bâche,capote,couverture,prélart,toile,manne,bannette,couchette,benne,comporte,hotte,panier,récipient,chariot,wagonnet,berline,toiture,toit,couvercle,plaid,édredon,housse,caparaçon,protection,rideau,store,étoffe,tenture,voilage,voile,tombereau
+bannes|?:tombereaux
+banneton|Nom:panier,boutique,vivier
+bannette|Nom:banne,couchette
+banni|Adjectif Nom Verbe:expatrié,déporté,exilé,expulsé,proscrit,refoulé,relégué,émigré
+bannière|Nom:banderole,couleurs,drapeau,enseigne,étendard,fanion,flamme,guidon,gonfanon,oriflamme,emblème,armes,armoiries,blason,cocarde,devise,écu,écusson,figure,image,insigne,gonfalon
+bannir|Verbe:expulser,refouler,exiler,expatrier,déporter,exclure,chasser,éloigner,écarter,limoger,rejeter,repousser,déloger,débusquer,renvoyer,éliminer,détrôner,excommunier,anathématiser,maudire,ostraciser,censurer,blâmer,proscrire,reléguer,interdire
+bannissement|Nom:ban,publication,déportation,exclusion,expulsion,exil,relégation,excommunication,anathème,ostracisme,malédiction,censure,blâme,interdit,expatriation,proscription,éloignement,séparation,isolement,émigration,exode,fuite,rejet,éviction,interdiction,condamnation,bagne,internement
+banquable|?:bancable
+banque|Nom:bourse,change,crédit,établissement,maison,entreprise,usine,firme,institution,fabrique,manufacture,industrie,magasin,comptoir,école,société
+banqueroute|Nom:faillite,krach,échec,ruine,déconfiture,débâcle,culbute,liquidation,chute,crise,fiasco,effondrement,catastrophe
+banquet|Nom:festin,agape,bombance,ripaille,fête,bamboche,noce,beuverie,frairie,souper,manger,repas,agapes
+banqueter|Verbe:festoyer,bambocher,ripailler,nocer,régaler,gueuletonner
+banquette|Nom Verbe:banc,banquise,pouf,siège,rotonde,coupole,pavillon,sofa,canapé,divan,ottomane,causeuse,méridienne,stalle,gradin,place,miséricorde,box,loge
+banquier|Nom:cambiste,financier,boursier,capitaliste,gestionnaire,régisseur,bancaire,budgétaire,monétaire,pécuniaire,prêteur,bailleur,actionnaire
+banquière|?:financière
+banquise|Nom:banc,banquette,glace,iceberg,pack,paquet
+banquiste|Nom:présentateur,bonimenteur,saltimbanque
+baptême|Nom:immersion,début,inauguration,commencement,dédicace,étrenne,ouverture,première,vernissage,initiation,introduction,apprentissage,éducation,révélation,instruction,admission,sacrement,confirmation,mariage,ordre,pénitence
+baptisé|Nom Verbe:chrétien,catholique,orthodoxe,protestant,fidèle,ouaille,paroissien
+baptiser|Verbe:nommer,oindre,immerger,purifier,régénérer,inaugurer,consacrer,étrenner,ouvrir,dédicacer,appeler,dénommer,surnommer,désigner,mentionner,indiquer,citer,choisir
+baptiste|Adjectif Nom:protestant,calviniste,luthérien,huguenot,anglican,évangéliste,méthodiste,piétiste,presbytérien,quaker,affirmant
+baptistère|Nom:fonts
+baquet|Nom:abreuvoir,auge,bassin,réservoir,bac,cuve,bassine,cuvier,cuveau,cuvette,pétrin,baignoire,jale,seau
+baqueter|Verbe:puiser,tirer,pomper
+bar|Nom:café,bistro,bistrot,brasserie,restaurant,cabaret,estaminet,bouchon,tripot,taverne,buvette,gargote,boîte,loup,saloon,troquet
+baragouin|Nom:bafouillis,bredouillement,cafouillis,langage,galimatias,jargon,charabia,bredouillage,cafouillage,pathos,cacographie,amphigouri,pataquès,embrouillamini,confusion
+baragouiner|Verbe:bafouiller,bredouiller,ânonner,bégayer,troubler,barboter,cafouiller,marmonner,balbutier,marmotter,murmurer,embrouiller
+baragouineur|Nom:bafouilleur,bredouilleur,cafouilleur
+baragouineuse|Nom:bafouilleuse,bredouilleuse,cafouilleuse
+baraka|Nom:chance
+baraque|Nom Verbe:maison,cabane,masure,hutte,bicoque
+baraqué|Adjectif Verbe:athlétique,sportif,musclé,costaud,fort,grand,puissant,râblé
+baraquement|Nom:camp,cantonnement,casernement,bidonville,favela
+baraquer|Verbe:accroupir,agenouiller
+baraterie|Nom:tromperie
+baratin|Nom:boniment,bagout,blablabla,jactance,vantardise,bavardage
+baratiner|Verbe:hâbler,séduire,courtiser,bonimenter,embabouiner,leurrer,emberlificoter,embobiner,roucouler,chanter,caqueter,marivauder,batifoler,flirter,aimer,tricher,maquiller,truquer,falsifier,frauder,dissimuler,tromper,abuser,berner
+baratineur|Adjectif Nom:hâbleur
+baratineuse|?:hâbleuse
+barbacane|Nom:meurtrière,gargouille
+barbant|Adjectif Verbe:assommant,embêtant,barbifiant,sciant
+barbare|Adjectif Nom:arriéré,brute,vandale,béotien,cruel,dur,féroce,méchant,cruelle,dure,méchante,impitoyable,inhumain,sanguinaire,sauvage,cannibale,implacable,atroce,monstrueux,iconoclaste,abominable,affreux,bestial,diabolique,immonde,infernal,mauvais,odieux,inhumaine,affreuse,bestiale,infernale,mauvaise,odieuse,monstrueuse,monstre,phénomène,idole,star,violent
+barbaresque|Adjectif:berbère,nord-africain
+barbarie|Nom:atrocité,sauvagerie,horreur,bestialité,brutalité,cruauté,férocité,brusquerie,grossièreté,inhumanité,violence,dureté,sadisme,monstruosité,tyrannie,insensibilité,lubricité,luxure,perversion,vandalisme,déprédation
+barbarisme|Nom:faute,impropriété,incorrection,solécisme,vulgarisme
+barbe|Nom:poils,barbiche,bouc,collier,impériale,mouche,barbichette,bavure,trace,salissure,macule,tache,marque,pilosité,chevelure
+barbeau|Adjectif Nom:bleuet,centaurée,myrtille
+barbecue|Nom:grill,fourneau,rôtissoire,tournebroche,broche,agrafe,gril,brasero
+barbe-de-chèvre|?:clématite,berceau-de-la-Vierge
+barbe-de-moine|?:cuscute
+barbelé|Adjectif Nom Verbe:piquant,ronce,chevaux de frise,clôture,barrière,enceinte,fermeture,palissade,grille,haie,grillage,porte,chaîne,épine,mûrier
+barbelée|Adjectif Verbe:piquante,pointue
+barber|Verbe:assommer,embêter,ennuyer,déranger,contrarier,agacer,importuner,fatiguer,lasser
+barbet|Nom:épagneul
+barbiche|Nom:barbe,poils,bouc,collier,impériale,mouche
+barbichette|Nom:barbe
+barbier|Nom:coiffeur,perruquier,capilliculteur
+barbifiant|Adjectif:barbant
+barbiturique|Adjectif Nom:hypnotique,sédatif,somnifère,tranquillisant,apaisant
+barbon|Nom:birbe,géronte,vieux,vieillard,patriarche,centenaire,vétéran,ancien,ancêtre,agé
+barboter|Verbe:arc-en-ciel,écharpe de Vénus,irisation,bafouiller,bredouiller,ânonner,bégayer,troubler,baragouiner,cafouiller,marmonner,patauger,tremper,éclabousser,piétiner
+barbotière|Nom:mare,étang,lagon,flaque,canardière
+barbotine|Nom:pâte,mortier,colle,bouillie,tanaisie,herbe aux coqs,herbe aux mites
+barbouillage|Nom:badigeonnage,enduit,croûte,gribouillage,graffiti,griffonnage,barbouillis,bariolage,bigarrure,chamarrure,mélange,fard,artifice,gribouillis,écriture
+barbouille|Nom Verbe:tableau,toile,aquarelle,gouache,pastel
+barbouillé|Verbe:maculé,sali,noirci,peinturé,souillé,badigeonné,taché,bariolé,chamarré,bigarré,coloré,mélangé,panaché
+barbouiller|Verbe:maculer,salir,noircir,peinturer,souiller,badigeonner,tacher,enduire,recouvrir,oindre,étendre,plaquer,appliquer,couvrir,étaler,mastiquer,frotter,revêtir,gâcher,gaspiller,gâter,perdre,bâcler,galvauder,rater,saboter,abîmer,gribouiller,griffonner,peinturlurer
+barbouilleur|Nom:badigeonneur,gribouilleur,griffonneur,noircisseur,écrivassier
+barbouilleuse|Nom:gribouilleuse,griffonneuse
+barbouillis|?:barbouillage
+barbu|Adjectif Nom:poilu,velu,pubescent,moustachu,chevelu,vétéran,briscard,combattant
+barbue|Adjectif Nom:pileuse,pilaire,poilue,chevelue,velue
+barcarolle|Nom:chant
+barcasse|Nom:possible,barque,embarcation,bateau,bac,toue,traille,barge,canot,birème,voilier,bélandre,chaland,pirogue
+bard|Nom:brancard,civière,bayart
+barda|Nom Verbe:attirail,bagage,bric-à-brac,bazar,fatras,fourbi,matériel,astiqué,frotté
+bardage|Nom:protection,blindage,abri,boisage,bouclier,cuirasse,écran
+bardane|Nom:glouteron
+barde|Nom Verbe:poète,armure,lard,chanteur,chantre,chansonnier,choriste,ténor,basse,aède,ménestrel,troubadour,trouvère,panne,arrêt,poutre,rhapsode,versificateur,auteur,félibre,scalde,jongleur
+bardé|Adjectif Verbe:couvert,protégé,entouré,ferré,paré,broché
+bardeau|Nom:aisseau,tavillon,asseau,planche,ais,volige,latte,sapine,planchette,tablette
+bardeaux|Nom:aisseaux,tavillons,asseaux
+bardée|Adjectif Verbe:blindée,endurcie,immunisée,armée,protégée,cuirassée,matelassée
+barder|Verbe:armer,renforcer,cuirasser,fortifier,blinder,hérisser,protéger,couvrir,recouvrir,fermer,abriter,bâcher,enduire,caparaçonner,vêtir,revêtir,envelopper
+bardot|Nom:mulet,baudet,âne,bourricot,bourrique,grison
+barème|Nom:échelle,recueil,répertoire,table,tarif
+baréter|?:barrir
+barge|Nom:péniche,barque,embarcation,bateau,bac,toue,traille,canot,birème,voilier,barcasse,bélandre,chaland,pirogue,bécasse,courlis,échassier,huîtrier,outarde
+barguigner|Verbe:hésiter,délibérer,douter,balancer,tergiverser,flotter,atermoyer,attendre,osciller
+baril|Nom:barrique,feuillette,foudre,fût,futaille,muid,quartaut,tonne,tonneau,tonnelet,futaie,pièce,tinette,chape
+barils|Nom:tonneaux,tonnes,barriques,tonnelets,fûts,pièces,tinettes,muids,chapes
+bariolage|Nom:barbouillage,bigarrure,chamarrure,mélange,bariolure,variété,disparité,hétérogénéité,coloriage,enluminure,diaprure,chatoiement
+bariolé|Adjectif Verbe:barbouillé,chamarré,bigarré,coloré,mélangé,panaché,peinturé,diapré,chatoyant,tacheté,varié,mêlé,diversifié,hétéroclite,modifié,zoné,sectorisé
+barioler|Verbe:chamarrer,bigarrer,panacher,peinturer,colorer,mélanger,colorier,jasper,marqueter,agrémenter,chatoyer,diaprer,miroiter,briller,étinceler,luire,rutiler,nuancer
+bariolure|Nom:bariolage
+barmaid|Nom:serveuse
+barman|Nom:garçon,serveur,steward,serviteur
+barographe|Nom:altimètre,baromètre,hypsomètre
+baromètre|Nom:altimètre,barographe,hypsomètre
+barométrie|?:altimétrie,hypsométrie
+barométrique|Adjectif:hypsométrique
+baron|Nom:seigneur,noble,magnat
+baroque|Adjectif Nom:bizarre,irrégulier,biscornu,excentrique,composite,surprenant,choquant,contourné,étrange,insolite,curieux,anormal,inaccoutumé,inhabituel,extraordinaire,incompréhensible,rare,singulier,saugrenu,kitch,pompier,kitsch,rococo
+baroscope|Nom:manomètre,indicateur,cadran
+baroud|Nom:bagarre,bataille,combat,lutte,engagement,affaire,choc,mêlée,rencontre,attaque,conflit,duel,rixe
+barouder|Verbe:bagarrer,batailler,combattre,foncer,guerroyer,lutter
+baroudeur|Nom:aventurier,bagarreur,batailleur,fonceur,guerrier
+barouf|Nom:boucan,bruit,tapage,vacarme,ramdam,chambard,raffut
+barque|Nom:barge,péniche,embarcation,bateau,bac,toue,traille,canot,birème,voilier,barcasse,bélandre,chaland,pirogue,chaloupe,esquif,radeau,voile,vaisseau,cargo,nacelle,cabine,périssoire,pinasse
+barques|Nom:bateaux,canots,chaloupes,embarcations,esquifs,radeaux,chalands,péniches,rafiots,vaisseaux,cargos
+barracuda|Nom:sphyrène
+barrage|Nom:fermeture,barrière,obstacle,obstruction,digue,écran,empêchement,barricade,clôture,retenue,séparation,palissade,haie,borne,mur,fossé,grille,parapet,balustrade,blocage,arrêt,stabilisation,jetée,môle,embarcadère,estacade,brise-lames,écluse,bonde,vanne,sobriété,tact,pudeur,sas,crible,déversoir,cataracte
+barre|Nom Verbe:tige,baguette,barreau,tringle,levier,axe,épar,traverse,bâton,ferme,arc-boutant,montant,gouvernail,timon,gouverne,appui,commande,manette,pédale,pied-de-biche,ligne,chemin,front,lingot,mascaret,palonnier,tiret,trait,passage,obstacle,franchit,broche
+barreau|Nom:barre,tige,baguette,tringle,levier,axe,épar,traverse,bâton,ferme,arc-boutant,montant,échelon,degré,marche
+barreaux|Nom:arcs-boutants,barres,montants,traverses,grille,programmation,brûle
+barrer|Verbe:fermer,rayer,biffer,effacer,raturer,annuler,corriger,raccourcir,borner,limiter,marquer,délimiter,localiser,border,terminer,arrêter,séparer,circonscrire,restreindre,fixer,établir,boucher,obstruer,obturer,clore,colmater,calfeutrer,murer,chevillard,détaillant,écluser,enclaver,retenir,gommer,ôter,gratter,recouvrir,enlever,estomper,supprimer
+barres|Nom Verbe:barreaux,arcs-boutants,montants,traverses
+barrette|Nom:broche,bride,décoration
+barreur|Nom:pilote,skipper,aviateur,conducteur,nautonier,timonier,capitaine,guide,mentor
+barreuse|Nom:pilote
+barricade|Nom:barrage,barrière,clôture,digue,écran,obstacle,obstruction,retenue,séparation,fermeture,arrêt
+barricader|Verbe:arrêter,bloquer,boucher,clore,clôturer,colmater,fermer,obstruer,retenir,enclore,barrer,murer,calfeutrer,aveugler,grillager,cadenasser,verrouiller
+barrière|Nom:barrage,fermeture,obstacle,obstruction,digue,écran,empêchement,barricade,clôture,retenue,séparation,palissade,haie,borne,mur,fossé,grille,parapet,balustrade,bordure,bord,garniture,ornement,cordon,ligne,carnèle,enceinte,grillage,porte,chaîne,barbelé,garde-corps,garde-fou,rambarde
+barrique|Nom:baril,feuillette,foudre,fût,futaille,muid,quartaut,tonne,tonneau,tonnelet,pièce,tinette,chape
+barriques|Nom:tonneaux,tonnes,tonnelets,fûts,pièces,tinettes,barils,muids,chapes
+barrir|Verbe:baréter
+barrissement|Nom:cri
+barrot|Nom:bau,poutre
+barycentre|Nom:centre de gravité
+barzoï|Nom:lévrier,sloughi
+bas|Adverbe Adjectif Nom:abject,avili,honteux,ignoble,ignominieux,infâme,sordide,sale,ordurier,vil,bref,abrégé,diminué,courtaud,petit,commun,vulgaire,collant,chaussette,mi-bas,socquette,crapuleux,débauché,vicieux,malhonnête,fond,culot,abysse,renfoncement,arrière,décor,dissout,amalgame,indigne,coupable,méchant,méprisable,avilissant,révoltant,scandaleux
+basal|Adjectif:fondamental,essentiel,basique
+basalte|Nom:lave
+basané|Adjectif Verbe:bistré,bronzé,brun,foncé,hâlé,noir,ébène,noirci,sombre,obscur,ténébreux,tanné,ennuyé
+basaux|Adjectif:fondamentaux,essentiels,basiques
+bas-bleu|Nom:pédante,précieuse
+bas-côté|Nom:accotement,bord,bordure,côté,trottoir,contre-allée
+bascule|Nom Verbe:alternance,tour,ordre,flux,rythme,succession,fréquence,cadence,période,variation,balance,comparaison,balancement,dandinement,flottement,fluctuation,tangage,vacillation,balançoire,escarpolette
+basculement|Nom:renversement,chavirage
+basculer|Verbe:culbuter,chavirer,capoter,renverser,chanceler,tituber,vaciller,flageoler,branler,osciller,sombrer,couler,dégringoler,tomber,verser
+basculeur|Nom:culbuteur
+base|Nom:alcali,ammoniaque,armature,ossature,charpente,squelette,carcasse,échafaudage,treillis,bâti,support,soutien,assise,séance,cul,derrière,postérieur,arrière-train,fesses,croupe,fondement,fond,culot,empattement,hydroxyde,infrastructure,fondation,soutènement,piédestal,soubassement,socle,plinthe,racine,radicelle,monème,plateau,acrotère,embasement,podium,stylobate
+baselle|Nom:épinard,tétragone,pariétaire,chénopode
+baser|Verbe:établir,placer,installer,mettre,disposer,aménager,construire,édifier,fonder,implanter,fixer,élever,montrer,tabler,espérer,prévoir,escompter,présumer,compter
+bas-fond|Nom:fond,dépression,ravin
+basicité|Nom:alcalinité
+basin|Nom:futaine
+basique|Adjectif:alcalin,antiacide,basal,fondamental,essentiel,structurel,constitutionnel
+basiques|Adjectif:basaux,fondamentaux,essentiels
+basque|Adjectif Nom:euscarien,euskarien,euscarienne,euskarienne,pan,morceau,panneau,partie,surface,côté,flanc
+bas-relief|Nom:gravure,sculpture
+basse|Adjectif Nom:chanteur,chantre,chansonnier,choriste,ténor,aède,barde,ménestrel,troubadour,trouvère
+basse continue|?:continuo
+basse-cour|Nom:poulailler,paradis,volière,oisellerie,gloriette,cage
+bassement|Adverbe:honteusement,scandaleusement,ignoblement,indignement,médiocrement,piètrement,petitement,chichement,mesquinement,parcimonieusement,vilement,platement,banalement,pauvrement,inélégamment,servilement
+bassesse|Nom:abjection,vilenie,avilissement,honte,déshonneur,ignominie,infamie,déchéance,souillure,turpitude,corruption,décadence,déliquescence,dérèglement,dissolution,désagrégation,pourriture,débauche,perversité,vice,impureté,crapulerie,canaillerie,friponnerie,improbité,indélicatesse,lâcheté,malhonnêteté,flétrissure,opprobre,indignité,dégradation,humiliation,affront,remords,repentir,regret,mesquinerie,médiocrité,servilité
+basset|Nom:beagle
+bassin|Nom:abreuvoir,auge,baquet,réservoir,mangeoire,bac,trémie,étang,lagune,mare,marais,marécage,gisement,filon,veine,gîte,placer,golfe,baie,échancrure,embouchure,estuaire,anse,crique,calanque,piscine,thermes,plaine,campagne,steppe,piémont,pampa,toundra,surface,étendue,port,maintien,transport,réserve,tub
+bassine|Nom Verbe:cuve,bac,cuvier,cuveau,cuvette,baquet,pétrin,baignoire
+bassiner|Verbe:arroser,asperger,irriguer,doucher,mouiller,tremper,inonder,baigner,imbiber,humecter
+bassinet|Nom:cuvette,bock,tub,bidet,lavabo,siège
+bassinoire|Nom:chaufferette,moine,réchaud
+bastaing|Nom:lambourde,chevron,poutre
+baste|Interjection Nom Verbe:bah,bof
+basterne|Nom:litière,civière,brancard,palanquin
+bastide|Nom:ferté,forteresse,redoute,fortification,abri,bastion,blockhaus,casemate,citadelle,fort,fortin,enceinte,château,mas,maison,ferme
+bastille|Nom:citadelle,château,forteresse,fort,donjon
+basting|Nom:madrier,poutre,chevron
+bastion|Nom:blockhaus,fortin,fort,forteresse,fortification,bunker,redoute,retranchement,casemate,batterie,poste,citadelle,abri,château,bastide,enceinte,poivrière,échauguette,guérite,poivrier
+bastonner|?:bâtonner
+bastringue|Nom Verbe:bal,dancing,boîte,guinguette,musette,fourniment,équipement,attirail
+bas-ventre|Nom:hypogastre
+bât|Nom:selle,excrément
+bataille|Nom Verbe:bagarre,rixe,empoignade,combat,accrochage,altercation,querelle,échauffourée,grabuge,baroud,lutte,engagement,affaire,choc,mêlée,rencontre,attaque,conflit,duel,dispute,désordre,gâchis,bruit,guerre,belligérance,hostilité,conflagration,campagne,expédition,guérilla,opération,incursion,mêlé,bâtard,impur,composite,mixte,cohue
+batailler|Verbe:bagarrer,taper,frapper,cogner,barouder,combattre,foncer,guerroyer,lutter,discuter,parler,conférer,débattre,négocier,parlementer,traiter,marchander,épiloguer,ergoter,palabrer,bavarder,controverser,escrimer,jouter,rivaliser,défendre,résister,disputer,découdre,attaquer,battre,affronter,mesurer,colleter,acharner,ferrailler,brétailler,militer,quereller,réprimander
+batailleur|Adjectif Nom:agressif,combatif,offensif,provocant,provocateur,querelleur,violent,menaçant,tapageur,bagarreur,baroudeur,aventurier,fonceur,guerrier,accrocheur,belliqueux,lutteur,pugnace,excitant,séduisant,aguichant,chicaneur,chicanier,hargneux,tracassier
+batailleuse|Adjectif Nom:agressive,combative,offensive,provocante,provocatrice,querelleuse,violente,menaçante,tapageuse,bagarreuse,accrocheuse,active,ardente,fonceuse,lutteuse
+bataillon|Nom:compagnie,escouade,régiment,cohorte,troupe
+bâtard|Adjectif Nom:mêlé,impur,composite,mixte,bataille,cohue,combat
+batardeau|Nom:digue
+batardeaux|Nom:digues
+batave|?:néerlandais,hollandais,hollandaise,néerlandaise
+batavia|Nom:laitue,salade,romaine,mâche
+batayole|Nom:chandelier
+bâté|Adjectif Verbe:ignare,ignorant,prétentieux
+bateau|Adjectif Nom:arche,voûte,attrape,farce,blague,leurre,malice,piège,ruse,mystification,duperie,tromperie,barque,embarcation,bac,toue,traille,barge,canot,birème,voilier,barcasse,bélandre,chaland,pirogue,chaloupe,esquif,radeau,péniche,voile,vaisseau,cargo,bobard,mensonge,canular,boniment,vanne,chalutier,navire,paquebot
+bateau-citerne|?:tanker,navire-citerne
+bateaux|Nom:barques,canots,chaloupes,embarcations,esquifs,radeaux,chalands,péniches,rafiots,vaisseaux,cargos
+batée|Nom:crible,calibreur,claie,grille,passoire,sas,tamis,trieur,transperce,tamise
+batelage|Nom:bouffonnerie,farce,joyeuseté,plaisanterie,drôlerie,arlequinade,clownerie,rigolade
+batelet|Nom:embarcation,canot
+bateleur|Adjectif:amuseur,clown,bouffon,conteur,boute-en-train,baladin,acrobate,comédien,danseur,histrion,paillasse,saltimbanque,funambule,équilibriste,fildefériste,cabotin,jongleur,ménestrel,troubadour,escamoteur,pitre
+bateleuse|Adjectif:saltimbanque
+batelier|Nom:marinier,passeur,gondolier,pilote,marin,navigateur,pêcheur,matelot,mousse,caboteur,timonier,soutier,canotier,cap-hornier,nautonier,nocher
+batelière|Nom:marinière,passeuse,pilote
+batellerie|Nom:marine,navigation,transport,cabotage
+bath|Adjectif:super,chouette,chic
+bathyscaphe|Nom:submersible,sous-marin
+bâti|Adjectif Nom Verbe:armature,ossature,charpente,squelette,carcasse,échafaudage,treillis,support,soutien,base,structure,architecture,nervure,assemblage,châssis,fait,réalisé,créé,construit,fondé,mûr,faufil
+bâtie|Adjectif Verbe:construite,fabriquée
+batifolage|Nom:badinage,amusement,bagatelle,caprice,marivaudage,amourette,papillonnage,va-et-vient
+batifolant|Adjectif Verbe:papillonnant,folâtrant,changeant
+batifoler|Verbe:badiner,jouer,plaisanter,rigoler,folâtrer,marivauder,taquiner,gambader,lutiner,papillonner,flirter,minauder,roucouler,éparpiller,changer,voler,voltiger,chanter,caqueter,baratiner,aimer
+bâtiment|Nom:annexe,additif,édifice,bâtisse,construction,immeuble,monument,maison,building,gratte-ciel,abri,appentis,masure,composition,structure,expression,grange,fenil,grenier,hangar,magasin,pailler,remise,resserre,résidence,local,lieu,endroit,pièce,siège,habitation,logement,régional,voisin,tombeau
+bâtir|Verbe:architecturer,structurer,construire,planifier,édifier,élever,ériger,créer,fonder,échafauder,charpenter,équilibrer,façonner,constituer,former,instaurer,établir,composer,faire,organiser,arranger,coudre,faufiler,monter,ourler,raccommoder,rapiécer,ravauder,repriser,surfiler,surjeter,élaborer,assembler,éclairer,dresser,fabriquer,confectionner,modeler,œuvrer,préparer
+bâtissable|Adjectif:constructible
+bâtissant|Verbe:édifiant,exemplaire
+bâtisse|Nom Verbe:bâtiment,édifice,construction,immeuble,monument,maison,building,gratte-ciel,abri,appentis,masure
+bâtisseur|Nom:architecte,constructeur,créateur,ingénieur,ordonnateur,maçon,entrepreneur,fondateur,promoteur,positif,fabricant,auteur,concepteur,inventeur,père,géniteur,inventif,innovant,novateur,franc-maçon,pionnier,défricheur,scout,découvreur,innovateur
+bâtisseuse|Nom:architecte,entrepreneuse,fondatrice,promotrice
+batiste|Nom:toile,lin,linon
+bâton|Nom:baguette,verge,canne,badine,cravache,houssine,jonc,stick,barre,tige,barreau,tringle,levier,axe,épar,traverse,ferme,trique,gourdin,matraque,pieu,béquille,piolet,manche,hampe,férule,règle,sceptre,batte,maillet,massue,palette,bourdon,cafard,cloche,épieu,houlette,pedum,perche,gaule
+bâtonner|Verbe:bastonner,battre,administrer,appliquer,infliger,châtier,corriger,frapper,malmener,maltraiter,taper,assommer,boxer,calotter
+bâtonnet|Nom:stick
+bâtonnier|Nom:avocat
+bâtons|Nom Verbe:épieux,pieux
+batoude|Nom:tremplin
+batracien|Nom:amphibien
+battage|Nom:matraquage,bluff,bruit,charlatanisme,réclame,publicité,intimidation,esbroufe,épate,tromperie,vantardise,leurre,chantage,surenchère,escalade,boniment,fadaise,verbiage,annonce,slogan,propagande,lancement
+battant|Adjectif Nom Verbe:abattant,rabattant,vantail,marteau,gagneur,cinglant,blessant,offensant,irritant,vexant,mortifiant,acerbe,sec,méprisant,cruel,voguant,fonceur,courageux,lutteur,antagoniste,pugiliste,jouteur,athlète,judoka,combatif,attaquant,accrocheur,obstiné,travailleur,ouvrant,panneau,volet
+battante|Adjectif Nom:gagneuse,fonceuse
+batte|Nom Verbe:bâton,gourdin,maillet,massue,palette,marteau,masse,mailloche,maillotin
+battement|Nom:choc,entracte,martèlement,oscillation,balancement,va-et-vient,mouvement,ballant,roulis,palpitation,frémissement,convulsion,contraction,tachycardie,pulsation,pouls,tambourinage,roulement,vibration,tremblement
+batterie|Nom:accumulateur,accu,blockhaus,fortin,fort,forteresse,fortification,bunker,redoute,bastion,retranchement,casemate,poste,chaudronnerie,dinanderie,tambour,percussion,caisse,darbouka,tambourin,tam-tam,timbale
+batteur|Nom:percussionniste,fouet,bonimenteur,camelot,mixeur,malaxeur,mélangeur
+battiture|?:ébarbure,déchet
+battle-dress|Nom:blouson,parka,veste,perfecto
+battoir|Nom:palette,plateau
+battre|Verbe:amocher,abîmer,enlaidir,casser,frapper,blesser,défigurer,balancer,bercer,branler,tanguer,dandiner,rouler,ballotter,brimbaler,bringuebaler,administrer,appliquer,infliger,châtier,corriger,malmener,maltraiter,taper,assommer,bâtonner,boxer,calotter,bousculer,renverser,pousser,culbuter,bouleverser,vaincre,tambouriner,marteler,brutaliser,brusquer,cogner,houspiller
+battu|Adjectif Nom Verbe:vaincu,perdant,capot,déconfit,dominé,enfoncé,étrillé,maîtrisé,réduit,ruiné,renversé,terrassé,eu,fréquenté,passant,encombré,couru,suivi,frayé,découragé,fuyard
+battue|Adjectif Nom Verbe:chasse,affût,traque,tannée,ennuyée,hâlée,poursuite,pistage,filature
+batture|Nom:estran
+bau|Nom:barrot,poutre
+baud|Nom:bit par seconde
+baudet|Nom:âne,sot,bourricot,bourrique,grison,bardot
+baudrier|Nom:bandoulière,ceinture,écharpe
+baudroie|Nom:lotte
+baudruche|Nom:ballon,outre,boyau,pellicule
+bauge|Nom Verbe:souille,boue,fange,saleté,bouge,taudis,galetas,réduit,bousillage,mortier,pisé,torchis,gîte,abri,aire,nid,refuge,repaire,retraite,tanière,terrier,étape,antre,soue,breuil
+baume|Nom:essence,extrait,gemme,huile,onguent,liniment,pommade,crème,embrocation,emplâtre,pâte,vaseline,brillantine,gomina,résine,gomme,laque,vernis
+baumier|Nom:balsamier
+bauxite|Nom:aluminium,alu,alumine
+bavard|Adjectif:babillard,loquace,volubile,discoureur,phraseur,prolixe,causant,orateur,verbeux,disert,éloquent,fleuri,expressif,animé,vif,énergique,démonstratif,mobile,coloré,vigoureux,manifeste,significatif,parlant,touchant,jacasseur,jaseur,médisant,exubérant,vivant,exprimant,avouant,parleur,péroreur,redondant,enflé,surabondant,superflu,excessif
+bavardage|Nom:babillage,gazouillis,ramage,caquetage,caquet,murmure,bagout,volubilité,faconde,boniment,verbiage,parlote,loquacité,papotage,confabulation,bagou,bla-bla,cancan,potin,ragot,commérage,médisance,parlotes,éloquence,emportement,exubérance,logorrhée,prolixité,verve,jacassement,jacasserie,jactance,vantardise,baratin,phraséologie,verbalisme,délayage,remplissage
+bavarde|Adjectif Nom Verbe:discoureuse,commère,expressive,animée,vive,énergique,démonstrative,mobile,colorée,éloquente,vigoureuse,manifeste,significative,jaseuse,babillarde,médisante,phraseuse,volubile
+bavarder|Verbe:babiller,causer,parler,jaser,confabuler,papoter,discourir,jacasser,cancaner,déblatérer,converser,diviser,dialoguer,conférer,chuchoter,déclamer,parlementer,disserter,discuter,débattre,négocier,traiter,marchander,épiloguer,batailler,ergoter,palabrer,controverser,médire,jaspiner,pérorer,tchatcher
+bavaroise|Adjectif Nom:gâteau,galette,pâtisserie,brioche,croissant,chou,feuilleté,meringue,madeleine,tarte,gaufre,plaisir,savarin
+bave|Nom Verbe:écume,mucus,salive,venin,mousse,bouillonnement,sueur,crachat,postillon
+baver|Verbe:saliver,couler,écumer,béer,déborder
+bavette|Nom:bavoir,col,brèche,cou
+baveuse|Adjectif Nom:coulante,écumeuse,spumescente,bouillonnante,écumante,effervescente,gazeuse,mousseuse
+baveux|Adjectif:coulant,écumeux,spumescent,écumant,bouillonnant,effervescent,gazeux,mousseux,spumeux
+bavoir|Nom:bavette
+bavure|Nom:balèvre,saillie,ébarbure,trace,salissure,barbe,macule,tache,marque,souillure
+bayadère|Adjectif Nom:danseuse,almée
+bayart|?:bard
+bayer|Verbe:rêver,béer,rêvasser,admirer
+bayou|Nom:marigot,marais
+bay-window|?:bow-window,oriel,véranda,bungalow,galerie,varangue
+bazar|Nom:magasin,boutique,drugstore,souk,bimbeloterie,binz,commerce,échoppe,officine,boîte,bric-à-brac,attirail,bagage,barda,fatras,fourbi,halle,marché,foirail,foire
+bazooka|Nom:lance-roquettes
+bcbg|?:nap
+bd|Abreviation:fanzine,bande dessinée
+beagle|Nom:basset
+béance|Nom:ouverture
+béant|Adjectif Verbe:grand,large,ouvert,communicatif
+béante|Adjectif:bée,ouverte
+béat|Adjectif:content,satisfait,euphorique,aise,extatique,extasié,ravi,quiet,tranquille,paisible,calme,serein,aisé,heureux,comblé,assouvi,réalisé,rassasié
+béatification|Nom:canonisation
+béatifier|Verbe:canoniser,sanctifier,consacrer,diviniser,ennoblir,célébrer
+béatitude|Nom:extase,bonheur,euphorie,contentement,bien-être,félicité,quiétude,satisfaction,aise,ravissement,joie,plaisir,assouvissement,gaieté,détente,soulagement,optimisme,oubli,vision,transport,contemplation,exaltation,émerveillement,calme,douceur,paix,repos,sérénité,tranquillité,sainteté,gloire,salut,vertu,perfection
+beatnik|Nom:hippie,baba cool,anticonformiste
+beau|Adverbe Adjectif Nom:artistique,harmonieux,esthétique,adorable,admirable,bien,bon,brillant,charmant,céleste,coruscant,délicat,divin,délicieux,éblouissant,élégant,croquignolet,gracieux,ravissant,coquet,fastueux,somptueux,luxueux,éclatant,magnifique,riche,splendide,ostentatoire,pompeux,féerique,fantastique,fantasmagorique,prodigieux,magique,mystérieux,agréable,ajusté,accordé,équilibré,eurythmique
+beaucoup|Adverbe:abondamment,à foison,à satiété,amplement,copieusement,profusément,considérablement,largement,énormément,plantureusement,en masse,fabuleusement,bigrement,bougrement,très,infiniment,joliment,bien,suffisamment,généreusement,fastueusement,richement,lerche,longtemps,interminablement,lentement,minutieusement,méchamment,durement,cruellement,hargneusement,agressivement,salement,odieusement,violemment,moult,mûrement,longuement,passionnément,follement
+beaucoup de|?:maint,nombre de
+beau-fils|Nom:gendre
+beaufort|?:comté,gruyère
+beau monde|?:gentry,gotha,noblesse
+beau-père|Nom:parâtre
+beauté|Nom:éclat,splendeur,vénusté,magnificence,joliesse,harmonie,perfection,agrément,charme,délicatesse,distinction,fraîcheur,grâce,élégance,raffinement,goût,dandysme,aisance,savoir-vivre,tact,esthétique,design,finesse,légèreté,douceur,faveur,amnistie,gentillesse,majesté,grandeur,souveraineté,excellence,dignité,gloire,prestige,superbe,poésie,lyrisme,inspiration,vers
+beautés|Nom:appas,attraits
+beaux|Adjectif Nom:adorables,admirables,bons,brillants,charmants,célestes,délicats,divins,délicieux,éblouissants,élégants,éclatants,enchanteurs
+beaux-arts|Nom:académie,conservatoire
+beaux mondes|?:gentries,gothas,noblesses
+bébé|Adjectif Nom:ange,archange,séraphin,chérubin,angelot,saint,gardien,amour,baby,enfant,nourrisson,nouveau-né,poupon,petit,enfançon,enfantelet,bambin,gamin,rejeton,descendant,adolescent,enfantelette,pouponne,tout-petit
+bébés|Nom:enfants,petits,bambins,gamins,rejetons,descendants,poupons,chérubins,anges,nourrissons,adolescents
+bec|Nom:bouche,gosier,museau,goulot,cavité,confluent,affluent,jonction,rencontre,concourant,convergent
+bécane|Nom:bicyclette,clou,vélo
+bécard|Nom:saumon,brochet,brocheton
+bécasse|Nom:barge,courlis,échassier,huîtrier,outarde
+bécasseau des sables|?:sanderling
+because|?:parce que,car,bicause
+bec-de-lièvre|Nom:gueule-de-loup,muflier
+becfigue|Nom:bec-fin
+bec-fin|?:becfigue
+bêchage|Nom:ameublissement,amendement,sarclage,binage,hersage,labour,grattage,façonnage,serfouissage
+bêche|Nom Verbe:binette,houe,pelle,bineuse,déchaussoir,fossoir,tranche,palot,sape,palette
+bêche-de-mer|?:bichlamar,pidgin
+bêcher|Verbe:ameublir,sarcler,biner,herser,labourer,amender,cultiver,retourner,aérer,serfouir,gratter,rentrer,renvoyer,émouvoir,chavirer,fouiller,rendre,rebrousser
+bêcheur|Nom:distant,fier,méprisant,orgueilleux,prétentieux,snob,vaniteux
+béchique|Adjectif:antitussif
+bécot|Nom:baiser,bise,bisou
+becquée|Adjectif Nom Verbe:pitance,pâture,nourriture,goulée,bouchée,lippée,morceau
+becqueter|Verbe:manger,mordiller,picorer,becter,grignoter,picoter,démanger
+bec-scie|?:harle
+becs-de-lièvre|Nom:gueules-de-loup,mufliers
+bectance|Nom:nourriture
+becter|Verbe:becqueter
+bedaine|Nom:abdomen,ventre,hypogastre,panse,brioche,fouace
+bédane|Nom:cochylis,burin,ciseau,biseau,ébauchoir,gouge,grattoir,pointe,riflard
+bédé|?:bande dessinée
+bedeau|Nom:sacristain,suisse,marguillier
+bedon|Nom:panse,ventre
+bedonnant|Adjectif Verbe:obèse,adipeux,graisseux,gras,ventru,difforme,corpulent,fort,pansu,dodu,replet,rond,gros
+bedonner|Verbe:grossir,gonfler,empâter,augmenter,croître,forcir,épaissir,engraisser,enfler
+bédouin|Adjectif Nom:nomade,bohémien,ambulant,errant,vagabond,voyageur,tsigane,gitan,targui,globe-trotter
+bée|Adjectif Nom Verbe:ouverte,béante
+béer|Verbe:baver,saliver,couler,écumer,déborder,rêver,bayer,rêvasser,admirer
+beffroi|Nom:campanile,clocher,jaquemart,tour,cloche,bourdon,carillon,clochette,grelot,sonnaille,clopiner,boiter,clocheton,circonférence,promenade,acrobatie
+bégaiement|Nom:bafouillage,bredouillement,marmonnement,balbutiement,ânonnement
+bégayant|Adjectif Verbe:bafouillant
+bégayer|Verbe:bafouiller,bredouiller,ânonner,troubler,barboter,baragouiner,cafouiller,marmonner
+bégayeur|Adjectif Nom:bègue,bafouilleur,bredouilleur
+bégonia|Nom:bégoniacée
+bégoniacée|?:bégonia
+bègue|Adjectif Nom:bégayeur,bafouilleur,bredouilleur
+béguètement|Nom:bêlement
+bégueter|Verbe:bêler,chevroter
+bégueule|Adjectif Nom:prude
+béguin|Nom:amour,penchant,sentiment,affection,passion,ardeur,ferveur,flamme,adoration,tendresse,bonnet,amoureux,flirt,amourette,cour,idylle,oaristys,soupirant,amant,galant,sigisbée,ami
+béguine|Nom:sœur,fille,novice,religieuse
+bégum|Nom:princesse
+béhaviorisme|Nom:comportementalisme
+béhavioriste|Adjectif Nom:comportementaliste
+beige|Adjectif Nom:bis,gris,jaunâtre,marron clair,sable
+beigeasse|?:beigeâtre
+beigeâtre|?:beigeasse
+beigne|Nom Verbe:coup,beignet
+beignet|Nom:acra,acrat,akra,beigne,coup,soufflet,bosse,pet-de-nonne,roussette,brick,voilier,muffin,pain
+béjaune|Nom:blanc-bec,sot,niais
+béké|Nom:créole,colonial,insulaire,tropical,mulâtre,métis
+bel|Adjectif Nom:adorable,admirable,brillant,charmant,céleste,délicat,divin,délicieux,élégant,éclatant,enchanteur,exquis,féerique
+bélandre|Nom:barque,embarcation,bateau,bac,toue,traille,barge,canot,birème,voilier,barcasse,chaland,pirogue
+bêlant|Adjectif Verbe:chevrotant,tremblant
+bêlement|Nom:béguètement,chevrotement,tremblement
+bêler|Verbe:bégueter,chevroter,trembler
+belgicisme|Nom:wallonisme,flandricisme
+bélier|Nom:mouton,navarin
+bélière|Nom:clochette,sonnette,grelot,clarine,sonnaille
+bélinographie|?:téléphotographie
+bélître|Nom:gueux,mendiant,maraud,coquin,gredin,faquin,fripon,vaurien,pendard,garnement,canaille,scélérat,voleur
+bellâtre|Adjectif:fat,hâbleur,sot,vaniteux,avantageux,vain,suffisant,poseur,prétentieux,snob,niais,fanfaron,pédant
+belle|Adjectif Nom:adorable,admirable,brillante,charmante,céleste,délicate,divine,délicieuse,éblouissante,élégante,éclatante,exquise,féerique,harmonieuse,agréable,ajustée,accordée,équilibrée,eurythmique,mélodieuse,musicale,ordonnée,proportionnée,symétrique
+belle-dame|?:arroche
+belle-de-jour|Nom:liseron,salsepareille,volubilis
+belle-fille|Nom:bru
+bellement|Adverbe:joliment
+belle-mère|Nom:marâtre,commère,marraine,mère
+belles-lettres|Nom:littératures,littérature,prose,poésie,édition,roman,théâtre
+bellicisme|Nom:agressivité,combativité
+belliciste|Adjectif:guerrier,va-t-en-guerre,martial,belliqueux,combattant,soldat,militaire
+belligérance|Nom:affrontement,conflit,guerre,hostilité,conflagration,campagne,combat,expédition,guérilla,lutte,bataille,opération,engagement,incursion
+belligérant|Adjectif:adversaire,combattant,ennemi
+belliqueuse|Adjectif Nom:agressive,guerrière,martiale,combative,bagarreuse,querelleuse
+belliqueux|Adjectif Nom:agressif,guerrier,martial,combatif,bagarreur,querelleur,accrocheur,batailleur,lutteur,pugnace,belliciste,combattant,soldat,militaire,provocant,excitant,séduisant,aguichant
+belluaire|Nom:gladiateur,bestiaire,dompteur,rétiaire,mirmillon
+belon|Nom:huître,gryphée,marennes,perlot
+belvédère|Nom:mirador,tour,terrasse,kiosque,pavillon,plate-forme,gloriette,tonnelle,édicule,esplanade,levée,terre-plein,estrade
+bénédictin|Adjectif Nom:religieux,cénobite,moine
+bénédictine|Adjectif Nom:liqueur,spiritueux,alcool,digestif,fine,eau-de-vie,boisson,cassis,chartreuse,curaçao,marasquin,menthe,mirabelle
+bénédiction|Nom:absolution,pardon,acquittement,rémission,amnistie,grâce,miséricorde,absoute,renvoi,protection,faveur,abondance,bienfait,chance,bonheur,prospérité,succès,consécration,dédicace
+bénéfice|Nom:avantage,privilège,prérogative,supériorité,atout,chance,gain,intérêt,profit,rétribution,boni,revenu,rapport,excédent,faveur,grâce,bienfait,récompense,butin,prise,proie,récolte,richesse,appointements,impétration,obtention,prébende,productivité,rendement,efficacité,utilité,produit,aubaine,acquêt,médaille,décoration,diplôme,accessit,citation,mention
+bénéficiaire|Adjectif Nom:attributaire,allocataire,profitable,rentable,adjudicataire,propriétaire,cessionnaire,acquéreur,donateur,héritier,parent,successeur,descendant,légataire,héritière,parente,descendante,impétrant,profiteur,exploiteur,usurpateur,spéculateur,agioteur,récipiendaire,résignataire
+bénéficier|Nom Verbe:jouir de,profiter,impétrer,obtenir,jouir,goûter,savourer,posséder,apprendre
+bénéfique|Adjectif:avantageux,bienfaisant,favorable,heureux,salutaire,charitable,propice,convenable,opportun,bon,amical,indulgent,bienveillant,clément
+benêt|Adjectif Nom:abruti,brute,ahuri,balourd,borné,bouché,idiot,imbécile,bête,gourde,sot,niais,nigaud,naïf,dadais,simplet,innocent,nouille,toquard,bêta,nunuche,inintelligent,stupide,animal,godiche
+bénévolat|Nom:désintéressement,mécénat,volontarisme
+bénévole|Adjectif:gratuit,spontané,volontaire,complaisant,désintéressé,gracieux,arbitraire
+bénévolement|Adverbe:complaisamment,gracieusement,gratuitement,spontanément,volontairement,délibérément,intentionnellement,exprès,volontiers,aisément,facilement,habituellement,naturellement,ordinairement
+béni|Verbe:sacré,saint,inviolable,tabou,liturgique,vénérable,respectable,consacré
+bénigne|Adjectif:légère,aimable,inoffensive,anodine,pacifique,douce,calme,tranquille,innocente,bonne
+bénignité|Nom:affabilité,bienveillance,bonté,charité,douceur,indulgence,longanimité,mansuétude,onction,abnégation,altruisme,bienfaisance,clémence,compassion,dévouement,générosité,gentillesse,humanité,innocuité
+bénin|Adjectif:anodin,quelconque,insignifiant,inoffensif,négligeable,innocent,neutre,léger,aimable,indulgent,bon,doux,bienveillant,charitable,clément,compréhensif,généreux,magnanime,miséricordieux,tolérant,pacifique,calme,tranquille
+béni-oui-oui|Nom:inconditionnel,approbateur
+bénir|Verbe:oindre,sacrer,glorifier,consacrer,remercier,exalter,récompenser,magnifier,louer,vanter,complimenter,célébrer,chanter,déifier,diviniser,encenser,admirer,congédier,gratifier,jurer
+bénisseur|Adjectif Nom:sanctificateur,célébrant
+bénit|Adjectif Verbe:oint,consacré,sacré,sacre,consécration,intronisation,couronnement
+benjamin|Nom:dernier-né
+benji|?:évanouissement
+benne|Nom:comporte,hotte,panier,récipient,chariot,wagonnet,banne,berline
+benoît|Adjectif:doucereux,mielleux,patelin
+benoîte|Adjectif Nom:doucereuse,mielleuse,pateline,herbe de Saint-Benoît
+benoîtement|Adverbe:mielleusement
+benzène|Nom:détachant,hydrocarbure,essence,carburant,pétrole,goudron
+benzénique|Adjectif:aromatique
+béotien|Adjectif:barbare,arriéré,brute,vandale,grossier,profane,brut,commun,rudimentaire,sommaire,primitif,rude,imprécis,imparfait,bestial,fruste,rustre,impoli,philistin
+béotienne|Adjectif Nom:grossière,profane,brute,commune,rudimentaire,sommaire,rude,imprécise,imparfaite,bestiale,fruste,rustre,impolie,mufle
+béquille|Nom Verbe:appui,support,soutien,étai,soutènement,soubassement,épaulement,pilier,contrefort,accoudoir,bâton,trique,gourdin,matraque,pieu,canne,piolet,manche,hampe,verge,férule,règle,sceptre,cale,étançon,tin,billot
+béquilles|Nom Verbe:étais,appuis,piliers,soutiens,cales,soutènements
+ber|Nom:berceau,ridelle
+berbère|Adjectif:barbaresque,nord-africain,kabyle,touareg,maure,sarrasin,arabe,mauresque,sarrasine,homme bleu,nomade
+berbéris|Nom:épine-vinette
+bercail|Nom:abri,appentis,bergerie,hangar,parc,toit,corral,étable,remise,porcherie,écurie
+berçant|Adjectif Verbe:berceur,adoucissant,calmant,consolant,lénifiant
+berceau|Nom:ber,ridelle,couffin,arc,charmille,allée,lit,couche,couchette,divan,hamac,litière,natte,paillasse,canapé-lit,sofa,cosy,moïse,corbeille,tonnelle,pergola,kiosque,pavillon,voûte,claveau,voussure,coupole,dôme,arche,arcade,dais,calotte,couronne
+berceau-de-la-Vierge|?:clématite,barbe-de-chèvre
+berceaux|Nom:couffins,arcs,charmilles
+bercement|Nom:balancement,va-et-vient,rythme,cadence,mesure,mouvement,tempo,harmonie
+bercer|Verbe:balancer,branler,tanguer,dandiner,rouler,battre,ballotter,brimbaler,bringuebaler,dodeliner,endormir,remuer,rythmer,agiter,aviver,désabuser
+berceur|Adjectif:adoucissant,berçant,calmant,consolant,lénifiant
+berceuse|Adjectif Nom:mélodie,rocking-chair,fauteuil,siège,bergère,canapé,causeuse,cabriolet,chaire,trône,nurse,nourrice,nounou,gouvernante,bonne
+béret|Nom:calot,coiffure,faluche,toque
+bérézina|Nom:catastrophe,échec,désastre
+bergamote|Nom:agrume,fruit,citron,orange,pamplemousse,pomelo,clémentine,mandarine,lime,limon,citrus
+berge|Nom:bord,berme,chemin
+berger|Nom:pâtre,parqueur,conchyliculteur,pasteur,prêtre,pastoureau,bergerot
+bergère|Nom:pâtre,fauteuil,siège,canapé,causeuse,cabriolet,berceuse,chaire,trône,pastourelle,chanson
+bergerie|Nom:bercail,abri,appentis,hangar,parc,toit,corral,étable,remise,porcherie,écurie
+bergeronnette|Nom:hochequeue,lavandière
+bergerot|?:pastoureau,berger,pasteur
+bergers|Nom:pastoureaux,pâtres
+béribéri|Nom:avitaminose,rachitisme,scorbut
+berk|?:beurk,pouah
+berline|Nom:benne,comporte,hotte,panier,récipient,chariot,wagonnet,banne,auto,automobile,voiture,coche,carrosse,chaise,courrier,diligence,malle,patache,véhicule,attelage,camion,carriole,charrette,fardier,cabriolet,coupé,fourgon,wagon,train
+berlingot|Nom:bonbon,friandise,sucrerie,confiserie,douceur,dragée,praline,caramel,sucre,fondant
+berlue|Nom:hallucination,vision,éblouissement,apparition,phantasme,délire,illusion,rêve,cauchemar,égarement,bizarrerie,folie,réalité
+berme|Nom:chemin,berge
+bermuda|Nom:short,culotte,pantalon,caleçon,slip,collant,flottant
+bermudas|Nom:culottes,caleçons,collants,slips,shorts,pantalons
+bernache|Nom:anatife,oie
+bernache cravan|?:cravan
+bernant|Verbe:mystifiant,abusant,dupant,faisant marcher,leurant,possédant,trompant
+berne|Nom Verbe:brimade,tour,tromperie,feinte,fausse,fictive,imaginaire,simulée,ruse,dupe,trompe
+berné|Verbe:bafoué,outragé,ridiculisé,trompé,humilié,raillé,persiflé,vilipendé,moqué,joué,abusé,eu
+berner|Verbe:bafouer,outrager,ridiculiser,tromper,humilier,railler,persifler,vilipender,moquer,brimer,maltraiter,entôler,feinter,duper,jobarder,plaisanter,blaguer,dédaigner,mépriser,se foutre de,mystifier,abuser,faire marcher,leurrer,posséder,piéger,prendre,attraper,saisir,coincer,leurrer,entortiller,rouler,tourner,enrouler,remuer,gronder,émotter,tricher,maquiller
+bernicle|Nom:bernique,patelle,patère
+bernique|Interjection Nom:bernicle,patelle
+bersaglier|Nom:fantassin
+bertillonnage|Nom:anthropométrie,identification,anatomie
+béryl|Nom:aigue-marine,émeraude
+béryllium|Nom:glucinium
+béryls|?:aigues-marines
+besace|Nom:sac,bissac,gibecière,carnassière,carnier,musette,giberne,sacoche,pillage
+besicles|?:lunettes,lorgnons,binocles,binocle,pince-nez,lorgnon,face-à-main
+besogne|Nom Verbe:travail,corvée,service,obligation,ennui,peine,tourment,chagrin,fatigue,attriste
+besogner|Verbe:travailler,gonfler
+besognes|Nom Verbe:travaux,labeurs,tâches,œuvres,actions,ouvrages,corvées,études,exercices,pratiques,opérations
+besogneuse|Adjectif Nom:gênée,pauvre,impécunieuse,miséreuse,nécessiteuse,pouilleuse,indigente,miteuse,infortunée
+besogneux|Adjectif Nom:gêné,pauvre,impécunieux,miséreux,nécessiteux,indigent,appauvri,ruiné,malheureux,dénué
+besoin|Nom:appétit,appétence,faim,désir,goût,avidité,attrait,soif,nécessité,pauvreté,disette,pénurie,rareté,absence,indigence,famine,exigence,revendication,obligation,utilité,dénuement,impécuniosité,manque,gêne,embarras,privation
+besson|Adjectif Nom:jumeau,gémeau,double,pareil,sosie,semblable
+bessonne|Adjectif Nom:jumelle,gémelle,géminée,pareille
+bessons|Nom:gémeaux,doubles,jumeaux,sosies
+bestiaire|Nom:belluaire,gladiateur,dompteur,rétiaire,mirmillon
+bestial|Adjectif:animal,brutal,grossier,instinctif,bête,bestiole,créature,bétail,gibier,faune,sauvage,cruel,inhumain,brut,commun,rudimentaire,sommaire,primitif,rude,imprécis,imparfait,fruste,rustre,impoli,béotien,barbare,abominable,affreux,atroce,diabolique,féroce,immonde,infernal,mauvais,méchant,odieux,monstrueux,pervers,vicieux,corrompu
+bestiale|Adjectif:grossière,brute,commune,rudimentaire,sommaire,rude,imprécise,imparfaite,fruste,rustre,impolie,béotienne,mufle,inhumaine,barbare,abominable,affreuse,atroce,diabolique,féroce,immonde,infernale,mauvaise,méchante,odieuse,monstrueuse
+bestialement|Adverbe:brutalement,grossièrement
+bestialité|Nom:barbarie,atrocité,brutalité,cruauté,férocité,sauvagerie,animalité,grossièreté,brusquerie,inhumanité,violence,dureté,sadisme,monstruosité,tyrannie,insensibilité,lubricité,luxure,perversion
+bestiaux|Adjectif Nom:bétail,cheptel,troupeau,bêtes,animaux,élevage
+bestiole|Nom:animal,bestial,brutal,grossier,instinctif,bête,créature,bétail,gibier,faune,insecte
+best-seller|Nom:succès
+bêta|Adjectif Nom:benêt,niais,sot,nunuche
+bétail|Nom:animal,bestial,brutal,grossier,instinctif,bête,bestiole,créature,gibier,faune,bestiaux,cheptel,troupeau,bêtes,animaux,élevage
+bêtatron|Nom:accélérateur,champignon,cyclotron
+bête|Adjectif Nom:abruti,brute,ahuri,balourd,benêt,borné,bouché,idiot,imbécile,gourde,animal,bestial,brutal,grossier,instinctif,bestiole,créature,bétail,gibier,faune,lourdaud,fruste,gauche,maladroit,malappris,rustaud,stupide,obtus,rustre,butor,sot,balourde,grossière,maladroite,obtuse,sotte,insecte,inintelligent,simplet,buse
+bête à bon Dieu|?:coccinelle
+bêtement|Adverbe:gauchement,lourdement,maladroitement,niaisement,prétentieusement,sottement,stupidement,grossièrement,étourdiment
+bêtes|Adjectif Nom:bétail,troupeau,cheptel,bestiaux,animaux,élevage,gibier,faune,venaison
+bêtifiant|Adjectif:abêtissant,abrutissant,crétinisant
+bétifier|?:bétiser
+bêtifier|Verbe:abêtir,abrutir,gâtifier
+bêtise|Nom Verbe:ânerie,balourdise,sottise,stupidité,gaucherie,maladresse,gaffe,bévue,niaiserie,imbécillité,idiotie,inanité,absurdité,ineptie,bourde,erreur,étourderie,méprise,impair,faute,boulette,inadvertance,distraction,enfantillage,puérilité,futilité,légèreté,frivolité,baliverne,naïveté,ignorance,incompétence,incapacité,impéritie,inaptitude,insuffisance,lacune,inexpérience,inintelligence,jobarderie
+bétiser|?:bétifier
+bêtisier|Nom:sottisier,ana
+bétoire|Nom:aven,puisard,puits
+béton|Nom:ciment,granito,mortier,liant,lien
+bétonner|Verbe:cimenter,renforcer
+bétonneuse|Nom:bétonnière
+bétonnière|Nom:bétonneuse
+bette|Nom:carde,cardon,poirée
+beuglement|Nom:cri,meuglement,mugissement,hurlement,braillement,bramement,rugissement
+beugler|Verbe:aboyer,crier,gueuler,hurler,glapir,brailler,rugir,vociférer,bramer,japper,appeler,meugler,mugir,braire,raller,chanter,pleurer,sangloter,criailler,geindre,piailler,récriminer,rouspéter,invectiver,croasser,vagir,huer,proclamer,écrier,égosiller,époumoner,tempêter,tonitruer
+beurk|Interjection:berk,pouah
+beurrer|Verbe:cuiter,alcooliser,griser,arsouiller,noircir,soûler
+beurrerie|Nom:laiterie,crémerie
+beuverie|Nom:débauche,festin,agape,banquet,bombance,ripaille,fête,bamboche,noce,libation
+bévue|Nom:balourdise,sottise,stupidité,bêtise,gaucherie,maladresse,gaffe,ânerie,niaiserie,imbécillité,idiotie,inanité,absurdité,ineptie,bourde,erreur,étourderie,méprise,impair,faute,boulette,inadvertance,distraction,égarement,fourvoiement,errements,fausseté,lapsus,illusion,coquille,inattention,inconséquence,insouciance,perche,trompe,perle,grain,boule,goutte,bijou
+bey|Nom:sultan,gouverneur,administrateur,proconsul,légat,satrape,vicaire,pacha
+bi|?:bicyclette,vélo,célérifère,vélocipède,cycle,V.T.T.
+biais|Adjectif Nom:incliné,penché,biaisé,gauche,détour,boucle,courbe,angle,coude,tournant,zigzag,circonvolution,crochet,déviation,lacet,dédale,labyrinthe,raccourci,écart,sinuosité,digression,circonlocution,diversion,périphrase,ruse,subterfuge,subtilité,diagonale,oblique,diagonaux,obliques
+biaisé|Verbe:biais,incliné,penché,gauche,détour,déformé,fallacieux,oblique
+biaiser|Verbe:obliquer,fuir,tergiverser,louvoyer,gauchir,virer,dévier,tourner,pivoter,tournoyer,tournicoter
+biaural|?:biauriculaire,binaural
+biauraux|?:biauriculaires
+biauriculaire|?:biaural,binaural
+biauriculaires|?:biauraux
+bibelot|Nom:affiquet,bijou,ornement,parure,bagatelle,babiole,jouet,amusette,gadget,broutille,frivolité,futilité,vétille,breloque,fanfreluche,brimborion,figurine,statuette,saxe,biscuit,chinoiserie,colifichet,fantaisie
+bibelots|Nom:affûtiaux,affiquets,brimborions,bimbeloterie
+biberon|Nom:fiole,ampoule,bouteille,flacon,tétine,mamelle,pis,sucette
+biberonner|Verbe:boire,picoler,siffler,siroter
+bibi|Nom:chapeau
+bibine|Nom:piquette,défaite,tachette,rinçure,lavure
+bible|Nom:écritures,Évangile
+bibliographie|Nom Verbe:catalogue,liste,nomenclature,référence
+bibliomane|Adjectif Nom:bibliophile,collectionneur,bouquineur,lecteur
+bibliomanie|Nom:bibliophilie
+bibliophile|Nom:bibliomane,collectionneur
+bibliophilie|Nom:bibliomanie
+bibliothécaire|Adjectif:libraire,archiviste,conservateur,chartiste
+bibliothèque|Nom:librairie,armoire,meuble,rayonnage,casier,cabinet,kiosque,commerce,boutique
+biblique|Adjectif:hébraïque,inspiré,judaïque,révélé,sacré
+bic|Nom:stylobille,stylo à bille
+bicaméralisme|Nom:bicamérisme
+bicamérisme|Nom:bicaméralisme
+bicause|?:because
+biceps|Nom:muscle,bras,biscoteau,biscoteaux,muscles
+bichlamar|Nom:bêche-de-mer,pidgin
+bichonner|Verbe:attifer,boucler,friser,parer,pomponner,bouchonner,farder,astiquer,toiletter,soigner
+bicolore|Adjectif:bigarré
+bicoque|Nom:baraque
+bicorne|Adjectif Nom:coiffure
+bicot|Nom:biquet,chevreau,cabri
+bicross|?:V.T.T.
+bicyclette|Nom:bécane,clou,vélo,bi,célérifère,vélocipède,cycle,V.T.T.,deux-roues,cyclomoteur,vélomoteur,moto,tandem,duo
+bidasse|Nom:troufion,fantassin,soldat,griveton
+bide|Nom:échec,catastrophe
+bident|Nom:fourche,trident,foëne,fourchette
+bidet|Nom:cheval,cuvette,bock,bassinet,tub,lavabo,siège
+bidon|Adjectif Nom:gourde,fût,jerrycan,nourrice,container,cuve,réservoir,bouteille,jerricane,jerrican
+bidonnage|?:bluff,trucage
+bidonner|Verbe:rire,marrer,poiler,tordre
+bidonville|Nom:baraquement,favela,zone,bande,ceinture,espace,secteur,lieu,région,pays,division,sphère,rayon
+bidouiller|Verbe:arranger,trafiquer,truquer
+bidouilleur|?:bricoleur
+bidouilleuse|?:bricoleuse
+bidule|Nom Verbe:truc
+bielle|Nom:arbre,axe,balancier,bras,embiellage,manivelle,tige,transmission
+bien|Adverbe Adjectif Nom:actif,avoir,capital,ressources,affairé,entreprenant,diligent,travailleur,vif,empressé,apanage,privilège,caractéristique,propre,détenir,tenir,disposer,garder,renfermer,possession,richesse,crédit,beau,adorable,admirable,bon,brillant,charmant,céleste,coruscant,délicat,divin,délicieux,éblouissant,élégant,parfaitement,oui,convenablement,correctement,propriété
+bien-aimé|Adjectif Nom:amoureux,passionné,entiché,épris,tendre,affectueux,amant,ami,galant,soupirant
+bien-aimée|Adjectif Nom:amante,maîtresse,dulcinée
+bien-dire|Nom:éloquence
+bien-disant|?:disert
+bien-être|Nom:béatitude,extase,bonheur,euphorie,contentement,félicité,quiétude,satisfaction,agrément,aisance,confort,aise,luxe,commodité,standing,calme,douceur,paix,repos,sérénité,tranquillité
+bienfaisance|Nom:aide,charité,bonté,abnégation,altruisme,bénignité,bienveillance,clémence,compassion,dévouement,douceur,générosité,gentillesse,humanité,philanthropie,miséricorde,pitié,indulgence,fraternité,aumône,offrande,obole,assistance,serviabilité,obligeance
+bienfaisant|Adjectif:bénéfique,avantageux,favorable,heureux,salutaire,charitable,généreux,désintéressé,prodigue,magnanime,libéral,magnifique,obligeant,sensible,humain,bienveillant,fraternel,altruiste
+bienfaisante|Adjectif:généreuse,désintéressée,prodigue,magnanime,libérale,magnifique,charitable,obligeante,sensible,humaine,bienveillante,fraternelle,altruiste
+bienfait|Nom:aumône,don,offrande,obole,charité,faveur,libéralité,assistance,bénédiction,grâce,protection,abondance,chance,bonheur,prospérité,succès,bénéfice,gain,profit,boni,revenu,rapport,excédent,avantage,privilège,récompense,cadeau,largesse,secours,bonté,munificence,présent,service,générosité,magnificence,plaisir,passe-temps
+bien fait|?:roulé
+bienfaiteur|Adjectif Nom:ami,donateur,mécène,philanthrope,protecteur,sauveur,parrain,financier,sponsor,humanitariste,messie,rédempteur,libérateur,sauveteur
+bienfaitrice|Adjectif Nom:amie,mécène,protectrice
+bien-fondé|Adjectif:authenticité,légitimité,pertinence,conformité,vérité,recevabilité,bon droit,validité,justesse
+bienheureuse|Adjectif Nom:heureuse,sainte
+bienheureux|Adjectif Nom:heureux,saint,élu,auguste,vénérable,glorieux,martyr,juste,sacré
+bien-jugé|Nom:justice
+biennal|Adjectif:bisannuel
+biennale|Adjectif Nom:bisannuelle
+biennaux|Adjectif:bisannuels
+bien-pensant|Adjectif Nom:conformiste,traditionnel,bienséant
+bien pourvu|?:achalandé,approvisionné
+bien que|?:quoique,encore que
+bien reçu|?:bienvenu,opportun,juste
+biens|Nom:avoirs,actifs,possessions,richesse,crédits,fortune,ressources,moyens,prospérité,opulence,abondance,profusion,surabondance,excès,éclat
+bienséance|Nom:décence,convenance,courtoisie,politesse,civilité,affabilité,distinction,tact,attention,savoir-vivre,éducation,urbanité,sociabilité
+bienséant|Adjectif:bien-pensant,conformiste,traditionnel,agréable,congru,convenable,correct,décent,délicat,honnête,poli,exact,séant,conforme,fessier,sortable,idoine,mettable,présentable,seyant
+bientôt|Adverbe:prochainement,incessamment,rapidement,sans tarder,continûment,tantôt,récemment,parfois,quelquefois,occasionnellement,après-midi
+bienveillamment|Adverbe:obligeamment,aimablement,cordialement
+bienveillance|Nom:altruisme,allocentrisme,générosité,philanthropie,abnégation,affection,bonté,charité,amabilité,affabilité,gentillesse,prévenance,obligeance,courtoisie,civilité,politesse,aménité,délicatesse,amitié,sentiment,attachement,intelligence,camaraderie,complicité,compréhension,fraternité,sympathie,bénignité,douceur,indulgence,longanimité,mansuétude,onction,humanité,complaisance,débonnaireté,cordialité,faveurs,grâce,bienfaisance
+bienveillant|Adjectif:amical,affable,affectueux,aimable,chaleureux,cordial,avenant,sympathique,intime,accueillant,brave,bon,débonnaire,compréhensif,favorable,gentil,indulgent,ouvert,prévenant,complaisant,serviable,obligeant,empressé,arrangeant,commode,facile,poli,souple,tolérant,compatissant,disposé,prêt,propice,heureux,convenable,opportun,avantageux,clément,bénéfique,fraternel
+bienveillante|Adjectif:généreuse,désintéressée,prodigue,magnanime,libérale,bienfaisante,magnifique,charitable,obligeante,sensible,humaine,fraternelle,altruiste
+bienvenu|Adjectif:bien reçu,opportun,juste
+bière|Nom:ale,pale-ale,bock,cercueil,cervoise,sarcophage,tombe,tombeau,caveau,sépulcre,sépulture,mausolée,zythum
+biface|Adjectif Nom:coup-de-poing,réversible,retournable
+biffer|Verbe:barrer,rayer,effacer,raturer,annuler,corriger,raccourcir,gommer,ôter,gratter,recouvrir,enlever,estomper,supprimer,radier
+biffin|Nom:chiffonnier,fantassin
+biffure|Nom:rature,rayure,surcharge,retouche,grattage,raturage
+bifide|Adjectif:partagé,fendu,fourchu
+bifteck|Nom:filet,chateaubriand,grillade,rumsteck,carbonade,steak,pavé
+bifurcation|Nom:aiguillage,branchement,changement,orientation,embranchement,fourche,croisement,carrefour,articulation,dichotomie,ramification,division,disjonction,séparation,désunion,scission,divorce,rond-point,nœud,bretelle,intersection,coupure,croisée
+bifurquer|Verbe:diverger,diviser
+bigame|Adjectif Nom:polygame,polyandre
+bigamie|Nom:polygamie,polyandrie
+bigarré|Adjectif Verbe:bariolé,barbouillé,chamarré,coloré,mélangé,panaché,bicolore,peinturé,disparate,divers,hétéroclite,discordant,composite,hétérogène,dissemblable,différent,marqueté,tacheté,tigré,moucheté,tâché,varié,diversifié,mêlé,modifié,zébré,marbré,rayé,taché,veiné,vergeté
+bigarreau|Nom:cerise,burlat
+bigarreaux|Nom:cerises,burlats
+bigarrer|Verbe:barioler,chamarrer,panacher,peinturer,colorer,mélanger,colorier,jasper,marqueter,diaprer,nuancer,marbrer,tacheter,parsemer,semer,répandre,saupoudrer,disperser,éparpiller,émailler,disposer,varier,changer,moduler,différer,osciller,diversifier
+bigarrure|Nom:bariolage,barbouillage,chamarrure,mélange,variété,disparité,hétérogénéité,diaprure,chatoiement,jaspure,marbrure
+bigle|Adjectif Nom Verbe:louche,bigleux
+bigler|Verbe:loucher,ciller,zieuter
+bigleux|Adjectif Nom:bigle,louche
+bigophone|Nom Verbe:téléphone
+bigorne|Nom Verbe:enclume,enclumeau
+bigorneau|Nom:littorine,vignot,coquillage,vigneau
+bigorneaux|Nom:littorines,coquillages,vignots
+bigot|Adjectif Nom:croyant,superstitieux,calotin,tartufe,dévot,pieux,religieux,mystique,fervent
+bigote|Adjectif Nom:dévotieuse,pieuse,religieuse,mystique,fervente
+bigoterie|Nom:cagoterie,momerie,bondieuserie
+bigoudi|Nom:rouleau,papillote,paillette
+bigre|Interjection:bougre,espèce,fichtre,diable
+bigrement|Adverbe:bougrement,beaucoup,drôlement,sacrément,diantrement,diablement,fichtrement
+bigue|Nom:chèvre,grue
+biguine|Nom:danse,fête
+bijectif|Adjectif:biunivoque,équipotent
+bijective|Adjectif:biunivoque,équipotente
+bijou|Nom:affiquet,bibelot,ornement,parure,bagatelle,bague,anneau,alliance,chevalière,jonc,brillant,diamant,solitaire,joyau,bracelet,chaîne,gourmette,clip,broche,attache,agrafe,collier,sautoir,carcan,perle,grain,boule,goutte,bêtise,bévue,lapsus,larme,marguerite,merveille,modèle,perfection,perlouse,phénix,trésor
+bijouterie|Nom:joaillerie,orfèvrerie,horlogerie
+bijoutier|Nom:orfèvre,joaillier,horloger,ciseleur
+bijoutière|Nom:orfèvre,joaillière,horlogère
+bijoux|Nom:joyaux,parures,ornements,pierreries
+bikini|Nom:deux-pièces,tailleur,maillot de bain,maillot,tee-shirt,débardeur,monokini,tricot,chandail
+bilan|Nom:balance,conclusion,état,inventaire,point,situation,check-up,examen,audit,constat,acte,procès,rapport,introspection,analyse,autocritique,observation,psychanalyse,résultat,conséquence,issue,aboutissement,produit,portée,solution
+bilatéral|Adjectif:symétrique,réciproque,mutuel,partagé
+bilatéraux|Adjectif:symétriques,réciproques,mutuels
+bile|Nom:amertume,fiel,dégoût,rancœur,écœurement,chagrin,découragement,tristesse,mélancolie,dépit,glaire,humeur,sécrétion,excrétion,salive
+bile noire|?:atrabile
+biler|Verbe:inquiéter,craindre
+bileuse|Adjectif:bilieuse
+bileux|Adjectif:bilieux
+bilharzie|Nom:schistosome
+bilieuse|Adjectif Nom:bileuse,soucieuse,pessimiste,morose,mélancolique,sombre,acariâtre,coléreuse,irascible
+bilieux|Adjectif Nom:atrabilaire,bileux,soucieux,pessimiste,morose,mélancolique,sombre,acariâtre,coléreux,triste,irascible,hypocondriaque,emporté,irritable,ombrageux,violent,brutal
+bilingue|Adjectif Nom:polyglotte,multilingue,plurilingue,trilingue
+bilirubine|Nom:hémine,biliverdine
+biliverdine|Nom:hémine,bilirubine
+bill|Nom:loi
+billard|Nom:salle de jeux,appelé,consécration
+billard électrique|?:flipper,pinball machine
+bille|Nom Verbe:agate,calcédoine,calot,boule,billot,entrave,bloc,masse,monolithe,rocher,pavé,aérolithe,moellon,sphère,globe,balle,ballon,boulet,pelote,bûche,chute
+billebaude|Verbe:remue-ménage,désordre,tohu-bohu
+billet|Nom:assignat,argent,lettre,ticket,attestation,bulletin,acte,certificat,reçu,récépissé,bordereau,ordre,communiqué,annonce,journal,revue,cote,coupon,morceau,coupure,blessure,devise,dicton,change,pensée,slogan,formule,entrée,carte,traite,commerce,trajet,appelle
+billet de sortie|?:exeat
+billets|Nom:allers,trajets
+billetterie|Nom:distributeur
+billevesée|Nom:baliverne,sornette,niaiserie,sottise,faribole,futilité,bourde,calembredaine,fadaise,puérilité,bagatelle
+billot|Nom:bille,entrave,bitte,borne,bollard,tin,béquille
+bimbelot|Nom:bagatelle
+bimbeloterie|Nom:affûtiaux,affiquets,brimborions,bibelots,bazar,verroterie,pacotille,clinquant,verrerie
+bimoteur|Adjectif:biréacteur
+binage|Nom:ameublissement,amendement,bêchage,sarclage,hersage,labour,grattage,façonnage,serfouissage
+binaire|Adjectif:alternatif,dichotomique,booléen,digital,numérique
+binaural|Adjectif:biaural,biauriculaire
+biner|Verbe:ameublir,bêcher,sarcler,herser,labourer,amender,aérer,serfouir,cultiver,gratter,fouir
+binette|Nom:bêche,houe,pelle,grattoir,sarclette,sarcloir,bineuse,déchaussoir,fossoir,tranche
+bineur|?:sarcleur
+bineuse|Nom:houe,binette,déchaussoir,fossoir,tranche,bêche
+bing|?:bang
+bingo|Nom:loto,loterie,tirage,tombola,arlequin,sweepstake,hasard,jeu
+biniou|Nom:cornemuse,musette,pibrock,turlurette
+binocle|Nom:besicles,pince-nez,lorgnon,face-à-main,lunette,monocle
+binocles|Nom:besicles,lunettes,lorgnons
+binôme|Adjectif:paire
+binz|?:bazar
+biocarburant|?:éthanol
+biocénose|Nom:biomasse
+biocide|Adjectif Nom:fongicide,pesticide,herbicide
+bioclimatologie|Nom:phénologie
+biodégradable|Adjectif:corruptible,putrescible,destructible,fermentable,fermentescible
+biodégradation|Nom:putréfaction
+bioénergétique|?:énergétique,calorique
+biogenèse|Nom:évolutionnisme,transformisme
+biographe|Nom:écrivain,auteur,romancier,félibre,historien,grammairien,librettiste,pamphlétaire,commentateur,exégète,glossateur,scoliaste,journaliste,hagiographe,annaliste,chroniqueur,historiographe,mémorialiste,archéologue,paléographe,archiviste,historienne,chroniqueuse
+biographie|Nom Verbe:autobiographie,mémoires,souvenirs,journal,notice,hagiographie
+biologie|Nom:génétique,histologie
+biologique|Adjectif:écologique,biotique
+biologiste|Nom:naturaliste,zoologiste
+bioluminescence|Nom:fluorescence,phosphorescence
+biomasse|Nom:biocénose
+biorythme|Nom:chronobiologie
+biosphère|Nom:atmosphère,hydrosphère,lithosphère
+biosynthèse|Nom:anabolisme,photosynthèse,birbe,biotique,biotope,biotype,bip,bipartition,bique,biquet,biquette
+biotique|Adjectif:biologique,écologique,birbe,biosynthèse,biotope,biotype,bip,bipartition,bique,biquet,biquette
+biotope|Nom:environnement,milieu,birbe,biosynthèse,biotique,biotype,bip,bipartition,bique,biquet,biquette,écosystème,habitat,habitation
+biotype|Nom:génotype,birbe,biosynthèse,biotique,biotope,bip,bipartition,bique,biquet,biquette
+bip|?:antivol,alarme,signal,eurosignal,birbe,biosynthèse,biotique,biotope,biotype,bipartition,bique,biquet,biquette
+bipartition|Nom:division,partition,birbe,biosynthèse,biotique,biotope,biotype,bip,bique,biquet,biquette
+bique|Nom:cabri,caprin,chèvre,birbe,biosynthèse,biotique,biotope,biotype,bip,bipartition,biquet,biquette,chevalet
+biquet|Nom:bicot,chevreau,cabri,birbe,biosynthèse,biotique,biotope,biotype,bip,bipartition,bique,biquette
+biquette|Nom Verbe:chevrette,birbe,biosynthèse,biotique,biotope,biotype,bip,bipartition,bique,biquet
+birbe|Nom:barbon,géronte,biosynthèse,biotique,biotope,biotype,bip,bipartition,bique,biquet,biquette
+biréacteur|Nom:bimoteur
+birème|Nom:barque,embarcation,bateau,bac,toue,traille,barge,canot,voilier,barcasse,bélandre,chaland,pirogue,galère,galion,galiote,réale,trière,trirème
+birotor|?:biturbine
+bis|Nom Adjectif:beige,gris,jaunâtre,marron clair,sable,bistre,bistré,brun,brunâtre
+bisaïeul|Nom:arrière-grand-père,arrière-grand-parent
+bisaïeuls|?:aïeux,ascendants,ancêtres,grands-parents,trisaïeuls
+bisannuel|Adjectif:biennal
+bisannuelle|Adjectif:biennale
+bisannuels|Adjectif:biennaux
+bisbille|Nom:chamaillerie,dispute
+biscornu|Adjectif:baroque,bizarre,irrégulier,excentrique,composite,surprenant,choquant,contourné,étrange,tordu,insolite,curieux,anormal,inaccoutumé,inhabituel,extraordinaire,incompréhensible,rare,singulier,saugrenu
+biscoteau|Nom:biceps
+biscoteaux|?:biceps,muscles
+biscotte|Nom:longuet,grand,élancé,longiligne,oblong,longitudinal,interminable,allongé,étendu,éternel,infini,gressin
+biscuit|Nom:bibelot,babiole,bagatelle,futilité,figurine,gadget,statuette,saxe,chinoiserie,galette,céramique,chine,sèvres,tanagra
+bise|Adjectif Nom Verbe:bécot,baiser,bisou,vent,embrasse
+biseau|Nom:chanfrein,oblique,ciseau,bédane,burin,ébauchoir,gouge,grattoir,pointe,riflard
+biseauter|Verbe:chanfreiner
+biseaux|Nom:chanfreins,obliques,ciseaux
+biser|Verbe:embrasser,noircir
+biset|Adjectif Nom:palombe,colombe,colombin,pigeon,ramier
+bisexué|Adjectif:androgyne,hermaphrodite,monoïque
+bison|Nom:aurochs,ure,zébu,urus
+bisou|Nom:bécot,baiser,bise
+bisque|Nom Verbe:consommé,potage
+bisquer|Verbe:taquiner,vexer,ennuyer
+bissac|Nom:besace,sac
+bissection|Nom:division,partage
+bisser|Verbe:répéter
+bistouille|Nom:ratafia,rhum
+bistouri|Nom:couteau,lame,scalpel
+bistre|Adjectif Nom Verbe:bis,bistré,brun,brunâtre,gris,jaunâtre,sombre,châtain,marron,chocolat,tabac,terreux,bronzé,hâlé
+bistré|Adjectif Verbe:basané,bronzé,brun,foncé,hâlé,bis,bistre,brunâtre,gris,jaunâtre,tanné,ennuyé
+bistro|Nom:bar
+bistrot|Nom:bar,buvette,estaminet,buffet,cabaret,café,cantine,bouchon,tripot,taverne,gargote,boîte,pub,publicité,troquet
+bistrotier|Nom:cabaretier,cafetier
+bistrotière|Nom:cafetière,cabaretière
+bit|Nom:digit,chiffre,caractère
+bitos|Nom:chapeau,galurin
+bit par seconde|?:baud
+bitte|Nom Verbe:billot,borne,bollard
+bitter|Nom Verbe:amer,vermouth
+bitumage|Nom:asphaltage,goudronnage,revêtement
+bitume|Nom Verbe:asphalte,goudron,hydrocarbure,naphte,macadam,chaussée,revêtement,pétrole,kérosène,essence,huile,fuel,mazout,parement,crépi,placage,trottoir,accotement,pavé
+bitumé|Verbe:goudronné,asphalté,macadamisé
+bitumer|Verbe:asphalter,goudronner,macadamiser,entretenir,revêtir
+bitumeuse|Adjectif:goudronneuse,macadamisée
+bitumeux|Adjectif:goudronneux,macadamisé
+biturbine|Adjectif:birotor
+biunivoque|Adjectif:bijectif,équipotent,bijective,équipotente
+biveau|Nom:équerre
+bivitellin|?:dizygote,faux jumeau
+bivouac|Nom:halte,campement,cantonnement,camp
+bivouaquer|Verbe:camper,cantonner,installer
+bizarre|Adjectif:abracadabrant,extravagant,saugrenu,farfelu,fantastique,extraordinaire,étonnant,cocasse,incroyable,invraisemblable,anormal,particulier,singulier,inhabituel,inaccoutumé,inusité,phénoménal,délirant,baroque,irrégulier,biscornu,excentrique,composite,surprenant,choquant,contourné,étrange,tordu,insolite,curieux,incompréhensible,rare,bizarroïde,brouillonne,désordonnée,confuse,étourdie,lunatique,curieuse,indiscrète
+bizarrement|Adverbe:curieusement,drôlement,étrangement,étonnamment,comiquement,singulièrement
+bizarrerie|Nom:anomalie,particularité,singularité,étrangeté,monstruosité,altération,exception,incohérence,anormalité,excentricité,cocasserie,fantaisie,extravagance,absurdité,incartade,frasque,folie,caprice,dérèglement,divagation,énormité,écart,erreur,démence,hallucination,apparition,phantasme,vision,berlue,délire,illusion,rêve,cauchemar,égarement,réalité,invraisemblance,contradiction,impossibilité,paradoxe,loufoquerie
+bizarroïde|Adjectif:bizarre
+bizness|Nom:business,affaires
+bizut|Nom:bizuth,bleu,débutant,nouveau,néophyte
+bizutage|Nom:initiation,brimade,vexation,offense,affront,avanie,méchanceté,injustice
+bizuter|Verbe:brimer
+bizuth|Nom:bizut,bleu,débutant,nouveau,néophyte
+blabla|Nom:boniment,verbiage
+bla-bla|?:bavardage,papotage,verbiage,confabulation,loquacité,bagou,parlote,cancan,potin,ragot
+blablabla|Nom:baratin
+black-bass|?:achigan,perche
+blackboulage|Nom:refus,négation,dénégation,récusation,inacceptation,abandon,rejet,veto,renvoi,rebuffade,dédit,démenti,résistance
+blackbouler|Verbe:refuser,recaler,évincer,repousser
+black-jack|?:vingt-et-un
+black-out|Nom:obscurité,silence
+blafard|Adjectif:pâle,blanc,incolore,blême,livide,exsangue,terne,triste,hâve,terreux,délavé,blanchâtre,laiteux,lactescent,lacté,opalescent,opalin,cireux,cadavérique,plombé,crayeux,élavé,anémique,maigre,insipide,pâlichon,pâlot,vitreux,décoloré,éteint,voilé
+blafarde|Adjectif:crayeuse,blanche,cireuse,incolore,blême,livide,exsangue,terne,triste,hâve,terreuse,délavée
+blague|Nom Verbe:attrape,farce,bateau,leurre,malice,piège,ruse,mystification,duperie,tromperie,badinerie,enfantillage,plaisanterie,amusement,erreur,tabatière,bobard,mensonge,canular,boniment,vanne,gag,invention,hâblerie,bluff,bravade,crânerie,esbroufe,fanfaronnade,forfanterie,gasconnade,rodomontade,vantardise,menterie,dissimulation,contrevérité,hypocrisie,artifice,conte,fable
+blaguer|Verbe:affabuler,mentir,inventer,exagérer,amplifier,rêver,plaisanter,moquer,railler,taquiner,hâbler,ironiser,mystifier,abuser,tromper,feindre,calomnier,dédaigner,berner,duper,bafouer,mépriser,se foutre de
+blagueur|Adjectif Nom:hâbleur,farceur,bouffon,facétieux,goguenard,gouailleur,loustic,narquois,plaisantin,bluffeur,bonimenteur,bravache,brodeur,charlatan,esbroufeur,fanfaron,menteur,mythomane,vantard,ironique,moqueur,persifleur,sarcastique,mensonger,trompeur,faux,hypocrite,caustique,narquoise,railleur,malicieux,pince-sans-rire,frondeur,sardonique,taquin,espiègle,pitre,clown,humoriste
+blagueuse|Adjectif Nom:farceuse,hâbleuse,bluffeuse,bonimenteuse,bravache,brodeuse,esbroufeuse,vantarde,menteuse,mythomane,fanfaronne
+blair|Nom:blase,tarin,pif
+blaireau|Nom:carcajou,brosse,balai,époussette,frottoir,pinceau,saie,veinette,hérisson,écouvillon,goupillon,touffe,faisceau
+blaireaux|Nom:carcajous,pinceaux,brosses,touffes,faisceaux
+blairer|Verbe:pifer
+blâmable|Adjectif:condamnable,critiquable,déplorable,incriminable,répréhensible,coupable,fautif,délinquant,délictueux,punissable,illégal,reprochable,récusable,réprouvable
+blâme|Nom Verbe:admonestation,réprimande,remontrance,semonce,gronderie,avertissement,leçon,critique,objurgation,désapprobation,animadversion,antipathie,aversion,reproche,anathème,condamnation,répréhension,grief,plainte,tollé,excommunication,ostracisme,malédiction,censure,interdit,bannissement,expulsion,exclusion,doléance,récrimination,rancune,exhortation,réprobation,attaque,remarque
+blâmer|Verbe:admonester,réprimander,gronder,tancer,semoncer,sermonner,moraliser,chapitrer,remontrer,raisonner,condamner,désapprouver,critiquer,anathématiser,accuser,attaquer,reprocher,réprouver,flétrir,stigmatiser,flageller,vitupérer,désavouer,excommunier,maudire,ostraciser,renvoyer,censurer,chasser,bannir,exclure,rejeter,repousser,pourfendre,fustiger,gourmander,houspiller,morigéner,foudroyer,invectiver
+blanc|Adjectif:blafard,pâle,incolore,blême,livide,exsangue,terne,triste,hâve,terreux,délavé,net,crayeux,cireux,espacement,alinéa,interligne,intervalle,interstice,marge,espace,lactescent,laiteux,lacté,opalin,blanchâtre,lilial,pur,écart,distance,bord,bordure,délai,vierge,chaste,virginal,innocent,intact,pucelle,rosière
+blanc-bec|Nom:béjaune,sot,niais,adolescent,godelureau,galant,freluquet,gandin,séducteur
+blanc de baleine|?:spermaceti
+blanchaille|Nom:fretin,alevin
+blanchâtre|Adjectif:blafard,blême,laiteux,lactescent,lacté,opalescent,opalin,ivoirin,éburnéen,laiteuse,lactée,lactescente,opaline,blanche,blanc
+blanche|Adjectif Nom:incolore,nette,crayeuse,blafarde,cireuse,blême,livide,exsangue,terne,triste,hâve,terreuse,délavée,laiteuse,lactée,lactescente,opaline,blanchâtre
+blanchet|Nom:filtre,candidose,feutre,chapeau
+blancheur|Nom:innocence,netteté,pureté,lividité,pâleur
+blanchi|Verbe:chenu,enfariné,poudré,poché
+blanchiment|Nom:chaulage,azurage,décoloration,recyclage,disculpation,justification,réhabilitation,innocence
+blanchir|Verbe:laver,nettoyer,savonner,lessiver,éclaircir,décolorer,javelliser,chauler,blanchoyer,blêmir,pâlir,décomposer,verdir,bleuir,amender,ébouillanter,échauder,innocenter,disculper,couvrir,décharger,réhabiliter,acquitter,récurer,dégraisser,décrasser,doucher,baigner,frotter,lotionner,rincer,délaver,pocher,croquer,goder,rétablir,absoudre,pardonner,excuser
+blanchissage|Nom:décoloration,lessivage,lessive,nettoiement,savonnage,lavage,ablution,bain,douche,nettoyage,lavure,décantation,décantage,dégorgement
+blanchissement|Nom:canitie
+blanchisserie|Nom:buanderie,laverie,pressing,lavoir
+blanchisseur|Nom:buandier,laveur
+blanchisseuse|Nom:lavandière,buandière,laveuse,repasseuse
+blanchit|Verbe:poche,pochette,bourse,gousset,sacoche,sac,cavité
+blanchoyer|?:blanchir
+blancs|Adjectif:liliaux,purs
+blanc-seing|Nom:autorisation,procuration,mandat,carte blanche,pouvoir,mission
+blancs-seings|Nom:procurations,mandats,cartes blanches
+blandice|Nom:charme,délice,séduction
+blanquette|Nom:ragoût,chasselas
+blase|Nom Verbe:blair,tarin,pif
+blasé|Adjectif Verbe:lassé,rassasié,fatigué,dégoûté,désabusé,insensible,indifférent,sceptique,blindé,cuirassé,incurieux,froid,détaché,dédaigneux,étranger,apathique,passif,insoucieux,flegmatique,insouciant,indolent
+blasée|Adjectif Verbe:incurieuse,indifférente
+blasement|Nom:dégoût,saturation,réplétion,satiété
+blaser|Verbe:dégoûter,désabuser,fatiguer,lasser,rassasier,soûler
+blason|Nom:armes,armoiries,sceau,écusson,écu,emblème,cartouche,panonceau,devise,titre,pennon,bannière,cocarde,drapeau,étendard,figure,image,insigne,pancarte
+blasonner|Verbe:armorier
+blasons|Nom Verbe:armoiries
+blasphémateur|Adjectif Nom:apostat,impie,parjure,sacrilège,profanateur,irrévérencieux,violeur
+blasphématoire|Adjectif:impie,sacrilège
+blasphématrice|Adjectif Nom:apostat,impie,parjure,sacrilège,profanatrice,irrévérencieuse
+blasphème|Nom Verbe:sacrilège,juron,injure,insulte,imprécation,impiété,irréligion,malédiction,agnosticisme,apostasie,athéisme,hérésie,incroyance,paganisme,péché,profanation,anathème,jurement,exécration,serment,outrage,exclamation,irrespect,irrévérence,viol,violation
+blasphémer|Verbe:injurier,insulter,maudire,jurer,sacrer
+blastogenèse|Nom:bourgeonnement,démarrage,départ,pousse
+blatte|Nom:cafard,cancrelat
+blazer|Nom:flanelle,veste,veston,vareuse,caban,blouson,canadienne,saharienne,smoking,jaquette,paletot,dolman,pardessus
+blé|Nom:avoine,céréale,froment,sarrasin,touselle,pèze,fric
+bled|Nom:brousse,patelin,trou,savane
+blême|Adjectif:blafard,pâle,blanc,incolore,livide,exsangue,terne,triste,hâve,terreux,délavé,blanchâtre,laiteux,lactescent,lacté,opalescent,opalin,cireux,cadavérique,plombé,crayeuse,blafarde,blanche,cireuse,terreuse,délavée,crayeux,pâlichon,pâlot,vitreux,décoloré,éteint,voilé
+blêmir|Verbe:pâlir,décomposer,verdir,bleuir,blanchir,verdoyer
+blêmissement|Nom:pâleur
+blennorragie|Nom:blennorrhée,gonococcie,gonorrhée
+blennorrhée|Nom:blennorragie,gonococcie
+blèsement|Nom:blésité,zézaiement,zozotement,grasseyement
+bléser|Verbe:zézayer,chuinter,grasseyer
+blésité|Nom:blèsement,zézaiement,zozotement
+blessant|Adjectif Verbe:arrangeant,conciliant,ordonnant,contentant,désobligeant,offensant,injurieux,mortifiant,déplaisant,froissant,arrogant,acerbe,vexant,méchant,choquant,désagréable,révoltant,rebutant,grossier,malséant,déplacé,inconvenant,cru,scandaleux,cinglant,irritant,sec,méprisant,cruel,battant,voguant,contondant,assommant,fâcheux,regrettable,ennuyeux,pénible,mauvais,douloureux,contrariant
+blessante|Adjectif:outrageuse,offensante,injurieuse,insultante
+blessé|Adjectif Nom Verbe:accidenté,inégal,agité,éclopé,estropié,invalide,mutilé,ébloui,aveuglé,brillé,rayonné,irradié,étincelé,boiteux,infirme,bancal,entaillé,coché,coupé,creusé,ébréché,écorné,incisé,mortaisé,éraillé,usé,éraflé,égratigné,impotent,abolit,meurtri,écrasé,froissé,foulé,contusionné,victime,martyr,souffre-douleur,mort,tué
+blesser|Verbe:amocher,abîmer,enlaidir,casser,frapper,battre,défigurer,meurtrir,mutiler,navrer,estropier,léser,contusionner,déchirer,écorcher,écharper,éreinter,choquer,heurter,offusquer,froisser,scandaliser,offenser,vexer,déplaire,effaroucher,rebuter,indigner,contrarier,éblouir,aveugler,briller,reluire,rayonner,irradier,étinceler,massacrer,vaincre,dépouiller,dépiauter
+blessure|Nom:plaie,mal,lésion,coup,fracture,cassure,meurtrissure,contusion,écorchure,égratignure,griffure,entaille,entorse,cicatrice,marque,stigmate,balafre,ecchymose,bleu,bosse,coupure,billet,excoriation,éraflure,éraillure,encoche,échancrure,fente,rainure,rayure,raie,sillon,brèche,incision,bris,rupture,fêlure,dommage,morsure,piqûre
+blessures|Nom:sévices,brutalités,coups,violences,viol,dommages
+blet|Adjectif:talé
+blette|Adjectif Nom:talée
+blettir|Verbe:abîmer,avarier,pourrir
+blettissement|Nom:blettissure,amollissement,meurtrissure
+blettissure|Nom:blettissement,amollissement,meurtrissure
+bleu|Adjectif Nom:apprenti,élève,azur,ciel,firmament,bizut,bizuth,débutant,nouveau,néophyte,lapis-lazuli,ecchymose,conscrit,bleusaille,bleuté,bleui,contusion,coup,meurtrissure,bosse,blessure,lésion,hématome,inexpérimenté,inexpert,novice,ignorant,inhabile,sarrau,blouse,soldat,militaire,recrue,combattant,guerrier,engagé,volontaire,vétéran,troupier
+bleuâtre|Adjectif:céruléen,bleuté,bleui,bleue,azuréenne,céruléenne,bleutée
+bleue|Adjectif:azuréenne,céruléenne,bleuâtre,bleutée
+bleuet|Nom:airelle,myrtille,barbeau,centaurée,bluet
+bleui|Verbe:bleuâtre,céruléen,bleuté,bleu
+bleuir|Verbe:blêmir,pâlir,décomposer,verdir,blanchir,azurer
+bleusaille|Nom:conscrit,bleu
+bleuté|Adjectif Verbe:azuré,céleste,pervenche,céruléen,bleuâtre,bleui,bleu
+bleutée|Adjectif Verbe:bleue,azuréenne,céruléenne,bleuâtre
+bleu-vert|?:cyan
+blindage|Nom:armure,défense,cuirasse,bouclier,cotte,caparaçon,haubert,rempart,protection,bardage,abri,boisage,écran
+blindé|Adjectif Nom Verbe:blasé,lassé,rassasié,fatigué,dégoûté,désabusé,insensible,indifférent,sceptique,cuirassé,char,half-track,tank,endurci,chariot,quadrige,panzer
+blindée|Adjectif:endurcie,immunisée,armée,protégée,cuirassée,bardée,matelassée
+blinder|Verbe:armer,renforcer,cuirasser,fortifier,barder,hérisser,abriter,boiser,protéger,couvrir,recouvrir,fermer,bâcher,enduire,caparaçonner,vêtir,revêtir,envelopper,immuniser,vacciner,accoutumer,mithridatiser
+blinis|Nom:crêpe,ruban,tissu
+blister|Adjectif Nom:habillage,emballage
+blitz|?:blitzkrieg,guerre-éclair
+blitzkrieg|?:blitz,guerre-éclair
+blizzard|Nom:vent,souffle,courant,brise,mousson,cyclone
+bloc|Nom:agenda,calendrier,almanach,planning,carnet,calepin,registre,mémento,vade-mecum,éphéméride,bloc-notes,masse,monolithe,rocher,pavé,bille,aérolithe,moellon,coalition,ligue,entente,alliance,association,totalité,poids,peuple,assemble,pierre,parpaing,monolingue,motte,tas,pad,amortisseur,coussinet,brique,roche,roc,caillou,caillasse
+blocage|Nom:ancrage,mouillage,embossage,fixation,arrêt,barrage,stabilisation,enraiement,enrayement,freinage,grippage,ralentissement,inhibition,paralysie,entrave,frein,repli,verrouillage,condamnation,fermeture
+bloc de départ|?:starting-block
+blockhaus|Nom:fortin,fort,forteresse,fortification,bunker,redoute,bastion,retranchement,casemate,batterie,poste,abri,bastide,citadelle,enceinte,château
+bloc-notes|Nom:carnet,bloc
+blocs-notes|Nom:carnets
+blocus|Nom:isolement,siège,investissement,boycott,embargo,confiscation,placement
+blond|Adjectif Nom:blondin,blondinet,doré,flavescent,lin,platiné,blondasse,jaune,ambré,topaze,blondi,oxygéné
+blondasse|Adjectif:blond,jaunâtre,jaune
+blonde|Adjectif Nom:blondinette,blondine,dorée
+blondi|Verbe:platiné,blond,doré,oxygéné
+blondin|Adjectif:blond,blondinet,doré,flavescent,lin,platiné
+blondine|Adjectif Nom:blondinette,blonde,dorée
+blondinet|Adjectif:blond,blondin,doré,flavescent,lin,platiné
+blondinette|Adjectif Nom:blonde,blondine,dorée
+blondir|Verbe:ambrer,dorer,jaunir,éclaircir,platiner
+blood|?:sang,généreux
+bloqué|Verbe:réuni,groupé,massé,regroupé,empêché,cerné
+bloquer|Verbe:barricader,arrêter,boucher,clore,clôturer,colmater,fermer,obstruer,retenir,réunir,grouper,masser,regrouper,empêcher,cerner,coincer,pincer,fixer,complexer,inhiber,paralyser,enrayer,freiner,entraver,briser,étouffer,neutraliser,réprimer,réfréner,juguler,modérer,endiguer,enclore,barrer,murer,calfeutrer,aveugler,grillager,cadenasser,verrouiller
+blotti|Verbe:pelotonné,recroquevillé,accroupi,tapi
+blottir|Verbe:accroupir,replier,ramasser,baisser,pelotonner,recroqueviller,tapir,réfugier,rencogner,cacher,terrer,isoler,enfouir
+blousant|Adjectif:bouffant,ample,ballonnant,gonflant,enflant
+blouse|Nom Verbe:vareuse,tablier,chemisier,blouson,bourgeron,sarrau,corsage,marinière,buste,poitrine,brassière,caraco,casaque,chemisette,camisole,bleu,surtout,plastron
+blouser|Verbe:tromper,égarer,bluffer
+blouson|Nom:battle-dress,parka,blouse,vareuse,tablier,chemisier,bourgeron,sarrau,corsage,marinière,veste,perfecto,blazer,caban,canadienne,saharienne,smoking,jaquette,paletot,dolman,pardessus
+blue-jean|Nom:jean,pantalon,culotte,braies,chausse
+blues|Nom:spleen,mélancolie
+bluet|Nom:bleuet
+bluette|Nom Verbe:amourette,aventure,flirt,caprice,passade,tocade,fantaisie,liaison,badinage,fleurette,étincelle,roman de gare
+bluff|Nom:battage,matraquage,bruit,charlatanisme,réclame,publicité,bidonnage,trucage,intimidation,esbroufe,épate,tromperie,vantardise,leurre,chantage,surenchère,escalade,boniment,fadaise,verbiage,chiqué,mâché,hâblerie,frime,bluffe,hâble,blague,bravade,crânerie,fanfaronnade,forfanterie,gasconnade,rodomontade,jactance,exagération
+bluffe|Verbe:esbroufe,hâblerie,bluff,épate,frime,hâble,tromperie,vantardise,bonimente,crâne,fanfaronne,parade
+bluffer|Verbe:blouser,tromper,égarer,abuser,épater,intimider,leurrer,exagérer,ajouter,broder,amplifier,forcer,grossir,pousser,surestimer,enfler,outrer,surcharger,frimer,bonimenter,crâner,esbroufer,fanfaronner,parader,plastronner,hâbler,affabuler,inventer,mentir
+bluffeur|Adjectif Nom:frimeur,charlatan,escroc,hâbleur,imposteur,menteur,épateur,bonimenteur,crâneur,fanfaron,paradeur,poseur,prétentieux,esbroufeur,blagueur,bravache,brodeur,mythomane,vantard
+bluffeuse|Adjectif Nom:frimeuse,hâbleuse,blagueuse,bonimenteuse,bravache,brodeuse,esbroufeuse,vantarde,menteuse,mythomane,fanfaronne
+blush|Nom:fard à joues
+blutage|Nom:tamisage,tri,vannage,criblage,purification
+bluté|?:tamisé,criblé,sassé,trié,purifié
+bluter|Verbe:tamiser,cribler,sasser,trier,purifier
+blutoir|Nom:tamis,crible,sas,passoire,chinois
+boa|Nom:serpent,anaconda,python
+boat-people|?:réfugié de la mer
+bobard|Nom:mensonge,canular,boniment,blague,bateau,vanne,menterie,mystification,tromperie,dissimulation,contrevérité,hypocrisie,artifice,invention,conte,fable,calomnie
+bobinage|Nom:enroulement
+bobine|Nom:bobineau,fusette,rouleau,navette,brise-motte,coiffure,vague,déferlante,cylindre,bande,solénoïde,tore,boudin,scotie
+bobineau|Nom:bobine,fusette,rouleau,navette
+bobiner|Verbe:enrouler,envider,embobiner,rembobiner
+bobinette|Nom:loquet,loqueteau,clenche,serrure,verrou,targette
+bobo|Nom:éraflure,égratignure,mal
+bobsleigh|Nom:luge,traîneau,toboggan,glissière
+bocage|Nom:boqueteau,bosquet,garenne,bois,sylve,futaie,frondaison,forêt,fourré,buisson,chênaie,châtaigneraie,sapinière,pinède
+bocager|Adjectif:agreste,boisé,bucolique,champêtre,pastoral
+bocal|Nom:pot,récipient,verre,réceptacle,réservoir,contenant,emballage,ustensile,boîte,bouteille,vase,plat,seau,cuve
+bocard|Nom:broyeur,mâcheur,masticateur,concasseur
+bock|Nom:bière,cercueil,demi,chope,cuvette,bassinet,tub,bidet,lavabo,siège
+bodies|?:justaucorps
+body|?:justaucorps,bustier,caraco,pourpoint,casaque
+bodybuilding|?:culturisme,musculation
+body-building|?:culturisme,musculation
+boëtte|?:esche,appât
+bœuf|Adjectif Nom:buffle,karbau,yack,jam-session,improvisation
+bœuf musqué|?:ovibos
+bof|Interjection:bah,baste,peuh
+boghei|Nom:boguet,buggy,tout-terrain
+bogue|Nom Verbe:capsule,boucle,défaut,brou,coque,écale,enveloppe,bug,erreur,cosse,gousse,contenant,étui,fourreau,gaine,écrin,emballage,housse,écaille,carapace,gangue,écorce
+boguet|Nom:boghei,buggy
+bohème|Adjectif Nom:artiste,fantaisiste,indépendant,insouciant,sans-souci,original,irrégulier,capricieux,amateur,dilettante,fantasque
+bohémien|Adjectif Nom:rom,romanichel,nomade,tsigane,gitan,zingaro,manouche,tzigane,ambulant,errant,vagabond,voyageur,bédouin,targui,globe-trotter
+bohémienne|Adjectif Nom:rom,romanichelle,nomade,tsigane,gitane,manouche
+boire|Nom Verbe:abreuver,désaltérer,étancher,absorber,annexer,assimiler,avaler,digérer,engloutir,envahir,ingérer,prendre,alcooliser,enivrer,saouler,assécher,sécher,dessécher,assainir,drainer,pomper,vider,tarir,biberonner,lamper,laper,déguster,siroter,trinquer,sabler,buvoter,ingurgiter,licher,lécher,picoler,siffler,rincer,mouiller,laver,décaper
+bois|Nom Verbe:andouiller,cor,bocage,boqueteau,bosquet,garenne,sylve,futaie,frondaison,forêt,fourré,buisson,chênaie,châtaigneraie,sapinière,pinède,boqueteaux,bosquets,buissons,fourrés,taillis,bouquet,branchage,ramure,rameau,ramille,ramée,branchette,brindille,tige,pousse,rejet,rejeton,surgeon,pampre,broussaille,breuil,tronc,torse,tronçon
+boisage|Nom:blindage,abri,bardage,bouclier,cuirasse,écran,protection,consolidation,garnissage,renforcement,soutènement,cuvelage,étayage,étai,appui
+bois de fer|?:sidéroxylon
+boisé|Adjectif Verbe:bocager,agreste,bucolique,champêtre,pastoral
+boisement|Nom:afforestation,reboisement,pépinière,plantation,repeuplement,semis,plantage,repiquage,verger,vignoble,potager,reforestation
+boiser|Verbe:blinder,abriter,cuirasser,protéger,renforcer,garnir,consolider,cuveler,étayer,lambrisser
+boiserie|Nom:charpente,châssis,huisserie,lambris,menuiserie,moulure,panneau,parquet,dormant,encadrement,frisette
+boisson|Nom:breuvage,liquide,liqueur,rafraîchissement,consommation,apéritif,digestif,élixir,philtre,nectar,potion,tisane,décoction,hydromel,achèvement,spiritueux,alcool,fine,eau-de-vie,cassis,bénédictine,chartreuse,curaçao,marasquin,menthe,mirabelle,glace
+boisson gazeuse|?:soda
+boit|Verbe:étanche,imperméable,hermétique,sec,isolé,assèche
+boîte|Nom:bal,dancing,bastringue,guinguette,musette,récipient,contenant,boîtier,coffre,cassette,caisse,emballage,carton,écrin,étui,trousse,nécessaire,tronc,bonbonnière,chocolatière,coffret,drageoir,boutique,magasin,commerce,échoppe,officine,bazar,cabaret,café,estaminet,bar,bistrot,bouchon,tripot,taverne,buvette,gargote,portfolio,cadre
+boitement|Nom:boiterie,boitillement,claudication
+boiter|Verbe:claudiquer,clopiner,osciller,boitiller,clocher,campanile,clocheton,beffroi
+boiterie|Nom:boitement,boitillement,claudication
+boiteuse|Adjectif Nom:bancale,éclopée,branlante,instable
+boiteux|Adjectif Nom:bancal,branlant,claudicant,éclopé,instable,blessé,accidenté,estropié,infirme
+boîtier|Nom:boîte,récipient,contenant,coffre,cassette,caisse,emballage,carton,écrin,étui,trousse,nécessaire,tronc
+boitillant|Adjectif Verbe:saccadé,sautillant
+boitillement|Nom:boiterie,boitement,claudication
+boitiller|Verbe:boiter,claudiquer,clopiner,osciller
+boiton|Nom:porcherie
+boit-sans-soif|Nom:ivrogne
+bol|Nom:jatte,bolée,écuelle,récipient,assiette,sébile,soucoupe,coupe,tasse,gobelet,presse
+bolchevik|Adjectif Nom:rouge,vermeil,écarlate,vermillon,pourpre,grenat,rougeaud
+bolchevisme|Nom:collectivisme,mutualisme,marxisme,communisme,autogestion,léninisme
+bolée|Nom:bol,jatte
+boléro|Nom:danse,veste
+bolet|Nom:cèpe
+bolide|Nom:aérolithe,étoile,météore,météorite,projectile,étoile filante,astéroïde
+bollard|Nom:bitte,billot,borne
+bombage|Nom:tag,graffiti,inscription
+bombance|Nom:banquet,festin,agape,ripaille,fête,bamboche,noce,beuverie,ribote,bombe,orgie,ribouldingue
+bombarde|Nom Verbe:canon,hautbois,couleuvrine
+bombardé|Verbe:canonné,écrasé,mitraillé,tiré
+bombardement|Nom:canonnade,mitraillage,pilonnage,feu,canonnage,arrosage,écrasement
+bombarder|Verbe:canonner,écraser,mitrailler,tirer,tirailler,arroser,pilonner,frapper
+bombardier|Nom:avion,aéroplane,appareil,jet,supersonique,chasseur,zinc
+bombe|Nom:atomiseur,pulvérisateur,brumisateur,vaporisateur,aérosol,engin,crème,noce,obus,projectile,munition,boulet,torpille,fusée,balle,cartouche,mitraille,roquette,ribote,bombance,fête,orgie,ripaille,ribouldingue,toque,bonnet,chapka,coiffe,coiffure
+bombé|Adjectif Verbe:arrondi,courbé,rond,potelé,bossu,convexe,cintré,courbe,gonflé,renflé,ventru,gibbeux,inégal,montueux,bosselé,bulbeux,ballonné,bouffant,cloqué,distendu,mafflu,rebondi,busqué,arqué,gondolé,ondulé,travaillé,déformé,soufflé,bouffi,boursouflé,dilaté,enflé
+bombement|Nom:arrondi,bosse,convexité,cintre,courbe,enflure,gonflement,renflement,cambrure,courbure,dilatation,bouffissure,ballonnement,grossissement,intumescence,fluxion,distension,météorisme,turgescence,tuméfaction
+bomber|Verbe:arrondir,cambrer,cintrer,courber,enfler,gondoler,gonfler,redresser,renfler,cloquer,gaufrer,dilater,ballonner,recourber,arquer,voûter,plier,tordre,infléchir,chantourner,busquer,gauchir,distendre,bouffir,boursoufler,croître,graffiter,taguer
+bombeur|?:graffiteur,taggueur
+bombeuse|?:graffiteuse,taggueuse
+bombyx|Nom:chenille,larve
+bon|Adjectif:agréable,plaisant,convenable,savoureux,doux,aimable,gentil,sociable,sympathique,avenant,beau,adorable,admirable,bien,brillant,charmant,céleste,coruscant,délicat,divin,délicieux,éblouissant,élégant,bienveillant,accueillant,affable,amical,brave,débonnaire,compréhensif,favorable,indulgent,ouvert,prévenant,altruiste,bonasse,faible,mou,simple,bonhomme|Nom:échantillon,typique,représentatif,copie,archétype,modèle,prototype,spécimen,épreuve
+bonasse|Adjectif:bon,faible,mou,simple,bonhomme,aimable,altruiste,brave,débonnaire,serviable,homme,gars,type
+bonasserie|Nom:bonhomie,mollesse,faiblesse,lymphatisme
+bonasses|?:bonhommes,aimables,altruistes,bons,braves,débonnaires,faciles,gentils,obligeants,serviables,simples
+bonbon|Nom:berlingot,friandise,sucrerie,confiserie,douceur,dragée,praline,caramel,sucre,fondant,chocolat,cacao,gourmandise,gâterie,pastille,pâte,comprimé,tablette,cachet
+bonbonne|Nom:bouteille,dame-jeanne,fiasque,litre,flacon,fiole,magnum,carafe,fillette,canette,gourde,tourie,calebasse
+bonbonnière|Nom:boîte,chocolatière,coffret,drageoir
+bond|Nom:saut,élan,cerf,éland,entrechat,cabriole,pirouette,galipette,culbute,gambade,haut-le-corps,sursaut,tressaillement,sautillement,soubresaut,enjambée,cahot,cascade
+bonde|Nom Verbe:bouchon,tampon,bondon,ouverture,trou,cabochon,fermeture,déversoir,vanne,évacuateur,écluse,barrage,cataracte
+bondé|Adjectif Verbe:bourré,comble,complet,plein,paqueté,rempli,garni,farci,chargé,débordant,saturé,peuplé,occupé,repu,rassasié
+bondée|Adjectif Verbe:pleine,remplie,garnie,farcie,chargée,complète,débordante,saturée,peuplée,occupée,repue,rassasiée
+bonder|Verbe:emplir
+bondérisation|Nom:parkérisation,phosphatation
+bondieuserie|Nom:bigoterie
+bondir|Verbe:sauter,courir,galoper,trotter,filer,décamper,détaler,poursuivre,pourchasser,fuser,charger,foncer,fondre,glisser,jaillir,sourdre,gicler,surgir,partir,apparaître
+bondissant|Adjectif Verbe:sautant,capricant
+bondissement|Nom:saut
+bondon|Nom:bonde,bouchon,tampon,ouverture,trou
+bon droit|?:bien-fondé,légitimité,pertinence,recevabilité,validité
+bonheur|Nom:béatitude,extase,euphorie,contentement,bien-être,félicité,quiétude,satisfaction,bénédiction,grâce,protection,faveur,abondance,bienfait,chance,prospérité,succès,aise,ravissement,joie,plaisir,assouvissement,crapette,victoire,triomphe,gain,réussite,enivrement,ivresse,exaltation,trouble,transport,excitation,enthousiasme,vertige,volupté,gaieté,détente,soulagement,optimisme
+bonheur-du-jour|Nom:commode,pratique,confortable,aisé,armoire,coffre,chiffonnier
+bonhomie|Nom:bonasserie,mollesse,faiblesse,lymphatisme,amabilité,bonté,douceur,facilité,familiarité,gentillesse,simplicité
+bonhomme|Adjectif Nom:aimable,altruiste,bon,bonasse,brave,débonnaire,serviable,homme,gars,type,paterne,patelin
+bonhommes|?:aimables,altruistes,bons,bonasses,braves,débonnaires,faciles,gentils,obligeants,serviables,simples
+boni|Nom Verbe:bénéfice,gain,profit,revenu,rapport,excédent,avantage,faveur,privilège,grâce,bienfait,récompense
+bonification|Nom:amélioration,progrès,perfectionnement,rénovation,rétablissement,amendement,correction,réforme,révision,adoucissement,gratification,fertilisation,fumure,engraissement,enrichissement,marnage,pot-de-vin,bakchich,arrosage,commission,libéralité,pourboire,don,largesse,prime,rabais,diminution,baisse,remise,ristourne,escompte
+bonifications|Nom:pots-de-vin,bakchichs,arrosages,commissions,libéralités,gratifications,pourboires,dons
+bonifié|Adjectif Verbe:meilleur,supérieur,préférable,amélioré,rectifié,retouché,corrigé
+bonifier|Verbe:abonnir,améliorer,amender,écheniller,embellir,simplifier
+boniment|Nom:bagout,volubilité,faconde,bavardage,verbiage,parlote,loquacité,baratin,blabla,bobard,mensonge,canular,blague,bateau,vanne,bruit,battage,bluff,fadaise
+bonimente|?:frime,esbroufe,tromperie,vantardise,bluffe,crâne,fanfaronne,parade
+bonimenter|Verbe:baratiner,frimer,bluffer,crâner,esbroufer,fanfaronner,parader,plastronner
+bonimenteur|Nom:banquiste,présentateur,saltimbanque,batteur,camelot,épateur,bluffeur,crâneur,fanfaron,paradeur,poseur,prétentieux,frimeur,hâbleur,blagueur,bravache,brodeur,charlatan,esbroufeur,menteur,mythomane,vantard
+bonimenteuse|?:hâbleuse,blagueuse,bluffeuse,bravache,brodeuse,esbroufeuse,vantarde,menteuse,mythomane,fanfaronne
+bonite|Nom:thon,pélamide
+bonjour|Nom:salut,adieu
+bon marché|?:économique,avantageux
+bonne|Adjectif Nom:altruiste,agréable,gentille,plaisante,gracieuse,charmante,mignonne,jolie,complaisante,attentionnée,obligeante,délicate,généreuse,douce,heureuse,chanceuse,humaine,mortelle,terrienne,inoffensive,anodine,bénigne,pacifique,calme,tranquille,innocente,nurse,nourrice,nounou,gouvernante,berceuse
+bonne-dame|?:arroche,épinard sauvage
+bonne-maman|Nom:grand-mère,mamie,mémé
+bonnement|Adverbe:franchement,naïvement,réellement,simplement,sincèrement
+bonne sœur|?:religieuse,mère,sœur,nonne,pâtisserie
+bonnet|Nom:béguin,amoureux,coiffure,chapeau,couvre-chef,capuche,casque,casquette,cornette,foulard,turban,képi,estomac,caillette,feuillet,gésier,jabot,panse,tripe,toque,bombe,chapka,coiffe
+bonnet de prêtre|?:pâtisson
+bonneterie|Nom:jersey,sous-vêtements,tricot,layette,linge,trousseau,lingerie,dessous,chemiserie
+bons|Adjectif Nom:beaux,adorables,admirables,brillants,charmants,célestes,délicats,divins,délicieux,éblouissants,élégants,éclatants,enchanteurs,bonhommes,aimables,altruistes,bonasses,braves,débonnaires,faciles,gentils,obligeants,serviables,simples
+bonshommes|Nom:hommes,types
+bonsoir|Nom:adieu,salut,au revoir,bonjour
+bonté|Nom:altruisme,allocentrisme,générosité,philanthropie,abnégation,affection,charité,bienveillance,bénignité,affabilité,douceur,indulgence,longanimité,mansuétude,onction,bienfait,don,cadeau,largesse,aumône,secours,obole,libéralité,munificence,présent,faveur,service,bonhomie,amabilité,facilité,familiarité,gentillesse,simplicité,bienfaisance,clémence,compassion,dévouement,humanité,miséricorde,pitié
+bonus|Nom:ajout,adjonction,addition,additif,rallonge,amendement,post-scriptum,raccord,supplément,prime,guelte,commission,gratification,intéressement,participation
+bonze|Nom:moine,prêtre,mandarin,intellectuel
+bookmaker|Nom:preneur de paris
+booléen|Adjectif:binaire,alternatif,dichotomique
+boom|Nom:flambée,explosion,scandale
+booster|Nom:propulseur,suramplificateur,pousseur
+bootlegger|Nom:contrebandier
+boots|Nom:bottillons,bottines
+boqueteau|Nom:bocage,bosquet,garenne,bois,sylve,futaie,frondaison,forêt,fourré,buisson,chênaie,châtaigneraie,sapinière,pinède,bouquet,taillis,broussaille,breuil
+boqueteaux|Nom:bosquets,bois,buissons,fourrés,taillis
+borasse|Nom:rônier,borassus
+borassus|Nom:rônier,rondier,palmier,borasse
+borax|Nom:tincal
+borborygme|Nom:gargouillement,gargouillis,flatuosité
+bord|Nom:accotement,bordure,côté,bas-côté,trottoir,arête,angle,nervure,ligne,berge,rebord,pourtour,banlieue,périphérie,contour,tour,liseré,orée,limite,rive,côte,bordée,salve,côtoyée,garniture,ornement,cordon,haie,barrière,carnèle,frange,ruban,borne,bornage,bout,lisière,cadre,extrémité,fin,commencement
+bordé|Nom Verbe:entouré,environné,ceinturé
+bordeaux|Adjectif Nom:amarante,grenat,pourpre,médoc,graves,saint-émilion,pomerol
+bordée|Nom Verbe:salve,bord,côtoyée,équipée,escapade,fugue,évasion,frasque,fredaine,sortie,aventure,décharge,fusillade,tir
+bordelais|Adjectif Nom:girondin
+border|Nom Verbe:côtoyer,entourer,borner,limiter,marquer,délimiter,localiser,barrer,terminer,arrêter,séparer,circonscrire,restreindre,fixer,établir,longer,raser,coudoyer,clore,envelopper,ceinturer,ceindre,ficeler,enserrer,enclaver,cerner,franger,garnir,ourler
+bordereau|Nom:relevé,état,liste,note,facture,justificatif,mémoire,compte,détail,récapitulation,bulletin,billet,acte,certificat,reçu,récépissé,ticket,ordre,communiqué,annonce,journal,revue,cote,énumération,nomenclature,série,suite,index,errata,nombre,menu,kyrielle
+bordereaux|Nom:relevés,états,listes,notes,factures,justificatifs,mémoires,comptes,détails,récapitulations
+borderie|Nom:métairie,ferme
+bordier|Adjectif Nom:riverain,contigu
+bordure|Nom Verbe:accotement,bord,côté,bas-côté,trottoir,rebord,pourtour,banlieue,périphérie,contour,tour,liseré,orée,limite,rive,côte,garniture,ornement,cordon,haie,ligne,barrière,carnèle,encadrement,baguette,cadre,cartouche,chambranle,châssis,entourage,huisserie,listel,mandorle,feston,frange,guirlande,passementerie,torsade,frontière,lisière
+boréal|Adjectif:arctique,hyperboréen,polaire,nordique,nord,septentrional,septentrion,Arctique,sibérien,froid,glacial,rigoureux
+boréale|Adjectif:hyperboréenne,arctique,polaire,septentrionale
+boréaux|Adjectif:arctiques
+borgne|Adjectif Nom:éborgné,cyclope,cyclops,malfamé,louche,suspect,déconsidéré,discrédité
+bornage|Nom:arpentage,aréage,mesurage,géodésie,triangulation,relevé,topographie,délimitation,cabotage,borne,limite,terme,fin,bout,frontière,aboutissement,repère,jalonnement,repérage,tracé,limitation,réduction,restriction,démarcation,ligne,lisière,bord,cadre,extrémité,commencement,périmètre,piquetage,localisation,marquage,préparation
+borne|Nom:barrière,clôture,fermeture,barrage,palissade,haie,obstacle,mur,fossé,séparation,grille,parapet,balustrade,bitte,billot,bollard,limite,terme,fin,bornage,bout,frontière,aboutissement,repère,confins,extrémité,terminus,lisière,démarcation,bordure,délimitation,jalon,marque,limitation,réduction,restriction,ligne,bord,cadre,commencement
+borné|Adjectif:abruti,brute,ahuri,balourd,benêt,bouché,idiot,imbécile,bête,gourde,sot,obtus,limité,étroit,fini,défini,accompli,achevé,consommé,révolu,terminé,incompréhensif,inintelligent,arriéré,stupide,jalonné,délimité,repéré,tracé,localisé,réduit,nigaud,inepte,absurde,ridicule
+bornée|Adjectif:incompréhensive,étroite,obtuse,sotte,nigaude,abrutie,inepte,absurde,ridicule,imbécile
+borner|Verbe:limiter,marquer,délimiter,localiser,barrer,border,terminer,arrêter,séparer,circonscrire,restreindre,fixer,établir,entourer,démarquer,contingenter,réduire,plafonner,cerner,repérer,découvrir,cantonner
+bornoyer|Verbe:viser
+bosquet|Nom:bocage,boqueteau,garenne,bois,sylve,futaie,frondaison,forêt,fourré,buisson,chênaie,châtaigneraie,sapinière,pinède,bouquet,taillis,assemblée,apothéose,breuil
+bosquets|Nom:boqueteaux,bois,buissons,fourrés,taillis
+boss|Nom:patron
+bosse|Nom Verbe:apophyse,protubérance,saillie,crête,épine,beignet,soufflet,pet-de-nonne,roussette,bombement,arrondi,convexité,cintre,courbe,enflure,gonflement,renflement,gibbosité,cyphoscoliose,cyphose,tumeur,ecchymose,proéminence,colline,bosselure,contusion,coup,meurtrissure,bleu,blessure,lésion,grosseur,œdème,dilatation,tuméfaction,boursouflure,hauteur,altitude,élévation,surélévation
+bosselé|Verbe:bossué,cabossé,déformé,martelé,bossu,gibbeux,inégal,montueux,bombé
+bosseler|Verbe:abîmer,bossuer,cabosser,déformer,fausser,marteler
+bossellement|Nom:bosselure,cabossage,martelage
+bosselure|Nom:bosse,gibbosité,cyphoscoliose,cyphose,protubérance,saillie,enflure,tumeur,ecchymose,proéminence,convexité,renflement,colline,bossellement,cabossage,martelage
+bosser|Verbe:travailler,bûcher,turbiner,gratter,appentis,cave,resserre
+bosses|Nom Verbe:coteaux,hauteurs,élévations,éminences,sommets,tertres,mamelons,crêtes
+bossette|Nom:cabochon,œillère,clou,pointe,cheville,clavette,semence,rivet,punaise
+bosseur|Nom:gratteur,travailleur,bûcheur
+bosseuse|?:bûcheuse,gratteuse,travailleuse
+bossoir|Nom:arc-boutant,arc,contrefort,portemanteau,appui
+bossu|Adjectif:bombé,arrondi,convexe,cintré,courbe,gonflé,renflé,ventru,gibbeux,inégal,montueux,bosselé,voûté,courbé,arqué,rond
+bossue|Adjectif Nom Verbe:gibbeuse
+bossué|?:bosselé,cabossé,déformé,martelé
+bossuer|Verbe:bosseler,abîmer,cabosser,déformer,fausser,marteler
+bot|Adjectif:contrefait
+botaniser|Verbe:herboriser
+botte|Nom Verbe:chaussure,gerbe,chausse,bottillon,bottine,soulier,brodequin,escarpin,espadrille,mocassin,sabot,sandale,cuissarde,estocade,attaque,coup,bouquet,éclaboussure,trousse,poche,accélère
+bottelage|Nom:liage,gerbage,javelage,ficelage
+botteler|Verbe:assembler,attacher,gerber,grouper,lier
+botteleur|Adjectif Nom:lieur
+botteleuse|Adjectif Nom:lieuse,faucheuse
+botter|Verbe:chausser,plaire,shooter
+bottier|Nom:chausseur,cordonnier,savetier
+bottillon|Nom:botte,brodequin,bottine,chaussure,godillot,soulier,escarpin,espadrille,mocassin,sabot,sandale
+bottillons|Nom:boots,bottines
+bottin|Nom:annuaire,almanach,agenda
+bottine|Nom:botte,brodequin,bottillon,chaussure,godillot,soulier
+bottines|Nom:boots,bottillons
+boubou|Nom:tunique,chasuble
+boubouler|Verbe:hululer,ululer
+bouc|Nom:barbe,poils,barbiche,collier,impériale,mouche,bouquin,livre
+boucan|Nom:barouf,bruit,tapage,vacarme,raffut,bousin,tourbe,cabaret,conserve,confit,ramdam,chambard
+boucaner|Verbe:dessécher,durcir,conserver,cuire,fumer,sécher,saurer
+boucanier|Nom:aventurier,flibustier,pirate,corsaire,forban
+boucaud|Nom:crevette grise
+bouchage|Nom:fermeture,obturation,occultation,colmatage,comblement,aveuglement,obstruction,plombage,remblayage,remblai
+bouchant|Verbe:aveuglant,éclatant,évident,criant,manifeste,indéniable,patent,obscurcissant
+bouche|Nom:bec,gosier,museau,goulot,cavité,embouchure,estuaire,entrée,grau,delta,estomac,gorge,larynx,luette,œsophage,pharynx,gueule,ouverture,lèvre,babine,commissure,lippe,mâchoire,maxillaire,dentition,denture,dents,mandibule
+bouché|Adjectif Verbe:abruti,brute,ahuri,balourd,benêt,borné,idiot,imbécile,bête,gourde,embouteillé,obstrué,encombré,saturé,engorgé,comblé,fermé
+bouchée|Adjectif Nom Verbe:bout,morceau,part,section,segment,élément,division,fraction,fragment,quartier,portion,tronçon,parcelle,goulée,becquée,lippée,gorgée,repas
+boucher|Adjectif Nom Verbe:aveugler,obscurcir,barricader,arrêter,bloquer,clore,clôturer,colmater,fermer,obstruer,retenir,obturer,calfeutrer,barrer,murer,chevillard,détaillant,embouteiller,encombrer,saturer,emplir,remplir,garnir,combler,bourrer,truffer,tasser,farcir,fourrer,entrelarder,gaver,engorger,étouper,calfater,enclore,grillager,cadenasser,verrouiller,condamner,camouffler
+bouchère|Adjectif Nom:détaillante
+boucherie|Nom:abattoir,tuerie,massacre,carnage,hécatombe,décimation,extermination,ravage
+bouchers|Adjectif Nom:chevillards,détaillants
+bouche-trou|Nom:remplaçant,utilité,intérimaire
+bouchon|Nom:bonde,tampon,bondon,ouverture,trou,cabochon,fermeture,cabaret,café,estaminet,bar,bistrot,tripot,taverne,buvette,gargote,boîte,embouteillage,retenue,encombrement,obturateur,clapet,soupape,cachet
+bouchonnage|Nom:pansage,étrillage,brossage,bouchonnement
+bouchonne|Verbe:panse,abdomen,soigne,soulage
+bouchonnement|Nom:pansage,friction,bouchonnage
+bouchonner|Verbe:chiffonner,frictionner,brosser,frotter,nettoyer,épousseter,étriller,panser,peigner,décrotter,dépoussiérer,peindre,décrire,dépeindre,friper,froisser,plisser,soigner,soulager,pomponner,bichonner,farder,astiquer,toiletter
+bouchot|Nom:moulière,parc à moules
+bouchoteur|Nom:mytiliculteur
+bouclage|Nom:feed-back,fermeture,autorégulation,contre-réaction,rétroaction,frisage,crêpage
+boucle|Nom Verbe:anneau,bague,alliance,attache,annelet,collier,virole,chaînon,maillon,bogue,capsule,défaut,bouclette,nœud,détour,courbe,angle,coude,tournant,zigzag,circonvolution,crochet,déviation,lacet,dédale,labyrinthe,raccourci,écart,sinuosité,biais,digression,circonlocution,diversion,périphrase,ruse,subterfuge,subtilité,erse,gaélique,fermoir
+bouclé|Adjectif Verbe:crépu,frisé,crêpelé,crêpé,ondulé,frisotté,parqué,enfermé,emprisonné,garé,rangé,stationné
+boucler|Verbe:anneler,bichonner,attifer,friser,parer,pomponner,attacher,clore,croller,avoir envie,frôler,moutonner,se pommeler,écumer
+boucles|Nom Verbe:chevelure,coiffure,crinière,toison,crins,perruque,postiche,chignon
+bouclette|Nom:boucle,anneau,nœud,frisette,accroche-cœur,anglaise,frison,frisottis,guiche
+bouclier|Nom:armure,blindage,défense,cuirasse,cotte,caparaçon,haubert,rempart,protection,abri,bardage,boisage,écran,écu,pavois,rondache,targe,rondelle,égide,emblème,piédestal,fortification,spoiler,déporteur
+bouddhisme|Nom:lamaïsme,tantrisme,zen
+bouder|Verbe:rechigner,grimacer,grigner
+bouderie|Nom:brouille,dépit,désaccord,différend,discorde,dispute,fâcherie,humeur,malentendu,moue,querelle,trouble,brouillerie,mésentente,désunion,contestation,dissension,maussaderie,renfrognement,assombrissement,bougonnement
+boudeur|Adjectif Nom:renfrogné,chagrin,morose,grognon,maussade,revêche,buté,bougon,acariâtre,bourru,ronchon
+boudeuse|Adjectif Nom:renfrognée,chagrine,morose,maussade,revêche,butée,bougonne,acariâtre,bourrue,ronchonne,grognonne
+boudin|Nom:saucisson,tore,bourrelet,charcuterie,cochonnaille,cuisine,jambon,lard,pâté,bobine,scotie
+boudiné|Adjectif:comprimé,étouffé,étriqué,saucissonné,serré,tordu,tortillé,ficelé
+boudiner|Verbe:tordre,serrer,comprimer
+boudineuse|Nom:extrudeuse
+boudoir|Nom:petit bureau,salon
+boue|Nom:alluvion,limon,lœss,atterrissement,dépôt,sédiment,accrue,relais,accroissement,bauge,souille,fange,saleté,gadoue,bourbe,vase,tourbe,bouillasse,bourbier,marais,marécage,cloaque,fondrière,ornière,décharge,crotte,excrément
+bouée|Nom:balise,flotteur,draveur
+boueur|Nom:balayeur,boueux,éboueur
+boueuse|Adjectif Nom:bourbeuse,crottée,fangeuse,marécageuse,limoneuse,vaseuse,alluviale,terreuse
+boueux|Adjectif Nom:balayeur,boueur,bourbeux,crotté,fangeux,marécageux,limoneux,vaseux,impur,souillé,sale,empesté,infect,infecté,malsain,corrompu,imparfait,pollué,mélangé,immoral,alluvial,malpropre,dégoûtant,répugnant,immonde,crasseux,maculé,encrassé,terreux,trouble,terne,obscur,nébuleux,louche,bizarre,émotion,brouille,embrouille,perturbe,dérange
+bouffant|Adjectif Verbe:blousant,ample,ballonnant,gonflant,enflant,bulbeux,renflé,ballonné,bombé,cloqué,distendu,gibbeux,mafflu,rebondi,rond
+bouffarde|Nom Verbe:pipe,brûle-gueule
+bouffe|Adjectif Nom Verbe:ballonne,boustifaille,facétie,astuce,bouffonnerie,galéjade,niche,farce,frichti,bouffetance,repas,popote,cuisine,mangeaille,cantine,réfectoire,mess,tambouille,rata,tortore
+bouffée|Nom Verbe:émanation,exhalaison,souffle,vapeur,ballonnée,crise,accès,attaque,atteinte,poussée,quinte,effluve,effluence,parfum,arôme,relent,remugle,fumet,miasme,haleine,respiration,halètement,endurance,courant,rafale,vent,soupir,esprit
+bouffer|Verbe:bâfrer,avaler,manger,engloutir,dévorer,ballonner,tortorer
+bouffetance|Nom:frichti,bouffe,repas,tortore,rata
+bouffeur|?:bâfreur,glouton,goinfre,goulu,ogre,ripailleur
+bouffeuse|?:mangeuse
+bouffi|Adjectif Verbe:adipeux,gras,graisseux,gonflé,boursouflé,enflé,cloqué,soufflé,ampoulé,emphatique,pompier,déclamatoire,guindé,dilaté,grossi,augmenté,épais,gros,dodu,corpulent,charnu,étoffé,fort,obèse,plantureux,replet,rond,ventru,huileux,visqueux,poisseux,gluant,fertile,fécond,obscène,licencieux,graveleux,graisse,joufflu,poupard
+bouffie|Adjectif Verbe:grasse,épaisse,grosse,dodue,corpulente,charnue,étoffée,forte,obèse,plantureuse,replète,ronde,ventrue
+bouffir|Verbe:boursoufler,enfler,gonfler,cloquer,grossir,ballonner,distendre,bomber,croître,dilater,augmenter,congestionner,météoriser,déborder,exagérer
+bouffissure|Nom:gonflement,boursouflure,ballonnement,boursouflement,bubon,bulle,cloque,enflure,grosseur,œdème,tumeur,turgescence,ampoule,brûlure,phlyctène,emphase,affectation,déclamation,grandiloquence,hyperbole,prétention,pompe,pédantisme,solennité,pathos,épaississement,empâtement,hypertrophie,assombrissement,dilatation,bombement,grossissement,intumescence,fluxion,distension,météorisme,tuméfaction
+bouffon|Adjectif Nom:amuseur,clown,bateleur,conteur,boute-en-train,baladin,acrobate,comédien,danseur,histrion,paillasse,saltimbanque,cocasse,burlesque,comique,caricatural,saugrenu,loufoque,vaudevillesque,grotesque,parodique,abracadabrant,absurde,auguste,pitre,zouave,farceur,facétieux,goguenard,gouailleur,loustic,narquois,plaisantin,blagueur,cabotin,pasquin,rigolo,humoriste,équilibriste,funambule
+bouffonne|Adjectif Verbe:comique,cocasse
+bouffonner|Verbe:moquer
+bouffonnerie|Nom:arlequinade,comédie,farce,joyeuseté,plaisanterie,drôlerie,clownerie,rigolade,batelage,pantalonnade,cocasserie,spectacle,parodie,sottie,pièce,vaudeville,proverbe,saynète,sketch,burlesque,facétie,astuce,bouffe,galéjade,niche,pasquinade,raillerie,pitrerie,singerie,polissonnerie,espièglerie,puérilité,badinage,libertinage,gauloiserie,galanterie,paillardise
+bougainvillée|Nom:bougainvillier
+bougainvillier|Nom:bougainvillée
+bouge|Nom Verbe:taudis,galetas,réduit,bauge,mansarde,soupente,masure,turne,cambuse,tripot,cabaret,boîte,guinguette
+bougé|Verbe:remué,déplacé,mu
+bougeoir|Nom:chandelier,chandelle,lumière,lumignon,candélabre,flambeau,applique,lustre
+bouger|Verbe:remuer,branler,broncher,ciller,déplacer,mouvoir,manœuvrer,fréquenter,émouvoir
+bougie|Nom Verbe:chandelle,cierge,lumignon,flambeau,candélabre,chandelier,fanal,lampe,lumière,torche
+bougon|Adjectif Nom:acariâtre,abrupt,acrimonieux,atrabilaire,bourru,désagréable,grincheux,revêche,rogue,rébarbatif,boudeur,ronchon,grognon,rude,brusque,rustre,rustaud,hirsute,grossier,cavalier,critiqueur,geignard,mécontent,rouspéteur
+bougonne|Adjectif Nom Verbe:acariâtre,boudeuse,bourrue,ronchonne,grognonne,critiqueuse,geignarde,grincheuse,mécontente,rouspéteuse
+bougonnement|Nom:grognement,grommellement,grondement,marmonnement,ronchonnement,murmure
+bougonner|Verbe:grogner,grognasser,grognonner,gronder,grommeler,marmonner,maugréer,ronchonner,rouspéter,protester,semoncer,critiquer,pester
+bougre|Nom:gaillard,espèce,drôle,luron,individu,oiseau,quidam|Interjection:bigre
+bougrement|Adverbe:bigrement,beaucoup,drôlement,sacrément,diablement,excessivement,terriblement,rudement,diantrement
+bougresse|Nom:drôle,gaillarde,luronne
+boui-boui|Nom:gargote,taverne,guinguette,hôtel
+bouillabaisse|Nom:bourride,matelote
+bouillant|Adjectif Verbe:bouillonnant,ébouillanté,poché,actif,ardent,chaleureux,chaud,effervescent,emballé,embrasé,emporté,endiablé,enflammé,enthousiaste,exalté,explosif,fougueux,déchaîné,violent,vif,volcanique,détonateur,amorce,impétueux,pétulant,vaillant,indocile,exubérant,véhément,impatient,pressé,alerte,prompt,rapide,fort,torrentueux,effréné
+bouillante|Adjectif:impétueuse,ardente,fougueuse,déchaînée,violente,vive,volcanique,endiablée,prompte,forte,torrentueuse,véhémente,effrénée
+bouillasse|Nom:gadoue,boue,bourbe,fange,vase
+bouille|Nom Verbe:pot,récipient,vase,frimousse,minois,figure,paniquant,bouilleur,bouilli,bouillie,bouillir,bouilloire,bouillon,bouillon-blanc,bouillonnant,bouillonnement
+bouilleur|Nom:distillateur,paniquant,bouille,bouilli,bouillie,bouillir,bouilloire,bouillon,bouillon-blanc,bouillonnant,bouillonnement
+bouilli|Adjectif Nom Verbe:cuit,ramolli,stérilisé,paniquant,bouille,bouilleur,bouillie,bouillir,bouilloire,bouillon,bouillon-blanc,bouillonnant,bouillonnement
+bouillie|Adjectif Nom:purée,marmelade,crème,gaude,cataplasme,magma,brouet,potage,jus,bouillon,ragoût,paniquant,bouille,bouilleur,bouilli,bouillir,bouilloire,bouillon-blanc,bouillonnant,bouillonnement,pâte,mortier,barbotine,colle,pulpe,chair
+bouillir|Verbe:bouillonner,cuire,frémir,mijoter,mitonner,bouillotter,cuisiner,rôtir,chauffer,griller,rissoler,brûler,calciner,sécher,fricasser,fermenter,lever,travailler,gonfler,paniquant,bouille,bouilleur,bouilli,bouillie,bouilloire,bouillon,bouillon-blanc,bouillonnant,bouillonnement
+bouilloire|Nom:bouillotte,coquemar,samovar,bouteille,paniquant,bouille,bouilleur,bouilli,bouillie,bouillir,bouillon,bouillon-blanc,bouillonnant,bouillonnement
+bouillon|Nom:consommé,potage,soupe,brouet,décoction,concentré,pot-au-feu,court-bouillon,lavure,jus,ragoût,bouillie,perpétré,mangé,paniquant,bouille,bouilleur,bouilli,bouillir,bouilloire,bouillon-blanc,bouillonnant,bouillonnement,minestrone,julienne,velouté,garbure,tisane,infusion,macération
+bouillon-blanc|?:molène,cierge de notre dame,paniquant,bouille,bouilleur,bouilli,bouillie,bouillir,bouilloire,bouillon,bouillonnant,bouillonnement
+bouillonnant|Adjectif Verbe:bouillant,ébouillanté,poché,actif,ardent,chaleureux,chaud,effervescent,emballé,embrasé,emporté,endiablé,enflammé,enthousiaste,exalté,écumeux,baveux,écumant,gazeux,mousseux,spumescent,agité,remuant,éruptif,efflorescent,jaillissant,paniquant,bouille,bouilleur,bouilli,bouillie,bouillir,bouilloire,bouillon,bouillon-blanc,bouillonnement,spumeux
+bouillonnante|Verbe:écumeuse,baveuse,écumante,effervescente,gazeuse,mousseuse,spumescente,éruptive,efflorescente,jaillissante,tumultueuse,agitée,bruyante,désordonnée,trépidante,violente
+bouillonnement|Nom:ébullition,effervescence,fermentation,écume,mousse,bave,sueur,impétuosité,ardeur,déchaînement,déferlement,vivacité,violence,véhémence,tourbillon,fougue,frénésie,furie,emportement,exaltation,paniquant,bouille,bouilleur,bouilli,bouillie,bouillir,bouilloire,bouillon,bouillon-blanc,bouillonnant,remous,agitation,mouvement,trouble,variation,évolution,tournoiement,tourbillonnement,va-et-vient,ondoiement
+bouillonner|Verbe:bouillir,cuire,frémir,mijoter,mitonner
+bouillotte|Nom Verbe:bouilloire,coquemar,samovar,bouteille,brelan,jeu de cartes
+bouillotter|Verbe:bouillir,frémir
+boulange|Verbe:avant-hier,boulangerie
+boulanger|Nom Verbe:fournier,gindre,mitron,pâtissier,apprenti
+boulangerie|Nom:boulange
+boule|Nom Verbe:bille,calot,agate,sphère,globe,balle,ballon,boulet,pelote,boulette,croquette,orbe,rond,peloton,perle,grain,goutte,bêtise,bévue,bijou,joyau,lapsus,larme,marguerite,merveille,modèle,perfection,perlouse,phénix,trésor,pomme,pommeau,domaine,milieu,région,champ,zone
+boule-de-neige|Nom:obier
+bouledogue|Nom:dogue
+bouler|Verbe:débouler,dégringoler,dévaler,écrouler,effondrer,rouler,tomber
+boulet|Nom:boule,sphère,globe,balle,ballon,bille,pelote,houille,charbon,anthracite,poussier,briquette,obus,projectile,munition,bombe,torpille,fusée
+boulette|Nom Verbe:bévue,bêtise,erreur,étourderie,méprise,gaffe,impair,maladresse,sottise,faute,stupidité,inadvertance,distraction,boule,croquette,hachis,farce,quenelle
+boulevard|Nom:avenue,voie,route,accès,allée,rue,arrivée,survenue,chemin,passage,artère,canal,chaussée,piste,rocade,sente
+boulevardier|Adjectif:mondain,primesautier,railleur,satirique,vif,fringant,spontané
+boulevardière|Adjectif:primesautière,fringante,spontanée
+bouleversant|Adjectif Verbe:émouvant,criant,évident,révoltant,choquant,indigne,touchant,attendrissant,impressionnant,poignant,troublant,saisissant,pathétique,éloquent,navrant,attachant,déchirant,frappant,confondant,déroutant,étonnant,étourdissant,incroyable,inimaginable,renversant,surprenant
+bouleverse|Verbe:trouble,boueux,vaseux,terne,sale,obscur,nébuleux,louche,bizarre,malsain,émotion,brouille,embrouille,perturbe,dérange,intimide
+bouleversé|Verbe:agité,brouillé,cassé,changé,contesté,dérangé,détruit,ébranlé,modifié,perturbé,ravagé,réformé,renversé,ému,affecté,alarmé,touché,troublé,remué,retourné,émotionné,consterné,attristé,apitoyé,transporté,porté
+bouleversement|Nom:désordre,renversement,révolution,changement,chamboulement,perturbation,branle-bas,cataclysme,subversion,dérangement,pagaille,chambard,chambardement,modification,mutation,transformation,transmutation,évolution,variation,renouvellement,rectification,retournement,amélioration,chaos,confusion,tohu-bohu,trouble,incohérence,fatras,mêlée,cohue,ébranlement,secousse,choc,vibration,tremblement,commotion,émotion,émoi,impression
+bouleverser|Verbe:affoler,paniquer,effrayer,apeurer,épouvanter,égarer,terrifier,terroriser,déboussoler,enflammer,agiter,brouiller,casser,changer,contester,déranger,détruire,ébranler,modifier,perturber,ravager,réformer,renverser,bousculer,pousser,culbuter,battre,vaincre,chambarder,chambouler,révolutionner,saccager,échanger,troquer,convertir,remplacer,transformer,renouveler,rénover,métamorphoser
+boulier|Nom:abaque,anamorphe,calculateur,compteur
+boulimie|Nom:gloutonnerie,goinfrerie,gourmandise,voracité,faim,appétit,fringale,creux,disette,famine,insatiabilité,avidité
+boulimique|Adjectif Nom:vorace,insatiable,dévorant,inextinguible,inassouvi,inapaisable,avide,affamé,mécontent
+boulle|?:bulle,bref
+boulocher|Verbe:pelucher
+boulon|Nom:vis,manillon,tire-fond,respires
+boulonner|Verbe:assujettir,assurer,attacher,fixer,lier,maintenir,river,visser
+boulot|Adjectif:travail,job,emploi,métier,profession,art,fonction
+boulotter|Verbe:bâfrer
+boum|Interjection Nom:badaboum,patatras,bal,travail
+bouquet|Nom:bosquet,bois,boqueteau,fourré,taillis,assemblée,apothéose,faisceau,fagot,brassée,javelle,fleur,fleurette,fleuron,bouton,gerbe,botte,éclaboussure,palémon,crevette,panache,plumet,aigrette,touffe,salicoque,saveur,sapidité,goût,piment,sel,charme,fumet,senteur,odeur,aromate,suavité
+bouquet de fleurs|?:mur,muret,murette,muraille,rempart,fortification,cloison,paroi,rudiment,embryon,germe,linéament,commencement,principe
+bouquetière|Nom:fleuriste,horticulteur,jardinier
+bouquetin|Nom:chamois,mouflon,isard
+bouquets|Nom:scampi,crevettes,gambas,langoustines
+bouquin|Nom:bouc,livre
+bouquine|Verbe:lise,sable mouvant,déchiffre,devine
+bouquiner|Verbe:lire,déchiffrer,deviner
+bouquines|Verbe:lis,lys,déchiffres,devines
+bouquineur|Nom:lecteur,bibliomane
+bourbe|Nom:boue,fange,gadoue,vase,limon,dépôt,tourbe,sédiment
+bourbeuse|Adjectif:boueuse,crottée,fangeuse,marécageuse,limoneuse,vaseuse
+bourbeux|Adjectif:boueux,crotté,fangeux,marécageux,limoneux,vaseux,impur,souillé,sale,empesté,infect,infecté,malsain,corrompu,imparfait,pollué,mélangé,immoral
+bourbier|Nom:marais,marécage,cloaque,fange,boue,fondrière,ornière,décharge,charnier,égout,sentine,puisard,canalisation,conduit
+bourbillon|Nom:anthrax,furoncle,chancre,bouton,inflammation,clou,phlegmon,abcès
+bourbon|Nom:whisky,rye,scotch
+bourbonien|Adjectif:aquilin
+bourbonienne|Adjectif:busquée,courbée
+bourdaine|Nom:aulne,vergne
+bourde|Nom Verbe:baliverne,sornette,niaiserie,sottise,faribole,billevesée,futilité,calembredaine,fadaise,puérilité,bagatelle,bêtise,ânerie,stupidité,balourdise,bévue,imbécillité,idiotie,inanité,absurdité,ineptie,gaffe
+bourdon|Nom:abeille,apis,reine,apidé,hyménoptère,cafard,bâton,cloche,beffroi,carillon,clochette,grelot,sonnaille,mélancolie,spleen,tristesse,abattement,langueur,nostalgie,chagrin,dépression,hypocondrie,neurasthénie
+bourdonnant|Adjectif Verbe:murmurant,chuchotant,susurrant,marmonnant
+bourdonnement|Nom:acouphène,cornement,murmure,tintement,bruit,ronflement,vrombissement,rumeur,son,bruissement,fredonnement,chuchotement,chuintement,frémissement,gémissement,grincement,sifflement,susurrement,marmonnement
+bourdonner|Verbe:bruire,fredonner,froufrouter,murmurer,ronfler,ronronner,vrombir,chuchoter,chuinter,bruiter,frémir,crisser,corner,publier,tourner rond,rabâcher,sonner,tinter,carillonner,tintinnabuler,jouer,résonner,trompeter,claironner,annoncer,colporter,rugir
+bourg|Nom:village,bourgade,hameau,agglomération,localité,cité,commune
+bourgade|Nom:bourg,village,hameau,agglomération,localité
+bourgades|Nom:hameaux,bourgs,localités,villages
+bourgeois|Adjectif Nom:citadin,rentier,notable,notabilité,personnalité,remarquable,important,frappant,marquant,mémorable,substantiel,résidentiel,luxueux,roturier,plébéien,populaire,paysan,vulgaire
+bourgeoise|Adjectif Nom:citadine,rentière
+bourgeon|Nom:bouton,chaton,œil,bulbe,pousse,rejet,turion,stolon,écusson,bouture,pustule,attache,poignée,surgeon,plant,marcotte,germe,repousse,encourage,poursuit,rejeton,drageon,coulant,œilleton,scion,tendron
+bourgeonnement|Nom:démarrage,départ,pousse,blastogenèse
+bourgeonner|Verbe:boutonner,fleurir,assurer
+bourgeron|Nom:blouse,vareuse,tablier,chemisier,blouson,sarrau,corsage,marinière
+bourgmestre|Nom:maire,magistrat,juge,fonctionnaire,procureur,substitut,prévôt,échevin,consul,proconsul,bailli,édile
+bourgs|Nom:hameaux,bourgades,localités,villages
+bourguignon|Adjectif:ragoût,gibelotte,matelote
+bourlinguer|Verbe:naviguer,voguer,caboter,croiser,voyager,sillonner,marcher,aller
+bourlingueur|Adjectif Nom:globe-trotter,voyageur,routard
+bourrade|Nom:poussée,ramponneau,coup
+bourrage|Nom:chargement,remplissage,garnissage,empilage,tassement,gavage,étouffement
+bourrasque|Nom:grain,orage,risée,rafale,tornade,tempête,trombe,tourbillon,cyclone,tourmente,typhon,ouragan,giclée
+bourratif|Adjectif:étouffant
+bourrative|Adjectif:étouffante
+bourre|Nom Verbe:duvet,jarre,feutre,poil,ouate,étoupe,rembourrage,capitonnage,matelassure
+bourré|Adjectif Verbe:bondé,comble,complet,plein,empli,farci,rempli,truffé,gorgé,gavé,rassasié
+bourreau|Nom:exécuteur,guillotineur,exécutant,persécuteur,tortionnaire,tourmenteur
+bourreaux|Nom:exécuteurs,guillotineurs
+bourrée|Adjectif Nom Verbe:fagot,javelle,falourde,fascine,fagotin,ligot,cotret,margotin
+bourrelé|Adjectif:accablé,tourmenté
+bourrèlement|Nom:tourment,torture,remords
+bourreler|Verbe:tourmenter,torturer
+bourrelet|Nom:boudin,saucisson,tore,calfeutrage,garniture,coussin,coussinet,oreiller,polochon,pouf,traversin
+bourrelier|Nom:sellier
+bourrellerie|Nom:sellerie
+bourrer|Verbe:remplir,matelasser,rembourrer,emplir,garnir,combler,saturer,truffer,encombrer,tasser,farcir,fourrer,entrelarder,boucher,gaver,étoffer,capitonner,gorger,engorger,rassasier,étouffer
+bourriche|Nom:panier,cloyère,panière,paneton,corbeille,cabas,couffin,hotte
+bourricot|Nom:baudet,âne,bourrique,grison,bardot
+bourride|Nom:bouillabaisse,matelote
+bourrin|Nom:cheval
+bourrique|Nom Verbe:ânesse,onagre,hémione,baudet,âne,bourricot,grison,bardot
+bourriquet|Nom:ânon,tourniquet
+bourroir|Nom:pilon
+bourru|Adjectif Nom:acariâtre,abrupt,acrimonieux,atrabilaire,bougon,désagréable,grincheux,revêche,rogue,rébarbatif,boudeur,ronchon,grognon,rude,brusque,rustre,rustaud,hirsute,grossier,cavalier,rapide,rabroue,renfrogné,maussade,morose
+bourrue|Adjectif Nom:bougonne,acariâtre,boudeuse,ronchonne,grognonne
+bourse|Nom Verbe:aumônière,porte-monnaie,escarcelle,sac,banque,change,crédit,établissement,sacoche,gousset,portefeuille,poche,pochette,cavité,blanchit,réticule,testicule,gonade
+boursicotage|Nom:agiotage,spéculation,trafic,tripotage
+boursicoter|Verbe:agioter,spéculer,hasarder,jouer,miser,trafiquer
+boursicoteur|Adjectif:affaisser,faire fléchir,plier(se),faire,tasser(se),conduire,employer,agissant,agioteur,spéculateur,baissier,haussier
+boursicoteuse|Adjectif Nom:spéculatrice
+boursier|Adjectif:agent de change,courtier,remisier,financier,banquier,capitaliste,gestionnaire,régisseur,bancaire,budgétaire,monétaire,pécuniaire
+boursouflage|Nom:boursouflure
+boursouflé|Adjectif Verbe:bouffi,gonflé,enflé,cloqué,soufflé,ampoulé,emphatique,pompier,déclamatoire,guindé,pompeux,solennel,sentencieux,dithyrambique,lyrique,mélodramatique,affecté,ronflant,dilaté,grossi,augmenté,ballonné,bombé,distendu,turgide,turgescent,tumescent,vultueux
+boursouflement|Nom:boursouflure,ballonnement,bouffissure,bubon,bulle,cloque,enflure,gonflement,grosseur,œdème,tumeur,turgescence
+boursoufler|Verbe:bouffir,enfler,gonfler,cloquer,grossir,ballonner,distendre,bomber,croître,dilater,augmenter,congestionner,météoriser,déborder,exagérer
+boursouflure|Nom:boursouflage,boursouflement,ballonnement,bouffissure,bubon,bulle,cloque,enflure,gonflement,grosseur,œdème,tumeur,turgescence,ampoule,brûlure,phlyctène,dilatation,tuméfaction,bosse
+bouscueil|Nom:débâcle
+bousculade|Nom:accrochage,désordre,chahut,heurt,remous,secousse,poussée,pesée,pression,charge,poids,repoussée,encouragée,poursuivie,presse,affluence,foule,multitude,empressement,hâte,appuie
+bousculer|Verbe:activer,presser,accélérer,dépêcher,expédier,pousser,avancer,forcer,hâter,brusquer,renverser,culbuter,bouleverser,battre,vaincre,chahuter,crier,manifester,perturber,protester,troubler,déranger,gêner,ennuyer,importuner,embarrasser,désarçonner,impressionner,sabouler,malmener,secouer,ballotter,ébranler,cahoter,harceler,remuer,agiter,hocher,valdinguer,dinguer
+bouse|Nom Verbe:aveuglément,obstinément,excrément,fiente
+bousier|Nom:géotrupe,escarbot,cétoine,ténébrion
+bousillage|Nom:bauge,mortier,pisé,torchis
+bousillé|Verbe:gâché,bâclé,abîmé,amoché,détérioré
+bousiller|Verbe:gâcher,bâcler,abîmer,amocher,détériorer,massacrer,tuer,démolir,esquinter,saccager
+bousin|Nom:tourbe,cabaret,boucan
+boussole|Nom:compas,déclinatoire,rose des vents,maître-à-danser
+boustifaille|Nom Verbe:bouffe
+bout|Nom Verbe:aboutissement,fin,issue,terminaison,terme,résultat,conclusion,réussite,borne,limite,bornage,frontière,repère,morceau,part,section,segment,élément,division,fraction,fragment,quartier,portion,bouchée,tronçon,parcelle,brin,fétu,grain,peu,filament,croûte,peinture,croûton,quignon,chapon,éclat,éclisse,esquille,entame
+boutade|Nom:mot,trait,saillie,plaisanterie,paradoxe,fantaisie,caprice,blague,canular,mystification,clownerie,pitrerie,facétie,farce,niche,lazzi,raillerie,humour,malice,répartie,réplique,pique,drôlerie,riposte,réponse
+boute-en-train|Adjectif Nom:amuseur,clown,bateleur,bouffon,conteur,farceur
+boutefeu|Nom:agitateur,meneur,fauteur,excitateur,incitateur,instigateur,brûleur,appareil,provocateur,provocatrice,agitatrice,meneuse,excitatrice,incitatrice,instigatrice
+bouteille|Nom:bonbonne,dame-jeanne,fiasque,bouillotte,bouilloire,litre,flacon,fiole,magnum,carafe,fillette,canette,gourde,tourie,calebasse,ampoule,biberon,bidon,nourrice,récipient,réceptacle,réservoir,contenant,emballage,ustensile,pot,boîte,bocal,vase,plat,seau,cuve
+bouter|Verbe:repousser,pousser,refouler
+bouteroue|Nom:chasse-roue
+bouteur|Nom:bulldozer,excavateur,pelle,pelleteuse,tunnelier
+boutique|Nom:atelier,manufacture,chantier,hangar,laboratoire,ouvroir,banneton,panier,vivier,bazar,magasin,drugstore,souk,commerce,échoppe,officine,boîte,librairie,bibliothèque,pharmacie
+boutiquier|Adjectif Nom:marchand,épicier,commerçant,fournisseur,négociant,vendeur,détaillant,grossiste
+boutiquière|Adjectif Nom:commerçante,débitante,détaillante,marchande,négociante,vendeuse,épicière
+bouton|Nom:abcès,anthrax,bubon,fongus,furoncle,lipome,panaris,phlegmon,acné,pustule,papule,couperose,bourgeon,chaton,œil,bulbe,pousse,rejet,turion,stolon,écusson,bouture,attache,poignée,chancre,lésion,ulcération,tumeur,commutateur,disjoncteur,interrupteur,relais,fleur,fleurette,fleuron,bouquet,inflammation,clou,bourbillon
+boutonnage|Nom:fermeture
+boutonné|Adjectif Verbe:attaché,fermé,fixé,assuré
+boutonner|Verbe:bourgeonner,fleurir,assurer
+boutonneuse|Adjectif:acnéique
+boutonneux|Adjectif:acnéique,pustuleux
+boutonnière|Nom:bride,œillet,incision,entaille,fente,grenadin
+bouton-poussoir|Nom:poussoir
+bouton-pression|Nom:pression
+bouts|Nom:lambeaux,débris,morceaux,haillons
+bouturage|Nom:bouture
+bouture|Nom Verbe:bourgeon,bouton,chaton,œil,bulbe,pousse,rejet,turion,stolon,écusson,bouturage,greffe,marcotte,mailleton,crossette,plançon,ente,greffon,scion,surgeon,plant,germe,repousse,encourage,poursuit,rejeton,drageon,coulant,œilleton,tendron
+bouturer|Verbe:greffer,enter,drageonner,écussonner,marcotter
+bouvet|Nom:gorget,rabot,varlope,guillaume,guimbarde,doucine,riflard
+bouveter|?:rainer,rainurer
+bouvier|Adjectif Nom:gardian,gaucho,vacher,cow-boy
+bouvière|Adjectif Nom:vachère
+bowling|Nom:quilles
+bow-window|Nom:bay-window,oriel,véranda,bungalow,galerie,varangue
+box|Nom:case,banc,stalle,écurie,étable,stalles,haras,garage,remise,dépôt,abri,stationnement,parking,parc,parcage,banquette,gradin,place,siège,miséricorde,loge
+boxe|Nom Verbe:pugilat,noble art,fixe,certifie,regarde,décide,donne,rixe,lutte,bagarre
+boxe américaine|?:full-contact
+boxer|Nom Verbe:battre,administrer,appliquer,infliger,châtier,corriger,frapper,malmener,maltraiter,taper,assommer,bâtonner,calotter,tambouriner,marteler,estourbir,cogner,abattre,accabler,abasourdir,stupéfier,figer,anéantir
+boxeur|Nom:pugiliste,puncheur
+box-office|?:hit-parade,palmarès
+boyard|Nom:noble
+boyau|Nom:baudruche,ballon,outre,pellicule,intestin,tuyau,conduit,canal,canalisation,tube,conduite,gouttière,écoulement,chéneau,buse,égout,passage,tranchée,collecteur,pipe-line,aqueduc,oléoduc,intérieur,interne,privé,viscère,entrailles,côlon,duodénum,jéjunum,cæcum,rectum,fossé,cavité,trou,sape,fortification,chemin,coupée,décidée
+boyaux|Nom:intestins,tuyaux,entrailles,ventres,viscères,tripes,viscère,intestin,organe
+boycott|Nom:blocus,isolement,siège,investissement,embargo,ostracisme,quarantaine
+boycottage|Nom:interdiction,quarantaine,refus,abstention,quarante,isolation
+boycotter|Verbe:interdire,refuser,rejeter,suspendre,mettre en quarantaine
+boy-scout|Nom:scout
+brabant|Nom:charrue,araire,cultivateur,motoculteur
+bracelet|Nom:ornement,bijou,chaîne,jonc,gourmette
+bracelet-montre|Nom:montre,montre-bracelet
+bracelets|Nom:menotte
+bracelets-montres|Nom:montres,montres-bracelets
+brachyoure|Nom:crabe,tourteau,étrille,araignée de mer
+braconnage|Nom:chasse,filetage,piégeage
+braconner|Verbe:chasser,écumer,pêcher,piéger
+braconnier|Adjectif Nom:piégeur,colleteur,écumeur,chasseur,domestique,traqueur,rabatteur
+bractée|Nom:glume,glumelle,involucre,spathe,foliole,sépale
+bradage|Nom:abandon,sacrifice,liquidation
+brader|Verbe:liquider,sacrifier,vendre,brocanter,acheter,chiner,échanger,marchander,troquer,revendre
+braderie|Nom:foire,kermesse,liquidation,marché,soldes,vente,débit,placement,solde,écoulement,commerce
+bradeur|Nom:liquidateur
+bradeuse|Nom:liquidatrice
+bradype|Nom:aï,paresseux
+brahmanisme|Nom:hindouisme
+brai|Nom:arcanson,colophane,galipot
+braies|Nom Verbe:pantalons,culottes,pantalon,culotte,chausse,blue-jean
+braillard|Adjectif Nom:criard,piaillard,pleurard,pleurnichard,hurleur,crieur,pleureur,larmoyant,geignant,geignard,gémissant,pleurnicheur,tapageur,bruyant,agité,sonore,tonitruant,rugissant,turbulent
+braillarde|Adjectif Nom:hurleuse,criarde,crieuse,pleureuse,larmoyante,gémissante,geignarde,pleurarde,pleurnicharde,pleurnicheuse,tapageuse,bruyante,agitée,sonore,tonitruante,rugissante,turbulente
+braille|Nom Verbe:alphabet,écriture
+braillement|Nom:beuglement,bramement,hurlement,clameur,vocifération,plainte,cri
+brailler|Verbe:aboyer,crier,gueuler,hurler,glapir,rugir,vociférer,bramer,beugler,japper,appeler,meugler,mugir,braire,raller,chanter,pleurer,sangloter,criailler,geindre,piailler,récriminer,rouspéter,invectiver,croasser,vagir,huer,proclamer,écrier,égosiller,époumoner,tempêter,tonitruer
+brailleur|Adjectif:crieur,piailleur,pleurnichard
+brailleuse|Adjectif Nom:crieuse,gueularde,piailleuse,pleurnicharde
+braiment|Nom:hi-han
+brainstorming|Nom:remue-méninges
+braire|Verbe:beugler,appeler,bramer,meugler,mugir,brailler,hurler,gueuler,crier
+braise|Nom Verbe:brandon,charbon,tison,escarbille,étincelle,flambeau,torche
+braiser|Verbe:fricasser,cuire,frire,mijoter,mitonner,rissoler,rôtir
+braisière|Nom:cocotte,daubière
+bramement|Nom:braillement,beuglement
+bramer|Verbe:aboyer,crier,gueuler,hurler,glapir,brailler,rugir,vociférer,beugler,japper,appeler,meugler,mugir,braire,raller,chanter,pleurer,sangloter,criailler,invectiver,croasser,vagir,huer,proclamer,écrier,raire
+brancard|Nom:bard,civière,limonière,longeron,litière,palanquin,basterne
+brancardier|Nom:ambulancier,infirmier,secouriste
+branchage|Nom:ramure,rameau,ramille,ramée,branchette,brindille,tige,pousse,rejet,rejeton,surgeon,bois,pampre,branche
+branche|Nom Verbe:branchage,souche,racine,tronc,tige,descendance,sang,famille,lignée,lignage,maison,dynastie,spécialité,division,domaine,partie
+branché|Adjectif Nom Verbe:in,câblé,intéressé,chébran
+branchement|Nom:aiguillage,bifurcation,changement,orientation,articulation
+brancher|Verbe:percher,connecter,relier,allumer,joindre
+branchette|Nom:branchage,ramure,rameau,ramille,ramée,brindille,tige,pousse,rejet,rejeton,surgeon,bois,pampre
+branchies|Nom:opercules,ouïes
+branchu|Adjectif:rameux,ramifié
+brande|Nom:lande,friche,bruyère,maquis,garrigue,pâtis,pinède,brousse,jachère
+brandebourg|Nom:passementerie
+brandi|Verbe:arboré,affiché,étalé,proclamé,planté
+brandiller|Verbe:remuer
+brandir|Verbe:agiter,balancer,élever,exposer,montrer
+brandon|Nom:braise,charbon,tison,escarbille,étincelle,flambeau,torche,luminaire,chandelle,torchère
+brandy|Nom:eau-de-vie
+branlant|Adjectif Verbe:bancal,boiteux,claudicant,éclopé,instable,chancelant,hochant,tremblant,vacillant,faible,hésitant,incertain,oscillant,trébuchant
+branlante|Adjectif:boiteuse,bancale,éclopée,instable
+branle|Nom Verbe:balancement,impulsion,mouvement
+branle-bas|Nom:alerte,éveil,alarme,fringant,vif,leste,éveillé,rapide,bouleversement,désordre,renversement,révolution,changement,chamboulement,perturbation,cataclysme,subversion,dérangement,pagaille,appel,avertissement,signal,remue-ménage,agitation,animation,effervescence,tohu-bohu,tourmente,tourbillon,tumulte,turbulence,va-et-vient,confusion
+branlement|Nom:hochement
+branler|Verbe:balancer,bercer,tanguer,dandiner,rouler,battre,ballotter,brimbaler,bringuebaler,bouger,remuer,broncher,ciller,déplacer,mouvoir,agiter,chanceler,tituber,vaciller,flageoler,basculer,osciller
+braquage|Nom:hold-up
+braquer|Verbe:axer,orienter,diriger,aiguiller,gouverner,conduire,guider,viser,tourner,virer,obliquer,pointer,virevolter,éviter,filmer,changer
+bras|Nom:accoudoir,appuie-bras,accotoir,balustrade,balcon,biceps,muscle,bielle,arbre,axe,balancier,embiellage,manivelle,tige,transmission,aide,défenseur,instrument,manœuvre,adjoint,détroit,canal,chenal,pas,passe,passage,membre,jambe,aile,patte
+braser|Verbe:souder,assembler
+brasero|Nom:gril,rôtissoire,barbecue,réchaud,feu,fourneau,chaufferette,chauffe-plat
+brasier|Nom:incendie,feu,flammes,flambée,flammèche,étincelle,combustion,sinistre,embrasement,tison,fournaise,ardeur,four,étuve,foyer,âtre,cheminée,domicile,focale
+brasiller|Verbe:scintiller,étinceler,briller,rayonner,luire,reluire,resplendir,flamboyer,chatoyer,miroiter,papilloter,illuminer,éclairer,pétiller
+brassage|Nom:mélange,pétrissage,malaxage,massage,touillage,remuement
+brassard|Nom:bande,bandeau,crêpe,signe
+brasse|Nom Verbe:nage,natation,crawl,indienne
+brassé|Verbe:touillé,agité,remué
+brassée|Nom Verbe:faisceau,fagot,bouquet,javelle
+brasser|Verbe:remuer,pétrir,agiter,mêler,mélanger,emmêler,entremêler,enchevêtrer,amalgamer,entrelacer,unir,allier,combiner,associer,réunir,métisser,croiser,hybrider,malaxer,fraiser,presser,écraser,broyer,gâcher,manier,façonner,palper,touiller
+brasserie|Nom:bar,restaurant
+brassière|Nom:camisole,bretelle,bandoulière,courroie,lanière,corsage,buste,poitrine,blouse,caraco,casaque,chemisette
+brasure|Nom:soudure,assemblage,coalescence,raccord,soudage,joint,jonction
+bravache|Adjectif Nom:fanfaron,matamore,fier-à-bras,rodomont,hâbleur,blagueur,bluffeur,bonimenteur,brodeur,charlatan,esbroufeur,menteur,mythomane,vantard,hâbleuse,blagueuse,bluffeuse,bonimenteuse,brodeuse,esbroufeuse,vantarde,menteuse,fanfaronne
+bravade|Nom:fanfaronnade,défi,forfanterie,vantardise,hâblerie,charlatanisme,rodomontade,blague,bluff,crânerie,esbroufe,gasconnade
+brave|Adjectif Nom Verbe:audacieux,hardi,courageux,fier,bienveillant,accueillant,affable,aimable,amical,bon,débonnaire,compréhensif,favorable,gentil,indulgent,ouvert,prévenant,bonhomme,altruiste,bonasse,serviable,homme,gars,type,généreux,valeureux,crâne,intrépide,vaillant,résolu,éprouvé,décidé,aguerri,indomptable,héroïque,téméraire,aventureux,entreprenant,déterminé,énergique
+bravé|Verbe:provoqué,incité,excité,encouragé,attaqué,déclenché,créé,occasionné
+bravement|Adverbe:hardiment,courageusement,résolument,vaillamment,fièrement,dignement,valeureusement
+braver|Verbe:affronter,opposer,attaquer,risquer,exposer,défier,combattre,empoigner,lutter,provoquer,narguer,mépriser,oser,offenser,violer,crâner,poser,insulter,morguer,plastronner,inciter,exciter,encourager,déclencher,créer,occasionner
+braves|Adjectif Nom Verbe:bonhommes,aimables,altruistes,bons,bonasses,débonnaires,faciles,gentils,obligeants,serviables,simples
+bravissimo|Interjection:bravo
+bravo|Interjection Nom:acclamation,ovation,applaudissement,transport,délire,hourra,vivat,ban|Interjection:hourra,youpi,bravissimo
+bravos|Nom:congratulations,félicitations,compliments
+bravoure|Nom:audace,cran,estomac,aplomb,résolution,assurance,hardiesse,courage,intrépidité,sang-froid,énergie,vaillance,valeur,crânerie,fermeté,héroïsme,témérité,risque,cœur,imprudence,vigueur,sacrifice,grandeur,prouesse,exploit
+break|Nom:voiture,écart
+breakfast|Nom:déjeuner,brunch
+brebis|Nom:agneau,doux,innocent,agnelle,ouaille,vacive
+brèche|Nom:trouée,brisure,brin,col,cou,bavette,entaille,encoche,coupure,échancrure,fente,rainure,rayure,raie,sillon,incision,blessure,balafre,marque,percée,ouverture,déchirure,passage,chemin,transpercée,décelée,réussie
+bredouillage|Nom:baragouin,bredouillement,cafouillage,jargon,balbutiement,marmonnement,marmottement
+bredouillant|Adjectif Verbe:bafouillant
+bredouille|Adjectif Nom Verbe:quinaud
+bredouillement|Nom:ânonnement,épellation,bafouillage,bégaiement,marmonnement,bafouillis,baragouin,cafouillis,balbutiement,bredouillage,cafouillage,jargon
+bredouiller|Verbe:ânonner,épeler,bafouiller,balbutier,bégayer,troubler,barboter,baragouiner,cafouiller,marmonner,marmotter,murmurer,embrouiller,mâchonner,mâchouiller
+bredouilleur|Adjectif Nom:bafouilleur,cafouilleur,baragouineur,bègue,bégayeur
+bredouilleuse|Adjectif Nom:bafouilleuse,cafouilleuse,baragouineuse
+bref|Adverbe Adjectif Nom:abrégé,raccourci,simplifié,bas,diminué,courtaud,petit,vil,abject,commun,vulgaire,collant,chaussette,court,rapide,brusque,en bref,bréviaire,office,psautier,rubrique,briefing,réunion,bulle,boulle,concis,dépouillé,laconique,succinct,sobre,serré,lapidaire,incisif,nerveux,précis,fugace,momentané,éphémère,passager,transitoire
+bréhaigne|?:stérile,infécond,infertile,infructueux,ingrat,pauvre,improductif,inefficace,vain
+breitschwanz|Nom:astrakan,caracul,fourrure
+brelan|Nom:bouillotte,jeu de cartes
+brêler|Verbe:attacher
+breloque|Nom:babiole,jouet,amusette,gadget,broutille,frivolité,futilité,vétille,affiquet,bagatelle,bibelot,fanfreluche,brimborion
+brésilien|Adjectif Nom:amazonien,indien
+brésiller|Verbe:pulvériser
+brétailler|?:ferrailler,escrimer,batailler,combattre
+bretèche|Nom:échauguette,guérite,poivrière
+bretelle|Nom:brassière,camisole,bandoulière,courroie,lanière,sangle,attache,transmission,embranchement,carrefour,rond-point,bifurcation,nœud,fourche,épaulette,guide,rêne,bride,longe,bricole,cuir
+breton|Adjectif:armoricain
+bretonne|Adjectif Nom:armoricaine
+bretter|Verbe:strier,rayer
+bretteur|Nom:ferrailleur,escrimeur,épéiste,fleurettiste,sabreur,spadassin,duelliste
+breuil|?:fourré,massif,buisson,haie,garni,enfoncé,futaie,bois,bosquet,boqueteau,tanière,antre,gîte,aire,nid,soue,bauge,retraite,terrier
+breuvage|Nom:boisson,liquide,liqueur,rafraîchissement,consommation,apéritif,digestif,élixir,philtre,nectar,potion,tisane,décoction,hydromel,médicament,remède,médication,thérapeutique,traitement,pharmacie,pharmacopée,ampoule,cachet,capsule,cataplasme,comprimé,crème,aphrodisiaque,charme,excitant
+brève|Adjectif Nom:courte,rapide,brusque,cursive,scripte
+brevet|Nom:acte,certificat,commission,diplôme,garantie,licence,titre,grade,attestation,récompense,médaille,prix,baccalauréat,doctorat,charge,action,titrage,intitulé
+breveté|Adjectif Verbe:certifié,diplômé,garanti
+breveter|Verbe:diplômer,certifier,récompenser
+bréviaire|Nom:office,bref,psautier,rubrique,eucologe,évangéliaire,missel,paroissien
+bréviligne|Adjectif Nom:trapu
+bribe|Nom:parcelle,fragment
+bric-à-brac|?:attirail,bagage,bazar,barda,fatras,fourbi
+brick|Nom:voilier,beignet
+bricolage|Nom:entretien,raccommodage,rafistolage,réfection,reprise,réparation,replâtrage
+bricole|Nom Verbe:babiole,brimborion,décore,gadget,hochet,frivolité,lanière,courroie,guide,rêne,bride,longe,cuir,bretelle
+bricoler|Verbe:décorer,trafiquer,rafistoler,réparer,combiner,manigancer,spéculer
+bricoleur|Nom:bidouilleur
+bricoleuse|Nom:bidouilleuse
+bride|Nom:barrette,broche,décoration,boutonnière,œillet,incision,guide,assemblage,jugulaire,mentonnière,attache,courroie,lanière,rêne,longe,bricole,cuir,bretelle,lien,entrave,ligature,corde,chaîne,cordon,ruban,ficelle,fil,licol,laisse,lacet,galon,chevron,bande,faveur,signet,ganse,tirant,mors
+brider|Verbe:empêcher,freiner,refréner,comprimer,entraver,ralentir,enrayer,retarder,modérer,contrarier,diminuer,réfréner,serrer,bloquer,resserrer,cacher,enfermer,ranger,placer,renfermer,empoigner
+bridge|Nom Verbe:whist,prothèse,dentier
+briefer|?:informer
+briefing|Nom:allocution,discours,harangue,laïus,speech,adresse,oraison,réunion,bref,conférence,exposé,causerie,entretien,conciliabule,conseil,pourparlers,palabre,négociation,assemblée,colloque
+brièvement|Adverbe:compendieusement,laconiquement,succinctement,rapidement,courtement,fugitivement,sommairement,simplement,sobrement
+brièveté|Nom:concision,densité,dépouillement,laconisme,précision,évanescence,fugacité,instantanéité
+brigade|Nom:équipe,escouade,formation,groupe,peloton,quart,troupe
+brigadier|Nom:caporal,général,gendarme
+brigand|Nom:bandit,cambrioleur,canaille,chenapan,coupe-jarret,crapule,crocheteur,écorcheur,écumeur,escarpe,escroc,filou,forban,exacteur,percepteur,malandrin,voleur,malfaiteur,criminel,gangster,assassin,scélérat,truand,pillard,pirate,maraudeur,routier,camionneur,chauffeur,cycliste,scout,restaurant,sacripant,vaurien,gredin,dévoyé,nervi,pendard,larron,aigrefin
+brigandage|Nom:banditisme,criminalité,gangstérisme,déprédation,exaction,fripouillerie,pillage,piraterie,terrorisme,vandalisme,vol,abus,excès,extorsion,malversation,rançonnement,concussion,gueuserie,misère,sac,saccage,razzia,curée,rapine,maraudage,capture,butin,rapinerie
+brigue|Nom Verbe:intrigue,manœuvre,tractation,aventure,manigance,agissement,menée,cabale,complot,conspiration,machination,embrouille
+briguer|Verbe:ambitionner,aspirer,prétendre,convoiter,désirer,souhaiter,intriguer,conspirer,solliciter,comploter,viser,poursuivre,envier,soupirer,vouloir,postuler,pétitionner,réclamer,revendiquer,supplier,pourchasser,traquer,talonner,chasser,serrer,harceler,tourmenter,rechercher
+brillamment|Adverbe:excellemment,radieusement,remarquablement,somptueusement,splendidement,glorieusement,fameusement,étonnamment,formidablement,supérieurement,notablement,considérablement
+brillance|Nom:éclat,intensité,luminescence,luminosité,étincellement,scintillation,fulgurance,fulguration,lueur,luminance,clarté,pétillement,éclatement,étincelle,scintillement,phosphorescence,fluorescence,rutilance,brillant
+brillant|Adjectif Nom Verbe:astucieux,malin,adroit,dégourdi,malicieux,intelligent,bague,anneau,alliance,bijou,chevalière,jonc,diamant,solitaire,beau,adorable,admirable,bien,bon,charmant,céleste,coruscant,délicat,divin,délicieux,éblouissant,élégant,bel,éclatant,enchanteur,exquis,féerique,lumineux,étincelant,scintillant,luisant,reluisant,miroitant,chatoyant,flamboyant
+brillante|Adjectif Verbe:belle,adorable,admirable,charmante,céleste,délicate,divine,délicieuse,éblouissante,élégante,éclatante,exquise,féerique,lumineuse,étincelante,claire,chatoyante,flamboyante,resplendissante,rutilante,luisante,ensoleillée,fulgurante
+brillantine|Nom Verbe:cosmétique,gel,gomina,pommade,baume,onguent,crème,embrocation,pâte,vaseline
+brillantiné|?:huilé,lubrifié,graissé,oint,assaisonné,pommadé,gominé,poudré
+brillantiner|Verbe:calamistrer,gominer,pommader,huiler,lubrifier,graisser,oindre,assaisonner,cosmétiquer,enduire
+brillants|Adjectif Nom:beaux,adorables,admirables,bons,charmants,célestes,délicats,divins,délicieux,éblouissants,élégants,éclatants,enchanteurs
+brillé|Verbe:ébloui,aveuglé,blessé,rayonné,irradié,étincelé
+briller|Verbe:brasiller,scintiller,étinceler,rayonner,luire,reluire,resplendir,flamboyer,chatoyer,miroiter,papilloter,illuminer,éclairer,diaprer,barioler,rutiler,éblouir,aveugler,blesser,irradier,pétiller,exceller,surclasser,surpasser,triompher,fulgurer,crépiter,éclater,émaner,clignoter
+brimade|Nom:berne,tour,tromperie,bizutage,initiation,vexation,offense,affront,avanie,méchanceté,injustice,persécution,raillerie,supplice,tourment,humiliation,insulte,rebuffade
+brimbalement|Nom:bringuebalement,cahotement,oscillation,cahot
+brimbaler|Verbe:balancer,bercer,branler,tanguer,dandiner,rouler,battre,ballotter,bringuebaler,brinquebaler,agiter,cahoter,osciller,secouer
+brimbelle|Nom:myrtille
+brimborion|Nom:babiole,jouet,amusette,gadget,broutille,frivolité,futilité,vétille,affiquet,bagatelle,bibelot,breloque,fanfreluche,bricole,décore
+brimborions|?:affûtiaux,affiquets,bibelots,bimbeloterie
+brimer|Verbe:bizuter,maltraiter,berner,malmener,brutaliser,frapper,battre,critiquer,éreinter
+brin|Nom:bout,fétu,grain,peu,filament,morceau,brisure,brèche,brindille,soupçon,nuage,doigt,larme,miette,guère,à peine,modérément,rarement,prou,légèrement,vaguement,tige,axe
+brindille|Nom:branchage,ramure,rameau,ramille,ramée,branchette,tige,pousse,rejet,rejeton,surgeon,bois,pampre,fétu,brin
+bringue|Nom Verbe:fête,fiesta,bamboula,noce
+bringuebalement|Nom:brimbalement,cahotement,oscillation,cahot
+bringuebaler|Verbe:balancer,bercer,branler,tanguer,dandiner,rouler,battre,ballotter,brimbaler,brinquebaler,agiter,cahoter,osciller,secouer
+brinquebaler|Verbe:bringuebaler,brimbaler,agiter,cahoter,osciller,secouer
+brio|Nom:panache,adresse,entrain,fougue,talent,aisance,pétulance,facilité,maestria,virtuosité,ardeur,vivacité,allant,enthousiasme,zèle,maîtrise,perfection,habileté,vélocité,agilité,pénétration,éclat,intensité
+brioche|Nom:fouace,bedaine,gâteau,galette,pâtisserie,bavaroise,croissant,chou,feuilleté,meringue,madeleine,tarte,gaufre,plaisir,savarin
+brique|Adjectif Nom Verbe:aggloméré,briquette,tomette,chantignole,oseille,monnaie,pièce,devise,parpaing,moellon,bloc,pierre,thune
+briquer|Verbe:astiquer,frotter,frictionner,masser,brosser,lustrer,fourbir,essuyer,racler,râper,limer,décaper,poutser,nettoyer
+briquette|Nom Verbe:brique,aggloméré,tomette,chantignole,houille,charbon,anthracite,boulet,poussier,carreau
+bris|Nom:casse,débris,brisement,déferlement,affliction,fracture,cassure,rupture,blessure,fêlure,lésion,plaie
+brisant|Adjectif Nom Verbe:récif,roc,écueil,haut-fond,roche,rocher,caillou,caillasse,bloc
+briscard|Nom:brisquard,routier,poilu,velu,pubescent,moustachu,barbu,chevelu,vétéran,combattant
+brise|Nom Verbe:vent,souffle,courant,blizzard,mousson,cyclone
+brisé|Adjectif Nom Verbe:broyé,écrasé,moulu,concassé,croqué,pulvérisé,trituré,disloqué,déboîté,désarticulé,démantibulé,démis,démanché,luxé,faussé,désossé,démoli,cassé,épuisé,abattu,déprimé,accablé,affaibli,fatigué,las,exténué,harassé,anémié,diminué,excédé,éreinté,flapi,courbaturé,courbatu,rompu,reclus,assommé,fracassé,fracturé,ouvert
+brise-bise|Nom:rideau
+brisée|Adjectif Verbe:sillage,passage,sillon,vestige,trace
+brisées|Adjectif Nom Verbe:sillages
+brise-fer|Nom:brise-tout
+brise-lames|Nom:digue,jetée,môle,embarcadère,barrage,estacade,débarcadère
+brisement|Nom:déferlement,bris,affliction
+brise-motte|?:rouleau,bobine,coiffure,vague,déferlante,cylindre,bande
+brise-mottes|Nom:croskill
+briser|Verbe:casser,broyer,écraser,moudre,concasser,croquer,pulvériser,triturer,détériorer,abîmer,délabrer,démolir,endommager,dégrader,disloquer,déboîter,désarticuler,démantibuler,démettre,démancher,luxer,fausser,désosser,aplatir,comprimer,presser,fouler,piler,laminer,désagréger,enfoncer,enfouir,ficher,introduire,défoncer,planter,enliser,enterrer,plonger,abattre
+brise-tout|Nom:brise-fer
+briseur|Nom:casseur,destructeur,iconoclaste
+brise-vent|Nom:abrivent
+brisquard|?:briscard,routier
+bristol|Nom:carton,carte de visite
+brisure|Nom:brèche,brin
+britannique|Adjectif Nom:anglais,anglo-saxon
+brize|Nom:amourette
+broc|Nom:cruche,pichet
+brocante|Nom Verbe:antiquité,vieillerie,occasion,fripe,vétusté,antiquités,friperie,ferraille,chine,fripes,occasions,vieilleries
+brocanter|Verbe:acheter,acquérir,procurer,négocier,payer,chiner,soudoyer,suborner,stipendier,corrompre,brader,échanger,marchander,troquer,vendre,revendre
+brocanteur|Nom:antiquaire,fripier,chineur,camelot,chiffonnier,ferrailleur,casseur,spadassin,revendeur
+brocanteuse|Nom:antiquaire,fripière,chineuse,chiffonnière
+brocard|Nom:raillerie,adage,soie,organsin,grège,pékin,satin,taffetas
+brocardé|Verbe:persiflé,moqué,raillé,bafoué
+brocarder|Verbe:moquer,fronder,railler,chansonner,chahuter,gausser,persifler,parodier,bafouer
+brocart|Nom:samit
+brochage|Nom:assemblage,couture,pliage,pliure,reliure
+broche|Nom Verbe:agrafe,attache,fibule,fermoir,fermail,fermeture,crampon,accroche,épingle,barrette,bride,décoration,barbecue,brochette,hâtelet,clip,bijou,drapière,pince,fichoir,tringle,barre,tige
+broché|Adjectif Nom Verbe:ferré,bardé,paré,protégé,tissé,brodé,tressé
+brocher|Verbe:assembler,relier,ferrer,capturer,tisser,broder,tresser
+brochet|Nom:bécard,saumon,brocheton
+brocheter|?:embrocher
+brochet-lance|?:lépidostée
+brocheton|Nom:brochet,bécard
+brochette|Nom Verbe:hâtelet,broche,série,suite,kyrielle,ribambelle,chapelet,rang,légion,multitude,nuée,masse
+brocheur|Adjectif Nom:couseur,relieur
+brochure|Nom:opuscule,prospectus,tract,pamphlet,libelle,livret,bulletin,fascicule,cahier,livraison,livre,plaquette,publication,imprimé,écrit,diatribe,épigramme,factum,invective,diffamation,satire,placard,pasquinade,ouvrage,œuvre,édition,volume,album,réclame,annonce,avis,papillon,publicité,dépliant,programme
+brodé|Verbe:inventé,amplifié,enjolivé,exagéré,dilué,tissé,tressé,broché
+brodequin|Nom:bottillon,bottine,chaussure,godillot,soulier,botte,escarpin,espadrille,mocassin,sabot,sandale,cothurne,croquenot,godasse,galoche,pataugas
+broder|Verbe:amplifier,augmenter,grossir,développer,agrandir,embellir,enjoliver,exagérer,mentir,ajouter,forcer,bluffer,pousser,surestimer,enfler,abuser,outrer,surcharger,fabuler,affabuler,arranger,fabriquer,feindre,forger,insinuer,imager,agrémenter,décorer,égayer,enrichir,ornementer,rehausser,orner,romancer,imaginer
+broderie|Nom:arabesque,ornement,dessin,volute,moresque,damas,dentelle,feston,filet,guipure,orfroi,passement,dragonne,chamarrure,garniture,cordon,ruban,tresse,ganse
+brodeur|Nom:hâbleur,blagueur,bluffeur,bonimenteur,bravache,charlatan,esbroufeur,fanfaron,menteur,mythomane,vantard
+brodeuse|Nom:hâbleuse,blagueuse,bluffeuse,bonimenteuse,bravache,esbroufeuse,vantarde,menteuse,mythomane,fanfaronne
+broie|Nom Verbe:macque
+broiement|Nom:broyage,concassage,malaxage,pilage,pulvérisation,trituration
+broker|Nom:courtier,opérateur,trader
+bronche|Nom Verbe:poumon,poitrine
+broncher|Verbe:bouger,remuer,branler,ciller,déplacer,mouvoir,achopper,trébucher,buter,cligner,clignoter,tiquer,papilloter,moufter,protester,réagir
+bronchite|Nom:angine,inflammation,amygdalite,angor,toux,broncho-pneumonie
+broncho-pneumonie|Nom:bronchite,inflammation,toux
+bronzage|Nom:hâle
+bronze|Nom Verbe:airain,fermeté,statue,buste,cariatide,figure,idole,image,marbre,monument,sculpture
+bronzé|Adjectif Verbe:basané,bistré,brun,foncé,hâlé,bruni,sombre,châtain,brunâtre,bistre,marron,chocolat,tabac,terreux,cuivré,doré,mordoré,noir,ébène,noirci,obscur,ténébreux
+bronzer|Verbe:brunir,cuivrer,dorer,hâler,noircir,polir,tanner,teindre,assombrir,obscurcir,salir,rôtir,cuire,griller,saisir,brûler
+brossage|Nom:balayage,assainissement,décrassage,époussetage,ménage,dépoussiérage,essuyage,nettoyage,pansage,bouchonnage,étrillage
+brosse|Nom Verbe:balai,plumeau,balayette,tête-de-loup,écouvillon,essuie-glace,époussette,frottoir,blaireau,pinceau,saie,veinette,hérisson,goupillon,touffe,faisceau
+brossé|Verbe:peint,colorié,croqué,coloré
+brosser|Verbe:balayer,frotter,nettoyer,épousseter,étriller,panser,peigner,décrotter,dépoussiérer,bouchonner,peindre,décrire,dépeindre,essuyer,soigner,frictionner,masser,briquer,astiquer,lustrer,fourbir,racler,râper,limer,décaper,purifier,décrasser,dégraisser,laver,lessiver,récurer,rincer,cirer
+brosses|Nom Verbe:pinceaux,blaireaux,touffes,faisceaux
+brou|Nom:bogue,coque,écale,enveloppe
+brouet|Nom:bouillon,consommé,potage,soupe,décoction,concentré,pot-au-feu,court-bouillon,lavure,jus,ragoût,bouillie,minestrone,julienne,velouté
+brouette|Nom Verbe:diable
+brouhaha|Nom:rumeur,bruit
+brouillage|Nom:assombrissement,obscurcissement,noircissement,confusion,perturbation,trouble,désordre,parasite,bruit
+brouillamini|Nom:embrouillement,confusion,désordre,imbroglio,obscurcissement,incertitude,emmêlement,ombre,enchevêtrement,méli-mélo,micmac
+brouillard|Nom:brume,crachin,bruine,embrun,frimas,vapeur,brouillasse,grésil,verglas,smog,exhalaison,gaz,émanation,fumée
+brouillasse|Nom Verbe:bruine,brouillard
+brouillasser|Verbe:bruiner
+brouille|Nom Verbe:bouderie,dépit,désaccord,différend,discorde,dispute,fâcherie,humeur,malentendu,moue,querelle,trouble,brouillerie,mésentente,désunion,contestation,dissension,zizanie,friction,frottement,mésintelligence,dissentiment,rupture,séparation,coupure,division,dislocation,scission,schisme,boueux,vaseux,terne,sale,obscur,nébuleux,louche,bizarre,malsain,émotion,embrouille
+brouillé|Adjectif Verbe:bouleversé,agité,cassé,changé,contesté,dérangé,détruit,ébranlé,modifié,perturbé,ravagé,réformé,renversé,emmêlé,embroussaillé,irréconciliable,divisé,opposé,troublé,sali,gâché,corrompu
+brouiller|Verbe:assombrir,obscurcir,cacher,couvrir,voiler,ternir,rembrunir,embrumer,bouleverser,agiter,casser,changer,contester,déranger,détruire,ébranler,modifier,perturber,ravager,réformer,renverser,mêler,désunir,détraquer,dérégler,détériorer,démonter,disloquer,troubler,pervertir,embrouiller,compliquer,confondre,embarrasser,enchevêtrer,emmêler,ennuager,attrister,chagriner,mélanger
+brouillerie|Nom:brouille,fâcherie,bouderie,mésentente,querelle,dispute,trouble,désaccord,désunion,contestation,malentendu,dissension,différend,zizanie
+brouillon|Adjectif:désordonné,confus,étourdi,ébauche,amorce,canevas,carcasse,commencement,croquis,début,esquisse,essai,germe,maquette,pochade,projet,gribouille
+brouillonne|Adjectif Nom Verbe:désordonnée,confuse,étourdie,bizarre,lunatique
+broum|Interjection:vroum
+broussaille|Nom Verbe:buisson,fourré,hallier,maquis,taillis,bois,boqueteau,futaie
+broussailles|Nom Verbe:fardoches
+broussailleuse|Adjectif:hirsute,échevelée,ébouriffée,buissonneuse,buissonnante,fournie
+broussailleux|Adjectif:hirsute,buissonnant,buissonneux,fourni
+brousse|Nom:bled,patelin,trou,savane,friche,garrigue,gâtine,jachère,lande,maquis,brande,pâtis,pinède
+broutard|Nom:veau
+brouter|Verbe:pacager,gagner,manger,tondre,paître,pâturer
+broutille|Nom:babiole,jouet,amusette,gadget,frivolité,futilité,vétille,affiquet,bagatelle,bibelot,breloque,fanfreluche,brimborion,vanité,vide,insignifiance,nullité,enfantillage,puérilité,niaiserie,inutilité,légèreté,pretintaille,inanité
+brownien|Adjectif:colloïdal,désordonné
+brownienne|?:colloïdale,désordonnée
+browning|Nom:pistolet,colt,luger,parabellum,revolver
+broyage|Nom:broiement,concassage,malaxage,pilage,pulvérisation,trituration,émiettement,écrasement,mastication
+broyé|Nom:écrasé,moulu,concassé,brisé,croqué,pulvérisé,trituré
+broyer|Verbe:écraser,moudre,concasser,briser,croquer,pulvériser,triturer,détruire,abattre,anéantir,défaire,altérer,annihiler,annuler,démolir,raser,ruiner,démanteler,casser,abolir,boulverser,dégrader,dissoudre,décomposer,dévaster,engloutir,ensevelir,saccager,éliminer,décevoir,désillusionner,écacher,presser,aplatir,comprimer,fouler,piler,laminer,désagréger,égruger
+broyeur|Adjectif:bocard,mâcheur,masticateur,concasseur,pilon,hie,marteau,triturateur
+brrr|Interjection:gla-gla
+bru|Nom:belle-fille
+brucelles|Nom:pincette,pince
+brugnon|Nom:nectarine,pêche,alberge
+bruine|Nom Verbe:brouillard,brume,crachin,embrun,frimas,vapeur,brouillasse,pluie,ondée,averse,giboulée,déluge,orage
+bruiner|Verbe:brouillasser,brumasser,crachiner,pleuviner,pleuvoter,pluvioter,pleuvoir,goutter,pleuvasser,affluer
+bruineux|Adjectif:pluvieux,orageux,humide
+bruire|Verbe:bourdonner,fredonner,froufrouter,murmurer,ronfler,ronronner,vrombir,chuchoter,chuinter,bruiter,frémir,crisser,résonner,retentir,renvoyer,vibrer,tinter
+bruissant|Adjectif Verbe:froufroutant,frémissant,sifflant,aigre,aigu,éclatant,perçant,strident,conspuant
+bruissement|Nom:avec,en compagnie de,en tenant,en même temps que,bourdonnement,bruit,ronflement,vrombissement,rumeur,son,murmure,tintement,fredonnement,chuchotement,chuintement,frémissement,gémissement,grincement,sifflement,chuchotis,susurrement,frisson,tremblement,tressaillement,crispation,soubresaut,sursaut,crainte,émoi,émotion,frissonnement,froissement,froufrou,friselis,gazouillement,babillage,gazouillis,pépiement,ramage,grésillement
+bruit|Nom Verbe:ambiance,atmosphère,décor,milieu,climat,entourage,bain,environnement,barouf,boucan,tapage,vacarme,battage,matraquage,bluff,charlatanisme,réclame,publicité,boniment,fadaise,verbiage,raffut,bourdonnement,ronflement,vrombissement,rumeur,son,murmure,tintement,bruissement,fredonnement,brouhaha,brouillage,perturbation,trouble,confusion,désordre,parasite,chahut,tumulte
+bruiter|Verbe:bruire,chuchoter,chuinter,murmurer,frémir,froufrouter,bourdonner,crisser
+brûlage|Nom:écobuage,brûlis,crémation,incinération
+brûlant|Adjectif Verbe:ardent,enflammé,embrasé,flamboyant,incandescent,lumineux,exalté,amoureux,passionné,fervent,igné,comburant,incendié,flambant,crépitant,allumé,combustible,consumant,dévorant,embrasant,corrosif,corrodant,acerbe,caustique,mordant,virulent,aigre,venimeux,torride,cuisant,étouffant,tropical,saharien,desséchant,chaud
+brûle|Verbe:grille,barreaux,programmation
+brûlé|Adjectif Nom Verbe:carbonisé,démasqué,cuit,cramé,roussi
+brûle-gueule|Nom:bouffarde,pipe
+brûle-parfum|Nom:cassolette,encensoir
+brûler|Verbe:arder,calciner,carboniser,incinérer,griller,incendier,embraser,consumer,rôtir,torréfier,roussir,cautériser,allumer,cuire,détruire,dévorer,ronger,user,anéantir,ruiner,dissiper,cramer,cuisiner,bouillir,chauffer,rissoler,mijoter,mitonner,sécher,fricasser,enflammer,attiser,flamber,flamboyer,grillager,oxyder,rouiller,saisir,bronzer,rougir
+brûlerie|Nom:distillerie,rhumerie
+brûleur|Nom:boutefeu,appareil,incendiaire,pyromane
+brûlis|Nom:brûlage,écobuage,crémation,incinération
+brûloir|Nom:crématoire,fourneau,foyer,incinérateur,réchaud,torréfacteur
+brûlure|Nom:aigreur,ampoule,cloque,feu,inflammation,irradiation,irritation,insolation,ulcération,rougeur,bouffissure,boursouflure,phlyctène,corrosion,désagrégation,destruction,érosion,ravinement,usure,rouille,colère,ulcère,chancre,cautère,abrasion,aphte
+brumaire|Nom:novembre
+brumasser|Verbe:bruiner,crachiner,pleuviner
+brume|Nom:brouillard,crachin,bruine,embrun,frimas,vapeur,exhalaison,gaz,émanation,fumée
+brumeuse|Adjectif:nébuleuse,couverte,humide,ouatée,voie lactée,galaxie,nuageuse,vaporeuse,obscure,confuse,fumeuse,trouble,inintelligible
+brumeux|Adjectif:nébuleux,couvert,humide,ouaté,diffus,délayé,détaillé,redondant,prolixe,répété,vague,filandreux,verbeux,flou,vaporeux,léger,inconsistant,effacé,fondu,indistinct,incertain,indécis,fumeux,obscur,fuligineux,nuageux
+brumisateur|Nom:atomiseur,pulvérisateur,vaporisateur,aérosol,bombe
+brun|Adjectif Nom:basané,bistré,bronzé,foncé,hâlé,bis,bistre,brunâtre,gris,jaunâtre,sombre,châtain,marron,chocolat,tabac,terreux,obscur,profond,cuivré,doré,kaki,chamois,fauve,grège,verdâtre,plaquemine,refait,suspect,châtaigne,véreux,tanné,ennuyé
+brunante|Nom:crépuscule,soir,brune
+brunâtre|Adjectif:bis,bistre,bistré,brun,gris,jaunâtre,sombre,châtain,marron,chocolat,tabac,terreux,bronzé,hâlé
+brunch|Nom:breakfast,déjeuner,petit déjeuner,lunch,petit-déjeuner
+brunches|?:petits-déjeuners,brunchs
+brunchs|?:petits-déjeuners,brunches
+brune|Adjectif Nom:brunante,crépuscule,soir,déclin
+bruni|Nom Verbe:bronzé,hâlé
+brunir|Verbe:bronzer,cuivrer,dorer,hâler,noircir,polir,tanner,teindre,assombrir,obscurcir,salir
+brunissage|Nom:polissage
+brunissoir|Nom:polissoir
+brun rouge|?:alezan,bai
+brushing|Nom:thermobrossage,coiffage,mise en plis
+brusque|Adjectif Verbe:bourru,bougon,acariâtre,rude,rustre,rustaud,hirsute,grincheux,grognon,revêche,rébarbatif,grossier,cavalier,bref,court,rapide,en bref,brève,courte,rabroue,fortuit,accidentel,imprévu,inattendu,inopiné,exceptionnel,occasionnel,casuel,surprenant,éventuel,contingent,improvisé,impromptu,inespéré,subit,soudain,déconcertant,instantané,prompt,foudroyant
+brusqué|Verbe:précipité,hâtif,haletant,pressé,dépôt,hâté,accéléré
+brusquement|Adverbe:abruptement,brutalement,sauvagement,partir,directement,soudain,soudainement,promptement,instantanément,précipitamment,hâtivement,incessamment,sitôt,subitement,sur-le-champ,vite,prématurément,lentement,inopinément,rapidement,rondement
+brusquer|Verbe:activer,presser,accélérer,dépêcher,expédier,pousser,avancer,forcer,hâter,bousculer,rabrouer,brutaliser,battre,cogner,corriger,frapper,houspiller,malmener,maltraiter,molester,rosser,rudoyer,taper,tourmenter,précipiter,jeter
+brusquerie|Nom:rudesse,hâte,accélération,précipitation,soudaineté,brutalité,barbarie,bestialité,cruauté,férocité,grossièreté,inhumanité,sauvagerie,violence,rapidité,promptitude,vitesse,irréflexion,impétuosité,frénésie,affolement,impatience,vivacité
+brut|Adverbe Adjectif Nom:nature,grossier,grège,écru,commun,rudimentaire,sommaire,primitif,rude,imprécis,imparfait,bestial,fruste,rustre,impoli,béotien,inachevé,incomplet,inaccompli,naturel,pur,spontané,autochtone,indigène,natif,sauvage,farouche,fauve,indompté,craintif,âpre,abandonné,inhabité,désert,solitaire
+brutal|Adjectif Nom:animal,bestial,grossier,instinctif,bête,bestiole,créature,bétail,gibier,faune,sauvage,cruel,inhumain,violent,irascible,coléreux,emporté,irritable,ombrageux,bilieux,atrabilaire,méchant,dur,malfaisant,odieux,malin,démoniaque,malveillant,vipérin,hargneux,scélérat,diabolique,satanique,détestable,agressif,déchaîné,furieux,sanguinaire,véhément
+brutalement|Adverbe:abruptement,sauvagement,brusquement,partir,directement,bestialement,grossièrement,cruellement,férocement,violemment,crûment,durement,rudement,sèchement,farouchement,franchement,simplement,ouvertement,clairement,nettement,évidemment,carrément,résolument,hardiment,vraiment,certainement,maladroitement,lourdement,environ,âprement,vivement
+brutaliser|Verbe:battre,brusquer,cogner,corriger,frapper,houspiller,malmener,maltraiter,molester,rosser,rudoyer,taper,tourmenter,assener,porter,toucher,donner,heurter,marteler,tambouriner,atteindre,critiquer,quereller,réprimander,harceler,brimer,éreinter
+brutalité|Nom:agressivité,combativité,pugnacité,ardeur,provocation,malveillance,barbarie,atrocité,bestialité,cruauté,férocité,sauvagerie,animalité,grossièreté,brusquerie,inhumanité,violence,coup,choc,heurt,atteinte,horion,tape,gifle,soufflet,calotte,claque,chiquenaude,pichenette,dureté,sadisme,monstruosité,tyrannie,crudité,réalisme,gnon,rudoiement
+brutalités|Nom:sévices,coups,violences,viol,dommages,blessures
+brute|Adjectif Nom Verbe:abruti,ahuri,balourd,benêt,borné,bouché,idiot,imbécile,bête,gourde,barbare,arriéré,vandale,béotien,nature,grossière,commune,rudimentaire,sommaire,rude,imprécise,imparfaite,bestiale,fruste,rustre,impolie,béotienne,mufle
+bruyamment|Adverbe:tapageusement,exagérément,tumultueusement,en désordre,orageusement
+bruyant|Adjectif:assourdissant,fracassant,criard,hurleur,rugissant,sonore,tapageur,tonitruant,tumultueux,turbulent,étourdissant,chavirant,grondant,retentissant,ronflant,résonnant,vibrant,tonnant,éclatant,carillonnant,agité,braillard,remuant,impétueux,impatient
+bruyante|Adjectif:tapageuse,agitée,braillarde,sonore,tonitruante,rugissante,turbulente,tumultueuse,désordonnée,trépidante,bouillonnante,violente
+bruyère|Nom:lande,brande
+bu|Verbe:absorbé,absent,occupé,pensif,songeur
+buanderie|Nom:blanchisserie,laverie,pressing,lavoir
+buandier|Nom:blanchisseur,laveur
+buandière|Nom:blanchisseuse,lavandière,laveuse
+bubale|Nom:antilope,algazelle,cob,damalisque,gnou,impala,nilgaut,oryx,saïga,springbok
+bubon|Nom:abcès,anthrax,bouton,fongus,furoncle,lipome,panaris,phlegmon,boursouflure,ballonnement,bouffissure,boursouflement,bulle,cloque,enflure,gonflement,grosseur,œdème,tumeur,turgescence,adénopathie
+buccal|Adjectif:oral
+buccaux|Adjectif:oraux
+buccin|Nom:bulot,escargot de mer
+buccinateur|Adjectif Nom:trompette,trompettiste
+bûche|Nom Verbe:bille,chute,gadin,gamelle,rondin
+bûcher|Nom Verbe:autodafé,expiation,supplice du feu,turbiner,gratter,bosser,appentis,cave,resserre,potasser,étudier
+bûchers|Nom:appentis,caves,resserres
+bûcheur|Adjectif:bosseur,gratteur,travailleur
+bûcheuse|Adjectif Nom:bosseuse,gratteuse,travailleuse
+bucolique|Adjectif Nom:agreste,champêtre,bocager,boisé,pastoral,campagnard,églogue,idylle,rustique,rural,pastorale,paysan
+buddleia|?:lilas de chine,lilas,mauve,violet
+budget|Nom:balance,compte,comptabilité,crédit,dépense,gain,recette,moyens,plan,prévision,rentrée,revenu,salaire
+budgétaire|Adjectif:financier,pécuniaire,banquier,boursier,capitaliste,gestionnaire,régisseur,bancaire,monétaire
+budgéter|Verbe:budgétiser
+budgétiser|Verbe:budgéter
+buée|Nom Verbe:condensation,vapeur,fumée,émanation,exhalaison,fumerolle,nuage,nuée,sueur,écume,excrétion,humeur,transpiration
+buffet|Nom:bahut,coffre,huche,maie,armoire,dressoir,vaisselier,restaurant,buvette,estaminet,bistrot,cabaret,café,cantine,crédence,desserte
+buffle|Nom Verbe:bœuf,karbau,yack
+bug|?:bogue,erreur
+buggy|Nom:boghei,boguet,tout-terrain
+bugle|Nom Verbe:clairon,cornet,trompette,trompe,corne
+bugrane|Nom:arrête-bœuf
+building|Nom:bâtiment,édifice,bâtisse,construction,immeuble,monument,maison,gratte-ciel,résidence
+buisson|Nom:bois,bosquet,boqueteau,sylve,futaie,frondaison,forêt,bocage,fourré,chênaie,châtaigneraie,sapinière,pinède,broussaille,hallier,maquis,taillis,massif,breuil,haie,garni,enfoncé
+buisson-ardent|?:cotonéaster
+buissonnant|?:broussailleux,buissonneux,fourni
+buissonnante|?:buissonneuse,broussailleuse,fournie
+buissonneuse|Adjectif:broussailleuse,buissonnante,fournie
+buissonneux|Adjectif:buissonnant,broussailleux,fourni
+buissons|Nom:boqueteaux,bosquets,bois,fourrés,taillis
+buissons-ardents|?:cotonéasters
+bulbe|Nom:bourgeon,bouton,chaton,œil,pousse,rejet,turion,stolon,écusson,bouture,oignon,coupole,cerveau,encéphale,cervelle,dôme,rotonde,plafond,cor
+bulbeux|Adjectif:renflé,ballonné,bombé,bouffant,cloqué,distendu,gibbeux,mafflu,rebondi,rond
+bulbille|Nom:caïeu
+bulldozer|Nom:bouteur
+bulle|Adjectif Nom Verbe:boursouflure,ballonnement,bouffissure,boursouflement,bubon,cloque,enflure,gonflement,grosseur,œdème,tumeur,turgescence,boulle,bref,encyclique,réponse,mandement,monitoire,constitution,canon,décrétale,mousse,écume,crème,lichen,moussaillon,phylactère,amulette
+bulletin|Nom:brochure,opuscule,prospectus,tract,pamphlet,libelle,livret,billet,acte,certificat,reçu,récépissé,ticket,bordereau,ordre,communiqué,annonce,journal,revue,cote,avis,préavis,avertissement,faire-part,note,renseignement,inoculé,publié,illustré,périodique,magazine,gazette,publication,éclairé,expliqué,quotidien,hebdomadaire,feuille,coupon,entrée
+bulletins|Nom:journaux,publications,périodiques,gazettes,revues,quotidiens,hebdomadaires,magazines,illustrés,feuilles
+bulot|?:buccin,escargot de mer
+bungalow|Nom:chartreuse,véranda,villa,oriel,bay-window,bow-window,galerie,varangue
+bunker|Nom:blockhaus,fortin,fort,forteresse,fortification,redoute,bastion,retranchement,casemate,batterie,poste,abri
+bupreste|Nom:agrile
+buraliste|Adjectif:débitant,préposé,receveur,caissier,comptable,trésorier
+bureau|Nom:cabinet,agence,assemblée,directoire,ordo,organisme,organisation,office,service,corps,administration,pupitre,lutrin,secrétariat,chancellerie,table,repas,tableau
+bureaucrate|Nom:gratte-papier,plumitif,rond-de-cuir,paperassier,scribe,copiste,écrivain,greffier
+bureaucratique|Adjectif:administratif,officiel,réglementaire,tatillon,formaliste
+bureautique|Adjectif Nom:informatique,robotique,infographie,télématique,télétraitement
+bureaux|Nom:cabinets,agences,assemblées
+burelé|?:rayé
+burette|Nom:flacon
+burin|Nom:bédane,cochylis,ciseau,charnière,drille,échoppe,onglette,pointe,biseau,ébauchoir,gouge,grattoir,riflard
+buriné|Adjectif Verbe:marqué,énergique,gravé,tracé,ciselé,incrusté,empreint
+buriner|Verbe:champlever,graver,marquer,souligner,tracer,ciseler,incruster,lithographier,empreindre,sculpter,façonner,figurer,former,modeler,tailler
+burlat|Nom:bigarreau,cerise
+burlats|Nom:bigarreaux,cerises
+burlesque|Adjectif Nom:bouffon,cocasse,comique,caricatural,saugrenu,loufoque,vaudevillesque,grotesque,parodique,abracadabrant,absurde,comédie,spectacle,parodie,farce,sottie,pièce,vaudeville,bouffonnerie,clownerie,proverbe,saynète,sketch,fou,excentrique,ridicule,risible,bizarre,aberrant,extravagant,insensé,inattendu,incohérent
+bursite|?:hygroma
+bus|Nom Verbe:autobus,autocar,car,minibus
+busc|Nom:baleine,cétacé
+buse|Nom Verbe:rapace,bête,canalisation,conduit,canal,tube,tuyau,boyau,conduite,gouttière,écoulement,chéneau,égout,passage,tranchée,collecteur,pipe-line,aqueduc,oléoduc
+business|Nom:bizness,affaires,commerce,négoce,trafic,débit
+businessman|Nom:électrode
+busqué|Adjectif:aquilin,azotique,courbé,recourbé,arqué,bombé,convexe,courbe,crochu
+busquée|Adjectif:bourbonienne,courbée
+busquer|Verbe:courber,arrondir,bomber,recourber,cintrer,arquer,voûter,plier,tordre,cambrer,infléchir,chantourner,gauchir
+busserole|Nom:arbousier,uva-ursi
+buste|Nom:corsage,gorge,poitrine,sein,torse,blouse,brassière,caraco,casaque,chemisette,camisole,poitrail,coffre,pectoraux,thorax,décolleté,balcon,seins,portrait,effigie,reproduction,image,figure,cliché,peinture,caricature,photo,sculpture,décoration,gravure,moulure,ornement,monument,statue,mamelle,mamelon,bronze,cariatide,idole,marbre
+bustier|Nom:justaucorps,body,caraco,soutien-gorge,balconnet
+but|Nom Verbe:fin,objectif,visée,cible,dessein,intention,mission,achèvement,résultat,rêve,mouche,cochonnet,porcelet,finalité,destination,motivation,orientation,téléologie,tendance,impact,choc,collision,coup,heurt,bruit,conséquence,effet,retentissement,impartial,neutre,juste,propos,parole,mirée
+buté|Adjectif Verbe:boudeur,renfrogné,chagrin,morose,grognon,maussade,revêche,obstiné,têtu,exclusif,spécial,spécifique,propre,personnel,particulier,unique,jaloux,égoïste,entier,étroit,farouche
+butée|Adjectif Nom Verbe:arrêtoir,butoir,saillie,boudeuse,renfrognée,chagrine,morose,maussade,revêche,têtue,achoppée,heurtoir,limite,culée,arc-boutant
+buter|Verbe:achopper,heurter,coincer,arrêter,broncher,trébucher,entrechoquer,choquer,frapper,taper,cogner,percuter,emboutir,tamponner,télescoper,casser,froisser,rencontrer,apercevoir,croiser,retrouver,coudoyer,atteindre,toucher,chanceler,tituber,vaciller,osciller,chavirer,tomber,choir
+butin|Nom:profit,gain,prise,proie,récolte,bénéfice,richesse,dépouille,rapine,capture,vol,pillage,brigandage,exaction,concussion,trophée
+butinage|?:glanage,grappillage
+butiner|Verbe:récolter,glaner,ramasser,recueillir,grappiller,puiser,rabioter,récupérer
+butins|Nom:opimes,profits
+butoir|Nom:arrêtoir,butée,saillie,heurtoir,limite,marteau,amortisseur
+butome|Nom:jonc fleuri,jonc,baguette,bague,plante
+butor|Nom:balourd,lourdaud,fruste,gauche,grossier,maladroit,malappris,rustaud,stupide,obtus,rustre,sot,bête,impoli,goujat,malotru,mufle,gougnafier,malpoli
+butte|Nom Verbe:monticule,mamelon,tertre,colline,motte,mont,ballon,dune,talus,hauteur,éminence,côte,élévation,croupe,montagne,remblai,remblayage,parapet,pente,tumulus,cairn
+butter|Verbe:chausser,garnir,rechausser,consolider
+buvable|Adjectif:absorbable,assimilable,combinable,potable,consommable,sain
+buvant|Verbe:absorbant,hydrophile,essuie-tout,plongeant
+buvard|Adjectif Nom:absorbant,sous-main
+buvette|Nom:estaminet,bistrot,buffet,cabaret,café,cantine,bar,bouchon,tripot,taverne,gargote,boîte
+buveur|Adjectif:ivrogne,alcoolique,intempérant,débauché,éthylique
+buveuse|Adjectif Nom:alcoolique,ivrogne,ivrognesse
+buvoter|?:boire
+bye|Interjection:bye-bye,tchao,salut,adieu
+bye-bye|Interjection:bye,tchao,salut,adieu
+by-pass|?:contournement,pontage,liaison
+byte|?:octet
+byzantin|Adjectif:raffiné,subtil,compliqué,entortillé,farfelu,futile,oiseux,pédant,tarabiscoté
+byzantinisme|Nom:raffinement,subtilité
+byzantiniste|Adjectif Nom:byzantinologue
+byzantinologue|Nom:byzantiniste

@@ -1,0 +1,331 @@
+jaborandi|Nom:pilocarpe
+jabot|Nom:estomac,bonnet,caillette,feuillet,gésier,panse,tripe,cravate,dentelle
+jaboter|Verbe:cancaner,caqueter,jacasser
+jacaranda|Nom:palissandre
+jacassement|Nom:jacasserie,bavardage
+jacasser|Verbe:bavarder,causer,parler,jaser,confabuler,papoter,discourir,babiller,cancaner,déblatérer,coasser,criailler,médire,jaboter,caqueter,pépier,gazouiller,chanter,piauler
+jacasserie|Nom:jacassement,bavardage
+jacasseur|Adjectif Nom:bavard
+jacée|Nom:tête-de-moineau
+jachère|Nom Verbe:assolement,alternat,rotation,friche,brousse,garrigue,gâtine,lande,maquis,guéret,brande,pâtis,pinède
+jacinthe|Nom:hyacinthe,muscari,endymion
+jacinthe des bois|?:endymion
+jack|Nom:fiche
+jackpot|?:gros lot,pactole
+jacobée|Nom:herbe de Saint-Jacques,séneçon,cinéraire
+jacobin|Adjectif:révolutionnaire
+jacquerie|Nom:insurrection,sédition,soulèvement,mutinerie,révolte,révolution,résistance,trouble,émeute
+jacquet|Nom:écureuil,petit-gris,tamia,backgammon,trictrac
+jactance|Nom:fanfaronnade,forfanterie,hâblerie,rodomontade,exagération,galéjade,vantardise,défi,fatuité,autosatisfaction,infatuation,suffisance,orgueil,vanité,prétention,bavardage,baratin,bluff
+jacter|Verbe:parler
+jaculatoire|Adjectif:bref
+jade|Adjectif:vert,verdâtre,glauque,émeraude,verdoyant,olive,sinople,tilleul
+jadis|Adverbe:anciennement,autrefois,naguère,antan,hier,récemment
+jaguar|Nom:panthère,léopard,once
+jaillir|Verbe:couler,sourdre,suinter,suer,filtrer,pleuvoir,goutter,distiller,déborder,dégouliner,ruisseler,gicler,inonder,émerger,apparaître,sortir,poindre,percer,saillir,surgir,éclabousser,fuser,bondir,sauter,partir,rejaillir,retomber,couvrir
+jaillissant|Adjectif Verbe:coulant,liquide,limpide,liquoreux,flottant,fluctuant,insaisissable,suintant,suant,pleuvant,gouttant,débordant,dégoulinant,ruisselant,giclant,inondant,émergent,apparaissant,survenant,éruptif,bouillonnant,efflorescent
+jaillissante|Adjectif:éruptive,bouillonnante,efflorescente
+jaillissement|Nom:émergence,apparition,survenue,éruption,débordement,ébullition,explosion,geyser,gerbe,jet,giclement,éclaboussement,ruissellement,lancement,propulsion,avion
+jale|Nom:baquet,seau
+jalon|Nom:repère,marque,borne,empreinte
+jalonné|Verbe:borné,délimité,limité,repéré,tracé
+jalonnement|Nom:bornage,délimitation,limite,repérage,tracé,piquetage,localisation,marquage,préparation
+jalonner|Verbe:tracer
+jalonneur|Adjectif Nom:baliseur,piqueteur
+jalouse|Adjectif Nom Verbe:envie,désir,jalousie,désire,envieuse,avide,cupide,exclusive,spéciale,spécifique,propre,personnelle,particulière,unique,égoïste,entière,étroite,farouche
+jalousement|Adverbe:envieusement
+jalouser|Verbe:envier,désirer,convoiter,haïr
+jalousie|Nom:contrevent,volet,persienne,envie,désir,jalouse,désire,rivalité,antagonisme,émulation,fermeture,mantelet,rideau
+jaloux|Adjectif Nom:envieux,avide,cupide,exclusif,spécial,spécifique,propre,personnel,particulier,unique,égoïste,entier,buté,étroit,farouche,défiant,soupçonneux,tourmenté,méfiant,précautionneux,circonspect,prudent,sceptique,ombrageux,suspicieux,cauteleux,craintif,timide
+jamais|Adverbe:en aucun cas,pas,par hasard,oncques
+jambage|Nom:piédroit,montant,ascendant,somme,total,portant
+jambe|Nom:gambette,guibolle,quille,membre,bras,aile,patte,pied,serre
+jambette|Nom:gambette
+jambière|Adjectif Nom:cnémide,cuissière,guêtre,molletière,houseau,leggins
+jambières|Adjectif Nom:houseaux,guêtres,leggins,leggings
+jambon|Nom:charcuterie,cochonnaille,boudin,saucisson,cuisine,lard,pâté,cuisse,gigot,pilon,culotte,gîte
+jambonnette|?:gigolette
+jambose|Nom:pomme de rose
+jam-session|?:improvisation,imprévu,bœuf
+janotisme|Nom:ambiguïté,amphibologie,équivoque,ambivalence,énigme,obscurité,imprécision,incertitude
+jansénisme|Nom:puritanisme,rigorisme
+janséniste|Adjectif Nom:austère,étroit,puritain,rigoureux
+japonais|Adjectif Nom:nippon
+jappement|Nom:aboi,glapissement,hurlement,grognement,aboiement
+japper|Verbe:aboyer,crier,gueuler,hurler,glapir,brailler,rugir,vociférer,bramer,beugler
+jaquelin|?:dame-jeanne
+jaquemart|Nom:beffroi,campanile,clocher,tour,horloge,pendule,carillon,clepsydre,sablier,coucou,comtoise
+jaquet|?:backgammon
+jaquette|Nom:veste,couverture,redingote,tunique,habit,manteau,lévite,blouson,blazer,caban,canadienne,saharienne,smoking,paletot,vareuse,dolman,pardessus
+jaquier|Nom:arbre à pain
+jar|Nom:ensablement
+jardin|Nom:enclos,clos,clôturé,closerie,parc,square,verger,corral,entouré,potager,pépinière,serre,ongle,ouche,plantation
+jardinage|Nom:horticulture,arboriculture,maraîchage
+jardiner|Verbe:cultiver
+jardinier|Adjectif Nom:fleuriste,horticulteur,bouquetière,maraîcher,agriculteur,arboriculteur,pépiniériste
+jardinière|Adjectif Nom:horticultrice,fleuriste,maraîchère,agricultrice
+jargon|Nom:argot,verlan,slang,langue verte,baragouin,langage,galimatias,charabia,bredouillage,bredouillement,cafouillage,pathos,cacographie,amphigouri,pataquès,embrouillamini,confusion,patois,dialecte,idiome,langue,parler,sabir,vocabulaire,glossaire,abécédaire,lexique,dictionnaire,mot,terme,terminologie
+jarre|Nom:bourre,duvet,feutre,poil,pichet,cruche,pot,vase
+jarret|Nom:trumeau
+jarrets|Nom:trumeaux
+jaser|Verbe:bavarder,causer,parler,confabuler,papoter,discourir,babiller,jacasser,cancaner,déblatérer,coasser,criailler,médire,piailler,crier,piauler,égosiller,hurler,tempêter,vagir,gémir,pépier
+jaseran|Nom:haubert,cotte,cotte de maille
+jaseur|Adjectif Nom:bavard,médisant
+jaseuse|Adjectif Nom:babillarde,bavarde,médisante
+jaspe|Nom Verbe:marbre,albâtre,stuc,griotte
+jaspé|Adjectif Nom Verbe:marbré,marqueté,moiré,veiné
+jasper|Verbe:bigarrer,barioler,chamarrer,colorier,marqueter,marbrer,tacheter,veiner
+jaspiner|Verbe:bavarder,causer
+jaspure|Nom:bigarrure,marbrure,veinure
+jatte|Nom:bol,bolée,coupe,récipient,tasse
+jauge|Nom Verbe:critère,épreuve,critérium,test,preuve,référence,signe,fondement,modèle,tonnage,contenance
+jaugé|Verbe:toisé,mesuré,évalué,métré,considéré,apprécié,examiné,regardé,observé,scruté,dévisagé
+jauger|Verbe:cuber,évaluer,mesurer,stérer,contenir,tenir,juger,trancher,décider,statuer,conclure,apprécier,peser,estimer,connaître,examiner,soupeser,toiser,métrer,considérer,regarder,observer
+jaugeur|Nom:doseur,évaluateur,mesureur
+jaunâtre|Adjectif:beige,bis,gris,marron clair,sable,bistre,bistré,brun,brunâtre,blondasse,jaune
+jaune|Adverbe Adjectif Nom:jaunâtre,blondasse,ambré,doré,blond,topaze,jaunet
+jaunet|Adjectif Nom:jaune,nénuphar,nymphéa,lotus,lys
+jauni|Adjectif Nom Verbe:pisseux,terne,passé,délavé
+jaunir|Verbe:ambrer,dorer,blondir
+jaunisse|Nom Verbe:ictère,hépatite,cholémie
+java|Nom:fête,danse,pagne
+javanais|Adjectif Nom:argot,verlan
+javeau|Nom:îlot,amas
+javelage|Nom:gerbage,bottelage
+javeline|Nom:flèche,trait,javelot,dard,carreau,sagaie,aiguille,lance,pilum
+javelle|Nom Verbe:fagot,falourde,fascine,fagotin,ligot,bourrée,cotret,margotin,faisceau,bouquet,brassée
+javellisation|Nom:verdunisation
+javelliser|Verbe:blanchir,laver,nettoyer,savonner,lessiver,éclaircir,décolorer,chauler
+javelot|Nom:flèche,trait,dard,carreau,javeline,sagaie,aiguille,framée,hast,lance,pilum,pique,pertuisane,sarisse,jette,émet,commercialise,part
+jazz|Nom:swing
+je|Pronom:ego,moi,personnalité,moi-même,nous-même,nous,nous-mêmes,on,eux,certains,les gens,quelques-uns
+jean|Nom:blue-jean,pantalon
+jeannette|Nom:planche à repasser
+jeep|Nom:quatre-quatre,voiture,tout-terrain
+jéjunum|Nom:intestin,intérieur,interne,privé,viscère,entrailles,boyau,côlon,duodénum,cæcum,rectum
+jérémiade|Nom Verbe:geignement,gémissement,lamentation,plainte,pleur,sanglot,soupir,souffrance,douleur,girie,doléance,regrets
+jerrican|Nom:jerricane,jerrycan,bidon,nourrice
+jerricane|Nom:jerrican,jerrycan,bidon,nourrice
+jerrycan|Nom:bidon,gourde,fût,nourrice,container,cuve,réservoir,jerricane,jerrican
+jersey|Nom:bonneterie,sous-vêtements,tricot
+jésuitisme|Nom:pharisaïsme,dévotion
+jésus|Nom:saucisson,rosette,salami
+jet|Nom:avion,aéroplane,appareil,supersonique,bombardier,chasseur,zinc,geyser,gerbe,jaillissement,ruissellement,lancement,propulsion
+jetable|Adjectif:éjectable,largable,liquidable
+jeté de lit|?:couvre-lit,dessus-de-lit,couverture
+jetée|Nom Verbe:brise-lames,digue,môle,embarcadère,barrage,estacade,débarcadère,lancée,élan,émise,commercialisée,partie
+jeter|Verbe:éjecter,flanquer,lancer,envoyer,balancer,appliquer,administrer,asséner,projeter,propulser,émettre,commercialiser,partir,lourder,précipiter,pousser,hâter,brusquer,dépêcher,presser,accélérer,avancer,forcer,préparer,rejeter,repousser,vomir
+jeteur|Nom:lanceur,promoteur
+jeteuse|Nom:lanceuse,instigatrice
+jeton|Nom:fiche,carte,aiguille,fixe
+jet-set|?:jet-society,gentry,gotha
+jet-society|?:jet-set,gentry,gotha
+jet-stream|?:courant
+jette|Verbe:lance,javelot,sagaie,pique,pertuisane,sarisse,hast,émet,commercialise,part
+jeu|Adjectif Nom:amusement,divertissement,plaisir,délassement,passe-temps,récréation,distraction,dérivatif,frivolité,rigolade,assortiment,assemblage,association,ensemble,série,lot,choix,compétition,rivalité,concurrence,conflit,concours,challenge,dispute,match,coupe,partie,épreuve,échecs,revers,ludisme,badinage,manège,plaisanterie,sport,interprétation,jouet,babiole,joujou,loterie
+jeu de boules|?:pétanque
+jeu de cartes|?:brelan,bouillotte
+jeu décisif|?:tie-break
+jeu de guerre|?:wargame,jeu de simulation
+jeu de simulation|?:wargame,jeu de guerre
+jeune|Adjectif Nom:adolescent,jouvenceau,damoiseau,éphèbe,garçon,cadet,page,frais,froid,rafraîchi,neuf,nouveau,récent,pur,débours,coût,dépense,juvénile,petit,fils,junior,novice,inexpérimenté,jeunet,jeunot,jeunette,jeunotte,actif,ardent,gai,pimpant,vif,printanier,clair,moderne,dernier,inédit
+jeûne|Nom Verbe:abstinence,carême,ramadan,privation,diète,manque,sobriété,tempérance,ascétisme,austérité,mortification,macération,puritanisme,érémitisme,restriction,pénitence
+jeune enfant|?:morveux
+jeune marin|?:moussaillon,petit mousse
+jeûner|Verbe:affamer,priver
+jeunesse|Nom:adolescence,puberté,enfance,fraîcheur,vigueur,jouvence,juvénilité,allant,ardeur,entrain,gaieté,vivacité,nouveauté,innovation,primeur,printemps,renouveau,nubilité,mue,formation,verdeur,force
+jeunet|Adjectif Nom:jeunot,jeune
+jeunette|Adjectif Nom:jeunotte,jeune
+jeûneur|Nom:pénitent,ascète,pèlerin,repentant,contrit
+jeunot|Adjectif:jeunet,jeune
+jeunotte|Adjectif:jeunette,jeune
+jeux|Nom:enjeux,mises,caves,amusements,divertissements,délassements,plaisirs,badinages,manèges,plaisanteries,sports,matchs,interprétations,joujoux,babioles,jouets
+jingle|?:indicatif,sonal
+jiu-jitsu|Nom:judo
+joaillerie|Nom:bijouterie,orfèvrerie,horlogerie
+joaillier|Nom:bijoutier,orfèvre,horloger,ciseleur
+joaillière|Nom:bijoutière,orfèvre,horlogère
+job|Nom:gagne-pain,emploi,travail,boulot,métier,profession,art,fonction
+jobarder|Verbe:tromper,duper,berner
+jobarderie|Nom:jobardise,bêtise,crédulité,naïveté
+jobardise|Nom:jobarderie,bêtise,crédulité,naïveté
+jobelin|Nom:argot
+jocasse|Nom:grive,draine,mauvis,litorne
+jockey|Nom:cavalier
+jogger|?:trottiner,chaussure
+jogging|Nom:cross,cross-country,cyclo-cross,motocross,V.T.T.,footing,survêtement,training
+joie|Nom:contentement,satisfaction,aise,félicité,bonheur,ravissement,plaisir,assouvissement,béatitude,euphorie,gaieté,détente,soulagement,optimisme,oubli,exultation,allégresse,emballement,jubilation,débordement,éclatement,transports,fun,amusement,joyeux,alacrité,liesse,enjouement,entrain,hilarité,jovialité,plaisanterie,délice,enchantement,exaltation,ivresse,fierté,ardeur,réjouissance,agape
+joignable|?:atteignable,accessible
+joindre|Verbe:abouter,réunir,aboucher,ajointer,accompagner,escorter,additionner,ajouter,augmenter,majorer,adjoindre,grossir,accoler,annexer,attacher,rattacher,associer,unir,allier,lier,relier,combiner,mêler,concilier,harmoniser,assortir,anastomoser,rejoindre,appointer,aiguiser,payer,assembler,rassembler,grouper,agglutiner,agglomérer,masser,attrouper,agréger,affilier
+joindre bout à bout|?:aboucher,abouter,ajointer,anastomoser,mettre en rapport
+joint|Adjectif Nom Verbe:accolé,attenant,contigu,uni,accompagné,escorté,adjoint,assistant,assesseur,collaborateur,auxiliaire,second,annexé,attaché,rattaché,réuni,rejoint,articulation,jointure,assemblage,attache,charnière,cardan,cheville,emboîtement,ci-inclus,ci-annexé,ci-joint,commissure,fente,jonction,ouverture,pli,repli,connexe,adhérent,analogue,dépendant,lié,voisin
+jointure|Nom:articulation,assemblage,attache,charnière,cardan,cheville,joint,emboîtement,genou,rotule
+jointures|Nom:genoux,articulations,rotules
+joint venture|?:coentreprise,association,collaboration
+joli|Adjectif Nom:élégant,gracieux,charmant,délicat,distingué,brillant,aisé,fringant,fin,élancé,raffiné,chic,coquet,limite,terme,terminaison,terminus,queue,mort,aboutissement,issue,épilogue,conclusion,dénouement,plaisant,ravissant,mince,émincé,filiforme,étroit,svelte,beau
+jolie|Adjectif:gentille,agréable,plaisante,gracieuse,charmante,mignonne,bonne,complaisante,attentionnée,obligeante,délicate,généreuse,douce
+joliesse|Nom:beauté,éclat,splendeur,vénusté,magnificence,harmonie,perfection,agrément,charme,délicatesse,distinction,fraîcheur,grâce,gentillesse
+joliment|Adverbe:bellement,bien,beaucoup
+jonc|Nom:bague,anneau,alliance,bijou,chevalière,brillant,diamant,solitaire,baguette,verge,bâton,canne,badine,cravache,houssine,stick,bracelet,ornement,chaîne,gourmette,plante,butome,rotin,sou,radis,rotang
+jonc des chaisiers|?:scirpe
+jonc des marais|?:linaigrette
+joncer|Verbe:canner
+jonc fleuri|?:butome
+jonchaie|?:joncheraie,jonchère
+jonchée|Nom Verbe:faisselle,amas
+joncher|Verbe:couvrir,parsemer,recouvrir
+joncheraie|?:jonchaie,jonchère
+jonchère|Nom:jonchaie,joncheraie
+jonction|Nom:abouchement,entrevue,mise en relation,mise en rapport,entretien,anastomose,adjonction,réunion,annexion,rattachement,union,association,accession,incorporation,commissure,fente,joint,ouverture,pli,repli,confluence,raccordement,rencontre,convergence,confluent,affluent,bec,concourant,convergent,conjonction,assemblage,contact,attouchement,contiguïté,mitoyenneté,proximité,tangence,liaison,lien,relation
+jongler|Verbe:jouer,manier
+jonglerie|Nom:acrobatie
+jongleur|Nom:escamoteur,acrobate,illusionniste,magicien,manipulateur,prestidigitateur,ménestrel,troubadour,bateleur,saltimbanque,baladin,équilibriste,funambule,clown,bouffon,pitre,comédien,trouvère,félibre,barde,chanteur,chansonnier
+jongleuse|Nom:escamoteuse,acrobate,illusionniste,magicienne,manipulatrice,prestidigitatrice
+jouable|Adjectif:faisable,imaginable,possible,réalisable
+jouant|Verbe:gondolant,cocasse,comique,amusant,plaisant,facétieux,gai,ondulant,travaillant
+joubarbe|Nom:artichaut,cardon,carline,topinambour,orpin,sempervivum
+joue|Nom Verbe:bajoue,méplat,pommette,amuse,risque,abuse
+joué|Verbe:abusé,trompé,berné,eu
+jouer|Verbe:badiner,plaisanter,batifoler,rigoler,folâtrer,marivauder,taquiner,boursicoter,agioter,hasarder,miser,spéculer,trafiquer,ébrouer,renifler,respirer,souffler,ébattre,esclaffer,pouffer,sourire,glousser,papillonner,fonctionner,marcher,aller,remuer,avancer,gondoler,onduler,travailler,jongler,manier,amuser,risquer,abuser,parier,gager,engager,pianoter
+jouet|Nom:automate,robot,androïde,machine,ordinateur,marionnette,babiole,amusette,gadget,broutille,frivolité,futilité,vétille,affiquet,bagatelle,bibelot,breloque,fanfreluche,brimborion,jeu,joujou
+jouets|Nom:joujoux,babioles,jeux
+joueur|Adjectif Nom:ludique,compétiteur,équipier,sportif,champion,parieur,turfiste
+joufflu|Adjectif:poupard,mafflu,bouffi,rebondi
+joug|Nom:entrave,lien,carcan,chaîne,harnachement,attelage,équipement,harnais,contrainte,fléau
+jouir|Verbe:goûter,savourer,profiter,posséder,bénéficier
+jouir de|?:bénéficier,profiter
+jouissance|Nom:usage,plaisir,possession,acquisition,disposition,maîtrise,propriété,détention,appropriation,satisfaction,joie,contentement,bonheur,euphorie,volupté,triomphe,aise,usufruit,sensualité,mollesse,sybaritisme
+jouisseur|Adjectif:épicurien,voluptueux,sensuel,sybarite,lascif,amoureux,luxurieux,érotique,excitant,agréable,doux
+jouissif|Adjectif:jubilatoire,réjouissant,planant,agréable
+joujou|Nom:jouet,jeu,babiole
+joujoux|Nom:babioles,jeux,jouets
+jour|Nom:ajour,aération,ouverture,fenêtre,baie,croisée,lucarne,vasistas,tabatière,lunette,soupirail,judas,guichet,hublot,sabord,fois,coup,interstice,intervalle,fente,méat,hiatus,journée,naissance,date,matin,matinée,aube,aurore,quantième,combientième,soleil,astre,girandole,hélianthe,tournesol
+jour des Rois|?:épiphanie
+journal|Nom:biographie,mémoires,notice,bulletin,billet,acte,certificat,reçu,récépissé,ticket,bordereau,ordre,communiqué,annonce,revue,cote,gazette,information,nouvelle,renseignement,actualité,publication,périodique,quotidien,hebdomadaire,magazine,illustré,feuille,organe,partie,journalier
+journalier|Adjectif:quotidien,travailleur,journal,salarié,ouvrier,employé,tâcheron,manœuvre
+journalière|Adjectif Nom:quotidienne,travailleuse
+journalisme|Nom:presse
+journaliste|Nom:agencier,rédacteur,annoncier,écrivain,auteur,romancier,félibre,historien,grammairien,librettiste,biographe,pamphlétaire,commentateur,exégète,glossateur,scoliaste,feuilletoniste,gazetier,chroniqueur,critique,éditorialiste,pigiste,reporter,nouvelliste,polémiste,publiciste,secrétaire,transcrire,retarder,référer,reverser
+journalistique|Adjectif:rédactionnel
+journaux|Nom:publications,périodiques,gazettes,revues,bulletins,quotidiens,hebdomadaires,magazines,illustrés,feuilles
+journée|Nom:jour,naissance,date
+journellement|Adverbe:fréquemment,généralement,continuellement,habituellement,souvent,quotidiennement
+joute|Nom Verbe:dialogue,conversation,colloque,tête-à-tête,interview,duo,échange,entrevue,discussion,pour-parlers,duel,combat
+jouter|Verbe:escrimer,batailler,combattre,rivaliser,bagarrer,défendre,résister,disputer,découdre,guerroyer,attaquer,battre,affronter,mesurer,colleter,acharner,lutter
+jouteur|Nom:lutteur,antagoniste,pugiliste,athlète,judoka,combatif,attaquant,accrocheur,obstiné,courageux,travailleur,battant
+jouvence|Nom:jeunesse,enfance,adolescence,fraîcheur,vigueur,rajeunissement,renouveau
+jouvenceau|Nom:adolescent,jeune,damoiseau,éphèbe,garçon,cadet,page,fils,gars,garçonnet,célibataire,gosse
+jouxtant|Verbe:proche,voisin,contigu,touchant,adjacent,attenant,limitrophe,près,rapproché,imminent,familier
+jouxter|Verbe:avoisiner,confiner à,toucher
+jovial|Adjectif:gai,content,allègre,enjoué,réjoui,rieur,ravi,rayonnant,radieux,joyeux,riant,guilleret,badin,épanoui,heureux,amusant,agréable,divertissant
+jovialement|Adverbe:gaiement,joyeusement,plaisamment,facétieusement
+jovialité|Nom:gaieté,alacrité,allégresse,contentement,joie,liesse,enjouement,jubilation,entrain,exultation,hilarité,amusement,plaisanterie
+jovien|Adjectif Nom:jupitérien
+joyau|Nom:bijou,parure,ornement,perle,grain,boule,goutte,bêtise,bévue,lapsus,larme,marguerite,merveille,modèle,perfection,perlouse,phénix,trésor
+joyaux|Nom:bijoux,parures,ornements,pierreries
+joyeuse|Adjectif Nom:guillerette,folâtre,fringante,gaie
+joyeusement|Adverbe:allegretto,vivement,gaiement,jovialement,plaisamment,facétieusement,gaillardement,allègrement,agréablement
+joyeuseté|Nom:bouffonnerie,farce,plaisanterie,drôlerie,arlequinade,clownerie,rigolade,batelage
+joyeux|Adjectif Nom:amusant,plaisant,divertissant,distrayant,drôle,hilarant,désopilant,réjouissant,comique,spirituel,content,satisfait,heureux,ravi,enchanté,radieux,réjoui,gai,comblé,aise,rassasié,fun,amusement,joie,plaisir,allègre,enjoué,rieur,rayonnant,jovial,riant,guilleret,badin,épanoui,agréable,jubilant,ensoleillé,lumineux,éclatant,étincelant
+joystick|?:manche à balai,manette de jeu
+jubarte|Nom:mégaptère,baleine à bosse
+jubé|Nom:ambon
+jubilant|Adjectif Verbe:joyeux,triomphant,victorieux,radieux,assuré,content,heureux,gagnant
+jubilation|Nom:exultation,allégresse,emballement,débordement,éclatement,gaieté,joie,transports,alacrité,contentement,liesse,enjouement,entrain,hilarité,jovialité,amusement,plaisanterie,ravissement,délice,enchantement,exaltation,ivresse,fierté,ardeur,plaisir,réjouissance,agape,fête,divertissement,distraction,noce,festin
+jubilatoire|?:jouissif,réjouissant
+jubile|Verbe:triomphe,succès,apothéose,gagne
+jubilé|Nom Verbe:anniversaire,fête,centenaire,cinquantenaire,quinquagénaire,solennité,réjouissances,cérémonie,vacance,congé,commémoration,kermesse,festival,gala,festin,foire,pèlerinage,pardon,culte,voyage
+jubiler|Verbe:exulter,déborder,triompher,gagner
+juche|?:perche,gaule,gaffe,croc,bâton,rame,tuteur
+jucher|Verbe:percher,accrocher
+juchoir|Nom:perchoir,abri
+judaïcité|Nom:judaïsme,judaïté,judéité
+judaïque|Adjectif:biblique,hébraïque,inspiré,révélé,sacré,hébreu,juif,israélite,sémite,sémitique
+judaïques|Adjectif:hébreux,juifs,hébraïques,israélites
+judaïsme|Nom:judaïcité,judaïté,judéité
+judaïté|Nom:judaïcité,judaïsme,judéité
+judas|Nom:fenêtre,jour,ouverture,baie,croisée,lucarne,vasistas,tabatière,lunette,soupirail,guichet,hublot,sabord,fourbe,hypocrite,sournois,perfide,sycophante,hygiaphone,grimacier,comédien,imposteur,dissimulé,traître,double,artificieux,menteur,mielleux,œilleton,viseur
+judéité|Nom:judaïcité,judaïsme,judaïté
+judéo-allemand|?:yiddish
+judéo-espagnol|?:ladino
+judiciaire|Adjectif:juridique,procédurier
+judiciairement|Adverbe:juridiquement
+judicieuse|Adjectif:sage,sensée,pertinente,logique,rationnelle,raisonnable,intelligente
+judicieusement|Adverbe:intelligemment,sainement,rationnellement
+judicieux|Adjectif:sage,sensé,pertinent,logique,rationnel,raisonnable,intelligent,cartésien,cohérent,juste,fonctionnel,méthodique,déductif,éclairé,avisé,prudent,circonspect,réfléchi,paisible,calme
+judo|Nom:jiu-jitsu
+judoka|Nom:lutteur,antagoniste,pugiliste,jouteur,athlète,combatif,attaquant,accrocheur,obstiné,courageux,travailleur,battant
+jugal|Adjectif:malaire
+jugaux|Adjectif:malaires
+juge|Nom Verbe:appréciateur,arbitre,évaluateur,dieu,divinité,déité,démiurge,verbe,idole,logos,éternel,seigneur,père,maître,estime,amitié,évalue,aime,magistrat,justicier,vengeur,redresseur de torts,fonctionnaire,procureur,substitut,maire,bourgmestre,prévôt,échevin,consul,proconsul,redresseur
+jugeable|Adjectif:arbitrable,conciliable,justiciable
+juge de paix|?:alcade,maire
+jugement|Nom:arrêt,halte,avis,avertissement,opinion,appréciation,impression,position,sentiment,condamnation,punition,peine,sanction,sentence,damnation,excommunication,interdit,réprobation,procès,accusation,désaveu,critique,censeur,attaque,diagnostic,constat,prévision,discernement,entendement,conception,intellection,compréhension,faculté,raison,intelligence,intellect,esprit,cerveau,verdict,décision
+jugement virtuel|?:lexis
+jugeote|Nom:bon sens,sagesse,discernement
+juger|Nom Verbe:arbitrer,concilier,accorder,négocier,départager,décider,évaluer,envisager,voir,considérer,examiner,estimer,projeter,aimer,chiffrer,calculer,expertiser,mesurer,observer,inspecter,rechercher,approfondir,fouiller,disséquer,éplucher,scruter,jauger,contenir,cuber,tenir,trancher,statuer,conclure,apprécier,peser,connaître,soupeser,réputer,présumer,compter
+jugulaire|Adjectif Nom:mentonnière,attache,courroie,bride
+juguler|Verbe:endiguer,contenir,retenir,arrêter,canaliser,enrayer,freiner,entraver,briser,étouffer,neutraliser,réprimer,réfréner,modérer,bloquer,étrangler,maîtriser
+juif|Adjectif:hébreu,hébraïque,judaïque,israélite,sémite
+juifs|Adjectif Nom:hébreux,hébraïques,judaïques,israélites
+juillettiste|?:estivant,aoûtien,curiste,touriste,vacancier,plaisancier,voyageur
+jujube|Nom:épine du Christ,paliure,fruit
+julien|Adjectif:grégorien
+julienne|Adjectif Nom:lingue,plante,potage,soupe,bouillon,consommé,minestrone,velouté,brouet
+jumbo-jet|?:gros-porteur
+jumeau|Adjectif:besson,gémeau,double,pareil,sosie,semblable,jumelle,lunette,identique,pendant,réplique
+jumeaux|Adjectif Nom:gémeaux,bessons,doubles,sosies
+jumelage|Nom:assemblage,ajustage
+jumelé|Adjectif Verbe:géminé
+jumeler|Verbe:joindre,associer
+jumelle|Adjectif Nom Verbe:bessonne,gémelle,géminée,pareille,jumeau,lunette,lorgnette,télescope,microscope,longue-vue,lorgnon,pince-nez,monocle,face-à-main
+jument|Nom:cheval,étalon,poulain,poney,pur-sang,pouliche,cavale,poulinière,mulassière,haquenée
+junior|Adjectif Nom:jeune,juvénile,récent,petit,fils,cadet,novice,nouveau,frais,inexpérimenté,puîné
+junker|Nom:hobereau,noble
+jupe|Nom:cotillon,danse,crinoline,jupe-culotte,jupon,paréo,kilt
+jupe-culotte|Nom:jupe,cotillon,crinoline,jupon,paréo
+jupette|Nom:minijupe
+jupitérien|Adjectif:jovien,tyrannique,despotique,absolu,discrétionnaire,arbitraire,totalitaire,autoritaire,exclusif,total
+jupon|Nom:jupe,cotillon,crinoline,jupe-culotte,paréo
+jurassique|Adjectif Nom:oolithique
+juré|Adjectif Nom Verbe:déclaré,promis,garanti,prédit,prévu,fiancé,assuré,certifié,affirmé,dit,espéré,compté,présagé
+jurement|Nom:imprécation,malédiction,anathème,blasphème,exécration,serment,juron,outrage,exclamation,vœu,parole,promesse,foi
+jurer|Verbe:blasphémer,injurier,insulter,maudire,sacrer,contraster,ressortir,détonner,trancher,attester,promettre,témoigner,pester,fulminer,fumer,rager,maugréer,grogner,invectiver,engager,assurer,obliger,certifier,affirmer,dire,vouer,espérer,compter,présager,prédire,bénir
+jureur|Adjectif Nom:prêtre
+juridiction|Nom:compétence,ressort,siège,tribunal,chambre,conseil,instance
+juridique|Adjectif:judiciaire,procédurier,légal,réglementaire,constitutionnel,prescrit,permis,normal,légitime,juste,conforme
+juridiquement|Adverbe:judiciairement
+juridiques|Adjectif:légaux,réglementaires,constitutionnels,prescrits,permis,normaux,légitimes,justes,conformes
+juridisme|Nom:formalisme,légalisme
+jurisconsulte|Nom:légiste,juriste,arrêtiste,conseiller
+jurisprudence|Nom:droit,loi,précédent,législation,code,justice,légalité,acte,arrêt,arrêté,édit,constitution,ordonnance,charte
+juriste|Nom:jurisconsulte,légiste,arrêtiste,conseiller
+juron|Nom:blasphème,sacrilège,injure,insulte,imprécation,impiété,irréligion,malédiction,interjection,exclamation,jurement,serment,outrage
+jury|Nom:tribunal
+jus|Nom:brouet,potage,bouillon,ragoût,bouillie,sauce,suc,liquide,café,courant électrique,sève,quintessence,substance
+jusant|Nom:reflux,marée,perdant,mascaret
+jusque|Conjonction Preposition:là,ici
+jusquiame|Nom:herbe aux poules,herbe des chevaux
+justaucorps|Nom:bodies,body,bustier,caraco,pourpoint,casaque
+juste|Adverbe Adjectif Nom:adéquat,approprié,ad hoc,adapté,semblable,similaire,synonyme,congruent,convenable,idoine,ajusté,collant,moulant,étroit,serré,assemblé,visé,bienvenu,bien reçu,opportun,digne,honnête,méritant,respectable,sérieux,noble,louable,honorable,vertueux,méritoire,grave,distant,fier,équitable,impartial,intègre,objectif,droit,loyal,étréci
+justement|Adverbe:adéquatement,convenablement,correctement,congrûment,pertinemment,dignement,honnêtement,honorablement,noblement,gravement,légitimement,précisément
+juste-milieu|?:équilibre
+justes|Adjectif Nom:impartiaux,équitables,objectifs,légaux,réglementaires,constitutionnels,juridiques,prescrits,permis,normaux,légitimes,conformes
+justesse|Nom:adéquation,concordance,convenance,coïncidence,congruence,exactitude,ponctualité,régularité,minutie,conscience,assiduité,correction,rectitude,rigueur,véracité,précision,authenticité,vérité,légitimité,bien-fondé,conformité,proportion,rapport,combinaison,équilibre,balancement,ordre,beauté,pourcentage,prorata,mesure,correspondance,comparaison,validité,pertinence,véridicité,certitude,évidence,dogme,principe
+justice|Nom:bien-jugé,équité,impartialité,droiture,probité,intégrité,loi,législation,droit,code,légalité,acte,arrêt,arrêté,édit,constitution,jurisprudence,ordonnance,charte,objectivité,neutralité,désintéressement,rectitude,rigueur,fermeté,honnêteté,logique,tribunal,cour,assises,chambre,cassation,parquet,prétoire
+justiciable|Adjectif Nom:jugeable,ressortissant,indigène,habitant,assujetti,sujet,dépendant
+justicier|Adjectif Nom Verbe:vengeur,juge,redresseur de torts
+justifiable|Adjectif:excusable,admissible,pardonnable,rémissible,défendable,légitime,plaidable
+justificateur|Adjectif:disculpant,justificatif,légitimant,preuve
+justificatif|Adjectif:bordereau,relevé,état,liste,note,facture,mémoire,compte,détail,récapitulation,justificateur,disculpant,légitimant,preuve
+justificatifs|Adjectif:bordereaux,relevés,états,listes,notes,factures,mémoires,comptes,détails,récapitulations
+justification|Nom:alibi,exutoire,dérivatif,excuse,prétexte,diversion,apologie,plaidoyer,éloge,louange,glorification,défense,disculpation,blanchiment,décharge,explication,allégation,regret,raison,motif,pardon,justifie,argument,démonstration,preuve,réhabilitation,innocence,réponse,réplique,repartie,riposte,réaction,objection,réfutation
+justifie|Verbe:excuse,décharge,justification,explication,allégation,regret,raison,disculpation,défense,motif,pardon
+justifié|Verbe:motivé,enthousiaste,prouvé,démontré,illustré,établi,montré,confirmé,affirmé,annoncé,attesté,manifesté,indiqué,décelé,révélé
+justifier|Verbe:comporter,comprendre,admettre,autoriser,contenir,souffrir,excuser,absoudre,innocenter,légitimer,prouver,motiver,inciter,déclencher,stimuler,démontrer,illustrer,établir,montrer,confirmer,affirmer,annoncer,attester,témoigner,manifester,indiquer,déceler,vérifier,examiner,contrôler,constater,expérimenter,tester
+jute|Nom Verbe:chanvre,chènevière,filasse,abaca
+juteux|Adjectif Nom:fructueux
+juvénile|Adjectif Nom:jeune,récent,petit,fils,junior,cadet,novice,nouveau,frais,inexpérimenté,actif,ardent,gai,pimpant,vif,fringant,alerte,élégant
+juvénilité|Nom:allant,ardeur,entrain,gaieté,vivacité,jeunesse
+juxtaposer|Verbe:accoler,embrasser,coller,associer,adhérer,unir,lier
+juxtaposition|Nom:apposition,application,pose,rapprochement

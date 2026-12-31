@@ -1,0 +1,162 @@
+ubac|Nom:versant,pente,raillère,adret,face
+ubiquiste|?:omniprésent,ubiquitaire
+ubiquitaire|?:omniprésent,ubiquiste
+ubiquité|Nom:omniprésence,simultanéité,dédoublement
+ukase|Nom:commandement,arrêt,loi
+ulcération|Nom:brûlure,aigreur,ampoule,cloque,feu,inflammation,irradiation,irritation,insolation,rougeur,chancre,lésion,bouton,abcès,tumeur,escarrification,nécrose,ulcère,cautère,abrasion,aphte
+ulcère|Nom Verbe:escarre,nécrose,exutoire,abcès,ulcération,chancre,cautère,brûlure,abrasion,aphte
+ulcérer|Verbe:mortifier,blesser,humilier,offenser,choquer
+ulmaire|Nom:reine-des-prés,spirée
+ultérieur|Adjectif:futur,prochain,postérieur,éventuel,possible,avenir,suivant,consécutif,derrière
+ultérieurement|Adverbe:après,ensuite,postérieurement,subséquemment,derrière
+ultimatum|Nom:intimation,appel,assignation,avertissement,convocation,injonction,sommation,proposition,offre,ouverture,avance,conseil,suggestion,commandement
+ultime|Adjectif:extrême,final,terminal,excessif,suprême,comble,dernier
+ultramoderne|Adjectif:moderniste,in,moderne
+ultramontain|Adjectif:italien,transalpin,papal,pontifical
+ultramontaine|Adjectif Nom:italienne,transalpine
+ultramontains|Nom Adjectif:papaux,pontificaux
+ultrasonique|Adjectif:supersonique,ultrasonore
+ultrasonore|Adjectif:ultrasonique,supersonique
+ululement|Nom:hululement
+ululer|Verbe:boubouler,hululer,huer
+un|Determinant Adjectif Nom:indivisible,indivis,insécable,irréductible,le,ce,excrétion,certain,un être,une personne,on,unique,premier,simple,seul,rare,bizarre
+unanime|Adjectif:général,habituel,ordinaire,commun,constant,courant,collectif,universel,global,total,vague,indécis
+unanimement|Adverbe:absolument,complètement,entièrement,généralement,totalement,collectivement,universellement
+unanimes|Adjectif:généraux,habituels,ordinaires,communs,constants,courants,collectifs,universels,globaux,totaux,vagues,indécis
+unanimité|Nom:consentement,acceptation,accord,acquiescement,adhésion,agrément,approbation,assentiment,autorisation,complaisance,consensus,permission,conformité,harmonie,unité,uniformité,égalité,régularité,ressemblance,monotonie,troupe
+unau|Nom:paresseux
+un couple de|?:deux,une paire de,un duo de,quelques
+un duo de|?:deux,une paire de,un couple de,quelques
+une|Determinant Adjectif Nom:la,cette
+une paire de|?:deux,un couple de,un duo de,quelques
+une personne|?:excrétion,certain,un,un être,on
+un être|?:excrétion,certain,un,une personne,on
+uni|Adjectif Nom Verbe:accolé,attenant,contigu,joint,annexé,rattaché,réuni,rejoint,coalescent,soudé,connexe,adhérent,analogue,dépendant,lié,voisin,groupé,assemblé,inséparable,indissociable,consubstantiel,inhérent,inévitable,ligué,coalisé,associé,marié,épousé,conjoint,assorti,relié,rassemblé,solidaire,engagé,responsable,cohérent,uniforme,semblable
+unicellulaire|Adjectif:monocellulaire,protiste
+unicité|Nom:exemplarité,originalité
+unicolore|Adjectif:monochrome
+unidirectionnelle|Adjectif:directionnelle,directive
+unième|Adjectif:énième,ixième,tantième
+unificateur|Adjectif Nom:cohésif,intégrateur,conjonctif,connectif,réunificateur,fédérateur,fédératif,rassembleur,totalisateur
+unification|Nom:fusionnement,absorption,réunion,intégration,assimilation,fusion,concentration,incorporation,réunification,radicalisation
+unificatrice|Adjectif Nom:cohésive,intégrative,conjonctive,connective,réunificatrice
+unifier|Verbe:normaliser,standardiser,rationaliser,unir,fusionner,mêler,niveler,uniformiser,réunir,harmoniser,intégrer
+uniforme|Adjectif Nom:costume,habit,vêtement,habillement,tenue,complet,tailleur,livrée,apparence,monocorde,monotone,ennuyeux,terbe,régulier,assidu,normal,suivi,homme,uni,semblable,accoutrement,toilette,mise,défroque,affaires,effets,haillon
+uniformément|Adverbe:régulièrement,proportionnellement
+uniformisation|Nom:alignement,nivellement,rangement,arrangement,ajustement,standardisation,aplanissement,égalisation,arasement,banalisation,dépersonnalisation,simplification
+uniformiser|Verbe:unifier,unir,fusionner,mêler,niveler,réunir,harmoniser,intégrer,standardiser,simplifier
+uniformité|Nom:monotonie,tristesse,unanimité,accord,conformité,consentement,harmonie,unité,égalité,régularité,ressemblance
+unijambiste|Adjectif Nom:estropié,amputé,éclopé,handicapé,impotent,infirme,manchot,mutilé
+unilatéral|Adjectif:arbitraire
+unilatéralement|Adverbe:arbitrairement
+unilatéraux|Adjectif:arbitraires
+unilingue|Adjectif:monolingue
+union|Nom:adjonction,jonction,réunion,annexion,rattachement,association,accession,incorporation,amalgame,mélange,alliage,alliance,combinaison,rapprochement,fusion,confusion,fusionne,concorde,conformité,accord,affinité,analogie,concordance,harmonie,similitude,ressemblance,unisson,unité,conjonction,assemblage,rencontre,emboîtement,accouplement,ajustage,enchâssement,insertion,fédération,confédération,ligue,coalition
+union libre|?:concubinage,cohabitation
+unipare|?:primipare
+unique|Adjectif:exclusif,spécial,spécifique,propre,personnel,particulier,jaloux,égoïste,entier,buté,étroit,farouche,exclusive,spéciale,personnelle,particulière,jalouse,entière,étroite,inclassable,original,incomparable,inégalable,supérieur,parfait,admirable,accompli,inimitable,achevé,impayable,irremplaçable,indispensable,précieux,rare,exceptionnel,inaccoutumé,inhabituel,rarissime,introuvable,insolite
+uniquement|Adverbe:exclusivement,seulement,simplement,cependant,mais,néanmoins,toutefois,malheureusement,purement,strictement,textuellement
+uniques|Adjectif:particuliers,rares,spécifiques
+unir|Verbe:accoler,embrasser,coller,associer,adhérer,lier,juxtaposer,accoupler,apparier,marier,grouper,appareiller,assembler,réunir,adjoindre,joindre,ajouter,annexer,attacher,rattacher,allier,relier,combiner,mêler,concilier,harmoniser,assortir,rejoindre,rassembler,agglutiner,agglomérer,masser,attrouper,coaliser,liguer,confédérer,conjoindre,conjuguer,convoler,épouser
+unisson|Nom:accord,harmonie,concorde,entente,coordination,arrangement,conciliation,alliance,pacte,conformité,affinité,analogie,concordance,similitude,ressemblance,union,unité,sympathie
+unitaire|Adjectif Nom:protestant,simple,unitarien
+unitarien|Adjectif Nom:protestant,unitaire
+unité|Nom:conformité,accord,affinité,analogie,concordance,harmonie,similitude,ressemblance,unisson,union,ensemble,assortiment,cohérence,composition,conjointement,collectivement,simultanément,identité,coïncidence,individu,homme,humain,être,personne,individualité,échantillon,spécimen,indivisibilité,unanimité,consentement,uniformité,assemblage,association,fusion,alliance,entente,abouchement,troupe
+univalent|Adjectif:monovalent
+univers|Nom:cosmos,création,ouvrage,macrocosme,monde,terre,planète,foule,abîme,nature,tempérament,Monde,Cosmos,Terre,Galaxie,tout,ciel,espace
+Univers|?:terre,sol,propriété,lieu
+universalisation|Nom:internationalisation,mondialisation,généralisation
+universalisé|Verbe:généralisé,répandu,étendu,propagé,ébruité,divulgué
+universaliser|Verbe:généraliser,répandre,étendre,propager,ébruiter,divulguer,internationaliser,mondialiser,diffuser
+universalisme|Nom:œcuménicité,universalité,mondialisme
+universaliste|Adjectif:internationaliste
+universalité|Nom:œcuménicité,mondialisme,universalisme,totalité
+universel|Adjectif:encyclopédique,général,habituel,ordinaire,commun,constant,courant,collectif,global,unanime,total,vague,indécis,infini,illimité,absolu,continu,éternel,perpétuel,démesuré,incalculable,interminable,innombrable,indéfini,international,mondial,cosmopolite,macrocosmique,galactique,planétaire,œcuménique,complet,omniscient,cosmique,astral,céleste
+universellement|Adverbe:mondialement,partout,internationalement,urbi et orbi,unanimement,absolument,complètement,entièrement,généralement,totalement,collectivement
+universels|Adjectif:généraux,habituels,ordinaires,communs,constants,courants,collectifs,globaux,unanimes,totaux,vagues,indécis,internationaux,mondiaux,cosmopolites
+universitaire|Adjectif:estudiantin,étudiant,professeur
+université|Nom:école,collège,institution,internat,externat,pension,conservatoire,prytanée,séminaire,gymnase,C.E.G.,lycée,fac,faculté,institut,possibilité,académie
+univitellin|Adjectif:monozygote
+univoque|Adjectif:clair
+untel|Nom:trucmuche,machin
+upérisation|Nom:pasteurisation,stérilisation,asepsie
+uppercut|Nom:crochet
+uraninite|Nom:pechblende
+uranoscope|Nom:rascasse blanche
+urbain|Adjectif:citadin
+urbanisme|Nom:architecture,charpente,logement
+urbanité|Nom:atticisme,élégance de style,raffinement,finesse,civilité,courtoisie,politesse,savoir-vivre,bienséance,éducation,tact,sociabilité,amabilité,affabilité
+urbi et orbi|?:partout,universellement
+urcéolé|Adjectif:utriculeux
+ure|Nom:aurochs,bison,zébu,urus
+urée|Nom:urine,miction
+urgence|Nom:obligation
+urgent|Adjectif Verbe:impérieux,tyrannique,dictatorial,cassant,dominateur,tranchant,magistral,irrésistible,impératif,pressant,indispensable,primordial,inévitable,instant,nécessaire,insistant,astreignant,contraignant,appuyant,pressé
+urgente|Adjectif:impérieuse,tyrannique,dictatoriale,cassante,dominatrice,tranchante,magistrale,irrésistible,impérative,pressante,indispensable,primordiale,inévitable
+urger|Verbe:presser
+urinaire|Adjectif Nom:génital,génito-urinaire,urogénital
+urinaires|Adjectif Nom:urogénitaux,génito-urinaires,génitaux
+urinal|Nom:pistolet,vase
+urine|Nom Verbe:miction,urée
+urinoir|Nom:édicule,toilettes,vespasienne
+urne|Nom:amphore,vase,tombeau,tombe,caveau,sépulcre,stèle,mausolée,monument,sépulture,cénotaphe,sarcophage,dalle,catacombes,charnier,boîte
+urnes|Nom:tombeaux,tombes,caveaux,sépulcres,stèles,mausolées,monuments,sépultures,cénotaphes,sarcophages,dalles,catacombes,charniers
+urogénital|Adjectif:génito-urinaire,urinaire,génital
+urogénitaux|Adjectif:génito-urinaires,urinaires,génitaux
+urographie|Nom:néphrographie
+urolagnie|Nom:ondinisme
+urologie|Nom:néphrologie
+uromètre|Nom:aréomètre,alcoomètre,densimètre,glucomètre,lactomètre,oléomètre
+uropode|Nom:queue
+uropygial|Adjectif:coccygien
+urticaire|Nom:éruption,exanthème
+urubu|Nom:vautour
+urus|Nom:bison,aurochs,ure
+us|Nom:coutume,habitude,tradition,usage,règle,mode,mœurs,coutumes,usages,principes,habitudes,moralités
+usage|Nom:coutume,habitude,tradition,règle,us,mode,mœurs,empirisme,pragmatisme,pratique,routine,emploi,fonction,fashion,chic,smart,manière,façon,fréquentation,contact,assiduité,familiarité,voisinage,entourage,connaissance,accointances,relation,rapport,rite,rituel,manie,marotte,penchant,automatisme,accoutumance,jouissance,plaisir,maniement,manipulation,utilisation
+usagé|Adjectif:fané,abîmé,altéré,décati,décoloré,défraîchi,délavé,flétri,pâli,terni,vieilli,usé,avachi,fatigué,râpé,élimé,déchiré,fripé,délabré,miteux
+usager|Adjectif:utilisateur,client
+usages|Nom:mœurs,us,coutumes,principes,habitudes,moralités
+usant|Adjectif Verbe:épuisant,éreintant,exténuant,fatigant,tuant,abîmant,consommant,agissant
+usé|Adjectif Verbe:élimé,râpé,aminci,employé,embauché,éraillé,éraflé,blessé,égratigné,rebattu,connu,éculé,ressassé,fatigué,réchauffé,trivial,banal,commun,vulgaire,traditionnel,classique,coutumier,habituel,usité,familier,orthodoxe,courant,ordinaire,usuel,usagé,avachi,défraîchi,déchiré,fripé,délabré,miteux
+usée|Adjectif Verbe:employée,embauchée,traditionnelle,classique,coutumière,habituelle,usitée,familière,orthodoxe,courante,ordinaire,usuelle
+user|Verbe:abraser,consumer,brûler,détruire,dévorer,embraser,ronger,anéantir,ruiner,dissiper,culotter,noircir,roder,salir,élimer,râper,employer,embaucher,emprunter,laminer,aplatir,écraser,étirer,réduire,recourir,appeler,grignoter,corroder,éroder,inquiéter,abîmer,consommer,agir,utiliser
+usine|Nom Verbe:aciérie,fonderie,sidérurgie,établissement,maison,entreprise,firme,institution,fabrique,manufacture,industrie,magasin,comptoir,banque,école,société,atelier,ingéniosité,shop,forge,distillerie,raffinerie,centrale
+usiner|Verbe:aléser,ajuster,fraiser,percer,calibrer,rectifier,évaser,polir,fabriquer,faire,produire,manufacturer,confectionner,élaborer,réaliser,fraiseuse,transformer,façonner
+usines|Nom Verbe:affaires,commerces,entreprises,firmes,industries,sociétés
+usité|Adjectif Verbe:consacré,saint,traditionnel,classique,coutumier,habituel,familier,orthodoxe,courant,ordinaire,usuel,usé,employé,commun,fréquent
+usitée|Adjectif Verbe:traditionnelle,classique,coutumière,habituelle,familière,orthodoxe,courante,ordinaire,usuelle,usée
+usnée|Nom:lichen,lécanore,parmélie,rocelle,verrucaire
+ustensile|Nom:accessoire,outil,instrument,complément,objet,praticable,engin,machine,appareil,arme,organe,récipient,réceptacle,réservoir,contenant,emballage,pot,boîte,bouteille,bocal,vase,plat,seau,cuve
+usuel|Adjectif:familier,intime,domestique,connu,habituel,coutumier,ordinaire,normal,quotidien,simple,amical,facile,aisé,machinal,traditionnel,rituel,courant,consacré,commun,accoutumé,banal,classique,usité,orthodoxe,usé,employé,fréquent
+usuelle|Adjectif:habituelle,coutumière,ordinaire,quotidienne,normale,familière,machinale,traditionnelle,rituelle,courante,consacrée,commune,accoutumée,classique,usitée,orthodoxe,usée
+usuellement|Adverbe:habituellement,couramment,ordinairement,fréquemment,régulièrement,souvent,communément
+usufructuaire|Adjectif:usufruitier
+usufruit|Nom:jouissance
+usufruitier|Adjectif:usufructuaire
+usuraire|Adjectif:excessif
+usure|Nom:corrosion,brûlure,désagrégation,destruction,érosion,ravinement,rouille,dégradation,intérêt,agio
+usurier|Nom:prêteur
+usurpateur|Adjectif:plagiaire,copiste,pillard,pirate,contrefacteur,imitateur,profiteur,bénéficiaire,exploiteur,spéculateur,agioteur
+usurpation|Nom:empiétement,appropriation,illégalité,abus,injustice,irrégularité,iniquité,arbitraire,partialité,tort,inégalité,persécution,cruauté,plagiat,copie,contrefaçon,démarquage,pillage,calque,emprunt,pastiche,imposture,captation,dol,escroquerie
+usurpatoire|Adjectif:illicite,illégal,défendu,interdit,prohibé,irrégulier,coupable,clandestin,délictueux,subreptice,arbitraire,annulable,attaquable,abusif,inique
+usurpé|Verbe:injuste,immérité,inique,abusif,arbitraire,partial,illégal,illégitime,injustifié,insoutenable,inéquitable,déraisonnable,attentatoire
+usurper|Verbe:empiéter,chevaucher,enjamber,outrepasser,envahir,anticiper,ravir
+utérin|Adjectif:germain,consanguin
+utérus|Nom:matrice,moule
+utile|Adjectif Nom:fructueux,fécond,avantageux,rentable,profitable,lucratif,important,grave,considérable,sérieux,principal,notable,essentiel,capital,fondamental,grand,crucial,majeur,dominant,indispensable,obligatoire,nécessaire,primordial,instructif,éducatif,édifiant,enrichissant,formateur,instructive,éducative,édifiante,enrichissante,formatrice,opportun,propice,favorable,indiqué,expédient,bon,précieux
+utilement|Adverbe:efficacement,profitablement,avantageusement
+utilisable|Adjectif:employable,praticable,accessible,abordable,carrossable,possible,envisageable,disponible
+utilisateur|Adjectif Nom:usager,client
+utilisation|Nom:maniement,manipulation,emploi,usage,manutention,habitude,destination,application
+utilisé|Verbe:appliqué,apposé,assidu,mis,administré,employé,exploité,pratiqué,servant
+utiliser|Verbe:appliquer,apposer,administrer,tendre,exciper,arguer,prétexter,user
+utilitaire|Adjectif:constructif,réaliste,concret,positif,pragmatique,pratique
+utilité|Nom:bouche-trou,remplaçant,intérimaire,commodité,confort,facilité,avantage,agrément,aisance,aise,nécessité,exigence,besoin,obligation,profit,bénéfice,rapport,rendement,produit,récolte,gain,aubaine,acquêt,prébende,fonction,intérêt
+utopie|Nom:chimère,illusion,imagination,folie,rêve,rêvasserie,songe,mirage,phantasme,vision,fable,apologue,parabole,allégorie,fabliau,moralité,conte,légende,saga,fiction,fantaisie,invention,anecdote,idéal,rêvé,imaginaire,pur,parfait,suprême,immatériel,métaphysique,platonique,archétype,absolu,perfection,modèle,type,erreur,leurre,aberration
+utopique|Adjectif:chimérique,imaginaire,irréel,illusoire,invraisemblable,impossible,fou,fantastique,faux,fictif,inventé,mental,mythique,fabuleux,légendaire,feint,fabriqué,irréalisable,insensé,inaccessible,inabordable,inexécutable,inapplicable,infaisable,impraticable,inconcevable,impensable,inconciliable,irréaliste,utopiste
+utopisme|?:idéalisme,platonisme,irréalisme
+utopiste|Adjectif:idéaliste,platonicien,irréaliste,chimérique,utopique,imaginatif,rêveur,songeur,visionnaire,illuminé,prophète,songe-creux,devin
+utriculeux|Adjectif:urcéolé
+uva-ursi|Nom:busserole
+uvule|Nom:luette

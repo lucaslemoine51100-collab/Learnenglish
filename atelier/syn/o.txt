@@ -1,0 +1,785 @@
+oaristys|Nom:flirt,amourette,cour,béguin,idylle,pastorale,ébats
+oasis|Nom:palmeraie
+obédience|Nom:allégeance,obéissance,dépendance,soumission,subordination,observance,sujétion,servilité,docilité,discipline,assujettissement,servitude,esclavage,joug,vassalité,infériorité
+obéir|Verbe:céder,accepter,admettre,fléchir,acquiescer,suivre,obtempérer
+obéissance|Nom:allégeance,obédience,malléabilité,souplesse,docilité,dépendance,soumission,subordination,observance,sujétion,servilité,discipline,observation,acceptation,plasticité,sagesse,jugement,discernement,raison,philosophie,prudence,maturité,modération,circonspection,mesure,bassesse,complaisance,courbette,humilité,obséquiosité,prosternation,servitude,vassalité,inféodation,résignation
+obéissant|Adjectif Verbe:discipliné,organisé,soumis,méthodique,malléable,docile,élastique,mou,plastique,souple,flexible,ductile,subordonné,gouvernable,maniable,doux,faible,sage,vaincu,déférent,conquis,résigné,agile,décontracté,dégagé
+obélisque|Nom:colonne,pilier,pilastre,poteau,pylône,fût,cariatide,stèle,aiguille,cippe
+obéré|Adjectif Verbe:endetté,contracté
+obérer|Verbe:endetter,grever
+obèse|Adjectif Nom:gras,épais,gros,dodu,bouffi,corpulent,charnu,étoffé,fort,plantureux,replet,rond,ventru,huileux,visqueux,poisseux,gluant,fertile,fécond,obscène,licencieux,graveleux,graisse,grasse,épaisse,grosse,dodue,bouffie,corpulente,charnue,étoffée,forte,plantureuse,replète,ronde,ventrue,abondant,abondante,adipeux,graisseux
+obésité|Nom:adipose,adiposité,corpulence,embonpoint,grosseur,empâtement,épaississement,rondeur,rotondité,sphéricité,surpoids
+obier|Nom:boule-de-neige
+obituaire|Adjectif Nom:mortuaire
+objecter|Verbe:chicaner,ergoter,discuter,vétiller,épiloguer,contester,argumenter,rétorquer,répliquer,opposer,répondre,prétexter,alléguer,comparer,balancer,soutenir,prétendre,arguer,réfuter,combattre,repousser,détruire,contredire,démentir,désavouer,confondre
+objecteur|Nom:contradicteur,adversaire,antagoniste,interlocuteur,opposant
+objectif|Adjectif Nom:but,fin,visée,cible,dessein,intention,mission,achèvement,résultat,rêve,équitable,juste,impartial,intègre,droit,loyal,neutre,scientifique,critique,méthodique,positif,rationnel,savant
+objectifs|Adjectif Nom:impartiaux,équitables,justes
+objection|Nom:contradiction,réfutation,contestation,démenti,protestation,réserves,réclamation,contredit,désaccord,chicane,dispute,critique,antinomie,contrepartie,réponse,compensation,inconvénient,incommodité,importunité,désagrément,embarras,ennui,défaut,désavantage,empêchement,obstacle,risque,danger,écueil,réplique,opposition,discussion,reproche,réprimande,observation,contraste,révolte,manifestation,désapprobation,réprobation
+objective|Adjectif Verbe:impartiale,neutre,froide,détachée,scientifique
+objectivement|Adverbe:impersonnellement,banalement,froidement,scientifiquement
+objectiver|Verbe:extérioriser,manifester
+objectivité|Nom:impersonnalité,impartialité,neutralité,justice,désintéressement
+objet|Nom:accessoire,outil,instrument,complément,ustensile,praticable,chapitre,partie,section,question,matière,sujet,corps,chair,communauté,appareil,organe,chose,substance,élément,fond,principe,contenu,essence,engin
+objurgation|Nom:admonestation,réprimande,remontrance,semonce,gronderie,avertissement,leçon,critique,blâme,désapprobation,reproche,anathème,condamnation,répréhension,grief,plainte,tollé,exhortation
+oblatif|Adjectif:caritatif,donneur
+oblation|Nom:don
+oblative|?:caritative
+obligation|Nom:astreinte,amendée,moratoire,contrainte,corvée,service,travail,besogne,ennui,créance,crédit,dette,dû,engagement,emprunt,découvert,passif,arriéré,débit,devoir,nécessiter,redevoir,responsabilité,charge,vertu,tâche,rôle,impératif,fonction,gratitude,gré,reconnaissance,nécessité,exigence,besoin,utilité,promesse,serment,prescription,commandement
+obligations|Nom:devoirs,tâches,prescriptions,impératifs,principes,charges,offices,fonctions,travaux,services,rôles,dettes,épreuves
+obligatoire|Adjectif:essentiel,indispensable,nécessaire,vital,fondamental,capital,essentielle,vitale,fondamentale,capitale,utile,primordial,inévitable,inéluctable,fatal,immanquable,assuré,obligé,forcé,infaillible,exigé,imposé,contraint,important,principal
+obligatoirement|Adverbe:automatiquement,mécaniquement,involontairement,inéluctablement,impérativement,impérieusement,nécessairement,forcément,inévitablement
+obligatoires|Adjectif:primordiaux,capitaux,importants,essentiels,nécessaires,indispensables,principaux
+oblige|Verbe:force,vigueur,contrainte,ouvre,abuse
+obligé|Adjectif Nom Verbe:fatidique,fatal,forcé,inéluctable,outré,ouvert,abusé,inévitable,obligatoire,immanquable,assuré,indispensable,infaillible,exigé,nécessaire,essentiel,imposé,contraint,reconnaissant,tributaire,assujetti,dépendant,soumis,imposable,lié
+obligeamment|Adverbe:bienveillamment,aimablement,cordialement,complaisamment,avec complaisance,poliment,gentiment
+obligeance|Nom:amabilité,affabilité,gentillesse,prévenance,courtoisie,civilité,politesse,aménité,bienveillance,délicatesse,indulgence,mansuétude,humanité,complaisance,débonnaireté,cordialité,faveurs,grâce,altruisme,douceur,amitié,empressement,aide,facilité,serviabilité,faveur,bonté,générosité,attention,bienfaisance
+obligeant|Adjectif Verbe:affable,accueillant,aimable,amène,avenant,courtois,civil,sociable,liant,engageant,attentionné,attentif,empressé,prévenant,complaisant,serviable,arrangeant,commode,facile,poli,indulgent,bienveillant,généreux,désintéressé,prodigue,magnanime,libéral,bienfaisant,magnifique,charitable,sensible,humain,fraternel,altruiste,injonctif,impératif,contraignant,secourable,consolateur,miséricordieux
+obligeante|Adjectif Verbe:généreuse,désintéressée,prodigue,magnanime,libérale,bienfaisante,magnifique,charitable,sensible,humaine,bienveillante,fraternelle,altruiste,gentille,agréable,plaisante,gracieuse,charmante,mignonne,jolie,bonne,complaisante,attentionnée,délicate,douce
+obligeants|Adjectif:bonhommes,aimables,altruistes,bons,bonasses,braves,débonnaires,faciles,gentils,serviables,simples
+obliger|Verbe:commander,ordonner,enjoindre,imposer,exiger,prescrire,décréter,sommer,contraindre,mener,conduire,diriger,dominer,condamner,défendre,réprouver,forcer,presser,astreindre,violenter,opprimer,assujettir,demander,vouloir,réclamer,requérir,fidéliser,attacher,lier,ouvrir,abuser,nécessiter,mériter,appeler,occasionner,aider,promettre,engager,jurer,assurer
+oblique|Adjectif Nom Verbe:biseau,chanfrein,ciseau,diagonal,diagonale,biais,indirect,détourné,courbe,allusif,évasif,incliné,penché,biaisé,gauche,infléchi,courbé,renversé,torve,menaçant,transversal,latéral,horizontal,longitudinal,fléchi
+obliquement|Adverbe:diagonalement,guingois,de travers,indirectement,par la bande,en pente,de biais,de guingois,transversalement,latéralement
+obliquer|Verbe:biaiser,fuir,tergiverser,louvoyer,gauchir,braquer,diriger,tourner,virer,pointer,contourner,éviter,détourner,dévier,pivoter
+obliques|Adjectif Nom Verbe:biseaux,chanfreins,ciseaux,diagonaux,biais,transversaux,latéraux,horizontaux,longitudinaux,fléchis
+obliquité|Nom:inclinaison,déclivité,pente,penchant,descente,bande,gîte,angle,amplitude,infléchissement,dévers,montée,raidillon,rampe,escarpement
+oblitérateur|Adjectif Nom:composteur,affranchisseuse
+oblitération|Nom:obstruction,affranchissement,tamponnage,scellement,choc
+oblitéré|Verbe:timbré,tamponné,affranchi
+oblitérer|Verbe:boucher,tamponner,affranchir
+oblong|Adjectif:longuet,grand,élancé,longiligne,longitudinal,interminable,allongé,étendu,éternel,infini,biscotte,gressin,long
+oblongue|Adjectif:longue
+obnubilant|Verbe:obsédant,envoûtant,lancinant,obsessionnel,monomaniaque
+obnubilation|Nom:focalisation,concentration,obsession
+obnubilé|Verbe:embesogné,accaparé,occupé,obsédé,monomane,tourmenté,envoûté,harcelé,polar,roman policier,polarisé
+obnubilée|Verbe:obsessionnelle,monomaniaque,obsessive,envoûtée,obsédée
+obnubiler|Verbe:obséder,hanter,envoûter,poursuivre,posséder,travailler,lanciner,tracasser,importuner,accabler,agiter
+obole|Nom:aumône,don,offrande,charité,bienfait,faveur,libéralité,assistance,cadeau,largesse,secours,bonté,munificence,présent,service,bienfaisance,philanthropie,miséricorde,pitié,indulgence,altruisme,générosité,fraternité
+obombrer|Verbe:obscurcir,assombrir
+obscène|Adjectif:gras,épais,gros,dodu,bouffi,corpulent,charnu,étoffé,fort,obèse,plantureux,replet,rond,ventru,huileux,visqueux,poisseux,gluant,fertile,fécond,licencieux,graveleux,graisse,graveleuse,grivoise,grossière,croustillante,crue,égrillarde,grasse,licencieuse,lubrique,ordurière,osée,scabreuse,scatologique,grivois,grossier,croustillant,cru
+obscènes|Adjectif:triviaux,communs
+obscénité|Nom:grossièreté,vulgarité,trivialité,grivoiserie,goujaterie,insolence,rusticité,insulte,injure,saleté,ordure,cochonnerie,immoralité,amoralité,corruption,cynisme,débauche,dépravation,vice,stupre,lubricité,libertinage,licence,dévergondage,impudicité,impudeur,luxure,lascivité,indécence,pornographie,malpropreté,vilenie,impureté,saloperie,laideur,crasse,méchanceté,vacherie,prosaïsme,bassesse
+obscur|Adjectif:abscons,inintelligible,incompréhensible,impénétrable,indéchiffrable,inexplicable,inextricable,sibyllin,confus,compliqué,abstrait,conceptuel,intellectuel,profond,caché,abstrus,indifférent,ambigu,équivoque,double,indécis,énigmatique,douteux,incertain,flottant,louche,inquiétant,entortillé,tordu,embarrassé,enveloppé,ambiguïté,quiproquo,foncé,sombre,brun,fuligineux,charbonneux,fumeux,noirâtre
+obscurantiste|Adjectif Nom:rétrograde,arriéré,passéiste,conservateur,réactionnaire,immobiliste
+obscurci|Verbe:embué,embu,imbibé,imprégné,mouillé
+obscurcir|Verbe:assombrir,cacher,couvrir,voiler,ternir,rembrunir,embrumer,brouiller,aveugler,boucher,compliquer,embrouiller,alambiquer,entortiller,emmêler,aggraver,troubler,embarrasser,embroussailler,éclipser,intercepter,embuer,ennuager,attrister,chagriner,enténébrer,noircir,brunir,bronzer,hâler,teindre,salir,obombrer
+obscurcissant|Verbe:aveuglant,éclatant,évident,criant,manifeste,indéniable,patent,bouchant
+obscurcissement|Nom:assombrissement,noircissement,brouillage,confusion,embrouillement,brouillamini,désordre,imbroglio,incertitude,emmêlement,ombre,enchevêtrement,méli-mélo,micmac,enfumage
+obscurcit|Verbe:éclipse,disparition,déchéance,décadence,cache,voile
+obscure|Adjectif:ambiguë,équivoque,double,énigmatique,douteuse,flottante,inquiétante,nébuleuse,voie lactée,galaxie,nuageuse,brumeuse,vaporeuse,confuse,fumeuse,trouble,inintelligible,sombre,vague
+obscurément|Adverbe:abstraitement,théoriquement,irréellement,ambigument,énigmatiquement,confusément,en désordre,indistinctement,vaguement,inconsciemment
+obscurité|Nom:ambiguïté,amphibologie,équivoque,ambivalence,énigme,janotisme,imprécision,incertitude,black-out,silence,nébulosité,noirceur,méchanceté,nuit,ténèbres,crépuscule,noir,assombrissement,opacité,occultation,pénombre,ombre,demi-jour
+obsécration|Nom:déprécation,supplication,prière
+obsédant|Adjectif Verbe:importun,fâcheux,gêneur,intrus,indiscret,embarrassant,encombrant,fatigant,envahissant,agaçant,excédent,embêtant,inopportun,envoûtant,lancinant,obnubilant,prégnant,fort,marquant,tenaillant
+obsédé|Adjectif Nom Verbe:détraqué,fou,déséquilibré,malade,dérangé,érotomane,nymphomane,maniaque,dément,aliéné,bizarre,monomane,obnubilé,tourmenté,envoûté,harcelé,obsessif,polar,roman policier,polarisé
+obsédée|Adjectif Nom Verbe:obsessive,envoûtée,obnubilée
+obséder|Verbe:assiéger,cerner,obnubiler,hanter,envoûter,poursuivre,posséder,travailler,lanciner,tracasser,importuner,accabler,agiter,préoccuper,angoisser,inquiéter,tourmenter,ennuyer,absorber,chiffonner,soucier
+obsèques|Nom:enterrement,inhumation,funérailles,ensevelissement,enterrements
+obséquieuse|Adjectif:servile,flatteuse,cajoleuse,courtisanesque
+obséquieusement|Adverbe:servilement,platement,flatteusement
+obséquieux|Adjectif:courtisanesque,flatteur,adulateur,cajoleur,caudataire,courtisan,encenseur,flagorneur,frotte-manche,hypocrite,servile,plat,complaisant,bas,rampant,soumis,vil,souple
+obséquiosité|Nom:servilité,bassesse,complaisance,courbette,humilité,obéissance,prosternation,soumission
+observable|Adjectif:contrôlable,vérifiable,maîtrisable,factuel,attesté,réel,véritable,identifiable,visible
+observance|Nom:obéissance,soumission,subordination,obédience,sujétion,servilité,docilité,discipline,observation,acceptation
+observateur|Adjectif Nom:attentif,vigilant,concentré,absorbé,appliqué,préoccupé,curieux,assidu,zélé,circonspect,examinateur,interrogateur,correcteur,témoin,assistant,spectateur,voyeur
+observation|Nom:annotation,note,commentaire,renvoi,remarque,réflexion,mention,glose,apostille,explication,constatation,constat,examen,épreuve,expérience,pratique,apprentissage,habitude,expérimentation,essai,étude,démonstration,recherche,vérification,contrôle,test,application,tentative,introspection,analyse,autocritique,bilan,psychanalyse,nota,notule,notice,mémorandum,avis,pensée,facture
+observations|Nom:commentaire,explication,remarques,notes,exégèse,glose,paraphrase
+observatoire|Nom:poste,charge,récepteur
+observatrice|Adjectif Nom:examinatrice,interrogatrice,correctrice,assistante,spectatrice,témoin,voyeuse
+observé|Verbe:regardé,remarqué,suivi,toisé,mesuré,évalué,métré,jaugé,considéré,apprécié,examiné,scruté,dévisagé
+observer|Verbe:constater,enregistrer,remarquer,établir,noter,vérifier,voir,consigner,contrôler,surveiller,examiner,inspecter,dévisager,fixer,contempler,regarder,détailler,enquérir,chercher,enquêter,instruire,informer,renseigner,étudier,apprendre,analyser,considérer,travailler,rechercher,approfondir,fouiller,estimer,évaluer,juger,disséquer,éplucher,scruter,suivre,percevoir,distinguer
+obsessif|?:obsédé
+obsession|Nom:érotomanie,nymphomanie,satyriasis,fantasme,imagination,vision,divagation,élucubration,extravagance,chimère,hantise,focalisation,concentration,obnubilation,manie,habitude,marotte,tic,frénésie,monomanie,idée fixe,tracas,angoisse,tentation,crainte,souci,préoccupation,inquiétude,tourment,difficulté,ennui,sollicitude,agitation,psychose,délire,aliénation,folie,hallucination
+obsessionnel|Adjectif:monomaniaque,obnubilant
+obsessionnelle|Adjectif:monomaniaque,obnubilée
+obsessive|?:envoûtée,obnubilée,obsédée
+obsidienne|Nom:trachyte
+obsolescence|Nom:dépréciation,désuétude,péremption
+obsolète|Adjectif:désuet,périmé,suranné,vieillot
+obstacle|Nom:achoppement,difficulté,embarras,problème,aléa,adversité,malheur,accident,fatalité,infortune,épreuve,malchance,misère,détresse,contrariété,barrage,fermeture,barrière,obstruction,digue,écran,empêchement,barricade,clôture,retenue,séparation,palissade,haie,borne,mur,fossé,grille,parapet,balustrade,contretemps,complication,gêne,mal,peine,corvée
+obstétricien|Nom:accoucheur,gynécologue,maïeuticien,sage-homme
+obstétricienne|Nom:accoucheuse,sage-femme,maïeuticienne,matrone
+obstétrique|Adjectif Nom:gynécologie
+obstination|Nom:acharnement,entêtement,ténacité,persévérance,insistance,zèle,ardeur,fureur,rage,cruauté,aveuglement,cécité,égarement,inconscience,affolement,folie,passion,partialité,illusion,constance,résolution,assiduité,énergie,volonté,régularité,opiniâtreté,fidélité,permanence,stabilité,durabilité,fiabilité,détermination,accentuation,patience,persistance,fermeté,courage
+obstiné|Adjectif Nom Verbe:acharné,animé,coriace,opiniâtre,têtu,buté,consciencieux,scrupuleux,attentif,tatillon,assidu,méticuleux,travailleur,responsable,honnête,exact,invétéré,endurci,impénitent,ancien,incorrigible,vieux,chronique,ancré,fortifié,déterminé,lutteur,antagoniste,pugiliste,jouteur,athlète,judoka,combatif,attaquant,accrocheur,courageux,battant,entêté,tenace,persévérant
+obstinément|Adverbe:assidûment,régulièrement,habituellement,aveuglément,bouse,instamment,fortement,mordicus,opiniâtrement
+obstiner|Verbe:entêter,persévérer,persister,acharner,résister,opiniâtrer
+obstructif|Adjectif:engorgeant,occlusif,fermant
+obstruction|Nom:barrage,fermeture,barrière,obstacle,digue,écran,empêchement,barricade,clôture,retenue,séparation,constipation,occlusion,embarras,encombre,encombrement,entrave,complication,difficulté,accroc,anicroche,embrouillement,embûche,affluence,surabondance,surproduction,amas,désordre,entassement,embâcle,engorgement,accumulation,congestion,réplétion,saturation,oblitération,affranchissement,iléus,obturation,bouchage
+obstructive|Adjectif:occlusive,fermante
+obstrué|Adjectif Verbe:embarrassant,difficile,encombrant,gênant,incommodant,intimidant,malaisé,pénible,embouteillant,dérangeant,embouteillé,bouché,encombré,saturé,comblé,engorgé,fermé
+obstruer|Verbe:barricader,arrêter,bloquer,boucher,clore,clôturer,colmater,fermer,retenir,obturer,calfeutrer,barrer,murer,chevillard,détaillant,écluser,enclaver,embouteiller,encombrer,saturer,gêner,embarrasser,entraver,empêcher,restreindre,contraindre,importuner,déranger,troubler,intimider,incommoder,reboucher,combler
+obtempérer|Verbe:obéir
+obtenant|Verbe:ayant,possédant,disposant,détenant,tenant,gardant,renfermant
+obtenir|Verbe:eues,posséder,disposer,tenir,garder,eus,conserver,impétrer,bénéficier,acquérir,réussir,décrocher,enlever,conquérir,arracher,extorquer,acheter,remporter,mériter,recevoir,gagner,emporter,prendre,soutirer
+obtention|Nom:acquisition,achat,emplette,conquête,prise,résultat,impétration,bénéfice
+obtenu|Verbe:eu,possédé,disposé,tenu,gardé,conservé,acquis,réussi,conquis,acheté,mérité,reçu
+obtenue|Verbe:acquise,propre,reconnue,partisane,eue,posséder,disposée,tenir,gardée
+obturateur|Adjectif Nom:clapet,valve,soupape,bouchon,robinet,mélangeur,mitigeur,vanne
+obturation|Nom:bouchage,fermeture,occultation,obstruction,iléus,plombage
+obturer|Verbe:boucher,obstruer,clore,colmater,calfeutrer,barrer,murer,chevillard,détaillant,gêner,embarrasser,encombrer,entraver,empêcher,restreindre,contraindre,importuner,déranger,troubler,intimider,incommoder
+obtus|Adjectif:balourd,lourdaud,fruste,gauche,grossier,maladroit,malappris,rustaud,stupide,rustre,butor,sot,bête,borné,limité,étroit,incompréhensif,nigaud,abruti,inepte,absurde,ridicule,imbécile
+obtusangle|Adjectif:angulaire,paralysé,en angle,saillant,acutangle
+obtuse|Adjectif:balourde,fruste,gauche,grossière,maladroite,stupide,rustre,sotte,bête,incompréhensive,bornée,étroite,nigaude,abrutie,inepte,absurde,ridicule,imbécile
+obus|Nom:munition,balle,cartouche,fusée,projectile,boulet,bombe,torpille,mitraille,roquette
+obusier|Nom:mortier,récipient,ciment,canon,crapouillot
+obvenir|Verbe:échoir,advenir,incomber,survenir,tomber
+obvie|Adjectif Verbe:évident,patent,clair,manifeste,flagrant,patente,évidente,claire,flagrante,autorisation,contribution,impôt
+obvier|Verbe:éviter,esquiver,échapper,fuir,empêcher,conjurer,prévenir,éluder,couper,pallier,parer,remédier,guérir,soulager,corriger,suppléer,pourvoir,réparer,arranger,raccommoder
+oc|Nom:occitan
+occase|Adjectif Nom:occasion
+occasion|Nom:antiquité,vieillerie,brocante,fripe,vétusté,aubaine,chance,veine,fortune,hasard,avantage,circonstance,cas,conditions,données,opportunité,modalités,particularité,conjoncture,situation,moment,éventualité,occurrence,coïncidence,aléa,risque,danger,dessein,sort,fatalité,instant,époque,date,temps,occase,événement,possibilité,bonheur,à-propos,potentialité
+occasionné|Verbe:produit,résultat,multiplication,carré,production,recette,profit,rapport,revenu,créé,présenté,provoqué,incité,excité,encouragé,bravé,attaqué,déclenché
+occasionnel|Adjectif:conjoncturel,circonstanciel,momentané,contingent,accidentel,fortuit,éventuel,incertain,conditionnel,casuel,imprévu,brusque,inattendu,inopiné,exceptionnel,surprenant,inhabituel
+occasionnelle|Adjectif:fortuite,contingente,inhabituelle,exceptionnelle
+occasionnellement|Adverbe:fortuitement,accidentellement,éventuellement,incidemment,accessoirement,parfois,temporairement,épisodiquement,quelquefois,tantôt,rarement,bientôt,incessamment,récemment,après-midi
+occasionner|Verbe:apporter,porter,déterminer,amener,définir,fixer,décider,résoudre,nécessiter,réclamer,requérir,mériter,appeler,obliger,provoquer,susciter,causer,engendrer,créer,attirer,procurer,pourvoir,produire,présenter,inciter,exciter,encourager,braver,attaquer,déclencher,éveiller,fomenter,soulever
+occasions|Nom:brocante,antiquités,friperie,ferraille,chine,fripes,vieilleries
+occident|Nom:couchant,ouest,ponant
+occidental|Adjectif Nom:européen,communautaire
+occidentale|Adjectif Nom:européenne,communautaire
+occidentaliser|Verbe:européaniser,américaniser,moderniser
+occidentaux|Adjectif Nom:européens
+occire|Verbe:tuer,suicider,assassiner,abattre,descendre,supprimer,anéantir,massacrer,décimer,détruire,exterminer,poignarder,empoisonner,exécuter,fusiller
+occitan|Adjectif:oc,provençal,toulousain
+occlure|Verbe:fermer
+occlusif|Adjectif:obstructif,engorgeant,fermant
+occlusion|Nom:constipation,obstruction,imperforation
+occlusion intestinale|?:iléus
+occlusive|Adjectif Nom:obstructive,fermante
+occultation|Nom:bouchage,fermeture,obturation,obscurité,noirceur,noir,nébulosité,assombrissement,opacité,dissimulation,tromperie,mensonge
+occulte|Adjectif Verbe:cabalistique,mystérieux,magique,ésotérique,cryptique,caché,codé,secret,initiatique,hermétique,sibyllin,énigmatique,abscons,impénétrable,inconnu,ignoré,inexploré,voilé,incognito,anonyme,étranger,nouveau,méconnu,féerique,surnaturel,merveilleux,fabuleux,enchanté,miraculeux,étonnant,extraordinaire,prodigieux,inexplicable,incompréhensible,obscur
+occulter|Verbe:cacher
+occultisme|Nom:alchimie,gnose,hermétisme,magie,ésotérisme,sorcellerie,divination,géomancie,fantasmagorie,spiritisme,thaumaturgie,théurgie,charme,enchantement,ensorcellement,envoûtement,diablerie,incantation
+occultiste|Adjectif Nom:alchimiste,magicien,hermétiste
+occupant|Adjectif Nom Verbe:envahisseur,habitant,locataire,propriétaire,hôte,résidant,squatter
+occupante|Adjectif Nom:habitante
+occupation|Nom:activité,allant,entrain,ardeur,empressement,animation,emploi,exercice,fonction,place,affaire,entreprise,procès,combat,envahissement,invasion,incursion,raid,empiétement,charge,ministère,rôle,mission,office,tâche,service,travail,devoir,état,ingression,agression,razzia,irruption,possession,squat
+occupé|Adjectif Verbe:absorbé,absent,bu,pensif,songeur,affairé,agité,actif,embesogné,accaparé,obnubilé,indisponible,malade,meublé,garni,ornementé,rempli,enrichi,rêveur,soucieux,préoccupé,méditatif,contemplatif,plein,farci,chargé,complet,débordant,bondé,saturé,peuplé,repu,rassasié,pris,tenu,saisi
+occupée|Adjectif Verbe:active,affairée,entreprenante,remuante,laborieuse,travailleuse,vive,empressée,pleine,remplie,garnie,farcie,chargée,complète,débordante,bondée,saturée,peuplée,repue,rassasiée
+occuper|Verbe:habiter,résider,loger,demeurer,nicher,percher,vivre,séjourner,gîter,camper,coucher,peupler,employer,consacrer,attacher,veiller,songer,préoccuper,soucier,inquiéter,intéresser
+occurrence|Nom:circonstance,cas,conditions,données,opportunité,modalités,particularité,conjoncture,hasard,situation,moment,occasion,éventualité,fortune,coïncidence,aléa,risque,chance,danger,veine,aubaine,dessein,sort,fatalité
+occurrent|Adjectif:concomitant,simultané,voisin,parallèle,coïncident
+océan|Nom:mer,large,flots,eaux,onde,eau
+océanaute|Nom:aquanaute
+océanide|Nom:nymphe,naïade,dryade,néréide,oréade,hyade,hamadryade,déesse,chrysalide
+Océanie|?:continent,terre
+océanique|Adjectif:maritime
+océanographie|Nom:hydrographie,hydrologie
+océanographique|Adjectif:hydrographique
+ocelle|Nom Verbe:stemmate
+ocellé|Adjectif:truité,tâché,marqueté,tacheté,tavelé,moucheté
+ocelot|Nom:chat-tigre
+ocré|Adjectif Verbe:ocreux,rubigineux
+ocrée|?:ocreuse,rubigineuse
+ocreuse|Adjectif:ocrée,rubigineuse
+ocreux|Adjectif:ocré,rubigineux
+octante|Determinant:huitante,quatre-vingt
+octet|Nom:byte
+octocoralliaires|Nom:alcyonnaires
+octroi|Nom:concession,don,autorisation,impôt,charge,taxe,tribut,imposition,contribution,fisc,dîme,prestation,cens,taille,gabelle,redevance,attribution,allocation,cadeau
+octroyé|Verbe:accordé,entendu,convenu,accepté,conclu,approuvé,admis,donné,cédé,concédé,attribué,affecté,alloué,assigné,conféré,décerné,distribué,partagé,réparti,prêté,avancé,fourni,consenti,imputé
+octroyer|Verbe:attribuer,donner,fournir,allouer,accorder,adjuger,assigner,affecter,distribuer,décerner,concéder,céder,impartir,nantir,pourvoir,munir,doter,pensionner,retraiter,renter,subventionner,entretenir
+oculaire|Adjectif Nom:oculomoteur,visuel,ophtalmique
+oculiste|Adjectif Nom:ophtalmologue,ophtalmologiste
+oculomoteur|Adjectif:oculaire,visuel
+oculus|Nom:lucarne,œil-de-bœuf,tabatière
+ode|Nom:lai,pièce,chanson,strophe,laïque,poème,péan,hymne,chant,tercet,cantique,élégie,ballade,sonnet,épigramme,stance,épître,psaume
+odeur|Nom:fumet,arôme,effluve,parfum,senteur,émanation,exhalaison,fragrance,relent,remugle,puanteur,pet,vent,flatulence,flatuosité,gaz,aromate,bouquet,suavité
+odieuse|Adjectif:inhumaine,barbare,abominable,affreuse,atroce,bestiale,diabolique,féroce,immonde,infernale,mauvaise,méchante,monstrueuse,abjecte,ignoble,antipathique,exécrable,détestable,indigne
+odieusement|Adverbe:insupportablement,intolérablement,méchamment,durement,cruellement,hargneusement,agressivement,salement,violemment,beaucoup,très,ignoblement,atrocement,injustement
+odieux|Adjectif:antipathique,déplaisant,inquiétant,désagréable,répugnant,repoussant,atroce,cruel,douloureux,monstrueux,ignoble,horrible,abominable,insupportable,intolérable,détestable,haïssable,méprisable,exécrable,dégoûtant,écœurant,affreux,maudit,irréconciliable,indigne,coupable,méchant,vil,avilissant,bas,révoltant,scandaleux,inqualifiable,déshonorant,abject,inhumain,barbare,bestial,diabolique,féroce
+odomètre|Nom:compte-pas,podomètre
+odontalgie|Nom:rage de dents
+odontologie|Nom:orthodontie,stomatologie
+odorant|Adjectif Verbe:aromatique,odoriférant,parfumé,fragrant,embaumant,embaumé,capiteux
+odorat|Nom:flair,olfaction
+odoriférant|Adjectif:aromatique,odorant,parfumé,embaumé,capiteux
+odyssée|Nom:périple,voyage,expédition,récit,légende,conte,fable,mythe,relation,narration,histoire,roman,chronique,rapport,nouvelle,anecdote
+œcuménicité|Nom:universalité,mondialisme,universalisme
+œcuménique|Adjectif:irénique,universel,international,planétaire
+œcuménisme|Nom:irénisme
+œdème|Nom:boursouflure,ballonnement,bouffissure,boursouflement,bubon,bulle,cloque,enflure,gonflement,grosseur,tumeur,turgescence,dilatation,tuméfaction,bosse,inflammation,phlébite
+œdicnème|Nom:courlis de terre
+œil|Nom:bourgeon,bouton,chaton,bulbe,pousse,rejet,turion,stolon,écusson,bouture,globe,vision,vue,regard
+œil-de-bœuf|Nom:lucarne,imposte,tabatière,faîtière,ouverture,fenêtre,vasistas,oculus
+œil-de-paon|?:tigridie
+œil-de-perdrix|Nom:cor
+œillade|Nom Verbe:clignement,coquetterie,touche
+œillère|Nom:bossette,cabochon,préjugé,préconception,parti pris
+œillet|Nom:boutonnière,bride,incision,grenadin
+œilleton|Nom:viseur,judas,rejeton,rejet,bourgeon,pousse,bouture,drageon,coulant,scion,tendron
+œillette|Nom:pavot,coquelicot
+œkoumène|Nom:écoumène,terre
+œnolisme|Nom:alcoolisme,dipsomanie,éthylisme,ivrognerie
+œnologue|Nom:sommelier,caviste,échanson,tâte-vin,dégustateur,gastronome,viticulteur,vigneron,vendangeur
+œnothère|Nom:onagre
+œsophage|Nom:gosier,bouche,estomac,gorge,larynx,luette,pharynx
+œstral|Adjectif:menstruel
+œstraux|Adjectif:menstruels
+œstrone|Nom:folliculine
+œuf|Nom:embryon,fœtus,germe,graine,ovocyte,ovule,oosphère,lente
+œuvé|Adjectif:rogué
+œuvre|Nom Verbe:genèse,formation,élaboration,naissance,origine,livre,écrit,ouvrage,brochure,fascicule,imprimé,livret,opuscule,plaquette,publication,édition,volume,album,travail,entreprise,tableau,sculpture,composition,production,produit,résultat,marchandise,création,fabrication,apparition,proclamation,avis,annonce,lancement,sortie,reproduction,réalisation,accomplissement,exécution,acte
+œuvrer|Verbe:façonner,faire,fabriquer,confectionner,modeler,bâtir,former,élaborer,préparer,travailler
+œuvres|Nom Verbe:travaux,labeurs,tâches,besognes,actions,ouvrages,corvées,études,exercices,pratiques,opérations
+off|Adjectif Nom:hors champ,en marge
+offensant|Adjectif Verbe:blessant,désobligeant,injurieux,mortifiant,déplaisant,froissant,arrogant,acerbe,vexant,méchant,cinglant,irritant,sec,méprisant,cruel,battant,voguant,manquant,absent,ratant,outrageux,insultant
+offensante|Adjectif:outrageuse,injurieuse,insultante,blessante
+offense|Nom Verbe:affront,humiliation,vexation,camouflet,avanie,raillerie,indignité,outrage,soufflet,gifle,brimade,bizutage,méchanceté,injustice,injure,insulte,invective,attaque,impolitesse,insolence,sarcasme,vilenie,infamie,impertinence,irrespect,effronterie,morgue,mépris,grossièreté,arrogance,dédain,suffisance,manque,carence,déficit,rate
+offensé|Adjectif Nom Verbe:manqué,raté,avorté,perdu,failli,vexé,froissé,humilié,mortifié,piqué
+offenser|Verbe:braver,affronter,défier,provoquer,narguer,mépriser,oser,violer,choquer,heurter,offusquer,froisser,blesser,scandaliser,vexer,déplaire,effaroucher,rebuter,indigner,contrarier,engueuler,outrager,insulter,invectiver,vilipender,agonir,salir,maudire,injurier,léser,nuire,manquer,rater,absenter,mortifier,humilier,ulcérer,pécher,faillir,chuter
+offenseur|Nom:agresseur,attaquant,assaillant,provocateur,insulteur
+offensif|Adjectif:agressif,combatif,provocant,provocateur,querelleur,batailleur,violent,menaçant,tapageur
+offensive|Adjectif Nom:agressive,combative,provocante,provocatrice,querelleuse,batailleuse,violente,menaçante,tapageuse,assaut,attaque,clash,agression,choc,abordage,charge
+offert|Verbe:proposé,recommandé,présenté,soumis,voué,consacré,promis,dédié,condamné
+office|Nom:agence,cabinet,succursale,affaire,commerce,arrière-cuisine,souillarde,réserve,bréviaire,bref,psautier,rubrique,cuisine,gastronomie,art culinaire,kitchenette,coin cuisine,cuisinette,cuistance,chère,menu,mets,repas,table,culte,confession,religion,rite,adoration,amour,attachement,vénération,adulation,respect,fonction,activité,occupation,charge,ministère,rôle
+offices|Nom:devoirs,obligations,tâches,prescriptions,impératifs,principes,charges,fonctions,travaux,services,rôles,dettes,épreuves
+officialisation|Nom:homologation,acceptation,approbation,authentification,autorisation,confirmation,décision,enregistrement,entérinement,ratification,sanction,validation,légalisation,institutionnalisation,titularisation,installation,nomination,affectation
+officialisé|Verbe:titularisé,homologué,validé,installé,nommé,affecté
+officialiser|Verbe:légaliser,institutionnaliser,titulariser,homologuer,valider,installer,nommer,affecter
+officiant|Adjectif Nom Verbe:curé,prêtre,vicaire,abbé,recteur,desservant,doyen,pasteur,célébrant
+officiel|Adjectif Nom:accrédité,autorisé,crédibilisé,répandu,administratif,réglementaire,bureaucratique,tatillon,formaliste,compétent,qualifié,capable,permis,toléré,connu,commun,évident,découvert,notoire,proverbial,public,révélé,su,éprouvé,conventionnel,convenu,banal,académique,conformiste,attendu,rituel,établi,vrai,avéré,sûr,assuré,réel,confirmé,incontestable,exact
+officielle|Adjectif Nom:certifiée,authentifiée,confirmée,publique,autorisée,notoire,manifeste,évidente,ouverte,banale,commune
+officiellement|Adverbe:administrativement,réglementairement,publiquement,notoirement,solennellement,majestueusement
+officier|Nom Verbe:huissier,appariteur,portier,introducteur,lieutenant,second,major,premier,militaire,présider,gradé,prévôt,magistrat,surveillant
+officier ministériel|?:avoué,défenseur
+officieuse|Adjectif:possible,privée
+officieux|Adjectif:vraisemblable,possible,privé
+officine|Nom:boutique,magasin,commerce,échoppe,bazar,boîte,laboratoire,atelier,cabinet,pharmacie,drugstore
+offrande|Nom:aumône,don,obole,charité,bienfait,faveur,libéralité,assistance,bienfaisance,philanthropie,miséricorde,pitié,indulgence,altruisme,générosité,bonté,fraternité,offre,proposition,enchère,sacrifice,dévouement,abnégation,abandon,holocauste,privation,renoncement,immolation,propitiation
+offre|Nom Verbe:avance,acompte,marche,affirme,proposition,enchère,don,offrande,ouverture,ultimatum,conseil,suggestion
+offrir|Verbe:dévouer,dédier,consacrer,sacrifier,vouer,donner,abandonner,livrer,proposer,présenter,procurer,allouer,fournir,tendre,montrer,produire,exhiber,exposer,amener,soumettre,introduire,avancer,aligner,diriger,régaler,immoler,laisser,abdiquer,résigner,délaisser,promettre,condamner,prédestiner
+offset|Adjectif Nom:imprimerie,typographie,xylographie,lithographie,phototypie,impression,clichage,linotypie,tirage
+offshore|Adjectif Nom:extraterritorial
+offusquant|Verbe:froissant,blessant,choquant,vexant
+offusquer|Verbe:choquer,heurter,froisser,blesser,scandaliser,offenser,vexer,déplaire,effaroucher,rebuter,indigner,contrarier
+oflag|Nom:stalag,camp,goulag
+oghamique|Adjectif:gaélique
+ogival|Adjectif:gothique
+ogivaux|Adjectif:gothiques
+ogive|Nom:cintre,fusée,tête,crâne,chef,intelligence,début
+ogre|Nom:anthropophage,cannibale,bâfreur,glouton,goinfre,goulu,bouffeur,ripailleur,croquemitaine,croque-mitaine,père fouettard,épouvantail,terreur,dévoreur,spectre,fantôme,fouettard,gargantua,vampire,goule,loup-garou
+ogresse|Nom:géante,goinfre
+oh|Interjection:ho,hé,holà
+ohé|Interjection:hello,salut,hé,hep
+oie|Nom Verbe:bernache
+oignon|Nom:bulbe,coupole,cor
+oindre|Verbe:baptiser,nommer,immerger,purifier,régénérer,bénir,sacrer,glorifier,consacrer,remercier,exalter,récompenser,enduire,recouvrir,badigeonner,barbouiller,étendre,plaquer,appliquer,couvrir,étaler,mastiquer,frotter,revêtir,graisser,lubrifier,huiler,salir,encrasser,assaisonner,brillantiner,cosmétiquer,frictionner
+oint|Adjectif Nom Verbe:bénit,consacré,sacré,graissé,lubrifié,huilé,enduit,sali,encrassé,assaisonné,brillantiné
+oiseau|Nom:bougre,drôle,gaillard,luron,individu,quidam,marabout,sorcier,sage,volatile,volaille,palmipède,anatidé,poule,chapon,coq,poulet,évaporable,éphémère,fragile
+oiseau-lyre|Nom:ménure
+oiseau-mouche|Nom:colibri,trochile
+oiseaux|Nom:volatiles
+oiseaux-lyres|Nom:ménures
+oiseaux-mouches|Nom:colibris
+oiselet|Nom:oisillon
+oisellerie|Nom:volière,gloriette,cage,basse-cour
+oiseuse|Adjectif:inutile,oisive
+oiseux|Adjectif:byzantin,raffiné,subtil,compliqué,entortillé,farfelu,futile,pédant,tarabiscoté,inutile,superflu,vain,vide,creux,infructueux,stérile,oisif,superfétatoire,surabondant
+oisif|Adjectif Nom:badaud,flâneur,spectateur,gobe-mouche,curieux,fainéant,paresseux,vaurien,indolent,nonchalant,inactif,feignant,mou,négligent,traînard,simulant,flemmard,désœuvré,inerte,inoccupé,immobile,végétatif,léthargique,stagnant,chômant,retraité,croupissant,vide,vacant,libre,inhabité,vague,oiseux,inutile,traîne-savate,traîne-semelles
+oisillon|Nom:oiselet,oison
+oisive|Adjectif Nom:inactive,désœuvrée,inerte,inoccupée,immobile,végétative,léthargique,stagnante,fainéante,paresseuse,retraitée,croupissante,oiseuse,inutile,indolente
+oisiveté|Nom:farniente,flemme,fainéantise,torpeur,paresse,désœuvrement,inaction,loisir
+oison|Nom:oisillon
+O.K.|?:amen,soit,paradoxe,oui,assurément,certainement,entendu,bien,parfaitement,positif,affirmatif
+oléagineuse|Adjectif:huileuse,oléifiante,oléifère
+oléagineux|Adjectif Nom:huile,graisse,huileux,oléifiant,oléifère,oléiforme
+oléfine|Nom:alcène
+oléifère|Adjectif:oléagineuse,huileuse,oléifiante,oléagineux,huileux,oléifiant
+oléifiant|Adjectif:oléagineux,huileux,oléifère
+oléifiante|?:oléagineuse,huileuse,oléifère
+oléiforme|Adjectif:oléagineux
+oléoduc|Nom:conduit,canal,canalisation,tube,tuyau,boyau,conduite,gouttière,écoulement,chéneau,buse,égout,passage,tranchée,collecteur,pipe-line,aqueduc,pipeline
+oléomètre|Nom:aréomètre,alcoomètre,densimètre,glucomètre,lactomètre,uromètre
+oléopneumatique|Adjectif:hydropneumatique
+olfaction|Nom:odorat,flair
+olibrius|Nom:original,phénomène,zigoto,hâbleur
+olifant|Nom:corne,trompe,cor
+oligarchie|Nom:aristocratie,noblesse,synarchie,ploutocratie
+oligophrénie|Nom:arriération,débilité,imbécillité
+oligopole|Nom:duopole,monopole
+olivaie|Nom:oliveraie
+olivâtre|Adjectif:terreux,verdâtre,pers,vert
+olive|Adjectif Nom Verbe:vert,verdâtre,glauque,émeraude,verdoyant,jade,sinople,tilleul
+oliveraie|Nom:olivaie
+olivine|Nom:péridot
+olympien|Adjectif:majestueux,imposant,noble,auguste,solennel,grandiose,monumental,tranquille,calme,serein,pacifique,confiant
+olympienne|Adjectif:tranquille,calme,majestueuse,sereine,pacifique,confiante
+ombilic|Nom:nombril
+ombrage|Nom Verbe:couvert,abrité,défendu,garanti,préservé,sauvegardé,vêtu,abri,protection,recouvert,bâché,protégé,caparaçonné,revêtu,enveloppé,caché,feuillage,ombre,soupçon,suspicion,doute,défiance,méfiance
+ombragé|Adjectif:feuillu,feuillé,touffu,ombreux,ombré,noirci
+ombragée|Adjectif:feuillée,touffue,feuillue
+ombrager|Verbe:couvrir,abriter,protéger,ombrer
+ombrageuse|Adjectif:méfiante,susceptible
+ombrageux|Adjectif:chatouilleux,délicat,douillet,sensible,susceptible,farouche,sauvage,indompté,fier,timide,asocial,misanthrope,dur,torve,tenace,ferme,irascible,coléreux,emporté,irritable,violent,brutal,bilieux,atrabilaire,méfiant,soupçonneux,défiant,suspicieux,cauteleux,craintif,jaloux,sourcilleux,pointilleux
+ombre|Nom Verbe:embrouillement,brouillamini,confusion,désordre,imbroglio,obscurcissement,incertitude,emmêlement,enchevêtrement,méli-mélo,micmac,fantôme,apparition,spectre,esprit,revenant,vision,vampire,farfadet,elfe,chimère,simulacre,phantasme,apparence,ombrage,couvert,abri,feuillage,protection,silhouette,pénombre,demi-jour,obscurité,illusion,mensonge,semblant,frime,simulation,imitation,soupçon
+ombré|Verbe:ombragé,noirci
+ombrelle|Nom:en-tout-cas,en-cas,parapluie,parasol
+ombrer|Verbe:ombrager
+ombreuse|Adjectif:abritée,couverte,protégée,ténébreuse
+ombreux|Adjectif:ombragé,abrité,couvert,protégé,ténébreux
+ombudsman|Nom:médiateur
+omerta|?:loi du silence
+omettre|Verbe:laisser,abandonner,négliger,consentir,confier,remettre,donner,léguer,transmettre,maintenir,lâcher,perdre,manquer,oublier,délaisser,dédaigner,mépriser,taire,effacer,désapprendre,éponger,amnistier,pardonner
+omis|Nom Verbe:oublié,négligé
+omission|Nom:inattention,distraction,étourderie,inadvertance,mégarde,négligence,imprudence,légèreté,irréflexion,insouciance,inconséquence,irresponsabilité,dissipation,oubli,lacune
+omnibus|Adjectif Nom:tramway,tram,voiture
+omnipotence|Nom:absolutisme,puissance,autorité,empire,domination,toute-puissance
+omnipotent|Adjectif:tout-puissant,puissant,souverain,suprême,absolu,supérieur,divin
+omnipotente|Adjectif:toute-puissante,puissante
+omnipraticien|Adjectif Nom:généraliste,médecin,thérapeute,praticien,clinicien,spécialiste,accoucheur,allopathe,anesthésiste,cancérologue,cardiologue,chirurgien,dentiste,docteur
+omniprésence|Nom:ubiquité,simultanéité,dédoublement
+omniprésent|Adjectif:ubiquiste,ubiquitaire
+omniscience|Nom:érudition,savoir,sagesse
+omniscient|Adjectif:érudit,savant,lettré,universel,mondial,global,total,général,commun,complet,cosmique,astral,céleste
+omnium|Nom:holding,handicap,trust,cartel,association,monopole,consortium,pool,société
+on|Pronom:nous,eux,je,certains,les gens,quelques-uns,excrétion,certain,un,un être,une personne
+onagre|Nom:ânesse,hémione,bourrique,arbalète,baliste,catapulte,œnothère,zèbre
+once|Nom:léopard des neiges,grain,panthère,léopard,jaguar
+onchocercose|Nom:filariose,éléphantiasis
+oncle|Nom:tonton
+oncogène|Adjectif:cancérigène
+oncologie|Nom:cancérologie,carcinologie
+oncologue|?:cancérologue
+oncques|Adverbe:jamais
+onction|Nom:bénignité,affabilité,bienveillance,bonté,charité,douceur,indulgence,longanimité,mansuétude,huilage,graissage,lubrification
+onctueuse|Adjectif:huileuse,grasse,graisseuse,visqueuse,poisseuse,veloutée,moelleuse
+onctueusement|Adverbe:doucement,mielleusement,moelleusement
+onctueux|Adjectif:huileux,gras,graisseux,visqueux,poisseux,velouté,moelleux,doux
+onctuosité|Nom:douceur,velouté
+ondatra|Nom:loutre
+onde|Nom Verbe:eau,flot,liquide,pluie,nappe,source,vague,lame,flux,reflux,afflux,courant,fluide,limpide,liquoreux,flottant,fluctuant,insaisissable,influx,radiation,émanation,mer,large,flots,eaux,océan,ride,sillon,ridule,patte,creux,strie,indéfini,indéterminé,flou,confus,imprécis,incertain,nébuleux,obscur
+ondée|Adjectif Nom Verbe:giboulée,averse,pluie,grain,bruine,déluge,crachin,orage
+ondes|Nom Verbe:eaux,flots,pluies,sources,radio,radiographie
+ondinisme|?:urolagnie
+on-dit|Nom:rumeur,ouï-dire,bruit
+ondoiement|Nom:friselis,frémissement,frisson,froufrou,ondulation,agitation,remous,mouvement,trouble,variation,évolution,tourbillon,tournoiement,tourbillonnement,bouillonnement,va-et-vient,roulis,tangage
+ondoyant|Adjectif Verbe:flexueux,courbé,sinueux,indécis,hésitant,flottant,perplexe,désorienté,embarrassé,vacillant,timoré,irrésolu,aboulique,faible,fuyant,flou,onduleux,mouvant,ondulant,frisant,serpentin,tortueux,spirale,cotillon,courbe,gauche,tordu
+ondoyante|Adjectif:tortueuse,sinueuse,courbe,gauche,ondulante,tordue,zigzagante
+ondoyer|Verbe:flotter,émerger,surnager,nager,sinuer,onduler,varier,changer,friser,serpenter
+ondulant|Adjectif:gondolant,cocasse,comique,amusant,plaisant,facétieux,gai,travaillant,jouant,mouvant,instable,changeant,fluctuant,ondoyant,frisant,tortueux,sinueux,courbe,gauche,tordu
+ondulante|Adjectif:tortueuse,sinueuse,courbe,gauche,ondoyante,tordue,zigzagante
+ondulation|Nom:ondoiement,agitation,sinuosité,anfractuosité,contour,coude,détour,méandre,recoin,pli,repli,tangage,balancement,oscillation,secouement,houle,vallonnement,colline
+ondulé|Adjectif:crépu,frisé,bouclé,crêpelé,crêpé,frisotté,gondolé,travaillé,gonflé,bombé,déformé,courbé,vivré
+onduler|Verbe:gesticuler,remuer,trépider,sauter,gondoler,travailler,jouer,ondoyer,sinuer,varier,changer,friser,serpenter,glisser,zigzaguer
+onduleux|Adjectif:ondoyant,sinueux,mouvant
+onéreuse|Adjectif:coûteuse,chère,dispendieuse
+onéreusement|Adverbe:coûteusement,chèrement,dispendieusement
+onéreux|Adjectif:coûteux,cher,dispendieux,ruineux,payant,avantageux
+ongle|Nom:ergot,griffe,serre,éperon,sabot,corne,jardin
+onglé|?:ongulé
+onglée|Adjectif Nom:onguligrade,ongulée,engourdissement,gelure
+onglette|Nom:burin,charnière,ciseau,drille,échoppe,pointe
+onglier|Nom:nécessaire à ongles
+onguent|Nom:baume,essence,extrait,gemme,huile,embrocation,liniment,crème,pommade,emplâtre,pâte,vaseline,brillantine,gomina,graisse,paraffine
+ongulé|Adjectif:onglé,onguligrade
+ongulée|Adjectif:onglée,onguligrade,engourdissement,gelure
+onguligrade|Adjectif:onglée,ongulée,engourdissement,gelure,ongulé
+onirique|Adjectif:rêvé,imaginaire,irréel,chimérique,fantasmagorique
+onomastique|Adjectif Nom:linguistique,phonétique,stylistique,syntaxe,dialectologie,étymologie,grammaire,lexicographie,lexicologie,philologie,phonologie,sémantique,sémiotique,anthroponymie,toponymie
+ont|Verbe:détiennent,tiennent,disposent,gardent,renferment
+ontogenèse|Nom:développement
+ontologie|Nom:métaphysique,philosophie
+ontologique|Adjectif:existentiel,existentielle
+oocyte|Nom:ovule,gamète,embryon
+oolithique|Adjectif:jurassique
+oosphère|Nom:œuf,ovocyte,ovule,germe,lente
+opacification|Nom:assombrissement
+opacifier|Verbe:embrumer,assombrir,éclipser,enténébrer,troubler
+opacité|Nom:obscurité,noirceur,noir,nébulosité,assombrissement,occultation
+opalescent|Adjectif:blanchâtre,blafard,blême,laiteux,lactescent,lacté,opalin,diaphane,translucide,transparent,clair,limpide,maigre
+opalin|Adjectif:blanchâtre,blafard,blême,laiteux,lactescent,lacté,opalescent,irisé,iridescent,moiré,nacré,ivoirin,éburnéen,blanc
+opaline|Adjectif Nom:laiteuse,lactée,lactescente,blanche,blanchâtre
+opaque|Adjectif:sombre
+opéra|Nom Verbe:opérette,oratorio,drame
+opérant|Adjectif Verbe:agissant,actif,énergique,efficace,fort,influent,zélé,efficient,opérationnel
+opérante|Adjectif:opérationnelle,agissante,efficace,efficiente
+opérateur|Nom:broker,courtier,trader,cinéaste,réalisateur,producteur,manipulateur,préparateur,illusionniste,cameraman,conducteur,mécanicien
+opération|Nom:ablation,amputation,excision,exérèse,résection,mutilation,sectionnement,arithmétique,calcul,autotomie,enlèvement,clitoridectomie,expédition,campagne,raid,razzia,guerre,belligérance,hostilité,conflagration,conflit,combat,guérilla,lutte,bataille,engagement,incursion,acte,chirurgie,affaire,rafle,coup de filet,descente,souricière,arrestation,spéculation,agiotage,projet,raisonnement,théorie
+opérationnel|Adjectif:opérant
+opérationnelle|Adjectif:agissante,efficace,efficiente,opérante
+opérations|Nom:travaux,labeurs,tâches,besognes,œuvres,actions,ouvrages,corvées,études,exercices,pratiques
+opératoire|Adjectif:algébrique,mathématique
+opératrice|Nom:manipulatrice,conductrice,mécanicienne
+opercule|Nom Verbe:membrane,peau,muqueuse,pellicule,enveloppe,tunique,couvercle
+operculé|?:couvert,fermé
+opercules|Nom Verbe:branchies,ouïes
+opérer|Verbe:accomplir,réaliser,exécuter,terminer,effectuer,achever,procéder,charcuter,sectionner,découper,morceler,tronçonner,disséquer,manipuler,manier,manœuvrer,préparer,faire,agir,pratiquer
+opérette|Nom:opéra,oratorio,drame
+ophidien|Adjectif:couleuvre,reptile,coronelle,nasique,serpent
+ophioglosse|Nom:herbe sans couture,langue de serpent
+ophtalmique|Adjectif:oculaire
+ophtalmologiste|Nom:oculiste,ophtalmologue
+ophtalmologue|Nom:oculiste,ophtalmologiste
+opimes|Adjectif:butins,profits
+opinel|?:canif,couteau
+opiner|Verbe:accepter,admettre,permettre,agréer,consentir,acquiescer,accéder,souscrire,concéder,ratifier,adopter,opter,choisir,apprendre,entériner,élire
+opiniâtre|Adjectif Verbe:acharné,animé,coriace,obstiné,têtu,entêté,tenace,persévérant
+opiniâtrement|Adverbe:obstinément,résolument
+opiniâtrer|Verbe:obstiner,entêter
+opiniâtreté|Nom:constance,persévérance,résolution,assiduité,obstination,énergie,volonté,régularité,fidélité,permanence,stabilité,durabilité,fiabilité,entêtement,ténacité,détermination,acharnement,patience,persistance,insistance,fermeté,courage,dessein,hardiesse,décision,volition,intention,désir,souhait,exigence,caractère
+opinion|Nom:avis,avertissement,appréciation,impression,jugement,position,sentiment,croyance,foi,conviction,certitude,espérance,credo,crédulité,idée,concept,image,allégorie,projet,idéologie,effet,émotion,trouble,étonnement,saisissement,empreinte,marque,trace,influence,sensation,perception,pensée,vote,suffrage,voix,scrutin,élection,consultation,référendum,plébiscite
+opiomane|Adjectif Nom:toxicomane,drogué,intoxiqué,héroïnomane,morphinomane,cocaïnomane,éthéromane,alcoolique
+opium de laitue|?:lactucarium
+oponce|Nom:opuntia
+oppidum|Nom:citadelle,forteresse
+opportun|Adjectif:bienvenu,bien reçu,juste,favorable,propice,heureux,convenable,bon,avantageux,amical,indulgent,bienveillant,clément,bénéfique,indiqué,utile,expédient,providentiel,seyant,approprié,adapté,décent,idoine,pertinent,séant
+opportune|Adjectif:expédiente,commode
+opportunément|Adverbe:à propos,à pic
+opportunisme|Nom:attentisme,immobilisme,artifice,finasserie,expectative,attente
+opportuniste|Adjectif:attentiste,immobiliste,expectant,habile,malin
+opportunité|Nom:circonstance,cas,conditions,données,modalités,particularité,conjoncture,hasard,situation,moment,occasion,éventualité,occurrence,événement,possibilité,chance,aubaine,bonheur,à-propos,pertinence,esprit,adéquation,concordance,convenance
+opposable|Adjectif:inopposable
+opposant|Adjectif Nom Verbe:adversaire,antagoniste,rival,contradicteur,concurrent,challenger,contraire,ennemi,contestataire,frondeur,protestataire,interlocuteur,objecteur,rebelle,révolté,réfractaire
+opposante|Adjectif Nom:ennemie,adversaire,concurrente,rivale
+opposé|Adjectif Nom Verbe:adverse,antagonique,défavorable,hostile,antipode,inverse,antithèse,contraire,contraste,antithétique,antinomique,antonyme,contradictoire,contre-pied,contrepartie,dissemblable,différent,distinct,disparate,dissident,insoumis,scissionnaire,séparatiste,résistant,révolté,encontre,inamical,malveillant,menaçant,haineux,rancunier,incompatible,inconciliable,irréconciliable,brouillé,divisé,ennemi,opposite,tête-bêche,inversé
+opposé à|?:versus,a contrario,par opposition à
+opposer|Verbe:affronter,attaquer,braver,risquer,exposer,défier,combattre,empoigner,lutter,contrecarrer,contrarier,objecter,contester,rétorquer,répliquer,répondre,prétexter,alléguer,comparer,balancer,soutenir,prétendre,argumenter,arguer,concorder,assurer
+opposite|Adjectif Nom:opposé
+opposition|Nom:antagonisme,rivalité,concurrence,combat,antinomie,contradiction,contre-pied,antipathie,aversion,répulsion,dégoût,inimitié,froideur,haine,désaccord,conflit,lutte,dispute,discorde,guerre,contraste,antithèse,différence,disproportion,comparaison,contraire,disconvenance,discordance,disparité,divergence,incompatibilité,discussion,litige,chamaille,mésentente,démêlé,dissension,division,désordre,escarmouche
+oppressant|Adjectif Verbe:pesant,accablant,écrasant,épuisant,étouffant,suffocant,essoufflant,oppressif,dictatorial
+oppressante|Adjectif:oppressive,dictatoriale
+oppressé|Adjectif Verbe:gêné,dominé,étouffé
+oppresser|Verbe:étouffer,asphyxier,étrangler,garrotter,noyer,suffoquer,resserrer,essouffler,asservir,estomaquer,étonner,irriter,indigner
+oppresseur|Adjectif Nom:autoritaire,dominateur,despotique,tyran,pressureur,exploiteur,profiteur,saigneur,autocrate,despote,dictateur
+oppresseurs|Adjectif Nom:tyranneaux,autocrates,despotes,dictateurs,dominateurs
+oppressif|Adjectif:oppressant,dictatorial
+oppression|Nom:accablement,abattement,affliction,consternation,découragement,asphyxie,étouffement,étranglement,suffocation,destruction,asservissement,servitude,domination,sujétion,esclavage,contrainte,pressurage,exploitation,épuisement,écrasement,asthme
+oppressive|Adjectif:oppressante,dictatoriale
+opprimant|Adjectif:aliénant
+opprimé|Adjectif Nom Verbe:accablé,affligé,abattu,exploité,découragé
+opprimer|Verbe:asservir,assujettir,dominer,soumettre,subjuguer,enchaîner,tyranniser,dompter,conquérir,exploiter,contraindre,forcer,obliger,presser,imposer,astreindre,violenter,pressurer,épuiser,écraser,saigner
+opprobre|Nom:honte,déshonneur,flétrissure,ignominie,indignité,bassesse,abjection,dégradation,humiliation,affront,remords,repentir,regret
+optatif|Adjectif:désirant,souhaitable
+optative|Adjectif:désirante,souhaitable
+opter|Verbe:adopter,choisir,accepter,agréer,acquiescer,admettre,apprendre,opiner,entériner,élire
+opticien|Nom:lunetier
+opticienne|Nom:lunetière
+optimal|Adjectif:maximal,maximum,profond,idéal,parfait
+optimaux|Adjectif:idéaux,parfaits
+optimisation|Nom:amélioration,maximalisation,rationalisation,taylorisation,organisation,productivisme
+optimiser|Verbe:améliorer,maximaliser,perfectionner,réduire,tayloriser,rentabiliser,organiser
+optimisme|Nom:euphorie,gaieté,aise,béatitude,bonheur,détente,soulagement,oubli,joie,hédonisme,épicurisme,eudémonisme,insouciance,détachement
+optimiste|Adjectif Nom:hédoniste,épicurien,insouciant,heureux
+optimum|Adjectif Nom:maximum,summum
+option|Nom:choix,assortiment,alternative,possibilité,éventualité,préférence,faveur,favoritisme,prédilection,privilège,attirance,élection,partialité,acceptation,premium,prime
+optionnel|Adjectif:facultatif,éventuel
+optionnelle|Adjectif:facultative,éventuelle
+optionnellement|?:facultativement
+optique|Adjectif Nom:lunetterie,vue,perspective,aspect,ouverture,panorama,paysage,visuel,visible,graphique
+optométrie|Nom:amétropie,emmétropie
+opulence|Nom:abondance,profusion,richesse,foisonnement,pléthore,déluge,affluence,exubérance,surabondance,débordement,luxuriance,plénitude,épanouissement,fécondité,faconde,volubilité,exagération,prolixité,luxe,apparat,faste,magnificence,splendeur,somptuosité,éclat,fortune,ressources,moyens,prospérité,biens,excès
+opulent|Adjectif:luxueux,fastueux,magnifique,splendide,princier,royal,somptueux,éclatant,riche,abondant,confortable,plantureux,gras,dodu,obèse,luxurieux,fertile,copieux,aisé,prospère,nanti,fortuné,florissant,beau,majestueux,superbe
+opulente|Adjectif:luxueuse,fastueuse,magnifique,splendide,princière,royale,somptueuse,éclatante,riche,abondante,confortable
+opuntia|Nom:oponce
+opuscule|Nom:brochure,prospectus,tract,pamphlet,libelle,livret,bulletin,fascicule,cahier,livraison,livre,plaquette,publication,écrit,ouvrage,œuvre,imprimé,édition,volume,album
+or|Conjonction Nom:pépite,paillette,louis,pactole,trésor,magot,fortune,richesse,argent,ressources,abondance
+oracle|Nom:devin,prophète,augure,aruspice,mage,magicien,sibylle,sorcier,voyant,visionnaire,chiromancien,nécromancien,cartomancien,devineresse,magicienne,pythie,pythonisse,sorcière,voyante,chiromancienne,prophétie,divination,prévision,vaticination
+orage|Nom:bourrasque,grain,risée,rafale,tornade,tempête,trombe,tourbillon,cyclone,tourmente,typhon,intempérie,rigueur,ouragan,pluie,ondée,averse,giboulée,bruine,déluge,crachin,houle,tonnerre,foudre,éclair
+orageuse|Adjectif:houleuse,agitée,troublée,tumultueuse,violente
+orageusement|Adverbe:tumultueusement,en désordre,bruyamment
+orageux|Adjectif:houleux,tumultueux,agité,trouble,mouvementé,pluvieux,bruineux,humide
+oraison|Nom:allocution,discours,harangue,laïus,speech,adresse,briefing,éloge,louange,compliment,apologie,panégyrique,dithyrambe,glorification,encensement,approbation,félicitation,congratulations,applaudissement,flatterie,prière,Angélus,Orémus,Pater,Ave,secrète,péroraison,orémus,patenôtre,marmonnement,méditation,supplique,supplication,invocation,imploration,conjuration,adoration,requête,instance,demande
+oral|Adjectif Nom:buccal,verbal,oratoire,église,chapelle,sanctuaire,formel,parlé,vocal
+oralement|Adverbe:verbalement,vocalement
+oraliser|?:énoncer,réciter
+orange|Adjectif Nom Verbe:agrume,fruit,citron,pamplemousse,pomelo,bergamote,clémentine,mandarine,navel,maltaise
+orang-outan|Nom:gorille,singe,chimpanzé
+orant|Adjectif:agenouillé,priant
+orateur|Nom:communicant,conférencier,discoureur,bavard,verbeux,diseur,devin,harangueur,débatteur,rhéteur,intervenant,participant,tribun,speaker,prédicateur,déclamateur,parleur,phraseur,prêcheur,sermonneur,moralisateur,évangélisateur,conseilleur,apôtre,doctrinaire,missionnaire,prédicant,sermonnaire,rhétoricien,argumentateur,grondeur
+oratoire|Adjectif Nom:église,chapelle,sanctuaire,oral
+oratorio|Nom:opéra,opérette,drame
+oratrice|Nom:diseuse,devineresse,harangueuse,conférencière,prédicatrice,speakerine
+oraux|Adjectif Nom:buccaux,verbaux
+orbe|Adjectif:globe,boule,rond
+orbiculaire|Adjectif:circulaire,sphérique
+orbite|Nom Verbe:mouvance,dépendance,rond,cercle,ellipse,tour,rotation,giration,révolution,circonvolution,roulement,virevolte,pirouette,conversion,alternance,assolement,roulement
+orbiter|Verbe:graviter,tourner
+orchestrateur|Nom:compositeur,arrangeur,musicien,adaptateur
+orchestration|Nom:harmonisation,accompagnement,arrangement,instrumentation
+orchestratrice|?:adaptatrice,arrangeuse
+orchestre|Nom Verbe:clique,bande,sabot,fanfare,cuivres,harmonie,orphéon,trompes,ensemble,formation,groupe,trio,quatuor,quintette,sextuor,quartette
+orchestré|Verbe:instrumenté,harmonisé,arrangé
+orchestre folklorique|?:bagad,ensemble
+orchestrer|Verbe:harmoniser,concilier,accorder,arranger,allier,coordonner,instrumenter
+orchidée|Nom:orchis
+orchis|Nom:orchidée
+ordinaire|Adjectif Nom:banal,communal,commun,collectif,vulgaire,commune,collective,ville,courant,actuel,flot,vent,familier,intime,domestique,connu,habituel,coutumier,normal,quotidien,simple,amical,usuel,facile,aisé,général,constant,universel,global,unanime,total,vague,indécis,machinal,traditionnel,rituel,consacré,accoutumé,habituelle,coutumière
+ordinairement|Adverbe:banalement,communément,habituellement,couramment,généralement,facilement,aisément,fréquemment,régulièrement,souvent,usuellement,normalement,naturellement,classiquement,volontiers,bénévolement,gracieusement
+ordinaires|Adjectif Nom:généraux,habituels,communs,constants,courants,collectifs,universels,globaux,unanimes,totaux,vagues,indécis
+ordinal|Adjectif:numéral,numérique,cardinal
+ordinant|Nom:computer,calculateur,micro,ordinateur
+ordinateur|Nom:calculateur,machine,PC,calculatrice,micro-ordinateur,unité centrale,station,terminal,bécane,computer,tour,portable,ordinant,robot,androïde,gynoïde,marionnette,automate,jouet
+ordinogramme|?:organigramme
+ordo|Nom:directoire,bureau
+ordonnance|Nom Verbe:loi,législation,droit,code,justice,légalité,acte,arrêt,arrêté,édit,constitution,jurisprudence,charte,prescription,agencement,domestique,invalidation,péremption,nullité,règle,instruction,recommandation,précepte,sentence,jugement,verdict,décret,arbitrage,pensée,adage,aphorisme,maxime,serviteur,valet,laquais,chasseur,groom,statut,règlement,convention
+ordonnancement|Nom:hiérarchisation,structuration,ordre
+ordonnancer|Verbe:arranger
+ordonnant|Verbe:arrangeant,conciliant,contentant,blessant
+ordonnateur|Nom:aménageur,agenceur,architecte,constructeur,bâtisseur,créateur,ingénieur
+ordonné|Adjectif Verbe:aligné,rangé,arrangé,tracé,enfilé,énuméré,fourni,présenté,cohérent,homogène,adhérent,logique,rationnel,harmonieux,agréable,ajusté,accordé,beau,équilibré,eurythmique,mélodieux,musical,proportionné,symétrique,hiérarchique,échelonné,structuré,méthodique,systématique,organisé,cartésien,réfléchi,soigné,propre,avenant,net,élégant,coquet,consciencieux,minutieux
+ordonnée|Adjectif Nom Verbe:harmonieuse,agréable,ajustée,accordée,belle,équilibrée,eurythmique,mélodieuse,musicale,proportionnée,symétrique,rangée,alignée,classée,groupée,classifiée,casée,placée,triée,aménagée,arrangée,agencée,organisée
+ordonner|Verbe:adjurer,supplier,implorer,prier,conjurer,commander,aligner,ranger,arranger,tracer,enfiler,énumérer,fournir,présenter,contenter,apprêter,classer,assigner,attribuer,cataloguer,classifier,diviser,grouper,placer,répartir,répertorier,trier,enjoindre,imposer,exiger,prescrire,décréter,sommer,contraindre,obliger,mener,conduire,diriger,dominer,dicter
+ordre|Nom:alternance,tour,flux,rythme,succession,fréquence,cadence,période,variation,bascule,bulletin,billet,acte,certificat,reçu,récépissé,ticket,bordereau,communiqué,annonce,journal,revue,cote,classement,rangement,classification,arrangement,répartition,tri,triage,nomenclature,hiérarchisation,clergé,église,commande,achat,commandement,pouvoir,communauté,groupe
+ordre établi|?:establishment,système
+ordure|Nom:charogne,pourriture,saleté,crasse,salissure,encrassement,malpropreté,souillure,tache,impureté,détritus,déchet,résidu,rebut,débris,reste,immondice,excrément,excrétion,déjections,fèces,selle,grossièreté,vulgarité,trivialité,obscénité,grivoiserie,goujaterie,insolence,rusticité,insulte,injure,cochonnerie,déjection,fange,vidange,balayure,gadoue,poussière,cendre
+ordurier|Adjectif:abject,avili,bas,honteux,ignoble,ignominieux,infâme,sordide,sale,vil,graveleux,obscène,grivois,grossier,croustillant,cru,égrillard,gras,licencieux,lubrique,osé,scabreux,scatologique
+ordurière|Adjectif:graveleuse,obscène,grivoise,grossière,croustillante,crue,égrillarde,grasse,licencieuse,lubrique,osée,scabreuse,scatologique,injurieuse,abjecte
+oréade|Nom:nymphe,naïade,dryade,néréide,océanide,hyade,hamadryade,déesse,chrysalide
+orée|Nom:bord,bordure,côté,rebord,pourtour,banlieue,périphérie,contour,tour,liseré,limite,rive,côte,entrée,accès,vestibule,seuil,prologue,admission,arrivée,début,exorde,lisière,extrémité,frontière,liséré,bande
+oreille|Nom:esgourde,portugaise,ormeau,haliotide,myosotis,pavillon,villa,drapeau
+oreille de souris|?:myosotis,plante à petites fleurs
+oreiller|Nom:coussin,bourrelet,coussinet,polochon,pouf,traversin
+oreillons|Nom:parotidite
+orémus|?:oraison
+Orémus|?:oraison,prière,Angélus,Pater,Ave,secrète,péroraison,discours
+orfèvre|Nom Verbe:bijoutier,joaillier,horloger,bijoutière,joaillière,horlogère,ciseleur
+orfèvrerie|Nom:argenterie,vaisselle,bijouterie,joaillerie,horlogerie
+orfroi|Nom:broderie,damas,dentelle,feston,filet,guipure
+organe|Nom:instrument,appareil,outil,ustensile,accessoire,objet,partie,journal,porte-parole,représentant,truchement,voix,entremetteur,viscère,boyaux,tripes,entrailles,intestin,son,gorge,cri,chant,ton,parole
+organigramme|Nom:ordinogramme
+organique|Adjectif:corporel,physique,charnel,physiologique,matériel,sexuel,lésionnel,lésionnelle,végétatif,physionomie
+organiquement|Adverbe:physiquement,corporellement,matériellement
+organisant|Verbe:constituant,caractéristique,essentiel,fondamental,ingrédient,composant,formant,créant,instaurant,établissant,édifiant,construisant
+organisateur|Adjectif:animateur,âme,chef,responsable,entraîneur,moteur,présentateur,planificateur,programmateur,séquenceur,minuteur,promoteur,initiateur,investigateur,créateur,protagoniste
+organisation|Nom:concertation,entente,combinaison,coordination,planification,synchronisation,arrangement,discipline,art,règle,science,matière,instauration,constitution,établissement,fondation,ordre,classe,commandement,organisme,office,service,bureau,corps,administration,programmation,structuration,aménagement,élaboration,génération,genèse,disposition,structure,composition,agencement,construction,armature,contexture,forme,taylorisation
+organisé|Adjectif Verbe:dirigé,conduit,gouverné,administré,géré,régi,régenté,réglé,commandé,guidé,présidé,mené,dominé,acheminé,discipliné,obéissant,soumis,méthodique,systématique,logique,ordonné,cartésien,réfléchi,structuré,préparé,apprêté,accommodé,arrangé,dressé,disposé,prévu,échafaudé,combiné,concerté,ourdi,nourri,goupillé,vivant,vif,fort
+organisée|Adjectif Verbe:rangée,alignée,classée,ordonnée,groupée,classifiée,casée,placée,triée,aménagée,arrangée,agencée
+organiser|Verbe:constituer,former,créer,instaurer,établir,composer,faire,bâtir,édifier,construire,arranger,diriger,conduire,gouverner,administrer,gérer,régir,régenter,régler,commander,guider,présider,mener,dominer,acheminer,hiérarchiser,agencer,classer,distribuer,échelonner,étager,graduer,ordonner,structurer,subordonner,monter,élever,grimper,assembler,planifier
+organisme|Nom:institution,établissement,fondation,collège,école,faculté,société,organisation,office,service,bureau,corps,administration
+organsin|Nom:soie,grège,brocard,pékin,satin,taffetas
+orge|Nom:malt,céréale
+orgelet|Nom:compère-loriot,loriot,chalaze,chalazion,tumeur,tuméfaction,enflure,excroissance,tubérosité,ampoule,loupe,kyste,abcès,furoncle,fibrome,cancer
+orgie|Nom:bacchanale,débauche,ribote,bombance,bombe,fête,noce,ripaille,ribouldingue
+orgue|Nom:limonaire
+orgue de mer|?:tubipore
+orgueil|Nom:amour-propre,fierté,dignité,ambition,arrogance,insolence,mépris,dédain,morgue,suffisance,supériorité,autosatisfaction,contentement,vanité,triomphalisme,fatuité,infatuation,prétention,jactance,mégalomanie,folie des grandeurs,paranoïa,outrecuidance,audace,aplomb,présomption,impertinence,effronterie,superbe,gloriole,satisfaction,futilité
+orgueilleuse|Adjectif Nom:arrogante,fière,insolente,infatuée,hautaine,prétentieuse,présomptueuse,suffisante,prétendue,vaniteuse,hardie,audacieuse
+orgueilleusement|Adverbe:fièrement,présomptueusement,prétentieusement,vaniteusement,arrogamment
+orgueilleux|Adjectif Nom:altier,hautain,fier,dédaigneux,arrogant,insolent,méprisant,suffisant,important,rogue,superbe,bêcheur,distant,prétentieux,snob,vaniteux,fiérot,faraud,infatué,fat,impertinent,impoli,effronté,impudent,irrespectueux,désagréable,insultant,grossier,cynique,mégalomane,paranoïaque,outrecuidant,présomptueux,audacieux,affecté
+oriel|Nom:bay-window,bow-window,véranda,bungalow,galerie,varangue
+orient|Nom:est,levant,élevant,fermentant
+orientable|Adjectif:directionnel,directif,positionnable
+orientation|Nom:aiguillage,branchement,bifurcation,changement,finalité,but,dessein,destination,fin,intention,motivation,téléologie,tendance,direction,position,situation,exposition,emplacement,disposition,aplomb,équilibre,attitude,résolution
+orienter|Verbe:aiguiller,diriger,axer,gouverner,conduire,guider,braquer,viser,mener,emmener,piloter,promener,accompagner,reconduire,raccompagner
+orifice|Nom:ouverture,pore,trou,interstice,fissure
+oriflamme|Nom:banderole,calicot,bannière,couleurs,drapeau,enseigne,étendard,fanion,flamme,guidon,gonfanon,gonfalon
+origan|Nom:marjolaine,dictame
+originaire|Adjectif:autochtone,indigène,aborigène,naturel,initial,premier,débutant,liminaire,élémentaire,primitif,rudimentaire,primordial,issu,natif,issue,native,née,ouverture,sortie,porte,passage,débouché,exutoire,solution,échappatoire,expédient,aboutissement,résultat,conclusion,natal,inné,originel,originelle,initiale,primitive
+originairement|Adverbe:initialement,primitivement
+originaires|Adjectif:initiaux,premiers,débutants,élémentaires,primitifs,rudimentaires,primordiaux
+original|Adjectif:archétype,prototype,type,essence,modèle,principe,étalon,exemple,parangon,authentique,légal,vrai,fantaisiste,bohème,irrégulier,capricieux,amateur,dilettante,fantasque,lunatique,changeant,indécis,bizarre,inclassable,unique,inédit,nouveau,inimitable,achevé,impayable,incomparable,inégalable,parfait,reproduction,mannequin,spécimen,non-conformiste,indépendant,individualiste,contestataire
+originale|Adjectif Nom:nouvelle,information,événement,dépêche,écho,bruit,neuve,récente,inédite,moderne,particulière,singulière,distinctive,propre,remarquable,spécifique,personnelle,privée
+originalement|Adverbe:étrangement,singulièrement
+originalité|Nom:eccéité,propre,fantaisie,caprice,imagination,humour,initiative,esprit,innovation,nouveauté,création,invention,hardiesse,changement,non-conformisme,indépendance,personnalité,cachet,chic,particularisme,coutume,habitude,spécificité,particularité,pittoresque,typique,original,folklorique,caractère,style,coloris,singularité,bizarrerie,anomalie,étrangeté,excentricité,extravagance,exception,unicité,exemplarité
+originaux|Adjectif Nom:nouveaux,authentiques
+origine|Nom Verbe:commencement,début,naissance,préliminaire,source,racine,prélude,départ,primeur,envoi,avènement,introduction,entrée,étymologie,évolution,formation,généalogie,lignée,filiation,famille,extraction,ascendance,descendance,souche,race,pedigree,genèse,élaboration,œuvre,noyau,centre,cœur,groupe,provenance,fondement,cause,création,pépinière,école,principe
+originel|Adjectif:naissant,commençant,débutant,originaire,issu,initial,primitif,premier,liminaire,meilleur,principal,supérieur,aîné,ancêtre,pionnier,major,primaire,ancien,élémentaire,naïf,grossier,simple,viscéral,instinctif,inconscient,naturel,inné,splanchnique
+originelle|Adjectif:initiale,originaire,primitive,ancienne,première,primaire,élémentaire,naïve,grossière,simple
+originellement|Adverbe:initialement,au début,primitivement,premièrement,primo,anciennement
+origines|Nom Verbe:noyaux,centres,cœurs,groupes,prémices,genèses,commencements,débuts,avant-goûts,primeurs
+oripeau|Nom:accoutrement,affublement,déguisement,harnachement,attifement,défroque,nippe,fripe,guenille,ajustement,chiffon,haillon,serpillière,loque,charpie,chiffe,fagotage,harde,lambeau
+oripeaux|Nom:loques,haillons,guenilles,lambeaux
+orle|Nom:bordure,filet
+ormeau|Nom:haliotide,oreille,myosotis
+ornant|Verbe:enrichissant,fructueux,avantageux,lucratif,payant,productif,rémunérateur,rentable
+orné|Verbe:agrémenté,enjolivé,embelli,enrichi,rehaussé,relevé,paré,ajouré,aéré,percé,ouvert,constellé,brillant,étoilé,parsemé,semé,empanaché,décoré,enguirlandé,amélioré,fleuri,riant,séduisant,élégant,choisi,coloré,frais,vif,imagé,figuré,métaphorique,tatoué,marqué
+ornée|Verbe:illustrée,décorée,éclaircie,enrichie,distinguée
+ornemaniste|Adjectif:sculpteur,statuaire,modeleur,imagier
+ornement|Nom:affiquet,bijou,bibelot,parure,bagatelle,arabesque,dessin,broderie,volute,moresque,joyau,bordure,bord,garniture,cordon,haie,ligne,barrière,carnèle,bracelet,chaîne,jonc,gourmette,enjolivement,accessoire,fioriture,enjolivure,feston,frange,guirlande,passementerie,torsade,fleuron,assortiment,enroulement,enlacement,rinceau,décor,motif,raison
+ornemental|Adjectif:décoratif
+ornementation|Nom:décoration
+ornementaux|Adjectif:décoratifs
+ornementé|Verbe:meublé,garni,occupé,rempli,enrichi
+ornementer|Verbe:embellir,orner,enjoliver,agrémenter,arranger,enrichir,rehausser,parer,décorer,égayer,imager,broder,meubler,garnir,équiper
+ornements|Nom:bijoux,joyaux,parures
+orner|Verbe:agrémenter,enjoliver,embellir,enrichir,rehausser,relever,parer,ajourer,aérer,percer,ouvrir,émailler,décorer,arranger,ornementer,égayer,empanacher,enguirlander,ennoblir,anoblir,idéaliser,élever,grandir,garnir,emplir,illustrer,éclairer,expliquer,éclaircir,imager,broder,incruster,damasquiner,sertir,pigmenter,colorer,tacheter,fleurir,tatouer,marquer
+ornière|Nom Verbe:bourbier,marais,marécage,cloaque,fange,boue,fondrière,décharge,trou
+ornithose|Nom:psittacose
+oronge|Nom:amanite
+oronge blanche|?:coucoumelle,amanite ovoïde,grisette
+orpailleur|Nom:pailleteur
+orphelin|Adjectif Nom:pupille,abandonné,seul,solitaire,prunelle
+orphéon|Nom:chœur,chorale,ensemble,chorus,fanfare,clique,cuivres,harmonie,orchestre,trompes
+orpiment|Nom:orpin,sédum
+orpin|Nom:joubarbe,carline,artichaut,orpiment,sédum
+orque|Nom:épaulard,rorqual,baleine,balenoptère,squale,requin,marteau
+orseille|Nom:lécanore,rocelle
+orteil|Nom:pouce,doigt
+orthodontie|Nom:odontologie,stomatologie
+orthodoxe|Adjectif Nom:chrétien,baptisé,catholique,protestant,fidèle,ouaille,paroissien,conformiste,conservateur,traditionaliste,discipliné,traditionnel,classique,coutumier,habituel,usité,familier,courant,ordinaire,usuel,usé,traditionnelle,coutumière,habituelle,usitée,familière,courante,usuelle,usée
+orthodoxie|Nom:conformisme,conservatisme,traditionalisme,tradition
+orthogénie|Nom:contrôle,planning familial
+orthogonal|Adjectif:axial,central,perpendiculaire,vertical
+orthogonalement|Adverbe:perpendiculairement
+orthogonaux|Adjectif:perpendiculaires
+orthographier|Verbe:écrire,conjuguer
+orthopédiste|Nom:bandagiste
+orthophonie|Nom:logopédie,phoniatrie,rééducation
+orthopnée|?:dyspnée
+ortie blanche|?:lamier
+oryx|Nom:antilope,algazelle,bubale,cob,damalisque,gnou,impala,nilgaut,saïga,springbok
+os|Nom:hic,difficulté,ossements,carcasse,squelette,restes,ossature,charpente,canevas,trognon,résidu
+oscar|Nom:César,prix,récompense,médaille,décoration,diplôme,accessit,citation,mention,satisfecit,prime,pourboire,gratification,bénéfice
+oscillant|Adjectif Verbe:alternatif,périodique,successif,cadencé,sinusoïdal,ballant,pendant,chancelant,branlant,faible,hésitant,incertain,trébuchant,vacillant,confus,craintif,désorienté,douteux,embarrassé,empêché,flottant,fluctuant,indécis,irrésolu
+oscillateur|Adjectif Nom:alternateur
+oscillation|Nom:amplitude,portée,variation,période,écart,magnitude,bringuebalement,brimbalement,cahotement,cahot,fluctuation,flottement,balancement,variabilité,changement,mobilité,va-et-vient,mouvement,battement,ballant,roulis,tangage,ondulation,secouement,houle,trébuchement,vacillement,tremblement,frissonnement,tremblotement,frémissement,spasme,convulsion,frisson,tressaillement,trépidation,ébranlement,secousse
+osciller|Verbe:baller,balancer,boiter,claudiquer,clopiner,boitiller,bringuebaler,brimbaler,brinquebaler,agiter,cahoter,secouer,chanceler,tituber,vaciller,flageoler,branler,basculer,hésiter,délibérer,douter,tergiverser,flotter,barguigner,atermoyer,attendre,penduler,tanguer,rouler,remuer,trébucher,chavirer,buter,tomber,choir,varier,changer,moduler,différer,diversifier
+oscillographe|Nom:oscillomètre
+oscillomètre|Nom:oscillographe
+ose|Nom Verbe:glucide,hydrate,oside,monosaccharide
+osé|Adjectif Verbe:égrillard,coquin,fripon,gaillard,érotique,libertin,leste,grivois,éhonté,insolent,impudent,effronté,impudique,audacieux,hardi,cynique,graveleux,obscène,grossier,croustillant,cru,gras,licencieux,lubrique,ordurier,scabreux,scatologique,courageux,aventureux,intrépide,entreprenant,brave,résolu,décidé,déterminé,énergique,assuré,téméraire,imprudent,étourdi
+osée|Adjectif:graveleuse,obscène,grivoise,grossière,croustillante,crue,égrillarde,grasse,licencieuse,lubrique,ordurière,scabreuse,scatologique,hardie,audacieuse,courageuse,aventureuse,intrépide,entreprenante,brave,résolue,décidée,déterminée,énergique,assurée,téméraire
+oseille|Nom:monnaie,brique,pièce,devise
+oser|Verbe:braver,affronter,défier,provoquer,narguer,mépriser,offenser,violer,entreprendre,commencer,engager,entamer,déclencher,tenter,essayer,risquer
+oside|Nom:glucide,hydrate,ose
+osier|Nom:vannerie,rotin,paille,roseau,bambou,raphia
+osmonde|Nom:fougère aquatique
+osmose|Nom:influence,synergie,interpénétration
+osque|Adjectif Nom:italique,penché
+ossature|Nom:armature,charpente,squelette,carcasse,échafaudage,treillis,bâti,support,soutien,base,structure,architecture,nervure,assemblage,châssis,os,ossements,canevas
+ossement|?:relique,restes,cendres,trésor,fétiche,amulette,souvenir
+ossements|Nom:os,carcasse,squelette,restes,ossature,charpente,canevas
+osseux|Adjectif:décharné,maigre
+ossification|Nom:ostéogenèse,recalcification
+ossifier|Verbe:scléroser,figer,pétrifier
+ossu|Adjectif:membru
+ossuaire|Nom:charnier,cimetière,nécropole,columbarium,catacombes,crypte,hypogée,catacombe
+ostensible|Adjectif:ostentatoire,apparent,public,évident,visible,perceptible,percevable,appréciable,distinct,voyant,manifeste,sensible
+ostensiblement|Adverbe:visiblement,publiquement
+ostensoir|Nom:reliquaire,châsse,coffret
+ostentation|Nom:affectation,emploi,apparat,pompe,faste,étalage,éclat,cérémonial,solennité,luxe,cortège,fla-fla,façon,flafla,gloriole,morgue,infatuation,fatuité,dédain,arrogance,fierté,outrecuidance,présomption,importance,montre,parade,pose,attitude,place
+ostentatoire|Adjectif:fastueux,somptueux,luxueux,éclatant,beau,magnifique,riche,splendide,pompeux,ostensible,apparent,public,évident,visible
+ostéogenèse|Nom:ossification
+ostéopathe|Nom:chiropracteur,chiropraticien
+ostéosclérose|?:éburnation
+ostraciser|Verbe:excommunier,anathématiser,maudire,renvoyer,censurer,chasser,bannir,blâmer,exclure,rejeter,repousser
+ostracisme|Nom:boycott,quarantaine,exclusion,élimination,expulsion,renvoi,révocation,destitution,radiation,épuration,suppression,interdiction,excommunication,anathème,malédiction,censure,blâme,interdit,bannissement,exil,ban,relégation,expatriation,proscription,éloignement,séparation,isolement,rejet,éviction,condamnation,racisme,xénophobie,ségrégation,discrimination,apartheid
+ostréiculteur|Nom:amareyeur,aquaculteur,aquiculteur,conchyliculteur,mytiliculteur,pisciculteur,huîtrier
+ostréicultrice|Nom:huîtrière
+ostréiculture|Nom:aquaculture,aquiculture,conchyliculture,mytiliculture,pisciculture,alevinage,élevage,engraissement,nourrissage,apiculture,aviculture
+ostrogoth|Adjectif Nom:malappris,malotru,sauvage
+otage|Nom:garant,caution,répondant,prisonnier,captif,embastillé,arrêté,séquestré,détenu,interné,prévenu,bagnard,déporté
+otarie|Nom:loutre de mer,pinnipède,phoque,morse
+ôter|Verbe:arracher,déraciner,extraire,déplanter,déterrer,enlever,détacher,sortir,tirer,effacer,gommer,gratter,recouvrir,estomper,raturer,rayer,biffer,barrer,annuler,supprimer,radier,emparer,emporter,retirer,dégager,débarrasser,séparer,défaire,décoller,déclouer,laver,excepter,exclure,réserver,écarter,retrancher,oublier,négliger,épargner,plumer
+otique|Adjectif:auriculaire
+otocyon|Nom:chien oreillard
+oto-rhino-laryngologiste|Nom:laryngologue
+ottoman|Adjectif:gros-grain,turc
+ottomane|Adjectif Nom:sofa,canapé,divan,causeuse,banquette,méridienne
+ou|Conjonction:ou bien,sinon,soit,bien
+où|Pronom:dans,sur,dans lequel,pendant lequel
+ouaille|Nom:brebis,agnelle,vacive,chrétien,baptisé,catholique,orthodoxe,protestant,fidèle,paroissien,sûr,assidu,constant,sincère,dévoué,loyal,adepte,croyant,partisan,pratiquant
+ouaouaron|Nom:grenouille mugissante,grenouille-taureau
+ouate|Nom Verbe:bourre,étoupe
+ouaté|Adjectif Verbe:brumeux,nébuleux,couvert,humide,feutré,silencieux,amorti,étouffé,discret
+ouatée|Adjectif Verbe:brumeuse,nébuleuse,couverte,humide
+ouater|Verbe:feutrer,garnir,rembourrer,molletonner
+ou bien|?:ou,sinon,soit
+oubli|Nom:absence,carence,défaut,manque,disparition,éloignement,séparation,étourderie,distraction,inattention,amnésie,agnosie,aphasie,apraxie,euphorie,gaieté,aise,béatitude,bonheur,détente,soulagement,optimisme,joie,ingratitude,méconnaissance,omission,lacune,trou,inadvertance,négligence,amnistie,pardon
+oubliable|Adjectif:effaçable,pardonnable,prescriptible
+oublie|Nom:hostie,patène,eucharistie,plaisir
+oublié|Verbe:inécouté,omis,négligé
+oublier|Verbe:excepter,exclure,réserver,écarter,ôter,retrancher,enlever,négliger,épargner,méconnaître,ignorer,sous-estimer,mésestimer,méjuger,manquer,omettre,délaisser,dédaigner,mépriser,taire,effacer,désapprendre,éponger,amnistier,pardonner,scotomiser,forclore
+oubliette|Nom:cachot
+oublieuse|Adjectif Nom:insoucieuse,insouciante,indifférente,imprévoyante,négligente,indolente,frivole,étourdie,légère,fataliste,ingrate,égoïste
+oublieux|Adjectif Nom:amnésique,agnosique,aphasique,apraxique,ingrat,laid,stérile,insouciant,insoucieux,indifférent,imprévoyant,négligent,indolent,frivole,étourdi,léger,fataliste,désordonné,paresseux,égoïste
+ouche|Nom:verger,jardin,plantation
+ouest|Adjectif Nom:couchant,occident,ponant
+oui|Adverbe Nom:amen,soit,paradoxe,O.K.,bien,parfaitement,convenablement,correctement,propriété,avoir,capital,richesse,fortune,patrimoine,possessions,assurément,certainement,entendu,positif,affirmatif
+ouï|Verbe:entendu,capable,compris
+ouï-dire|Nom:bruit,on-dit,rumeur
+ouïe|Interjection Nom Verbe:esse,cheville,audition,perception
+ouïes|Nom Verbe:branchies,opercules
+ouille|Interjection Verbe:aïe
+ouïr|Verbe:écouter,entendre,percevoir,ausculter,comprendre
+ouistiti|Nom:sagouin
+oukase|Nom:diktat,ordre,édit
+ouragan|Nom:cyclone,tempête,orage,tourmente,bourrasque,tornade,tourbillon,typhon,houle,trombe,grain
+ouralien|Adjectif:touranien
+ouralienne|Adjectif:touranienne
+ourdi|Verbe:préparé,apprêté,accommodé,arrangé,dressé,organisé,disposé,prévu,échafaudé,combiné,concerté,nourri,goupillé
+ourdir|Verbe:combiner,arranger,accorder,disposer,associer,composer,assembler,allier,assortir,marier,agencer,calculer,tramer,comploter,conspirer,projeter,intriguer,manigancer,fricoter,tisser,préparer,apprêter,accommoder,dresser,organiser,prévoir,échafauder,concerter,nourrir,goupiller
+ourdissage|Nom:tissage,tressage,tramage,nattage
+ourlé|Adjectif Verbe:arachnéen,fin,dentelé,transparent,aérien,vaporeux
+ourler|Verbe:coudre,bâtir,faufiler,monter,raccommoder,rapiécer,ravauder,repriser,surfiler,surjeter,créneler,denteler,découper,border,entourer,franger
+ourlet|Nom:bordure,rebord,repli,pli
+ours|Nom:ursidé,ourson,misanthrope,plantigrade,méliphage|Nom:hyperonyme,grizzli,ours polaire,ours blanc,ours brun,ours à lunette,ours noir|Nom:jouet,ours en peluche,nounours,peluche,toutou
+oust|Interjection:dehors
+out|Adverbe:dépassé,hors circuit
+outarde|Nom:bécasse,barge,courlis,échassier,huîtrier
+outil|Nom:accessoire,instrument,complément,ustensile,objet,praticable,engin,machine,appareil,arme,organe,dispositif,moteur,locomotive
+outillage|Nom:attirail,harnachement,équipement,assortiment,appareil,bagage,matériel,concret,physique,palpable,tangible,matériau,mobilier,machine,matos,appareillage,instruments
+outiller|Verbe:industrialiser,mécaniser,développer,équiper,pourvoir,munir,fournir
+outilleur|Nom:ajusteur,aléseur,monteur
+outlaw|Nom:hors-la-loi,desperado,bandit
+outplacement|?:replacement
+output|Nom:produit
+outrage|Nom Verbe:affront,humiliation,vexation,camouflet,avanie,raillerie,offense,indignité,soufflet,gifle,attentat,attaque,agression,crime,viol,sacrilège,explosion,injure,insulte,invective,impolitesse,insolence,sarcasme,vilenie,infamie,jurement,serment,blasphème,imprécation,juron,profanation,irrespect,irrévérence,impiété,violation,infraction,désobéissance,atteinte,dérogation,manquement
+outragé|Adjectif:bafoué,ridiculisé,trompé,berné,humilié,raillé,persiflé,vilipendé,moqué
+outrageant|Adjectif Verbe:attentatoire,préjudiciable,insultant,injurieux,outrageux
+outrager|Verbe:bafouer,ridiculiser,tromper,berner,humilier,railler,persifler,vilipender,moquer,engueuler,insulter,invectiver,agonir,offenser,salir,maudire,injurier,blesser,violer,profaner,souiller,dégrader,polluer,désobéir
+outrageuse|Adjectif:injurieuse,offensante,insultante,blessante
+outrageusement|Adverbe:excessivement,trop,démesurément,exagérément,surabondamment,injurieusement,effrontément,injustement,méchamment,violemment
+outrageux|Adjectif:injurieux,insultant,outrageant,offensant,blessant
+outrance|Nom:excès,excédent,comble,surplus,profusion,surabondance,pléthore,démesure,exagération,prodigalité,satiété,luxe,abus
+outrancier|Adjectif:exagérateur,excessif,exagéré,outré,abusif,déréglé,exorbitant,démesuré,surabondant,extrême,monstrueux,fou,effroyable,insupportable,incontinent,aussitôt,hier,voyant,criard,éclatant,indiscret,provocateur
+outrancière|Adjectif:exagératrice,excessive,exagérée,outrée,abusive,déréglée,exorbitante,démesurée,surabondante,extrême,monstrueuse,folle,effroyable,insupportable
+outre|Adverbe Nom Preposition Verbe:baudruche,ballon,boyau,pellicule,indépendamment,individuellement
+outré|Adjectif:abusif,exagéré,excessif,démesuré,exorbitant,immodéré,extrême,injuste,inique,contraint,forcé,affecté,embarrassé,artificiel,faux,factice,effréné,déchaîné,illimité,passionné,débridé,outrancier,déréglé,surabondant,monstrueux,fou,effroyable,insupportable,obligé,ouvert,abusé,incontinent,aussitôt,indigné,révolté,scandalisé,suffoqué
+outrecuidance|Nom:effronterie,culot,toupet,hardiesse,audace,impudence,impertinence,sans-gêne,gloriole,morgue,ostentation,infatuation,fatuité,dédain,arrogance,fierté,présomption,importance,aplomb,orgueil
+outrecuidant|Adjectif Verbe:présomptueux,orgueilleux,audacieux,fat,suffisant,arrogant,prétentieux,vaniteux,fier,pédant,satisfait
+outrée|Adjectif:excessive,exagérée,outrancière,abusive,déréglée,exorbitante,démesurée,surabondante,extrême,monstrueuse,folle,effroyable,insupportable
+outrepasser|Verbe:empiéter,chevaucher,enjamber,usurper,franchir,traverser,sauter,passer,escalader,parcourir,dépasser,abuser,excéder,déborder,transcender,transposer
+outrer|Verbe:exagérer,ajouter,broder,amplifier,forcer,grossir,bluffer,pousser,surestimer,enfler,abuser,surcharger,caricaturer
+outre-tombe|?:posthume
+outsider|Nom:challenger,adversaire,concurrent,postulant,impétrant,candidat,aspirant,quémandeur,prétendant
+ouvert|Adjectif Nom Verbe:accueillant,affable,amène,aimable,accort,avenant,abordable,hospitalier,gracieux,ajouré,aéré,percé,orné,béant,grand,large,bienveillant,amical,brave,bon,débonnaire,compréhensif,favorable,gentil,indulgent,prévenant,communicatif,expansif,confiant,causant,exubérant,liant,disjoint,différent,distinct,dispos,agile,alerte,allègre,découplé
+ouverte|Adjectif Verbe:bée,béante,expansive,exubérante,démonstrative,communicative,confiante,franche,débordante,droite,loyale,directe,sincère,honnête,cordiale,spontanée,carrée,précise,nette,claire,déclarée,hospitalière,accueillante,affable,aimable,amène,avenante,charitable,empressée,généreuse,sympathique,poreuse,perméable,spongieuse,fissurée,publique,manifeste,évidente,banale,commune
+ouvertement|Adverbe:franchement,directement,brutalement,simplement,clairement,nettement,évidemment,carrément,résolument,hardiment,vraiment,certainement,hautement,indiscrètement,visiblement,publiquement,manifestement
+ouverture|Nom:ajour,jour,aération,aperture,baie,anse,fruit,bâillement,échancrure,béance,bonde,bouchon,tampon,bondon,trou,commissure,fente,jonction,joint,pli,repli,créneau,embrasure,mâchicoulis,meurtrière,parapet,déverrouillage,écaillage,entrebâillement,entrouverture,évasement,agrandissement,élargissement,fenêtre,croisée,lucarne,vasistas,tabatière,lunette,soupirail
+ouvertures|Nom:créneaux,embrasures,mâchicoulis,meurtrières,parapets
+ouvrable|Adjectif:travaillé
+ouvrage|Nom Verbe:création,univers,livre,écrit,œuvre,brochure,fascicule,imprimé,livret,opuscule,plaquette,publication,édition,volume,album,travail,entreprise,tableau,sculpture,composition,production,produit,résultat,marchandise,fabrication,apparition,proclamation,avis,annonce,lancement,sortie,reproduction
+ouvragé|Adjectif:travaillé,ciselé,fouillé,ouvré,manufacturé
+ouvrager|Verbe:travailler,ciseler,façonner,fouiller
+ouvrages|Nom Verbe:travaux,labeurs,tâches,besognes,œuvres,actions,corvées,études,exercices,pratiques,opérations
+ouvrant|Adjectif Nom Verbe:battant
+ouvre|Verbe:force,vigueur,contrainte,oblige,abuse
+ouvré|Adjectif Verbe:manufacturé,ouvragé
+ouvre-bouteille|Nom:décapsuleur,tire-bouchon
+ouvreur|Nom:placier
+ouvreuse|Nom:placière
+ouvrier|Adjectif Nom:artisan,artiste,compagnon,façonnier,manœuvre,agissements,manie,intrigue,machination,manouvrier,travailleur,salarié,prolétaire,prolétarien,employé,journalier,tâcheron,laborieux,consciencieux,appliqué,studieux,actif,producteur
+ouvrière|Adjectif Nom:travailleuse,salariée,manœuvre
+ouvriers|Adjectif Nom:prolétariat,salariés
+ouvrir|Verbe:ajourer,aérer,percer,orner,crocheter,forcer,écarquiller,écarter,entrebâiller,entrouvrir,épanouir,éclore,élargir,obliger,abuser,fracturer,casser,rompre,violer,frayer,tracer,inaugurer,baptiser,consacrer,étrenner,dédicacer,inciser,couper,entailler,débrider,scarifier,défaire,déboucher,déboutonner,décacheter,déclouer,découvrir,desserrer,tirer,dégager
+ouvroir|Nom:atelier,manufacture,chantier,boutique,hangar,laboratoire
+ouzo|Nom:anisette,anis,pastis
+ovaire|Nom:gonade,glande,testicule
+ovale|Adjectif Nom Verbe:ellipse,raccourci,elliptique,ovoïde,ovoïdal,ové
+ovales|Adjectif Nom Verbe:ovoïdaux,elliptiques
+ovation|Nom:acclamation,applaudissement,bravo,transport,délire,hourra,vivat,ban
+ovationner|Verbe:acclamer,applaudir,glorifier,crier
+ové|?:ovoïde,ovale,ellipse
+overdrive|?:surmultiplication
+ovibos|Nom:bœuf musqué
+ovidé|?:ovin
+ovin|Adjectif Nom:ovidé
+ovocyte|Nom:œuf,ovule,oosphère,germe,lente
+ovogenèse|Nom:gamétogenèse,spermatogenèse
+ovoïdal|Adjectif:elliptique,ovale
+ovoïdaux|Adjectif:elliptiques,ovales
+ovoïde|Adjectif:elliptique,ovale,ové,ellipse
+ovulation|Nom:ponte,génération
+ovule|Nom Verbe:œuf,ovocyte,oosphère,germe,lente,oocyte,gamète,embryon,pilule,dragée,granulé,gélule,cachet,comprimé
+oxalide|Nom:alléluia,oxalis
+oxydant|Adjectif Nom Verbe:rouillant,rongeant
+oxydation|Nom:anodisation,galvanisation,nickelage,carburation,cémentation,combustion,ignition,feu,calcination,inflammation,incendie,incinération,chauffage,déflagration,patine,dépôt,couche,concrétion
+oxydé|Verbe:rubigineux,rouillé
+oxyder|Verbe:anodiser,galvaniser,nickeler,rouiller,brûler,ronger,détruire
+oxygène|Nom Verbe:air,grand air,aère
+oxygéné|Adjectif Verbe:platiné,blond,blondi,doré
+oxygéner|Verbe:aérer,décolorer
+oyat|Nom:élyme des sables

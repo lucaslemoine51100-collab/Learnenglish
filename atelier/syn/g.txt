@@ -1,0 +1,1345 @@
+gabardine|Nom:imperméable,pèlerine,étanche,hydrofuge,impénétrable,inaccessible,insensible,ciré,caoutchouc,trench-coat,manteau,pelisse,mantelet,cape,caban,pardessus,plaid
+gabardines|Nom:manteaux,pèlerines,pelisses,mantelets,capes,cabans,pardessus,plaids,imperméables
+gabare|Nom:gabarre,seine
+gabarit|Nom:modèle,type,tonnage,dimension,volume,forme,stature,taille,allure,grandeur,hauteur
+gabarre|Nom:gabare,seine
+gabegie|Nom:dilapidation,gaspillage
+gabelle|Nom:impôt,taxe,charge,tribut,imposition,contribution,fisc,octroi,dîme,prestation,cens,taille,redevance
+gabelou|Nom:péager,douanier
+gabier|Nom:matelot
+gâchage|Nom:bâclage,sabotage,délayage,gaspillage,dégradation
+gâche|Nom Verbe:pêne,ardillon,verrou,cheville
+gâché|Verbe:bousillé,bâclé,abîmé,amoché,détérioré,fichu,châle,perdu,condamné,troublé,brouillé,sali,corrompu
+gâcher|Verbe:bâcler,saboter,expédier,liquider,bousiller,abîmer,amocher,détériorer,cochonner,gaspiller,gâter,perdre,galvauder,rater,barbouiller,prodiguer,dépenser,dissiper,dilapider,dévorer,engloutir,pétrir,malaxer,brasser,fraiser,presser,remuer,écraser,broyer,manier,façonner,palper,dégrader,endommager,détraquer,altérer,troubler,brouiller,salir,corrompre
+gâchette|Nom:détente,relâchement,repos,expansion,distraction
+gâcheur|Adjectif Nom:saboteur,plâtrier
+gâcheuse|Adjectif Nom:casseuse,destructrice,ravageuse,saboteuse
+gâchis|Nom:pagaille,désordre,grabuge,dispute,querelle,bataille,bagarre,bruit
+gade|Nom:morue,cabillaud,merluche
+gadget|Nom:babiole,jouet,amusette,broutille,frivolité,futilité,vétille,affiquet,bagatelle,bibelot,breloque,fanfreluche,brimborion,figurine,statuette,saxe,biscuit,chinoiserie,colifichet,fantaisie,bricole,hochet
+gadin|Nom:bûche,chute,gamelle
+gadoue|Nom:boue,fange,bourbe,vase,limon,dépôt,tourbe,sédiment,bouillasse,ordure,détritus,immondice,excrément,déjection,vidange,débris,déchet,balayure,rebut
+gaélique|?:erse,boucle,oghamique,irlandais
+gaffe|Nom Verbe:balourdise,sottise,stupidité,bêtise,gaucherie,maladresse,bévue,ânerie,niaiserie,imbécillité,idiotie,inanité,absurdité,ineptie,bourde,erreur,étourderie,méprise,impair,faute,boulette,inadvertance,distraction,égarement,fourvoiement,errements,fausseté,lapsus,illusion,coquille,perche,trompe,gaule,croc,bâton,rame,tuteur,juche
+gaffer|Verbe:tromper
+gaffeur|Adjectif Nom:grossier,balourd,gauche,lent,maladroit
+gag|Nom:blague,invention
+gage|Nom Verbe:caution,garantie,palladium,dépôt,aval,couverture,hypothèque,arrhes,nantissement,antichrèse,warrant,sauvegarde,preuve,témoignage,démonstration,argument,confirmation,conviction,attestation,signe,motif,critère,indice,punition,châtiment,peine,condamnation,pénitence,sanction,correction,damnation,répression,calamité,fléau,vengeance
+gager|Verbe:parier,hypothéquer,engager,escompter,miser,risquer,jouer,ponter,warranter
+gages|Nom Verbe:salaire,rémunération,appointements,paie,honoraires,émoluments,indemnité,solde,traitement,rétribution
+gageure|Nom:pari,défi,enjeu,mise,risque
+gagnable|Adjectif:encaissable,prenable,résistible,répressible
+gagnage|Nom:pâturage
+gagnant|Adjectif Nom Verbe:champion,vainqueur,leader,virtuose,lauréat,encaissant,acquérant,vainquant,arrivant,triomphant,victorieux,radieux,assuré,content,heureux,jubilant,triomphateur,dominateur
+gagnante|Adjectif Nom:lauréate,vainqueur,première,triomphatrice,championne,victorieuse
+gagne|Verbe:triomphe,succès,apothéose,jubile
+gagné|Verbe:encaissé,reçu,empoché,ramassé,acquis,conquis,raflé,recueilli,arrivé
+gagne-pain|Nom:job,emploi
+gagner|Verbe:amadouer,domestiquer,flatter,cajoler,enjôler,dresser,persuader,adoucir,caresser,brouter,pacager,manger,tondre,encaisser,acquérir,vaincre,arriver,mériter,valoir,encourir,rafler,accaparer,emporter,acheter,monopoliser,truster,prendre,enlever,récolter,moissonner,rejoindre,rattraper,atteindre,regagner,rallier,retrouver,joindre,remporter,conquérir,obtenir
+gagneur|Adjectif Nom:battant,vantail,marteau,fonceur,courageux
+gagneuse|Adjectif Nom:battante,fonceuse
+gai|Interjection Adjectif:allègre,badin,espiègle,léger,mutin,enjoué,folâtre,divertissant,aimable,détaché,content,satisfait,heureux,ravi,enchanté,radieux,réjoui,comblé,aise,joyeux,rassasié,épanoui,folichon,drôle,réjouissant,rieur,rayonnant,jovial,riant,guilleret,gondolant,cocasse,comique,amusant,plaisant,facétieux,ondulant,travaillant,jouant,fringant
+gaie|Adjectif:guillerette,folâtre,fringante,joyeuse
+gaiement|Adverbe:agréablement,plaisamment,facilement,aimablement,gentiment,allègrement,joyeusement,jovialement,facétieusement,gaîment
+gaieté|Nom:alacrité,allégresse,euphorie,aise,béatitude,bonheur,détente,soulagement,optimisme,oubli,joie,exultation,emballement,jubilation,débordement,éclatement,transports,contentement,liesse,enjouement,entrain,hilarité,jovialité,amusement,plaisanterie,goguette,ironie,persiflage,moquerie,raillerie,humour,sarcasme,dérision,juvénilité,allant,ardeur,vivacité,jeunesse
+gaillard|Adjectif:bougre,drôle,luron,individu,oiseau,quidam,égrillard,coquin,fripon,érotique,libertin,osé,leste,grivois,fringant,alerte,agile,ardent,animé,déluré,dispos,fougueux,frétillant,ingambe,pimpant,primesautier,allègre,vigoureux,vif,valide,vert,guilleret,costaud,lascar,compère,drille,dunette,roof,vibord,léger
+gaillarde|Adjectif Nom:bougresse,drôle,luronne
+gaillardement|Adverbe:allègrement,joyeusement,gauloisement,lestement
+gaillardise|Nom:gauloiserie,grivoiserie,plaisanterie,gaudriole,rigolade
+gaillet|Nom:croisette,gratteron,grateron
+gaîment|Adverbe:gaiement
+gain|Nom:acquis,prise,domination,assujettissement,soumission,capture,séduction,acheté,avantage,privilège,prérogative,supériorité,atout,chance,intérêt,bénéfice,profit,rétribution,boni,revenu,rapport,excédent,faveur,grâce,bienfait,récompense,budget,balance,compte,comptabilité,crédit,dépense,recette,moyens,plan,prévision,rentrée,salaire,butin,proie
+gaine|Nom Verbe:corset,ceinture,bandage,enveloppe,contenant,étui,fourreau,écrin,emballage,housse,cosse,gousse,bogue,écaille,carapace,gangue,guêpière
+gainer|Verbe:guiper,envelopper
+gainier|Nom:arbre de Judée
+gala|Nom Verbe:festival,festivité,fête,solennité,réjouissances,cérémonie,vacance,congé,commémoration,jubilé,anniversaire,kermesse,festin,foire,réception
+galactique|Adjectif:macrocosmique,universel
+galactogène|Adjectif:lactogène
+galactomètre|Nom:lactomètre,pèse-lait
+galactosidase|Nom:lactase
+galamment|Adverbe:aimablement,courtoisement,élégamment
+galant|Adjectif Nom Verbe:amant,amoureux,soupirant,sigisbée,ami,compagnon,copain,chéri,régulier,tourtereau,passionné,entiché,épris,tendre,affectueux,bien-aimé,courtois,poli,affable,civil,gracieux,aimable,accort,attentionné,serviable,empressé,entreprenant,généreux,probe,cavalier,séducteur,godelureau,blanc-bec,freluquet,gandin,amène,avenant,charmant,gentil,élégant
+galante|Adjectif Nom:serviable,empressée,entreprenante,généreuse,probe,gracieuse,accorte,affable,amène,avenante,civile,charmante,courtoise,gentille,polie,élégante,mignonne
+galanterie|Nom:coquetterie,afféterie,minauderie,charme,séduction,courtoisie,compliment,polissonnerie,espièglerie,puérilité,bouffonnerie,badinage,libertinage,gauloiserie,paillardise
+galantine|Nom:ballottine,rôti
+galants|Adjectif Nom:godelureaux,freluquets,gandins,séducteurs
+galapiat|Nom:galopin,garnement,polisson,chenapan,drôle,gamin,vaurien,voyou
+galaxie|Nom:voie lactée,nébuleuse,nuageuse,brumeuse,vaporeuse,obscure,confuse,fumeuse,trouble,inintelligible
+Galaxie|?:univers,Monde,Cosmos,Terre,nature,tout,macrocosme,création,ciel,espace
+galbe|Nom Verbe:contour,courbure,courbe,profil,côté,silhouette,visage,coupe,représentation,section,allure,aspect,forme,ligne,port,tracé
+galbé|Adjectif Verbe:courbe,renflé
+galber|Verbe:arrondir,courber,renfler
+gale|Nom:acare,acarien,acarus,aoûtat,arachnide,sarcopte,tique,dermatose
+galéasse|Nom:mahonne
+galéjade|Nom:fanfaronnade,forfanterie,hâblerie,rodomontade,exagération,jactance,vantardise,défi,facétie,astuce,bouffe,bouffonnerie,niche,farce,plaisanterie
+galère|Nom Verbe:bagne,pénitencier,travaux forcés,chiourme,birème,galion,galiote,réale,trière,trirème
+galérer|?:trimer
+galerie|Nom:corridor,couloir,passage,coulisse,goulet,gorge,détroit,exposition,étalage,exhibition,salon,vernissage,rétrospective,musée,pinacothèque,collection,porte-bagages,filet,portique,porche,arcade,péristyle,pœcile,portail,porte,rue,ruelle,voie,artère,allée,avenue
+galérien|Nom:bagnard,détenu,forçat,relégué,transporté
+galet|Nom:chopper,moto,caillou,pavé,carrelé,empierré,revêtu,pierre,carreau,dalle,roulette,fraise
+galetas|Nom Verbe:bouge,taudis,réduit,bauge,mansarde,soupente,grenier,grange,fenil,pailler,silo,magasin,comble,combles,masure,turne,cambuse
+galette|Nom Verbe:biscuit,céramique,fouace,miche,gâteau,pâtisserie,bavaroise,brioche,croissant,chou,feuilleté,meringue,madeleine,tarte,gaufre,plaisir,savarin
+galettes|Nom Verbe:gâteaux,pâtisseries,tartes
+galeuse|Adjectif Nom:lépreuse,scrofuleuse,pesteuse,pestiférée,réprouvée,rejetée
+galeux|Adjectif Nom:lépreux,scrofuleux,réprouvé,maudit,interdit,rejeté,damné,déchu,repoussé,scabieux
+galimafrée|Nom:ragougnasse,rata
+galimatias|Nom:amphigouri,charabia,baragouin,langage,jargon,pathos,cacographie,pataquès,embrouillamini,confusion,cuir
+galion|Nom:galère,birème,galiote,réale,trière,trirème
+galiote|Nom:galère,birème,galion,réale,trière,trirème
+galipette|Nom:culbute,cabriole,roulade,dégringolade,chute,faillite,ruine,entrechat,pirouette,bond,gambade,acrobatie,saut,roulé-boulé,chant
+galipot|Nom:arcanson,brai,colophane,enduit,apprêt,couche,crépi,dépôt,gunite,incrustation,mastic,peinture,protection,revêtement,vernis,poix,calfat,goudron,colle
+gallérie|Nom:fausse teigne des ruches
+gallicisme|Nom:idiotisme,locution
+gallinacé|Adjectif Nom:coq,poule,perdrix,pintade,faisan
+gallois|Adjectif Nom:cymrique,kymrique
+gallup|Nom:enquête,forage,recherche,sondage
+galoche|Nom Verbe:sabot,brodequin,socque
+galon|Nom:passement,grade,ruban,chevron,bande,faveur,bride,signet,ganse,tirant,soutache
+galonner|Verbe:soutacher
+galop|Nom:allure,canter,galopade,train,course
+galopade|Nom:galop,allure,canter,train,course
+galopant|Adjectif Verbe:cavalant,courant
+galoper|Verbe:courir,trotter,filer,bondir,décamper,détaler,poursuivre,pourchasser,cavaler,pédaler,rouler,foncer
+galopin|Nom:chenapan,vaurien,garnement,sacripant,gredin,canaille,crapule,coquin,bandit,galapiat,polisson,drôle,gamin,voyou
+galoubet|Nom:flageolet,fifre,flûtiau
+galure|Nom:chapeau,coiffure,melon,feutre,canotier,panama,coiffe,couvre-chef,galurin
+galurin|Nom:bitos,chapeau,coiffure,galure,melon,feutre,canotier,panama,coiffe
+galvanisation|Nom:anodisation,oxydation,nickelage,carburation,cémentation,électrolyse,métallisation,zingage
+galvaniser|Verbe:anodiser,oxyder,nickeler,électriser,enflammer,enthousiasmer,passionner,exciter,électrolyser,encourager,inciter,pousser,approuver,applaudir,soutenir,exhorter,engager,stimuler,aiguillonner,embraser,exalter,ravir,enivrer,enfiévrer,transporter,métalliser,étamer,zinguer
+galvanomètre|Nom:ampèremètre
+galvanoplastie|Nom:galvanotypie
+galvanotypie|Nom:galvanoplastie
+galvaudage|Nom:gaspillage,dépense,dilapidation,dissipation,déprédation,perte,prodigalité
+galvauder|Verbe:gâcher,gaspiller,gâter,perdre,bâcler,rater,saboter,barbouiller,abîmer,vulgariser,dégrader,déprécier,avilir
+galvaudeuse|Nom:vagabonde,clocharde
+galvaudeux|Nom:vagabond
+gamba|?:crevette,scampi
+gambade|Nom Verbe:entrechat,cabriole,pirouette,galipette,bond,culbute,roulade
+gambader|Verbe:batifoler,folâtrer,lutiner,marivauder,papillonner,ébattre,amuser,sauter,sautiller,danser,trémousser
+gambas|Nom:crevettes,scampi,langoustine,homard de Norvège,bouquets,langoustines
+gamberge|Verbe:raisonnement,réflexion,médite,réfléchit,combine,manigance,mijote,prépare
+gamberger|Verbe:réfléchir,combiner,manigancer,mijoter,préparer,goupiller
+gambette|Nom:guibolle,jambe,quille,jambette
+gambiller|Verbe:gigoter,trémousser
+gambit|Nom:sacrifice
+gamelle|Nom:gadin,bûche,chute,écuelle
+gamète|Nom:germe,grain,graine,semence,embryon,spore,kyste,ovule,oocyte
+gamétogenèse|Nom:ovogenèse,spermatogenèse
+gamin|Adjectif Nom:enfant,petit,bambin,rejeton,descendant,poupon,chérubin,ange,nourrisson,bébé,adolescent,enfantin,espiègle,immature,impubère,infantile,léger,mutin,puéril,simple,galopin,chenapan,drôle,galapiat,garnement,vaurien,polisson,voyou,gavroche,gosse,titi,poulbot,fille de joie,gone,mouflet,mioche,moujingue
+gamine|Adjectif Nom Verbe:mouflette,mioche
+gaminerie|Nom:enfantillage
+gamins|Adjectif Nom:enfants,petits,bambins,rejetons,descendants,poupons,chérubins,anges,nourrissons,bébés,adolescents
+gammaglobuline|?:immunoglobuline
+gammagraphie|?:scintigraphie
+gammare|Nom:crevette,palémon,salicoque,crevettine
+gammathérapie|?:curiethérapie,radiumthérapie
+gamme|Nom:éventail,série,suite
+ganache|Adjectif:incapable,sot,ignorant
+gandin|Nom:élégant,dandy,mirliflore,godelureau,galant,blanc-bec,freluquet,séducteur,gommeux,muscadin,prétentieux
+gandins|Nom:godelureaux,galants,freluquets,séducteurs
+gang|Nom:clique
+ganga|Nom:gélinotte des Pyrénées,gélinotte,grouse,lagopède
+ganglion|Nom:glande,adénome
+ganglionnaire|Adjectif:adénoïde,lymphoïde
+gangrène|Nom Verbe:nécrose,mortification,putréfaction,humiliation
+gangrener|Verbe:dévoyer,corrompre,pervertir,détourner,entraîner,dépraver,dévergonder,perdre,tarer,pourrir,dérouter,nécroser
+gangreneuse|Adjectif:nécrosée,pourrie
+gangreneux|Adjectif:nécrosé
+gangster|Nom:bandit,malfaiteur,criminel,assassin,scélérat,brigand,voleur,truand
+gangstérisme|Nom:banditisme,brigandage,criminalité,déprédation,exaction,fripouillerie,pillage,piraterie,terrorisme,vandalisme,vol
+gangue|Nom:enveloppe,contenant,étui,fourreau,gaine,écrin,emballage,housse,cosse,gousse,bogue,écaille,carapace,écorce
+gangué|Adjectif:enveloppé
+ganoïde|Adjectif:chondrostéen
+ganse|Nom Verbe:ruban,cordonnet,cordon,passement,tirant,nervure,dragonne,broderie,chamarrure,garniture,tresse,guipure,galon,chevron,bande,faveur,bride,signet,soutache
+ganser|Verbe:passementer
+gant|Nom:gantelet,mitaine,moufle,paumelle,poucier,main,manicle
+gantelet|Nom:gant,mitaine,moufle,paumelle,poucier,main,manicle
+gap|Nom:décalage,retard
+garage|Nom:remise,dépôt,abri,stationnement,parking,box,parc,parcage
+garagiste|Nom:mécanicien,mécano,dépanneur,conducteur,machiniste,monteur
+garance|Adjectif Nom Verbe:purpurin,pourpre,pourpré
+garant|Adjectif Nom Verbe:accréditeur,caution,comptable,caissier,facturier,receveur,trésorier,responsable,fidéjusseur,répondant,otage,prisonnier,captif,parraineur,parrain,sponsor,coupable,chef
+garante|Adjectif:responsable,répondante,tutrice,représentante,marraine
+garanti|Adjectif Nom Verbe:assuré,évident,défendu,fixé,certifié,attesté,avéré,confirmé,démontré,prouvé,breveté,diplômé,couvert,abrité,préservé,sauvegardé,vêtu,abri,ombrage,protection,recouvert,bâché,protégé,caparaçonné,revêtu,enveloppé,caché,établi,vrai,sûr,réel,incontestable,exact,indéniable,indiscutable,indubitable,inévitable,fondé,flagrant,manifeste
+garantie|Adjectif Nom Verbe:assurance,confiance,promesse,attestation,certificat,certification,déclaration,diplôme,recommandation,témoignage,satisfecit,brevet,acte,commission,licence,confirmation,affirmation,renouvellement,approbation,preuve,authentification,vérification,validation,entérinement,ratification,continuation,maintien,couverte,abritée,défendue,préservée,sauvegardée,vêtue,gage,caution,palladium,dépôt,aval,couverture,hypothèque
+garantir|Verbe:abriter,couvrir,réfugier,protéger,cacher,garer,terrer,tapir,dissimuler,affirmer,assurer,attester,témoigner,certifier,avancer,soutenir,alléguer,arguer,prétendre,assumer,supporter,endosser,payer,fixer,avaliser,confirmer,authentifier,réaffirmer,affermir,répéter,corroborer,homologuer,légaliser,valider,cautionner,parer,prémunir,parrainer,appuyer,encourager
+garantissable|?:assurable
+garbure|Nom:soupe,potage,minestrone,bouillon,consommé
+garce|Nom:séductrice,débauchée,traînée,putain,salope
+garçon|Nom:adolescent,jeune,jouvenceau,damoiseau,éphèbe,cadet,page,barman,serveur,steward,fils,rejeton,fiston,petit,ficelles,liens,gars,garçonnet,célibataire,gosse,mâle,homme,géniteur,reproducteur,masculin,viril,serviteur
+garçonnet|Nom:garçon,fils,gars,jouvenceau,adolescent,célibataire,gosse
+garçonnier|Adjectif:mâle
+garçonnière|Adjectif Nom:appartement,logement,habitation,local,logis,meublé,pied-à-terre,studio,relais,chambre,studette
+gardant|Verbe:ayant,possédant,disposant,obtenant,détenant,tenant,renfermant,maintenant,actuellement,présentement,soutenant,retenant
+garde|Nom Verbe:conservation,conserve,entretien,maintien,préservation,protection,sauvegarde,faction,ligue,agitation,surveillance,gardien,gardiennage,veille,patrouille,ronde,reconnaissance,guet,détachement,garantie,défense,abri,sentinelle,factionnaire,guetteur,vedette,vigie,surveillant,vigilance,inspection,attention,contrôle,tutelle,autorité,administration,dépendance,contrainte
+gardé|Adjectif Verbe:eu,possédé,disposé,obtenu,tenu,conservé,maintenu,soutenu,entretenu,attaché,retenu,fixé,veillé,surveillé,protégé
+garde-bœuf|Nom:pique-bœuf
+garde-chiourme|Nom:surveillant,geôlier
+garde-corps|Nom:balustrade,parapet,rambarde,balustre,rampe,garde-fou,barrière,ridelle
+garde du corps|?:estafier
+gardée|Adjectif Verbe:eue,posséder,disposée,obtenue,tenir
+garde-feu|Nom:pare-feu
+garde-fou|Nom:balustrade,parapet,rambarde,balustre,rampe,garde-corps,barrière,ridelle
+garde-magasin|Nom:magasinier,manutentionnaire,cariste,employé
+garde-malade|Nom:infirmier
+gardénal|Nom:phénobarbital
+garden-party|Nom:réception
+gardent|Verbe:ont,détiennent,tiennent,disposent,renferment
+garder|Verbe:avoir,détenir,tenir,disposer,renfermer,actif,bien,possession,richesse,crédit,chaperonner,accompagner,couvrir,diriger,parrainer,patronner,préserver,protéger,suivre,conserver,maintenir,sauvegarder,entretenir,sauver,ménager,soigner,épargner,escorter,convoyer,eues,posséder,obtenir,eus,soutenir,retenir,patrouiller,surveiller,reconnaître,parcourir,prémunir
+garderie|Nom:crèche,nursery
+garde-robe|Nom:penderie,placard,armoire,vestiaire
+gardes-malade|?:infirmiers
+garde-vue|Nom:visière
+gardian|Nom:bouvier,gaucho,vacher,cow-boy
+gardien|Adjectif Nom:ange,archange,séraphin,chérubin,angelot,saint,amour,bébé,concierge,portier,huissier,cerbère,suisse,conservateur,traditionaliste,flic,agent,inspecteur,commissaire,garde,surveillance,faction,surveillant,vigile,dépositaire,consignataire,geôlier,sentinelle,prétorien,guichetier,veilleur,policier,motard,factionnaire,guetteur,vedette,vigie,guet,répétiteur,contrôleur
+gardien de but|?:goal
+gardiennage|Nom:garde,surveillance,veille
+gardienne|Adjectif Nom Verbe:baby-sitter,surveillante,conservatrice,dépositaire,consignataire,geôlière,sentinelle,concierge,portière,guichetière,veilleuse
+gardienner|?:surveiller,protéger,veiller
+gardon|Nom:rotengle
+gare|Interjection Nom Verbe:station,halte,terminus,embarcadère,aéroport
+garé|Verbe:parqué,enfermé,emprisonné,bouclé,rangé,stationné
+garenne|Nom:bocage,boqueteau,bosquet,bois,réserve
+garer|Verbe:abriter,couvrir,réfugier,protéger,cacher,garantir,terrer,tapir,dissimuler,ranger,parquer,stationner,remiser,caser,enfermer
+gargamelle|Nom:gorge,gosier
+gargantua|Nom:goinfre,ogre
+gargantuesque|Adjectif:pantagruélique
+gargarisme|Nom:collutoire
+gargote|Nom Verbe:boui-boui,cabaret,café,estaminet,bar,bistrot,bouchon,tripot,taverne,buvette,boîte,guinguette,hôtel,bal
+gargotier|Nom:hôtelier,restaurateur,cabaretier,tavernier
+gargouille|Nom:barbacane,meurtrière,dégorgeoir
+gargouillement|Nom:borborygme,gargouillis,flatuosité
+gargouiller|Verbe:dégorger
+gargouillis|Nom:gargouillement,borborygme,flatuosité
+gargoulette|Nom:alcarazas
+garnement|Nom:chenapan,vaurien,sacripant,gredin,canaille,crapule,galopin,coquin,bandit,faquin,fripon,bélître,maraud,pendard,gueux,scélérat,voleur,galapiat,polisson,drôle,gamin,voyou,enfant,gavroche,gosse,titi,dévoyé,arsouille,vermine,nervi
+garni|Adjectif Nom Verbe:étoffé,riche,fourni,approvisionné,armé,livré,muni,nanti,pourvu,servi,fourré,massif,buisson,breuil,haie,enfoncé,meublé,empli,hérissé,échevelé,ébouriffé,hirsute,rebroussé,entouré,occupé,ornementé,rempli,enrichi,plein,farci,chargé,complet,débordant,bondé,saturé,peuplé,repu,rassasié
+garnie|Verbe:pleine,remplie,farcie,chargée,complète,débordante,bondée,saturée,peuplée,occupée,repue,rassasiée
+garnir|Verbe:assortir,accorder,associer,apparier,réassortir,adapter,conformer,marier,harmoniser,pourvoir,boiser,consolider,butter,chausser,emplir,remplir,combler,bourrer,saturer,truffer,encombrer,tasser,farcir,fourrer,entrelarder,boucher,gaver,étoffer,capitonner,matelasser,feutrer,ouater,rembourrer,enfoncer,franger,border,orner,meubler,équiper,ornementer
+garnison|Nom:troupe
+garnissage|Nom:boisage,consolidation,renforcement,soutènement,bourrage,chargement,remplissage,empilage,tassement
+garnit|Verbe:fourre,taie,housse,enfonce
+garniture|Nom:bordure,bord,ornement,cordon,haie,ligne,barrière,carnèle,bourrelet,calfeutrage,enjolivement,accessoire,fioriture,enjolivure,feston,frange,guirlande,passementerie,torsade,assortiment,passement,dragonne,broderie,chamarrure,ruban,tresse,ganse,guipure,placage,revêtement,émaillage,dorure
+garou|Nom:daphné,sainbois
+garrigue|Nom:friche,brousse,gâtine,jachère,lande,maquis,brande,pâtis,pinède
+garrot|Nom:étranglement,étouffement,strangulation,lien,ligature,attache,nœud,bandage
+garrottage|Nom:asphyxie,étouffement,étranglement
+garrotté|Adjectif Verbe:étranglé,étouffé,ligaturé,lié,attaché,bandé
+garrotter|Verbe:étouffer,asphyxier,étrangler,noyer,oppresser,suffoquer,resserrer,serrer
+gars|Nom:bonhomme,aimable,altruiste,bon,bonasse,brave,débonnaire,serviable,homme,type,garçon,fils,garçonnet,jouvenceau,adolescent,célibataire,gosse,mec
+gasconnade|Nom:fanfaronnade,hâblerie,blague,bluff,bravade,crânerie,esbroufe,forfanterie,rodomontade,vantardise
+gasoil|Nom:mazout,pétrole,fioul,fuel,gazole,huile
+gaspillage|Nom:dilapidation,dissipation,déprédation,perte,prodigalité,dépense,gabegie,gâchage,délayage,galvaudage
+gaspiller|Verbe:dilapider,dépenser,épuiser,engloutir,absorber,avaler,dévorer,engouffrer,détruire,submerger,sombrer,dissiper,gâcher,gâter,perdre,bâcler,galvauder,rater,saboter,barbouiller,abîmer,vulgariser,dégrader,déprécier,avilir,prodiguer
+gaspilleur|Adjectif Nom:croqueur,dépensier,dilapidateur
+gaspilleuse|Adjectif Nom:croqueuse,dépensière
+gastéropode|Nom:escargot,colimaçon,limaçon,gastropode,limace,loche,mollusque,céphalopode,coquillage
+gastrique|Adjectif:stomacal
+gastronome|Nom:gourmet,amateur,friand,gourmand,tâte-vin,dégustateur,œnologue
+gastronomie|Nom:alimentation,nourriture,nutrition,sustentation,approvisionnement,ravitaillement,cuisine,art culinaire,office,kitchenette,coin cuisine,cuisinette,cuistance,chère,menu,mets,repas,table
+gastronomique|Adjectif:culinaire
+gastropode|Nom:gastéropode
+gâté|Adjectif Verbe:abîmé,altéré,avarié,corrompu,pourri,talé,sombré,détérioré,endommagé,décomposé,putride,éventé,découvert,rafraîchi,frelaté,impur,trafiqué,falsifié,sophistiqué,compromis,carié,moisi,cajolé,infecté,envenimé,empoisonné,contaminé,souillé,empesté,empuanti,moisie,faisandé,putréfié,rance,âcre,vieux,fort
+gâteau|Adjectif Nom:far,flan,galette,pâtisserie,bavaroise,brioche,croissant,chou,feuilleté,meringue,madeleine,tarte,gaufre,plaisir,savarin,nègre,noir,baba
+gâteaux|Adjectif Nom:galettes,pâtisseries,tartes
+gâte-bois|?:cossus
+gâtée|Adjectif Verbe:favorite,préférée,privilégiée,chouchou,élue,choisie,mignonne
+gâte-papier|?:écrivassier
+gâter|Verbe:abîmer,amocher,casser,détériorer,dégrader,détraquer,endommager,ruiner,aigrir,altérer,tourner,corrompre,envenimer,attiser,aggraver,irriter,aviver,indisposer,avarier,tarer,pourrir,chancir,moisir,chouchouter,soigner,choyer,cajoler,caresser,combler,remplir,surcharger,exaucer,pourvoir,satisfaire,putréfier,décomposer,infecter,souiller,vicier,faisander
+gâterie|Nom:chatterie,cajolerie,câlinerie,friandise,gourmandise,confiserie,bonbon,sucrerie,douceur
+gâte-sauce|Nom:cuisinier,chef,maître queux,traiteur,rôtisseur,saucier,coq,marmiton,cordon bleu,tournebroche
+gâteuse|Adjectif Nom:ramollie,déliquescente,amoindrie
+gâteux|Adjectif Nom:ramolli,déliquescent,amoindri,radoteur,rabâcheur,sénile,affaibli,déchu,décrépit,fatigué,impotent,vieux
+gâtifier|Verbe:bêtifier,abêtir,abrutir
+gâtine|Nom:friche,brousse,garrigue,jachère,lande,maquis,marais,étang,marécage,palude,palus,tourbière,saline,polder
+gâtisme|Nom:radotage,sénilité
+gattilier|Nom:agnus-castus,petit poivre
+gauche|Adjectif Nom:bâbord,balourd,lourdaud,fruste,grossier,maladroit,malappris,rustaud,stupide,obtus,rustre,butor,sot,bête,balourde,grossière,maladroite,obtuse,sotte,biais,incliné,penché,biaisé,détour,emprunté,embarrassé,engourdi,gourd,léthargique,inerte,paralysé,raide,rigide,empoté,ankylosé,lent,lourd,endormi,gaffeur,senestre
+gauchement|Adverbe:bêtement,lourdement,maladroitement,niaisement,prétentieusement,sottement,stupidement,grossièrement
+gaucherie|Nom:balourdise,sottise,stupidité,bêtise,maladresse,gaffe,bévue,embarras,confusion,malaise,gêne,trouble,timidité,impair,crainte,appréhension,pusillanimité
+gauchi|Verbe:contourné,dévié,détourné,maniéré,affecté,déjeté,dérouté,volé,indirect,évasif,piraté
+gauchir|Verbe:biaiser,obliquer,fuir,tergiverser,louvoyer,courber,arrondir,bomber,recourber,cintrer,arquer,voûter,plier,tordre,cambrer,infléchir,chantourner,busquer,voiler,cacher,atténuer,dissimuler,masquer
+gauchissement|Nom:déformation,déviation,gondolage,gondolement,torsion,distorsion,courbure,tortillement,contorsion
+gaucho|Nom:bouvier,gardian,vacher,cow-boy
+gaude|Nom:bouillie,purée,marmelade,crème,cataplasme,magma,réséda
+gaudriole|Nom Verbe:gaillardise,gauloiserie,grivoiserie,plaisanterie,rigolade
+gaufrage|Nom:gaufrure,cloquage
+gaufre|Nom Verbe:cire,encaustique,cirage,cachet,gâteau,galette,pâtisserie,bavaroise,brioche,croissant,chou,feuilleté,meringue,madeleine,tarte,plaisir,savarin
+gaufrer|Verbe:cloquer,gonfler,dilater,ballonner,bomber,enfler,estamper,imprimer,estampiller,frapper,empreindre,graver,marquer,impressionner,apposer
+gaufreur|Nom:apprêteur,encolleur,amidonnier
+gaufrure|Nom:gaufrage,cloquage
+gaule|Nom:perche,canne,gaffe,croc,bâton,rame,tuteur,juche
+gauler|Verbe:agiter,battre,secouer,ébranler
+gaullien|Adjectif:gaulliste
+gaullienne|?:gaulliste
+gaulliste|Adjectif Nom:gaullien,gaullienne
+gaulois|Adjectif Nom:français,hexagonal,tricolore,égrillard,grivois,leste,léger,licencieux,rabelaisien,truculent
+gauloisement|Adverbe:gaillardement,lestement
+gauloiserie|Nom:gaillardise,grivoiserie,plaisanterie,gaudriole,rigolade,grossièreté,polissonnerie,espièglerie,puérilité,bouffonnerie,badinage,libertinage,galanterie,paillardise
+gaupe|Nom:souillon
+gausser|Verbe:persifler,railler,parodier,brocarder,moquer
+gavage|Nom:engraissement,bourrage,étouffement,nourrissage,alimentation,engraissage
+gave|Nom Verbe:affluent,rivière,ruisseau,torrent,fleuve,ru,ravine
+gavé|Verbe:gorgé,empli,rassasié,rempli,bourré,repu,assouvi,saturé,soûl
+gaver|Verbe:emplir,remplir,garnir,combler,bourrer,saturer,truffer,encombrer,tasser,farcir,fourrer,entrelarder,boucher,gorger,engorger,rassasier,étouffer
+gaveur|Nom:engraisseur,nourrisseur
+gavial|Nom:alligator,crocodile,caïman
+gavroche|Adjectif Nom:gamin,enfant,garnement,gosse,titi,poulbot,fille de joie
+gaz|Nom:vapeur,fluide,atmosphère,air,grisou,pet,vent,flatulence,flatuosité,odeur,rot,renvoi,éructation,exhalaison,émanation,fumée,brouillard,brume
+gaze|Nom Verbe:compresse,pansement,mousseline,asphyxie,voile,singalette,tarlatane,bandage,tulle
+gazéification|Nom:sublimation,vaporisation
+gazéifier|Verbe:sublimer,vaporiser
+gazer|Verbe:asphyxier,déguiser
+gazetier|Nom:feuilletoniste,journaliste
+gazette|Nom:journal,illustré,revue,périodique,magazine,bulletin,publication,éclairé,expliqué,quotidien,hebdomadaire,feuille
+gazettes|Nom:journaux,publications,périodiques,revues,bulletins,quotidiens,hebdomadaires,magazines,illustrés,feuilles
+gazeuse|Adjectif:écumeuse,baveuse,bouillonnante,écumante,effervescente,mousseuse,spumescente,pétillante
+gazeux|Adjectif:écumeux,baveux,bouillonnant,écumant,effervescent,mousseux,spumescent,pétillant
+gazinière|?:cuisinière à gaz,fourneau
+gazoduc|Nom:pipeline
+gazole|Nom:mazout,pétrole,fioul,fuel,gasoil,huile
+gazon|Nom:pelouse,herbe,végétation,verdure,foin,fourrage,herbette,regain,graminée,pré,prairie,pâturage,vertugadin
+gazouillement|Nom:babillage,bruissement,chuchotement,gazouillis,pépiement,ramage,cui-cui,chant,babil
+gazouiller|Verbe:chanter,fredonner,chantonner,psalmodier,hurler,babiller,pépier,piauler,jacasser
+gazouilleur|Adjectif:chuchoteur
+gazouilleuse|Adjectif:chuchoteuse
+gazouillis|Nom:babillage,bavardage,ramage,caquetage,caquet,murmure,gazouillement,bruissement,chuchotement,pépiement,lallation,lambdacisme,cui-cui,chant,babil
+geai|Nom:passereau,rollier
+géant|Adjectif:colosse,gigantesque,immense,colossal,énorme,grand,démesuré,éléphantesque,monstrueux,prodigieux,cyclopéen,titanesque,étonnant,héros,brave,demi-dieu,preux,surhomme,large,évasé,ample,étendu,vaste,spacieux,grandiose,monumental,gros,important,imposant,généreux,riche,aisé,libéral,compréhensif,largeur,espace,mammouth,titan,mastodonte,monstre
+géante|Adjectif Nom:héroïne,personnage,phénomène,ogresse,goinfre
+gecko|Nom:tarente,lézard
+géhenne|Nom:enfer,abîme,limbes,martyre,question,torture,supplice,tourment,calvaire,peine,punition
+geignant|Verbe:pleureur,larmoyant,geignard,gémissant,pleurard,pleurnichard,pleurnicheur,braillard
+geignard|Adjectif Nom:plaintif,pleurnichard,grognon,bougon,critiqueur,grincheux,mécontent,ronchon,rouspéteur,gémissant,larmoyant,pleureur,pleurnicheur,geignant,pleurard,braillard
+geignarde|Adjectif Nom:grognonne,bougonne,critiqueuse,grincheuse,mécontente,ronchonne,rouspéteuse,pleureuse,larmoyante,gémissante,pleurarde,pleurnicharde,pleurnicheuse,braillarde
+geignement|Nom:gémissement,jérémiade,lamentation,plainte
+geindre|Nom Verbe:criailler,beugler,brailler,glapir,piailler,récriminer,rouspéter,pleurnicher,gémir,appeler,crier,murmurer,pleurer,reprocher,protester,réclamer,répondre,redire,regretter,déplorer,désapprouver,repentir,excuser,lamenter,regret,remords,contrition,repentance
+geisha|Nom:ghesha,hôtesse
+gel|Nom:brillantine,cosmétique,gomina,pommade,figement,coagulation,congélation,immobilisation,solidification,gelée,confiscation,immobilité
+gelant|Verbe:glaçant,froid,glacial,cirant
+gèle|Verbe:glace,glaçon,sorbet,miroir,cire
+gelé|Adjectif Verbe:frissonnant,frémissant,glacé,grelottant,morfondu,transi,tremblant,engourdi,refroidi,froid,glacial,frappé
+gelée|Adjectif Nom Verbe:confiture,marmelade,conserve,compote,gel,confiscation,frimas,givre
+gelée de mer|?:rhizostome
+geler|Verbe:congeler,frigorifier,frapper,glacer,réfrigérer,refroidir,givrer,transir,cirer,solidifier,coaguler,concréter,condenser,consolider,durcir,raffermir,renforcer
+gélinotte|Nom:ganga,grouse,lagopède,perdreau,tétras,poule,perdrix
+gélinotte des Pyrénées|?:ganga
+gélivure|Nom:gerçure,crevasse,fente
+gélose|Nom:agar-agar,algue,varech,fucus,goémon,euglène
+gélule|Nom:pilule,dragée,granulé,ovule,cachet,comprimé
+gelure|Nom:congélation,surgélation,réfrigération,refroidissement,engelure,crevasse,enflure,froidure,rougeur,érythème,gerçure,onglée,onguligrade,ongulée,engourdissement
+gémeau|Adjectif Nom:besson,double,jumeau,pareil,sosie,semblable
+gémeaux|Adjectif Nom:bessons,doubles,jumeaux,sosies
+gémelle|Nom:bessonne,géminée,jumelle,pareille
+géminé|Adjectif Verbe:jumelé
+géminée|Adjectif Nom Verbe:gémelle,bessonne,jumelle,pareille
+géminer|Verbe:apparier
+gémir|Verbe:chialer,sangloter,larmoyer,lamenter,couiner,implorer,geindre,pleurnicher,appeler,crier,murmurer,pleurer,récriminer,reprocher,déplorer,regretter,plaindre,désoler,piailler,piauler,égosiller,hurler,tempêter,vagir,pépier,jaser,soupirer,respirer,souffler,aspirer,convoiter
+gémissant|Adjectif Verbe:plaintif,larmoyant,geignard,pleurnichard,pleureur,pleurnicheur,geignant,pleurard,braillard
+gémissante|Adjectif:pleureuse,larmoyante,geignarde,pleurarde,pleurnicharde,pleurnicheuse,braillarde
+gémissement|Nom:bruissement,bourdonnement,chuchotement,chuintement,fredonnement,frémissement,grincement,murmure,sifflement,geignement,jérémiade,lamentation,plainte,pleur,sanglot,soupir,souffrance,douleur,doléance,regrets,larme,larmoiement,pleurnicherie,pleurs,larmes,spasmes,souffle
+gemmail|Nom:vitrail
+gemme|Adjectif Nom Verbe:baume,essence,extrait,huile,onguent,diamant,pierre,brillant,rose,solitaire,émeraude,morillon,cabochon,résine,loupe,lentille,tumeur
+gemmer|Verbe:résiner
+gemmeur|Adjectif Nom:résinier,seringuero
+gemmifère|Adjectif:résinifère,résineux
+gemmule|Nom:plumule
+gênant|Adjectif:difficile,ardu,laborieux,dur,pénible,malaisé,rude,incommode,malcommode,délicat,compliqué,complexe,confus,périlleux,exigeant,embarrassant,encombrant,incommodant,intimidant,obstrué,embouteillant,dérangeant,fâcheux,déplaisant,regrettable,ennuyeux,blessant,mauvais,douloureux,contrariant,agaçant,importun,gêneur,indiscret,désagréable,inconfortable,envahissant,handicapant,invalidant,serré
+gendarme|Nom Verbe:brigadier
+gendarmer|Verbe:réagir
+gendarmerie|Nom:maréchaussée,police
+gendelettre|Nom:homme de lettres,femme de lettres,écrivain
+gendre|Nom:beau-fils
+gêne|Nom Verbe:difficulté,embarras,mal,peine,complication,obstacle,corvée,tourment,tracas,crise,problème,question,impasse,empêchement,gaucherie,confusion,malaise,trouble,timidité,pauvreté,dénuement,indigence,impécuniosité,manque,besoin,privation,sujétion,subordination,incommodité,tracasserie,souci,chicane
+gêné|Adjectif Verbe:besogneux,pauvre,impécunieux,miséreux,nécessiteux,embarrassé,troublé,confus,penaud,indécis,inquiet,désorienté,interdit,honteux,perplexe,emprunté,contraint,empoté,empêché,retenu,incommodé,dérangé,indisposé,fatigué,importuné,ennuyé,oppressé,dominé,étouffé,indigent,appauvri,ruiné,malheureux,dénué,perturbé
+généalogie|Nom:famille,foyer,maison,ménage,sang,dynastie,lignage,descendance,progéniture,souche,parentèle,lignée,filiation,extraction,ascendance,origine,race,pedigree,parenté,postérité
+généalogique|Adjectif:nobiliaire,aristocratique,armorial
+gênée|Adjectif Verbe:besogneuse,pauvre,impécunieuse,miséreuse,nécessiteuse
+génépi|Nom:armoise
+gêner|Verbe:achaler,importuner,contrarier,contrecarrer,combattre,empêcher,freiner,nuire,contredire,prévenir,déjouer,étouffer,éviter,interdire,défendre,prohiber,enrayer,arrêter,entraver,restreindre,engoncer,contraindre,rigidifier,embarrasser,encombrer,obstruer,obturer,déranger,troubler,intimider,incommoder,indisposer,fatiguer,empoisonner,ennuyer,perturber,désarçonner,bousculer,impressionner
+général|Adjectif Nom:brigadier,caporal,collectif,communautaire,habituel,ordinaire,commun,constant,courant,universel,global,unanime,total,vague,indécis,mondial,complet,omniscient,cosmique,astral,céleste
+générale|Adjectif Nom:avant-première
+généralement|Adverbe:communément,habituellement,couramment,ordinairement,facilement,aisément,fréquemment,continuellement,journellement,souvent,majoritairement,en majorité,populairement,toujours,éternellement,assidûment,infiniment,traditionnellement,classiquement,très,beaucoup,bien,fort,tout,trop,énormément,excessivement,parfaitement,fortement,hautement,unanimement,absolument,complètement,entièrement,totalement,collectivement,universellement
+généralisable|Adjectif:extrapolable,transposable
+généralisation|Nom:dissémination,dispersion,propagation,transmission,diffusion,extension,développement,prolongement,induction,analogie,inférence,ressemblance,influx,excitation,production,synthèse,combinaison,composition,déduction,reconstitution,réunion,universalisation,mondialisation
+généralisé|Verbe:répandu,étendu,propagé,universalisé,ébruité,divulgué
+généraliser|Verbe:étendre,étaler,allonger,déployer,dérouler,développer,recouvrir,amplifier,agrandir,répandre,disséminer,rayonner,propager,universaliser,ébruiter,divulguer,diffuser
+généraliste|Adjectif Nom:omnipraticien,médecin,thérapeute,praticien,clinicien,spécialiste,accoucheur,allopathe,anesthésiste,cancérologue,cardiologue,chirurgien,dentiste,docteur
+généralité|Nom:banalité,cliché,lapalissade,poncif,truisme,platitude,province,région,territoire,division,circonscription,totalité,réunion,somme,globalité,ensemble,intégrité,tout,total
+générateur|Adjectif:ailler,dynamo,alternateur,concepteur,créateur,auteur,reproducteur,géniteur
+génération|Nom:conception,création,fécondation,grossesse,engendrement,insémination,reproduction,postérité,ponte,ovulation,prolifération,multiplication,peuplement,cancer,structuration,organisation,aménagement,constitution,élaboration,genèse,disposition,planification
+génératrice|Adjectif Nom:créatrice,reproductrice,génitrice
+généraux|Adjectif Nom:habituels,ordinaires,communs,constants,courants,collectifs,universels,globaux,unanimes,totaux,vagues,indécis
+généré|Verbe:engendré,produit
+générer|Verbe:engendrer,procréer,enfanter,concevoir,produire,proliférer,reproduire,fabriquer,foisonner,multiplier,copier
+généreuse|Adjectif Nom:galante,serviable,empressée,entreprenante,probe,désintéressée,prodigue,magnanime,libérale,bienfaisante,magnifique,charitable,obligeante,sensible,humaine,bienveillante,fraternelle,altruiste,gentille,agréable,plaisante,gracieuse,charmante,mignonne,jolie,bonne,complaisante,attentionnée,délicate,douce,hospitalière,accueillante,affable,aimable,amène,avenante,ouverte,sympathique
+généreusement|Adverbe:charitablement,grassement,humainement,largement,amplement,copieusement,abondamment,suffisamment,beaucoup,fastueusement,richement,libéralement
+généreux|Adjectif Nom:altruiste,philanthrope,blood,sang,brave,courageux,charitable,caritatif,bon,chevaleresque,romanesque,clément,indulgent,miséricordieux,compréhensif,magnanime,doux,humain,dévoué,empressé,zélé,consciencieux,scrupuleux,fidèle,attentif,aimable,fécond,prolifique,créateur,inventif,imaginatif,productif,fertile,fructueux,fructifiant,abondant,riche,galant,serviable,entreprenant
+générique|Adjectif Nom:hyperonyme,ours
+générosité|Nom:altruisme,allocentrisme,philanthropie,abnégation,affection,bonté,charité,bienveillance,bénignité,bienfaisance,clémence,compassion,dévouement,douceur,gentillesse,humanité,miséricorde,pitié,indulgence,fraternité,aumône,offrande,obole,assistance,magnanimité,cœur,amour,attachement,sentiment,ardeur,centre,sacrifice,désintéressement,détachement,fidélité,conscience,loyauté,zèle,soin,culte
+genèse|Nom:enfance,provenance,source,ascendance,filiation,souche,fondement,début,création,étymologie,formation,élaboration,naissance,origine,œuvre,cause,structuration,organisation,aménagement,constitution,génération,disposition,planification
+genèses|Nom:prémices,origines,commencements,débuts,avant-goûts,primeurs
+génésique|Adjectif:génital,sexuel,reproducteur
+génésiques|Adjectif:génitaux,reproducteurs,sexuels
+génétique|Adjectif Nom:biologie,histologie,atavique,congénital,héréditaire,génique,ancestral,successible,transmissible
+génétiquement|Adverbe:congénitalement,héréditairement
+génétisme|Nom:empirisme
+genette|Nom:civette,ciboulette
+gêneur|Nom:enquiquineur,importun,fâcheux,casse-pieds,raseur,déplaisant,regrettable,ennuyeux,blessant,pénible,mauvais,douloureux,contrariant,agaçant,gênant,indiscret,intrus,embarrassant,encombrant,fatigant,envahissant,obsédant,excédent,embêtant,inopportun
+gêneuse|Nom:fâcheuse,importune
+genévrier|Nom:sabine,cade,genièvre
+génial|Adjectif:ingénieux,habile,adroit,imaginatif,inventif,malin,subtil,astucieux,pharamineux,phénoménal,extraordinaire,fantastique,colossal,gigantesque,incroyable,formidable,prodigieux,pyramidal,sublime,hallucinant,fabuleux,énorme,inouï
+géniale|Adjectif:ingénieuse,habile,adroite,imaginative,inventive,maligne,subtile,astucieuse
+génialement|Adverbe:divinement,impeccablement,magistralement,superbement
+génialité|Nom:ingéniosité
+géniaux|Adjectif:excellents,fantastiques,ingénieux
+génie|Nom:aptitude,disposition,prédisposition,penchant,goût,capacité,compétence,talent,habileté,adresse,as,cacique,chef,elfe,lutin,farfadet,djinn,gnome,follet,démon,ingénierie,savoir-faire,malicieux,vif,malin,coquin,narquois,futé,taquin,roué,espiègle,esprit,phénix,modèle,idéal,parangon,prodige,trésor,aigle,phénomène
+genièvre|Nom:genévrier,schiedam
+génique|?:génétique
+génisse|Nom:vache,taure,vachette
+génital|Adjectif:génésique,sexuel,reproducteur,charnel,érotique,vénérien,physique,urinaire,génito-urinaire,urogénital
+génitalité|?:sexualité
+génitaux|Adjectif:reproducteurs,sexuels,génésiques,urogénitaux,génito-urinaires,urinaires
+géniteur|Nom:créateur,auteur,concepteur,inventeur,fondateur,constructeur,bâtisseur,père,inventif,innovant,novateur,générateur,reproducteur,mâle,homme,garçon,masculin,viril,procréateur,paternel,papa,étalon,source
+génito-urinaire|Adjectif:urogénital,urinaire,génital
+génito-urinaires|?:urogénitaux,urinaires,génitaux
+génitrice|Nom:génératrice,créatrice,reproductrice,mère
+génocide|Nom:ethnocide,holocauste,massacre,carnage,hécatombe,tuerie,extermination,meurtre,homicide,assassinat,crime,égorgement,exécution,régicide,infanticide,parricide,matricide,fratricide,pogrom,destruction,razzia
+génois|Adjectif Nom:foc,trinquette
+génome|Nom:haploïdie
+génotype|Nom:biotype,hérédité,héritage,atavisme,antécédents,ascendance
+genou|Nom:articulation,jointure,rotule
+genoux|Nom:articulations,jointures,rotules
+genre|Nom:acabit,calibre,espèce,sorte,trempe,type,groupe,catégorie,variété,race,essence,nature,look,allure,image,style
+gens|Nom:foule,hommes,individus,monde,nation,personnes,public,peuple,masse,population,multitude,peuplade
+gent|Nom:espèce
+gentil|Adjectif Nom:agréable,plaisant,convenable,bon,savoureux,doux,aimable,sociable,sympathique,avenant,bienveillant,accueillant,affable,amical,brave,débonnaire,compréhensif,favorable,indulgent,ouvert,prévenant,gracieux,charmant,mignon,complaisant,attentionné,délicat,gentillet,mignonnet,accort,amène,civil,courtois,poli,empressé,galant,élégant
+gentilhomme|Nom:aristocrate,noble,grand,seigneur,patricien,altesse,prince,chevalier,cavalier,hobereau,écuyer,gentleman,généreux,magnanime,haut,majestueux
+gentilhommière|Nom:castel,manoir
+gentilité|Nom:paganisme
+gentille|Adjectif:agréable,plaisante,gracieuse,charmante,mignonne,jolie,bonne,complaisante,attentionnée,obligeante,délicate,généreuse,douce,gentillette,mignonnette,accorte,affable,amène,avenante,civile,courtoise,polie,empressée,galante,élégante
+gentillesse|Nom:amabilité,affabilité,prévenance,obligeance,courtoisie,civilité,politesse,aménité,bienveillance,délicatesse,bonhomie,bonté,douceur,facilité,familiarité,simplicité,charité,abnégation,altruisme,bénignité,bienfaisance,clémence,compassion,dévouement,générosité,humanité,indulgence,attention,joliesse,beauté,vénusté,complaisance,serviabilité
+gentillet|Adjectif:mignonnet,gentil
+gentillette|Adjectif:mignonnette,gentille
+gentils|Adjectif Nom:bonhommes,aimables,altruistes,bons,bonasses,braves,débonnaires,faciles,obligeants,serviables,simples
+gentilshommes|Nom:aristocrates,nobles,gentlemen
+gentiment|Adverbe:agréablement,plaisamment,gaiement,facilement,aimablement,obligeamment,complaisamment
+gentleman|Nom:gentilhomme
+gentlemen|Nom:gentilshommes
+gentries|Nom:beaux mondes,gothas,noblesses
+gentry|Nom:beau monde,gotha,noblesse,nobiliaire,jet-set,jet-society
+génuflecteur|?:adulateur
+génuflectrice|?:adulatrice
+génuflexion|Nom:agenouillement,prosternement,inclinaison,abaissement,prosternation,courbure,humiliation
+géodésie|Nom:arpentage,aréage,mesurage,bornage,triangulation,relevé,topographie,planimétrie,cadastre,cartographie
+géodésique|Adjectif:topographique,planimétrique,cadastral,cartographique
+geôle|Nom:prison,cellule,cachot,pénitencier,bagne,forteresse,centrale
+geôlier|Nom:garde-chiourme,surveillant,gardien,conservateur,vigile,dépositaire,consignataire,sentinelle,prétorien,cerbère,concierge,portier,guichetier,veilleur
+geôlière|Nom:gardienne,surveillante,conservatrice,dépositaire,consignataire,sentinelle,concierge,portière,guichetière,veilleuse
+géomagnétisme|Nom:magnétisme
+géomancie|Nom:magie,sorcellerie,divination,fantasmagorie,occultisme,spiritisme,thaumaturgie,théurgie,charme,enchantement,ensorcellement,envoûtement
+géomètre|Nom:arpenteur,métreur,topographe,mathématicien,arithméticien,analyste,calculateur
+géométrie|Nom:mathématique,algèbre,calcul,précis,rigoureux,logique,automatique
+géométrique|Adjectif:exact,logique,méthodique,rigoureux
+géotrupe|Nom:bousier
+gérable|?:gouvernable
+gérance|Nom:gestion,administration,conduite,direction,économat,gouverne,gouvernement,intendance,régie
+géranium|Nom:pélargonium
+gérant|Nom Verbe:administrateur,gestionnaire,dirigeant,responsable,directeur,régisseur,manageur,mandataire,tenancier,délégué,agent,intendant,patron,fermier
+gérante|Nom:administratrice,liquidatrice,curatrice,tutrice,gestionnaire,tenancière,patronne,fermière
+gerbage|Nom:bottelage,javelage
+gerbe|Nom Verbe:botte,chaussure,chausse,bouquet,éclaboussure,geyser,jaillissement,jet,girandole,guirlande
+gerber|Verbe:botteler,assembler,attacher,grouper,lier
+gerbera|Nom Verbe:marguerite du Transvaal
+gerbier|Nom:meule
+gercé|Verbe:craquelé,crevassé,desséché,fendillé,fendu,fissuré,lézardé
+gercer|Verbe:crevasser,craqueler,fendiller,fendre,fissurer,lézarder,disjoindre,fêler,cliver,couper,diviser,entrouvrir,tailler
+gerçure|Nom:craquèlement,craquelure,fendillement,fissure,lézarde,crevasse,fente,cassure,anfractuosité,entaille,faille,fondrière,engelure,fêlure,coupure,rainure,strie,estafilade,incision,déchirure,gélivure,gelure,froidure
+géré|Nom Verbe:dirigé,conduit,gouverné,administré,régi,régenté,réglé,commandé,guidé,présidé,mené,dominé,organisé,acheminé
+gérer|Verbe:administrer,donner,conseiller,gouverner,guider,recommander,préconiser,prôner,inspirer,inspirateur,instigateur,mentor,guide,gourou,diriger,conduire,régir,régenter,régler,commander,présider,mener,dominer,organiser,acheminer,manager,réglementer,imprésario,entraîneur,gestionnaire,directeur,responsable,chef,régner
+gerfaut|Nom:faucon,crécerelle,épervier,rapace,émouchet,émerillon,hobereau,lanier
+gériatre|Nom:gérontologue
+gériatrie|Nom:gérontologie
+germain|Adjectif:allemand,prussien,consanguin,utérin,germanique
+germandrée|Nom:sauge des bois
+germanique|Adjectif Nom:allemand,germain,tudesque
+germanophone|Adjectif:alémanique
+germe|Nom Verbe:ébauche,amorce,canevas,carcasse,commencement,croquis,début,esquisse,essai,brouillon,maquette,pochade,projet,embryon,fœtus,graine,œuf,grain,gamète,semence,spore,kyste,pluie,microbe,micro-organisme,virus,bacille,bactérie,avorton,ovocyte,ovule,oosphère,lente,pousse,rejet,bourgeon,surgeon,plant,bouture,marcotte
+germer|Verbe:féconder,pousser
+germinal|Adjectif Nom:mars,ventôse
+germon|Nom:albacore,thon
+géronte|Nom:barbon,birbe,vieux
+gérontisme|Nom:sénilisme
+gérontologie|Nom:gériatrie
+gérontologue|Nom:gériatre
+gerzeau|Nom:nielle des blés
+gésier|Nom:estomac,bonnet,caillette,feuillet,jabot,panse,tripe
+gésine|Nom:accouchement,enfantement,parturition,couches,délivrance,procréation,travail,naissance
+gésir|Verbe:résider,coucher,siéger,demeurer,gîter,habiter,présider
+gesse|Nom:pois,verrue,pastille
+gestant|Adjectif:gravide,enceinte
+gestation|Nom:grossesse,gravidité
+geste|Nom:exploit,prouesse,performance,record,attitude,mouvement,mimique,gesticulation,pantomime,manière,contorsion,minauderie,déplacement,émeute,signe
+gesticulation|Nom:geste,attitude,mouvement,mimique,pantomime,manière,contorsion,minauderie,mime,mimodrame
+gesticuler|Verbe:remuer,trépider,sauter,onduler,gigoter,trémousser
+gestion|Nom:administration,fonction publique,comptabilité,économie,direction,chemin,gouvernail,pilotage,tendance,influence,épargne,gérance,conduite,économat,gouverne,gouvernement,intendance,régie,pouvoir,autorité,puissance,état,ministère
+gestionnaire|Adjectif Nom:administrateur,dirigeant,responsable,directeur,régisseur,gérant,manageur,administratrice,liquidatrice,curatrice,tutrice,gérante,économe,épargnant,parcimonieux,prévoyant,mesuré,avare,intendant,trésorier,financier,banquier,boursier,capitaliste,bancaire,budgétaire,monétaire,pécuniaire,mandataire,tenancier,délégué,agent,manager,gérer,diriger,régenter,régir,gouverner,réglementer,commander
+gestique|Nom:gestualité,gestuelle
+gestualité|?:gestique,gestuelle
+gestuel|Adjectif:comportemental,giclée,gestuelle,geyser,ghesha,giaour,gibbeuse,gibbeux,gibbosité,gibecière,gibelotte
+gestuelle|Adjectif Nom:gestualité,gestique,comportementale,giclée,gestuel,geyser,ghesha,giaour,gibbeuse,gibbeux,gibbosité,gibecière,gibelotte
+geyser|Nom:gerbe,jaillissement,jet,giclée,gestuel,gestuelle,ghesha,giaour,gibbeuse,gibbeux,gibbosité,gibecière,gibelotte,source,fontaine,puits,résurgence,filet
+ghesha|?:geisha,hôtesse,giclée,gestuel,gestuelle,geyser,giaour,gibbeuse,gibbeux,gibbosité,gibecière,gibelotte
+giaour|Nom:roumi,giclée,gestuel,gestuelle,geyser,ghesha,gibbeuse,gibbeux,gibbosité,gibecière,gibelotte,infidèle,chrétien
+gibbeuse|?:bossue,giclée,gestuel,gestuelle,geyser,ghesha,giaour,gibbeux,gibbosité,gibecière,gibelotte
+gibbeux|Adjectif:bossu,inégal,montueux,bosselé,bombé,bulbeux,renflé,ballonné,bouffant,cloqué,distendu,mafflu,rebondi,rond,giclée,gestuel,gestuelle,geyser,ghesha,giaour,gibbeuse,gibbosité,gibecière,gibelotte
+gibbosité|Nom:bosse,cyphoscoliose,cyphose,protubérance,saillie,enflure,tumeur,ecchymose,proéminence,convexité,renflement,colline,bosselure,giclée,gestuel,gestuelle,geyser,ghesha,giaour,gibbeuse,gibbeux,gibecière,gibelotte
+gibecière|Nom:carnassière,carnier,musette,giberne,sacoche,sac,besace,giclée,gestuel,gestuelle,geyser,ghesha,giaour,gibbeuse,gibbeux,gibbosité,gibelotte,grenadière
+gibelotte|Nom:fricassée,ragoût,mélange,giclée,gestuel,gestuelle,geyser,ghesha,giaour,gibbeuse,gibbeux,gibbosité,gibecière,bourguignon,matelote
+giberne|Nom Verbe:gibecière,carnassière,carnier,musette,sacoche,sac,besace,grenadière
+gibet|Nom:potence,estrapade,fourche
+gibier|Nom:animal,bestial,brutal,grossier,instinctif,bête,bestiole,créature,bétail,faune,bêtes,venaison
+giboulée|Nom:averse,ondée,pluie,grain,bruine,déluge,crachin,orage
+gibus|Nom:claque,chapeau,haut-de-forme,tube
+giclant|Verbe:coulant,liquide,limpide,liquoreux,flottant,fluctuant,insaisissable,jaillissant,suintant,suant,pleuvant,gouttant,débordant,dégoulinant,ruisselant,inondant
+giclée|Nom:gestuel,gestuelle,geyser,ghesha,giaour,gibbeuse,gibbeux,gibbosité,gibecière,gibelotte,rafale,bourrasque
+giclement|Nom:éclaboussement,jaillissement
+gicler|Verbe:couler,sourdre,jaillir,suinter,suer,filtrer,pleuvoir,goutter,distiller,déborder,dégouliner,ruisseler,inonder,éclabousser,asperger,arroser,mouiller,fuser,surgir,bondir,sauter,partir,apparaître
+gifle|Nom Verbe:affront,humiliation,vexation,camouflet,avanie,raillerie,offense,indignité,outrage,soufflet,baffe,claque,coup,choc,heurt,brutalité,atteinte,violence,horion,tape,calotte,chiquenaude,pichenette,nasarde,raclée,châtiment,correction,volée
+gifler|Verbe:battre,calotter,claquer,souffleter,taper,humilier,abaisser,abattre,mortifier,avilir,vexer,blesser,confondre,cingler,confirmer,moucher
+gigantesque|Adjectif Nom:babylonien,pharaonique,colossal,monumental,titanesque,immense,énorme,démesuré,formidable,extraordinaire,exagéré,herculéen,monstrueux,géant,grand,éléphantesque,prodigieux,cyclopéen,étonnant,grandiose,imposant,majestueux,impressionnant,sublime,hippopotamesque,affreux,horrible,pharamineux,phénoménal,fantastique,incroyable,pyramidal,génial,hallucinant,fabuleux,inouï
+gigantisme|Nom:démesure,immensité
+gigolette|?:jambonnette
+gigot|Nom:cuisse,pilon,culotte,gîte,jambon,cuisseau,cuissot
+gigoter|Verbe:gambiller,trémousser,gesticuler,guincher,valser,dansotter,sauter,sautiller,agiter
+gigue|Nom Verbe:danse
+gilet|Nom:vêtement,pull-over,chandail,tricot,pull,paletot,maillot,cardigan,débardeur,sweater
+giletier|Nom:tailleur,habilleur,couturier,essayeur
+giletière|Nom:habilleuse,couturière,essayeuse
+gille|Nom:naïf,niais
+gindre|Nom:boulanger,fournier,mitron
+ginglard|?:aigre,aigrelet,suret,ginglet,ginguet,reginglard
+ginglet|Nom:ginglard,aigre,aigrelet,suret,ginguet,reginglard,piquette
+ginglette|?:acide,aigre,aigrelette,surette,ginguette
+ginguet|Adjectif Nom:ginglard,aigre,aigrelet,suret,ginglet,reginglard
+ginguette|?:ginglette
+ginkgo|Nom:conifère,résineux,cèdre,mélèze,sapin,épicéa,pin,arbre aux écus
+girandole|Nom:gerbe,guirlande,soleil,astre,jour,hélianthe,tournesol
+girasol|Nom:tournesol
+giration|Nom:circonvolution,circuit,tour,révolution,coude,sinuosité,méandre,course,rotation,orbite,roulement,virevolte,pirouette,conversion,alternance,assolement,roulement
+giratoire|Adjectif:circulaire,rotatoire,sphérique,périphérique,rotatif,tournant
+giraumont|Nom:courge potiron
+giravion|Nom:autogire,girodyne,hélicoptère
+girie|Nom:jérémiade
+girodyne|Nom:autogire,giravion,hélicoptère
+giroflée|Nom:matthiole,ravenelle,radis sauvage
+girolle|Nom:chanterelle,trompette-de-la-mort
+giron|Nom:sein,ventre,abdomen,estomac,intestins,sac
+girondin|Adjectif:bordelais
+girouette|Nom:clown,guignol,marionnette,polichinelle,penon,protée,caméléon
+gisant|Adjectif Nom Verbe:étendu,ample,grand,couché,étendue
+gisement|Nom:bassin,filon,veine,gîte,placer
+gitan|Adjectif Nom:bohémien,rom,romanichel,nomade,tsigane,zingaro,manouche,tzigane,ambulant,errant,vagabond,voyageur,bédouin,targui,globe-trotter
+gitane|Adjectif Nom:bohémienne,rom,romanichelle,nomade,tsigane,manouche
+gîte|Nom Verbe:abri,asile,refuge,retraite,cachette,tanière,antre,toit,repaire,casemate,bande,bandage,pellicule,groupe,tend,serre,clapier,case,cuisse,gigot,pilon,culotte,jambon,gisement,bassin,filon,veine,placer,aire,bauge,nid,terrier,étape,habitation,logis,demeure,logement,habitat,domicile,résidence
+gîter|Verbe:demeurer,habiter,résider,loger,nicher,percher,vivre,séjourner,camper,coucher,occuper,peupler,siéger,gésir,présider
+givre|Nom Verbe:frimas,gelée,rosée,condensation,verglas,glace
+givrer|Verbe:geler,glacer,réfrigérer,refroidir,transir
+givreuse|Adjectif:glaceuse
+givreux|Adjectif:glaceux
+glabre|Adjectif:imberbe,lisse,nu,dénudé,déshabillé,dévêtu,dépouillé,dévoilé,découvert,tondu,désertique
+glaçage|Nom:lissage,nappage,lifting
+glaçante|Adjectif:froide,glaciale,givrante
+glace|Nom Verbe:banquise,iceberg,glaçon,sorbet,miroir,gèle,cire,psyché,rafraîchissement,boisson,consommation,verglas,givre,vitre,carreau,vitrine
+glacé|Adjectif Nom Verbe:figé,contraint,immobile,paralysé,pétrifié,raide,sclérosé,statufié,stéréotypé,transi,frigide,froid,insensible,frissonnant,frémissant,gelé,grelottant,morfondu,tremblant,frisquet,flegmatique,glacial,distant,austère,impassible,sérieux,posé,réservé,sévère,froidure,froideur,fraîcheur,frais,engourdi,refroidi,frappé,hivernal,polaire,lisse,poli
+glacer|Verbe:frigorifier,congeler,frapper,geler,réfrigérer,refroidir,givrer,transir,cirer,intimider,menacer,effrayer,impressionner,troubler,effaroucher,paralyser,terroriser,lisser,polir,unir,égaliser,aplanir,aplatir,lustrer,adoucir,satiner,pétrifier,méduser,stupéfier,interdire,saisir,terrifier,ébahir,épouvanter,vernir,enduire,laquer,peindre,vitrifier,pelliculer
+glacerie|Nom:miroiterie,verrerie
+glacés|Adjectif Nom Verbe:glaciaux,froids,hivernaux,polaires
+glaceuse|Adjectif Nom:givreuse
+glaceux|Adjectif:givreux
+glacial|Adjectif:froid,glacé,frisquet,flegmatique,distant,austère,impassible,insensible,sérieux,posé,réservé,sévère,froidure,froideur,fraîcheur,frais,glaçant,gelant,cirant,gelé,frappé,transi,refroidi,hivernal,polaire,marmoréen,de marbre,sibérien,boréal,rigoureux
+glaciaux|Adjectif:froids,glacés,hivernaux,polaires
+glacier|Nom:inlandsis,miroitier
+glacière|Nom:frigidaire,réfrigérateur,frigo,frigorifique,chambre,conservateur,congélateur,freezer
+glacis|Nom:talus,rempart
+glaçon|Nom:glace,sorbet,miroir,gèle,cire
+gladiateur|Nom:belluaire,bestiaire,dompteur,rétiaire,mirmillon
+gla-gla|?:brrr
+glaire|Nom Verbe:bile,fiel,humeur,mucosité,mucus,morve
+glaireuse|Adjectif:visqueuse
+glaireux|Adjectif:visqueux
+glaise|Adjectif Nom Verbe:argile,marne,kaolin,terre
+glaiseuse|Adjectif:argileuse
+glaiseux|Adjectif:argileux
+glaive|Nom:coupe-chou,sabre,rapière,poignard,dague,couteau,épée,lame,fleuret,cimeterre,yatagan
+glamour|?:charme,séduction
+glanage|Nom:butinage,grappillage,grattage,ramassage
+gland|Nom:nœud,balanite
+glande|Nom:ganglion,adénome,gonade,ovaire,testicule,hormone
+glande pinéale|?:épiphyse
+glander|Verbe:musarder,flâner,muser
+glandulaire|Adjectif:glanduleux,hormonal,glanduleuse
+glanduleuse|Adjectif:glandulaire
+glanduleux|Adjectif:glandulaire,hormonal
+glaner|Verbe:ramasser,récolter,recueillir,butiner,grappiller,puiser,rabioter,récupérer
+glaneur|Nom:grappilleur,ramasseur
+glaneuse|Nom:grappilleuse,ramasseuse
+glapir|Verbe:aboyer,crier,gueuler,hurler,brailler,rugir,vociférer,bramer,beugler,japper,criailler,geindre,piailler,récriminer,rouspéter,invectiver,mugir,croasser,vagir,huer,proclamer
+glapissant|Adjectif Verbe:criard
+glapissement|Nom:aboi,jappement,hurlement,grognement,cri
+glaréole|Nom:hirondelle des marais,perdrix de mer
+glas|Nom:agonie,fin,mort,extrémité,acmé,hallali,défaite,désastre,ruine
+glasnost|?:transparence
+glass|Nom:verre
+glauque|Adjectif:verdâtre,vert,émeraude,verdoyant,olive,jade,sinople,tilleul
+glèbe|Nom:champ,pré,prairie,pâturage,herbage,lopin,enclos,culture,campagne,plantation,terre
+gléchome|Nom:glécome,herbe Saint-Jean
+glécome|Nom:gléchome,herbe Saint-Jean
+gléner|Verbe:lover
+glissade|Nom:chute
+glissage|Nom:schlittage
+glissant|Adjectif Verbe:dangereux,savonneux
+glisse|Nom Verbe:luge,traîneau
+glissement|Nom:éboulement,effondrement,affaissement,chute,écroulement,avalanche,éboulis,dégringolade,dérapage
+glisser|Verbe:coulisser,effleurer,caresser,frôler,érafler,fuser,bondir,charger,foncer,fondre,couler,rouler,patiner,skier,déraper,filer,riper,ramper,tomber,passer,intercaler,ajouter,insérer,interposer,introduire,joindre,conduire,engager,enfoncer,insinuer,injecter,fourrer,inoculer,plonger,incorporer,enfourner,serpenter,onduler,sinuer,zigzaguer
+glisseur|Adjectif Nom:patineur,torseur
+glissière|Nom:coulisse,dessous,fermeture,guide,toboggan,traîneau,bobsleigh
+global|Adjectif:général,habituel,ordinaire,commun,constant,courant,collectif,universel,unanime,total,vague,indécis,entier,somme,quantité,intégral,complet,absolu,plein,plénier,mondial,omniscient,cosmique,astral,céleste
+globalement|Adverbe:entièrement,indistinctement,indifféremment
+globaliser|Verbe:rassembler,regrouper
+globalité|Nom:ensemble,entièreté,intégralité,totalité,réunion,somme,généralité,intégrité,tout,total
+globaux|Adjectif:généraux,habituels,ordinaires,communs,constants,courants,collectifs,universels,unanimes,totaux,vagues,indécis,complets,entiers,intégraux
+globe|Nom:boule,sphère,balle,ballon,bille,boulet,pelote,orbe,rond,mappemonde,planisphère,carte,œil,vision,vue,regard
+globe-trotter|Nom:bourlingueur,voyageur,routard,nomade,bohémien,ambulant,errant,vagabond,tsigane,gitan,bédouin,targui
+globulaire|Adjectif Nom:globuleux,globuleuse,exorbitée,exorbité
+globule|Nom:corpuscule,grain,goutte,gouttelette,larme,leucocyte,granulocyte,lymphocyte,monocyte
+globuleuse|Adjectif:globulaire,exorbitée
+globuleux|Adjectif:globulaire,exorbité
+glockenspiel|Nom:carillon
+gloire|Nom:apothéose,célébrité,renom,honneurs,lauriers,éclat,immortalité,popularité,illustration,notoriété,retentissement,engouement,vogue,glorification,grandeur,ampleur,élévation,étendue,excellence,force,honneur,immensité,importance,mérite,puissance,stature,taille,estime,respect,réputation,dignité,fierté,éternité,pérennité,survie,laurier,succès,majesté,souveraineté,splendeur
+gloriette|Nom:pavillon,tonnelle,volière,kiosque,belvédère,mirador,édicule,oisellerie,cage,basse-cour
+glorieuse|Adjectif:célèbre,illustre,fameuse
+glorieusement|Adverbe:brillamment,fameusement,splendidement
+glorieux|Adjectif:éclatant,étincelant,éblouissant,flamboyant,brillant,rutilant,rayonnant,illustre,magnifique,luxueux,riche,fastueux,coloré,fameux,célèbre,renommé,réputé,mémorable,insigne,historique,marquant,extraordinaire,inoubliable,frappant,grandiose,saillant,prestigieux,prodigieux,fascinant,séduisant,admirable,renversant,remarquable,notable,considérable,rare,formidable,épatant,émérite,excellent
+glorificateur|Adjectif Nom:louangeur,complimenteur,courtisan,encenseur,flagorneur,flatteur,laudatif,loueur,thuriféraire,admirateur,adulateur,approbateur
+glorification|Nom:apologie,plaidoyer,éloge,louange,défense,justification,compliment,panégyrique,dithyrambe,encensement,approbation,félicitation,congratulations,applaudissement,flatterie,oraison,encens,gloire,célébrité,renom,honneurs,lauriers,éclat,immortalité,popularité,illustration,notoriété,retentissement,engouement,vogue,célébration
+glorificatrice|Adjectif Nom:louangeuse,complimenteuse,courtisane,encenseuse,flagorneuse,flatteuse,laudative,loueuse,thuriféraire,admiratrice,adulatrice,approbatrice
+glorifier|Verbe:acclamer,applaudir,ovationner,crier,adorer,honorer,idolâtrer,aimer,déifier,sacraliser,vénérer,respecter,révérer,exalter,aduler,encenser,flatter,flagorner,louanger,louer,courtiser,vanter,bénir,oindre,sacrer,consacrer,remercier,récompenser,complimenter,approuver,congratuler,féliciter,magnifier,célébrer,chanter,diviniser,admirer,saluer,estimer,rehausser
+gloriole|Nom:morgue,ostentation,infatuation,fatuité,dédain,arrogance,fierté,outrecuidance,présomption,importance,suffisance,étalage,montre,apparat,parade,orgueil,superbe,vanité,satisfaction,prétention
+glose|Nom Verbe:annotation,note,commentaire,renvoi,remarque,réflexion,mention,observation,apostille,explication,remarques,observations,notes,exégèse,paraphrase,interprétation,critique,herméneutique,translation
+gloser|Verbe:commenter,épiloguer,expliquer,annoter,interpréter
+glossaire|Nom:dictionnaire,nomenclature,lexique,vocabulaire,code,thesaurus,répertoire,encyclopédie,index,catalogue,inventaire,liste,table,abécédaire,mot,terme,terminologie,jargon
+glossateur|Nom:écrivain,auteur,romancier,félibre,historien,grammairien,librettiste,biographe,pamphlétaire,commentateur,exégète,scoliaste,journaliste,annotateur
+glot|?:friand,écœurant
+glousser|Verbe:esclaffer,pouffer,rigoler,sourire,badiner,plaisanter,jouer,caqueter,ricaner,piper,crier,piauler,rire,gondoler,ignorer,hilarité,éclat,risée,amuser,moquer
+glouteron|Nom:bardane
+glouton|Adjectif Nom:avaleur,bâfreur,goinfre,goulu,bouffeur,ogre,ripailleur,vorace,avide,insatiable,goulafre,inassouvissable,inapaisable,morfal,affamé,inassouvi
+gloutonne|Adjectif Nom Verbe:goinfre,vorace,goulue,avide,insatiable
+gloutonnement|Adverbe:avidement,voracement,goulûment
+gloutonnerie|Nom:boulimie,goinfrerie,gourmandise,voracité,avidité,insatiabilité,appétit
+glu|Nom:colle,empois,poix,gluau
+gluant|Adjectif:épais,dense,gros,fort,solide,consistant,pâteux,visqueux,grossier,lourd,pesant,ramassé,dru,poisseux,collant,gras,dodu,bouffi,corpulent,charnu,étoffé,obèse,plantureux,replet,rond,ventru,huileux,fertile,fécond,obscène,licencieux,graveleux,graisse,sirupeux,doucereux,fade,glutineux,graisseux
+gluante|Adjectif:épaisse,dense,grosse,forte,solide,consistante,pâteuse,visqueuse,grossière,lourde,pesante,ramassée,drue
+gluau|?:glu,colle,piège,appât,attrape,collet,lacet,lacs,trappe,traquenard,appeau,chausse-trappe,hameçon,souricière,ratière
+glucide|Nom:hydrate,ose,oside
+glucinium|Nom:béryllium
+glucomètre|Nom:aréomètre,alcoomètre,densimètre,lactomètre,oléomètre,uromètre,pèse-moût
+gluconéogenèse|?:néoglucogenèse
+glucose|Nom:dextrose
+glucoside|Nom:hétéroside,holoside
+glume|Nom:bractée,glumelle,involucre,spathe
+glumelle|Nom:bractée,glume,involucre,spathe
+glutineuse|Adjectif:collante,adhésive
+glutineux|Adjectif:collant,adhésif,visqueux,épais,graisseux,huileux,poisseux,sirupeux,gluant
+glycérine|Nom Verbe:glycérol
+glycérol|Nom:glycérine
+glycol|Nom:dialcool,diol
+glyphe|Nom:ciselure,gravure
+gnôle|Nom:eau-de-vie,alcool,goutte,schnaps,casse-pattes,tord-boyaux
+gnome|Nom:elfe,génie,lutin,farfadet,djinn,follet
+gnomique|Adjectif:proverbial,sentencieux
+gnomon|Nom:cadran solaire
+gnon|Nom:choc,heurt,brutalité
+gnose|Nom:alchimie,hermétisme,occultisme,magie,ésotérisme,savoir
+gnoséologie|Nom:noétique
+gnou|Nom:antilope,algazelle,bubale,cob,damalisque,impala,nilgaut,oryx,saïga,springbok
+goal|Nom:gardien de but
+gobelet|Nom:timbale,godet,quart,chope,tasse,bol,récipient,presse
+gobeleterie|Nom:cristallerie,verrerie
+gobe-mouche|Nom:badaud,flâneur,spectateur,oisif,curieux
+gober|Verbe:absorber,croire
+goberger|Verbe:nocer
+gobeur|Nom:niais,naïf,crédule
+godailler|Verbe:grigner,froncer,goder,plisser
+godasse|Nom Verbe:croquenot,chaussure,brodequin
+godelureau|Nom:freluquet,damoiseau,mirliflore,gandin,élégant,dandy,galant,blanc-bec,séducteur
+godelureaux|Nom:galants,freluquets,gandins,séducteurs
+goder|Verbe:grigner,plisser,froncer,godailler,pocher,blanchir,croquer
+godet|Nom:gobelet,timbale,quart,chope
+godiche|Adjectif Nom:balourd,gauche,bête,naïf,niais,nigaud,benêt,dadais,nicodème
+godille|Nom:rame,pagaie,aviron
+godiller|Verbe:ramer,pagayer,canoter,nager,skier,glisser,slalomer
+godilleur|Nom:skieur,descendeur,slalomeur
+godillot|Nom:brodequin,bottillon,bottine,chaussure,soulier,fayot,haricot,flageolet,mangetout,zélé
+godiveau|Nom:quenelle
+godiveaux|Nom:quenelles
+goéland|Nom:mouette
+goélette|Nom:schooner,voilier
+goémon|Nom:algue,varech,fucus,euglène,agar-agar,gélose,carragheen
+goguenard|Adjectif:farceur,bouffon,facétieux,gouailleur,loustic,narquois,plaisantin,blagueur,moqueur,railleur,taquin,narquoise,malicieux,pince-sans-rire,frondeur,ironique,caustique,sardonique,persifleur
+goguenardise|Nom:raillerie,gouaillerie,moquerie
+goguette|Nom:gaieté
+goinfre|Adjectif Nom Verbe:bâfreur,glouton,goulu,bouffeur,ogre,ripailleur,dévoreur,gargantua,vorace,avide,insatiable,gloutonne,goulue,goulafre,morfal,ogresse,géante
+goinfrer|Verbe:croûter,avaler,dévorer,déguster,croquer,grignoter,ronger,ingurgiter,absorber,mâcher,mastiquer,déjeuner,dîner,souper,collationner,nourrir,sustenter,empiffrer,restaurer,rég
+goinfrerie|Nom:boulimie,gloutonnerie,gourmandise,voracité,avidité,insatiabilité,appétit
+golfe|Nom Verbe:crique,baie,échancrure,bassin,embouchure,estuaire,anse,calanque
+gomina|Nom Verbe:brillantine,cosmétique,gel,pommade,baume,onguent,crème,embrocation,pâte,vaseline
+gominé|Verbe:pommadé,brillantiné,poudré
+gominer|Verbe:brillantiner,calamistrer,pommader,enduire,graisser
+gommage|Nom:effaçure,suppression,exfoliation,desquamation,pelage,atténuation,peeling
+gomme|Nom Verbe:caoutchouc,vitesse,colle,latex,résine,laque,baume,vernis
+gommer|Verbe:effacer,ôter,gratter,recouvrir,enlever,estomper,raturer,rayer,biffer,barrer,annuler,supprimer,radier,coller
+gommeux|Adjectif:gandin,mirliflore,muscadin,prétentieux
+gommier|Nom:eucalyptus
+gonade|Nom:glande,ovaire,testicule,bourse
+gond|Nom:charnière,paumelle,penture,crapaudine
+gondolage|Nom:gondolement,gauchissement
+gondolant|Adjectif Verbe:cocasse,comique,amusant,plaisant,facétieux,gai,ondulant,travaillant,jouant
+gondole|Nom Verbe:péotte,présentoir,vitrine,étalage,étal
+gondolé|Verbe:ondulé,travaillé,gonflé,bombé,déformé,courbé
+gondolement|Nom:gondolage,gauchissement
+gondoler|Verbe:bomber,arrondir,cambrer,cintrer,courber,enfler,gonfler,redresser,renfler,onduler,travailler,jouer,pouffer,rire,glousser,esclaffer,rigoler
+gondolier|Nom:batelier,marinier,passeur,pilote
+gone|Nom:gamin
+gonfalon|Nom:enseigne,oriflamme,fanion,drapeau,bannière,étendard
+gonfanon|Nom:bannière,banderole,couleurs,drapeau,enseigne,étendard,fanion,flamme,guidon,oriflamme
+gonflable|Adjectif:dilatable
+gonflant|Adjectif Nom Verbe:bouffant,blousant,ballonnant,ample,enflant
+gonflé|Adjectif Verbe:ballonné,distendu,enflé,flatulent,tendu,venteux,bombé,arrondi,bossu,convexe,cintré,courbe,renflé,ventru,bouffi,boursouflé,cloqué,soufflé,ampoulé,emphatique,pompier,déclamatoire,guindé,culotté,impudent,gondolé,ondulé,travaillé,déformé,courbé,dilaté,grossi,augmenté,rebondi,gras,grassouillet,gros,sauté,turgescent,tumescent
+gonflement|Nom:ballonnement,enflure,flatulence,flatuosité,météorisme,ventosité,bombement,arrondi,bosse,convexité,cintre,courbe,renflement,bouffissure,boursouflure,boursouflement,bubon,bulle,cloque,grosseur,œdème,tumeur,turgescence,dilatation,augmentation,distension,élargissement,érection,expansion,extension,empâtement,épaisseur,recouvrement,tuméfaction,fluxion,congestion,grossissement,intumescence,inflammation,phlébite
+gonfler|Verbe:ballonner,bedonner,grossir,bomber,arrondir,cambrer,cintrer,courber,enfler,gondoler,redresser,renfler,bouffir,boursoufler,cloquer,gaufrer,dilater,empâter,augmenter,croître,forcir,épaissir,engraisser,distendre,enorgueillir,prévaloir,flatter,fermenter,bouillir,chauffer,lever,travailler,mijoter,congestionner,météoriser,déborder,exagérer,besogner,tuméfier
+gongorisme|Nom:euphuisme,préciosité,maniérisme,affectation,affèterie,pose,morgue,raffinement,recherche
+gonococcie|Nom:blennorragie,blennorrhée
+gonorrhée|?:blennorragie
+gonze|Nom:homme,individu,type,zigue
+goret|Nom:cochon,porc,verrat,pourceau,porcelet,cochonnet,truie
+gorets|Nom:pourceaux,cochons,porcs
+gorfou|Nom:manchot,pingouin,manche
+gorge|Nom Verbe:buste,corsage,poitrine,sein,torse,cluse,défilé,vallée,couloir,passage,corridor,galerie,coulisse,goulet,détroit,gargamelle,gosier,bouche,estomac,larynx,luette,œsophage,pharynx,poitrail,coffre,pectoraux,thorax,décolleté,balcon,seins,mamelle,mamelon,vallon,val,bassin,combe,ravin,ravine,voix,son
+gorgé|Verbe:empli,gavé,rassasié,rempli,bourré,saturé,plein,encombré,saoul,repu
+gorgée|Nom Verbe:lampée,coup,trait,gorgeon,lippée,bouchée,repas,rasade,goulée,verre
+gorgeon|?:gorgée,lampée,coup,trait
+gorger|Verbe:gaver,emplir,combler,engorger,bourrer,rassasier,étouffer,remplir
+gorgerette|Nom:collerette
+gorgerin|Nom:aguicher,colarin
+gorget|Nom:bouvet
+gorgone|Nom:harpie,polypier
+gorille|Nom:singe,orang-outan,chimpanzé
+gosier|Nom:bouche,bec,museau,goulot,cavité,gargamelle,gorge,défilé,estomac,larynx,luette,œsophage,pharynx
+gospel|Nom:negro-spiritual
+gosse|Adjectif Nom:gamin,enfant,garnement,gavroche,titi,garçon,fils,gars,garçonnet,jouvenceau,adolescent,célibataire
+gotha|?:gentry,beau monde,noblesse,nobiliaire,jet-set,jet-society
+gothas|?:gentries,beaux mondes,noblesses
+gothique|Adjectif Nom:médiéval,ogival
+gothiques|Adjectif Nom:ogivaux
+gouache|Nom Verbe:aquarelle,peinture,lavis,barbouille,tableau,toile,pastel
+gouaille|Nom:raillerie
+gouailler|Verbe:plaisanter,railler,moquer
+gouaillerie|Nom:goguenardise,moquerie
+gouailleur|Adjectif:farceur,bouffon,facétieux,goguenard,loustic,narquois,plaisantin,blagueur,moqueur,railleur,taquin
+gouailleuse|Adjectif:farceuse
+gouape|Adjectif Nom Verbe:frappe,vaurien
+gouda|Nom:hollande,édam,mimolette
+goudron|Nom:bitume,hydrocarbure,asphalte,naphte,coaltar,poix,essence,carburant,pétrole,benzène,kérosène,huile,fuel,mazout,calfat,galipot,colle
+goudronnage|Nom:asphaltage,bitumage,revêtement
+goudronné|Verbe:asphalté,bitumé,macadamisé
+goudronner|Verbe:asphalter,bitumer,macadamiser,entretenir,revêtir
+goudronneuse|Adjectif Nom:bitumeuse,macadamisée
+goudronneux|Adjectif:bitumeux,macadamisé
+gouet|Nom:arum,pied-de-veau
+gouffre|Nom:abîme,abysse,précipice,aven,maelström,profondeur,doline
+gouge|Nom Verbe:ciseau,bédane,biseau,burin,ébauchoir,grattoir,pointe,riflard
+gougnafier|Nom:goujat,rustre,malotru,mufle,butor,impoli,malpoli
+goujat|Nom:rustre,malotru,mufle,butor,gougnafier,impoli,malpoli,huron,discourtois,malappris,malhonnête,incivil,grossier,incorrect,inconvenant,insolent,impertinent,irrespectueux,irrévérencieux,maraud,fripouille,faquin,coquin,sacripant,chenapan,rebut,racaille,salopard,museau
+goujaterie|Nom:impolitesse,grossièreté,vulgarité,trivialité,obscénité,grivoiserie,insolence,rusticité,insulte,injure,saleté,ordure,cochonnerie,discourtoisie,impertinence,incivilité,inconvenance,incorrection,irrévérence,irrespect,muflerie,indélicatesse,inélégance,lourdeur,balourdise
+goujon|Nom:cheville,clavette,goupille
+goulache|Nom:goulasch,ragoût
+goulafre|Adjectif Nom:glouton,goinfre
+goulag|Nom:stalag,camp,oflag
+goulasch|Nom:goulache,ragoût
+goule|Nom:strige,vampire,ogre,loup-garou,anthropophage
+goulée|Nom:bouchée,becquée,lippée,morceau,rasade,gorgée,verre
+goulet|Nom:chenal,canal,passe,détroit,tube,tuyau,aqueduc,fossé,rigole,couloir,passage,corridor,galerie,coulisse,gorge,goulot,col,embouchure,vallée,vallon,val,bassin,combe,ravin,ravine,défilé
+gouleyant|?:frais,léger
+goulot|Nom:bouche,gosier,bec,museau,cavité,goulet,passage,col,embouchure
+goulu|Adjectif Nom:bâfreur,glouton,goinfre,bouffeur,ogre,ripailleur,vorace,avide,insatiable,mange-tout,dépensier
+goulue|Adjectif Nom:gloutonne,goinfre,vorace,avide,insatiable
+goulûment|Adverbe:avidement,voracement,gloutonnement
+goupil|Nom:renard,fennec
+goupille|Nom Verbe:cheville,goujon,clavette
+goupillé|Verbe:préparé,apprêté,accommodé,arrangé,dressé,organisé,disposé,prévu,échafaudé,combiné,concerté,ourdi,nourri
+goupiller|Verbe:gamberger,préparer,apprêter,accommoder,arranger,dresser,organiser,disposer,prévoir,échafauder,combiner,concerter,ourdir,nourrir
+goupillon|Nom:brosse,balai,époussette,frottoir,blaireau,pinceau,saie,veinette,hérisson,écouvillon,aspersoir
+gourbi|Nom:cabane,hutte,habitation
+gourd|Adjectif:engourdi,léthargique,inerte,paralysé,raide,rigide,empoté,ankylosé,gauche,lent,lourd,endormi,perclus,impotent,infirme,paralytique
+gourde|Adjectif Nom:abruti,brute,ahuri,balourd,benêt,borné,bouché,idiot,imbécile,bête,bidon,fût,jerrycan,nourrice,container,cuve,réservoir,bouteille,litre,flacon,fiole,magnum,carafe,fillette,canette,bonbonne,dame-jeanne,fiasque,tourie,calebasse
+gourdin|Nom:bâton,trique,matraque,pieu,canne,béquille,piolet,manche,hampe,verge,férule,règle,sceptre,batte,maillet,massue,palette,masse,casse-tête,rondin
+gourer|Verbe:tromper
+gourmand|Adjectif:amateur,connaisseur,curieux,collectionneur,gourmet,friand,aficionado,chaland,prétendant,dilettante,gastronome
+gourmander|Verbe:chapitrer,réprimander,admonester,morigéner,moraliser,sermonner,tancer,gronder,quereller,disputer,houspiller,chamailler,batailler,chicaner,blâmer,critiquer,fustiger
+gourmandise|Nom:boulimie,gloutonnerie,goinfrerie,voracité,friandise,confiserie,bonbon,sucrerie,gâterie,douceur,appétit
+gourme|Nom Verbe:dermatose,impétigo
+gourmé|Adjectif Verbe:affecté,compassé,guindé,maniéré,prétentieux,étudié
+gourmet|Nom:amateur,connaisseur,curieux,collectionneur,gourmand,friand,aficionado,chaland,prétendant,dilettante,gastronome
+gourmette|Nom:bracelet,ornement,bijou,chaîne,jonc,chaînette
+gourou|Nom:conseiller,gérer,gouverner,guider,recommander,préconiser,prôner,inspirer,inspirateur,instigateur,mentor,guide,maître,initiateur,expert,savant,guru
+gousse|Nom:cosse,bogue,enveloppe,contenant,étui,fourreau,gaine,écrin,emballage,housse,écaille,carapace,gangue,caïeu,écale
+gousset|Nom:bourse,porte-monnaie,escarcelle,aumônière,sacoche,portefeuille,sac,poche,pochette,cavité,blanchit,réticule
+goût|Nom:appétit,appétence,faim,besoin,désir,avidité,attrait,soif,aptitude,disposition,prédisposition,penchant,capacité,compétence,talent,génie,habileté,adresse,élégance,grâce,beauté,charme,distinction,harmonie,raffinement,dandysme,aisance,savoir-vivre,tact,saveur,guise,façon,fantaisie,gré,manière,gustation,prédilection,faveur,préférence,affection
+goûté|Adjectif Verbe:aimé,affectionné,chéri,adoré,idolâtré,vénéré,estimé,apprécié,raffolé
+goûter|Nom Verbe:admirer,contempler,apprécier,simuler,priser,se passionner pour,célébrer,louer,aimer,affectionner,chérir,adorer,idolâtrer,vénérer,estimer,raffoler,collation,comparaison,expérimenter,étudier,essayer,tenter,aventurer,constater,éprouver,risquer,vérifier,voir,hasarder,jouir,savourer,profiter,posséder,bénéficier,quatre-heures,déguster
+goûters|Nom:quatre-heures,collations
+goûteur|Nom:dégustateur
+goûteuse|?:savoureuse,succulente
+goûteux|Adjectif:savoureux,succulent
+gouttant|Verbe:coulant,liquide,limpide,liquoreux,flottant,fluctuant,insaisissable,jaillissant,suintant,suant,pleuvant,débordant,dégoulinant,ruisselant,giclant,inondant
+goutte|Nom:arthritisme,diathèse,rhumatisme,eau-de-vie,alcool,gnôle,schnaps,casse-pattes,tord-boyaux,globule,gouttelette,larme,eau,perle,larmoiement,sanglot,pleurnichement,pleurnicherie,mal,chagrin,souffrance,grain,boule,bêtise,bévue,bijou,joyau,lapsus,marguerite,merveille,modèle,perfection,perlouse,phénix,trésor,arthrite,sciatique,lumbago,roupie,morve
+goutte-à-goutte|?:perfusion,stillation
+gouttelette|Nom:goutte,globule,larme,eau,perle,larmoiement,sanglot,pleurnichement,pleurnicherie,mal,chagrin,souffrance
+goutter|Verbe:couler,sourdre,jaillir,suinter,suer,filtrer,pleuvoir,distiller,déborder,dégouliner,ruisseler,gicler,inonder,fuir,perler,emperler,apparaître,crachiner,pleuvasser,pleuviner,pleuvoter,bruiner,affluer,transpirer,secréter,exsuder,transsuder,exhaler,mouiller
+goutteuse|Adjectif:arthritique,rhumatisante,impotente
+goutteux|Adjectif:arthritique,rhumatisant,impotent,podagre
+gouttière|Nom:chéneau,conduit,canal,canalisation,tube,tuyau,boyau,conduite,écoulement,buse,égout,passage,tranchée,collecteur,pipe-line,aqueduc,oléoduc,éclisse,attelle,dalle,larmier
+gouvernable|Adjectif:gérable,obéissant,soumis,discipliné,subordonné,docile,maniable,doux,faible,sage,vaincu
+gouvernail|Nom:direction,administration,chemin,pilotage,tendance,influence,gestion,barre,timon,gouverne,palonnier
+gouvernant|Adjectif Nom Verbe:dirigeant,directeur,responsable,monarque,président,politicien,politique,régnant,dominant
+gouvernante|Adjectif Nom:chaperon,duègne,dirigeante,directrice,responsable,nurse,domestique,nourrice,servante,nounou,bonne,berceuse
+gouverne|Nom Verbe:gestion,administration,conduite,direction,économat,gérance,gouvernement,intendance,régie,gouvernail,barre,timon,palonnier
+gouverné|Adjectif Verbe:dirigé,conduit,administré,géré,régi,régenté,réglé,commandé,guidé,présidé,mené,dominé,organisé,acheminé
+gouvernement|Nom:état,situation,métier,nation,exécutif,pouvoir,gestion,administration,conduite,direction,économat,gérance,gouverne,intendance,régie,autorité,puissance,ministère,politique,économie,diplomatie,présidence,régime,cure,vitesse,règne,royauté,époque,prédominance
+gouvernemental|Adjectif:ministériel
+gouvernementaux|Adjectif:ministériels
+gouverner|Verbe:axer,orienter,diriger,aiguiller,conduire,guider,braquer,viser,conseiller,gérer,recommander,préconiser,prôner,inspirer,inspirateur,instigateur,mentor,guide,gourou,administrer,régir,régenter,régler,commander,présider,mener,dominer,organiser,acheminer,piloter,manager,réglementer,imprésario,entraîneur,gestionnaire,directeur,responsable,chef,manœuvrer,manier
+gouverneur|Nom:éparque,préfet,administrateur,proconsul,légat,satrape,vicaire,pacha,bey,procurateur,magistrat
+grabat|Nom:lit,matelas,paillasse,couette
+grabataire|Adjectif Nom:impotent,infirme
+grabuge|Nom:bagarre,rixe,bataille,empoignade,combat,accrochage,altercation,querelle,échauffourée,dispute,désordre,gâchis,bruit
+grâce|Interjection Nom:absolution,pardon,bénédiction,acquittement,rémission,amnistie,miséricorde,absoute,renvoi,aise,facilité,naturel,désinvolture,souplesse,toilettes,cabinet,latrines,content,heureux,beauté,éclat,splendeur,vénusté,magnificence,joliesse,harmonie,perfection,agrément,charme,délicatesse,distinction,fraîcheur,protection,faveur,abondance,bienfait,chance,bonheur,prospérité,succès
+grâce à|?:moyennant,contre,en échange de,au prix de
+graciable|?:pardonnable,excusable,amnistiable
+gracié|Verbe:acquitté,disculpé,réhabilité,libéré,absous,réglé,pardonné,relaxé
+gracier|Verbe:absoudre,pardonner,acquitter,innocenter,amnistier,exempter,libérer,affranchir,éviter,excuser,dégrever,dispenser,préserver,épargner,décharger,dégager,commuer,remettre,relaxer
+gracieuse|Adjectif Verbe:gentille,agréable,plaisante,charmante,mignonne,jolie,bonne,complaisante,attentionnée,obligeante,délicate,généreuse,douce,accorte,affable,amène,avenante,civile,courtoise,polie,empressée,galante,élégante
+gracieusement|Adverbe:bénévolement,complaisamment,gratuitement,spontanément,volontairement,aimablement,gracioso,gratis,franco,gratos,volontiers,aisément,facilement,habituellement,naturellement,ordinairement
+gracieuseté|Nom:gratification
+gracieux|Adjectif:accueillant,ouvert,affable,amène,aimable,accort,avenant,abordable,hospitalier,adorable,admirable,épatant,bénévole,gratuit,spontané,volontaire,complaisant,désintéressé,charmant,plaisant,séduisant,enchanteur,captivant,agréable,ravissant,piquant,intéressant,fascinant,ensorcelant,attrayant,courtois,poli,civil,galant,attentionné,croquignolet,coquet,beau,élégant,joli
+gracile|Adjectif:fluet,menu,délicat,grêle,mince,maigre,filiforme,fin,élancé,fragile,sec,délié,frêle,ténu
+gracilité|Nom:minceur,finesse,grâce
+gracioso|?:gracieusement
+gradateur|?:variateur
+gradation|Nom:progression,accroissement,augmentation,évolution
+grade|Nom Verbe:diplôme,titre,brevet,certificat,attestation,récompense,médaille,prix,baccalauréat,licence,doctorat,galon,passement,degré,échelon,promotion,hiérarchie,fonction,droit,rang,alignement
+gradé|Adjectif Nom Verbe:officier,présider
+grader|Nom Verbe:niveleuse
+gradin|Nom:marche,palier,degré,stalle,banquette,place,siège,miséricorde,box,loge
+gradins|Nom:hémicycle,amphithéâtre,arène,carrière,cirque
+graduation|Nom:degré,division,échelon,repère
+graduel|Adjectif Nom:croissant,grandissant,progressif,faucille,poussant,atténué,accentué,ascendant,adapté,rythmé,régulier,tempéré,modulé
+graduelle|Adjectif:croissante,grandissante,progressive,atténuée,accentuée
+graduellement|Adverbe:progressivement,doucement,insensiblement,peu à peu,régulièrement
+graduer|Verbe:échelonner,espacer,étaler,répartir,augmenter,diviser,hiérarchiser,agencer,classer,distribuer,étager,ordonner,organiser,structurer,subordonner
+graffiter|?:bomber,taguer
+graffiteur|?:bombeur,taggueur
+graffiteuse|?:bombeuse,taggueuse
+graffiti|Nom:barbouillage,croûte,gribouillage,griffonnage,bombage,tag,inscription
+graille|Nom Verbe:crie
+graillement|Nom:enrouement,éraillement
+grailler|Verbe:crier
+graillon|Nom:lard,lardon,bacon,couenne,crépine,panne
+grain|Nom:bourrasque,orage,risée,rafale,tornade,tempête,trombe,tourbillon,cyclone,tourmente,typhon,brin,bout,fétu,peu,filament,morceau,germe,gamète,graine,semence,embryon,spore,kyste,globule,corpuscule,pluie,granule,granulé,pilule,once,léopard des neiges,ondée,averse,giboulée,perle,boule,goutte,bêtise,bévue
+graine|Nom Verbe:embryon,fœtus,germe,œuf,fruit,agrume,baie,drupe,grain,gamète,semence,spore,kyste,sperme
+graissage|Nom:entretien,lubrification,huilage,onction
+graissant|Verbe:lubrifiant,huile,vaseline,graisse,talc,cire,graphite,huilant
+graisse|Nom:axonge,saindoux,gras,lipide,lard,suif,panne,cambouis,épais,gros,dodu,bouffi,corpulent,charnu,étoffé,fort,obèse,plantureux,replet,rond,ventru,huileux,visqueux,poisseux,gluant,fertile,fécond,obscène,licencieux,graveleux,huile,oléagineux,lubrifiant,vaseline,talc,cire,graphite,graissant,huilant,onguent
+graissé|Verbe:oint,lubrifié,huilé,enduit,sali,encrassé,assaisonné,brillantiné
+graisser|Verbe:oindre,lubrifier,huiler,enduire,salir,encrasser,assaisonner,brillantiner,cosmétiquer,frictionner,pommader,gominer,suiffer
+graisseuse|Adjectif Nom:adipeuse,huileuse,grasse,visqueuse,onctueuse,poisseuse
+graisseux|Adjectif:adipeux,gras,bouffi,huileux,visqueux,onctueux,poisseux,lipoïde,obèse,ventru,bedonnant,difforme,corpulent,fort,épais,glutineux,collant,sirupeux,gluant
+graminacée|Nom:graminée,herbe
+graminée|Adjectif Nom:graminacée,herbe,végétation,verdure,gazon,foin,fourrage,herbette,regain,pelouse,pré,prairie,pâturage,plante,végétal,arbuste,sème,campe,abandonne
+grammaire|Nom:syntaxe,morphologie,linguistique,philologie,structure,norme,analyse,phonétique,stylistique,dialectologie,étymologie,lexicographie,lexicologie,onomastique,phonologie,sémantique,sémiotique,construction
+grammairien|Nom:écrivain,auteur,romancier,félibre,historien,librettiste,biographe,pamphlétaire,commentateur,exégète,glossateur,scoliaste,journaliste,philologue,linguiste,étymologiste,lexicographe,lexicologue,phonéticien,phonologue,sémanticien,syntacticien
+grammairienne|Nom:philologue,linguiste
+grammatical|Adjectif:syntaxique
+grammaticalité|Nom:acceptabilité
+grammaticaux|Adjectif:syntaxiques
+gramophone|Nom:phonographe,électrophone,phono,pick-up,tourne-disque
+grand|Adverbe Adjectif Nom:ample,large,spacieux,étendu,vaste,volumineux,abondant,copieux,aristocrate,noble,seigneur,patricien,gentilhomme,altesse,prince,chevalier,cavalier,hobereau,baraqué,fort,costaud,puissant,râblé,béant,ouvert,considérable,immense,couché,gisant,gigantesque,colossal,géant,démesuré,énorme,éléphantesque,monstrueux,prodigieux,cyclopéen,titanesque,étonnant
+grand air|?:oxygène,air,aère
+grand-angle|Adjectif Nom:fish-eye
+grand-ducal|Adjectif:luxembourgeois
+grande|Adjectif Nom:longue,éternelle,prolixe
+grande éclaire|?:éclaire,chélidoine
+grandelet|Adjectif:grandet
+grandelette|Adjectif:grandette
+grandement|Adverbe:amplement,fortement
+grande personne|?:adulte,majeur,accompli,formé,mûr,responsable,sérieux
+grande surface|?:hypermarché,supermarché
+grandet|Adjectif:grandelet
+grandette|Adjectif:grandelette
+grandeur|Nom:dimension,grosseur,proportion,mesure,mensuration,largeur,longueur,hauteur,profondeur,épaisseur,importance,taille,format,énormité,excès,extravagance,ampleur,élévation,étendue,excellence,force,gloire,honneur,immensité,mérite,puissance,stature,héroïsme,bravoure,sacrifice,courage,amplitude,espace,infini,infinitude,multitude,abîme,quantité,intensité,accentuation
+grandiloquence|Nom:emphase,affectation,déclamation,hyperbole,prétention,pompe,pédantisme,bouffissure,solennité,pathos,exagération
+grandiloquent|Adjectif:emphatique
+grandiose|Adjectif Nom:architectural,architectonique,monumental,imposant,colossal,écrasant,considérable,grand,élevé,étendu,long,vaste,spacieux,large,énorme,immense,important,majestueux,impressionnant,sublime,gigantesque,inoubliable,célèbre,fameux,frappant,glorieux,historique,illustre,insigne,mémorable,saillant,évasé,ample,gros,géant,généreux,riche,aisé,libéral,compréhensif
+grandioses|Adjectif:architecturaux,architectoniques,monumentaux,imposants,colossaux,écrasants,considérables
+grandir|Verbe:croître,pousser,ennoblir,anoblir,idéaliser,élever,embellir,rehausser,orner,augmenter,enfler,grossir,multiplier,progresser,prospérer,pulluler,repousser,encourager,poursuivre
+grandissant|Adjectif Verbe:croissant,graduel,progressif,faucille,poussant,augmentant,prospérant
+grandissante|Adjectif:croissante,graduelle,progressive
+grandissement|Nom:agrandissement,augmentation
+grand-maman|?:aïeule,grand-mère,mère-grand,mamie,mémé
+grand-mère|Nom:aïeule,ancêtre,parente,bonne-maman,grand-maman,mère-grand,mamie,mémé,mémère
+grand nombre|?:plupart,majorité
+grand-papa|Nom:aïeul,grand-père,papi,pépé
+grand-père|Nom:aïeul,ascendant,ancêtre,parent,grand-papa,papi,pépé
+grands-parents|Nom:aïeux,ascendants,ancêtres,bisaïeuls,trisaïeuls
+grange|Nom:fenil,grenier,bâtiment,hangar,magasin,pailler,remise,resserre,silo,comble,mansarde,galetas,entrepôt,dock,hall,abri,raccard
+granité|Adjectif Nom Verbe:granuleux,granitique,graniteux,moucheté
+graniteuse|Adjectif:granitique
+graniteux|Adjectif:granitique,granité,moucheté
+granitique|Adjectif:granité,granuleux,graniteuse,graniteux,moucheté
+granito|Nom:béton,ciment
+granulaire|Adjectif:granulé,granuleux,grené,grenu,granulée,granuleuse
+granule|Nom:grain,granulé,pilule
+granulé|Adjectif:granulaire,granuleux,grené,grenu,granule,grain,pilule,dragée,gélule,ovule,cachet,comprimé
+granulée|Adjectif:granulaire,granuleuse
+granuleuse|Adjectif:granulée,granulaire
+granuleux|Adjectif:granité,granitique,granulaire,granulé,grené,grenu
+granulocyte|Nom:leucocyte,globule,lymphocyte,monocyte
+grape-fruit|Nom:pomélo,pamplemousse,pomelo
+graphe|Nom:arborescence,arborisation
+graphie|Nom Verbe:transcription
+graphique|Adjectif Nom Verbe:courbe,concave,convexe,cycloïdal,parabolique,hyperbolique,arc,méandre,sinuosité,virage,volute,tournant,diagramme,plan,schéma,dessin,tableau,tracé,scripturaire,graphisme,visuel,optique,visible
+graphiquement|Adverbe:visuellement,de visu,visiblement
+graphisme|Nom:écriture,manuscrit,autographe,grimoire,écrit,calligraphie,caractères,idéogramme,cryptogramme,hiéroglyphe,sténographie,tracé,dessin,graphique,plan
+graphite|Nom Verbe:carbone,mine de plomb,plombagine,lubrifiant,huile,vaseline,graisse,talc,cire,graissant,huilant
+graphomanie|?:graphorrhée
+graphomètre|Nom:équerre,té
+graphorrhée|?:graphomanie
+grappe|Nom:pampre,raisin,groupe,association,union,réunion,attroupement,essaim,paquet,peloton,collectif,famille,tribu,communauté,collège,feuille,vigne,treille
+grappillage|Nom:glanage,butinage,grattage,ramassage,maraudage,chapardage,maraude,vol
+grappiller|Verbe:écornifler,écorner,glaner,ramasser,récolter,recueillir,butiner,puiser,marauder,chaparder,voler,rabioter,récupérer
+grappilleur|Adjectif Nom:glaneur,ramasseur
+grappilleuse|?:glaneuse,ramasseuse
+grappin|Nom:ancre,verge,crampon,agrafe,attache,croc,crochet,griffe,harpon,piton,dard
+gras|Adverbe Adjectif Nom:adipeux,graisseux,bouffi,charnu,corpulent,dodu,potelé,replet,crémeux,empâté,graisse,lipide,lard,saindoux,suif,panne,cambouis,épais,gros,étoffé,fort,obèse,plantureux,rond,ventru,huileux,visqueux,poisseux,gluant,fertile,fécond,obscène,licencieux,graveleux,grivois,grossier,croustillant,cru,égrillard,lubrique
+gras-double|Nom:tripe,boyau,intestin,entrailles,ventre
+grasse|Adjectif:crémeuse,épaisse,grosse,dodue,bouffie,corpulente,charnue,étoffée,forte,obèse,plantureuse,replète,ronde,ventrue,graveleuse,obscène,grivoise,grossière,croustillante,crue,égrillarde,licencieuse,lubrique,ordurière,osée,scabreuse,scatologique,huileuse,graisseuse,visqueuse,onctueuse,poisseuse
+grassement|Adverbe:généreusement,plantureusement,copieusement
+grasseyement|Nom:blèsement
+grasseyer|Verbe:bléser
+grassouillet|Adjectif:potelé,gros,rebondi,arrondi,gonflé,gras,sauté,replet,bouffi
+grassouillette|Adjectif:potelée,grosse
+grateron|Nom:gratteron,gaillet
+gratifiant|Adjectif Verbe:valorisant
+gratification|Nom:bakchich,pot-de-vin,bonification,gracieuseté,prime,don,cadeau,avantage,récompense,libéralité,pourboire,générosité,étrennes,largesses,présent,indemnité,guelte,bonus,commission,arrosage,largesse,faveur,ristourne,surpasse,médaille,décoration,diplôme,accessit,citation,mention,oscar,satisfecit,bénéfice,prix
+gratifications|Nom:pots-de-vin,bakchichs,arrosages,commissions,libéralités,bonifications,pourboires,dons
+gratifié|Verbe:privilégié,élu,avantagé,aidé,possédant,nanti,riche
+gratifier|Verbe:avantager,privilégier,favoriser,aider,doter,allouer,accorder,récompenser,douer,nantir,pourvoir,honorer,primer,couronner,décorer,rémunérer,payer,rétribuer,remercier,bénir,congédier
+gratin|Nom:élite,crème,aristocratie
+gratiné|Adjectif Nom Verbe:extraordinaire,fadé,rissolé,caramélisé,cramé
+gratiner|Verbe:rissoler,caraméliser,cramer,dorer,rôtir
+gratiole|Nom:séné des prés
+gratis|Adverbe:gratuitement,franco,gracieusement
+gratitude|Nom:gré,obligation,reconnaissance,exploration,aveu,légitimation
+gratos|?:gratuitement,franco,gracieusement
+gratouiller|?:grattouiller,gratter,démanger,chatouiller
+grattage|Nom:binage,ameublissement,bêchage,sarclage,façonnage,serfouissage,grappillage,glanage,ramassage,frottage,raclage,ravalement,rature,surcharge,biffure,retouche,raturage
+gratté|Verbe:frotté,frictionné,massé,lustré,essuyé,râpé
+gratte-ciel|Nom:bâtiment,édifice,bâtisse,construction,immeuble,monument,maison,building
+grattement|Nom:démangeaison,frottement
+gratte-papier|Nom:bureaucrate,plumitif,rond-de-cuir,paperassier
+gratte-pieds|?:décrottoir,grattoir,racloir,ébarboir
+gratter|Verbe:biner,aérer,ameublir,bêcher,sarcler,serfouir,cultiver,bûcher,turbiner,bosser,appentis,cave,resserre,effacer,gommer,ôter,recouvrir,enlever,estomper,raturer,rayer,biffer,barrer,annuler,supprimer,radier,égratigner,érafler,écorcher,griffer,effleurer,piquer,blesser,frotter,démanger,racler,râper,ravaler,grattouiller,gratouiller
+gratteron|Nom:gaillet,grateron
+gratteur|Adjectif Nom:bosseur,travailleur,bûcheur
+gratteuse|?:bûcheuse,bosseuse,travailleuse
+grattoir|Nom:binette,houe,sarclette,sarcloir,ciseau,bédane,biseau,burin,ébauchoir,gouge,pointe,riflard,frottoir,gratte-pieds,décrottoir,racloir,ébarboir
+grattons|Nom Verbe:fritons,greubons,rillons
+grattouiller|Verbe:gratouiller,gratter,démanger,chatouiller
+gratture|Nom:copeau,ébarbure,rognure
+gratuit|Adjectif:bénévole,spontané,volontaire,complaisant,désintéressé,gracieux,arbitraire,infondé,abusif,injustifiable,immotivé,impardonnable,indu,inexcusable,inqualifiable,injuste,injustifié,irrationnel,déraisonnable,machinal,instinctif,automatique,fou
+gratuite|Adjectif:irrationnelle,déraisonnable,machinale,instinctive,automatique,folle
+gratuitement|Adverbe:bénévolement,complaisamment,gracieusement,spontanément,volontairement,franco,carrément,aimablement,gratis,gratos
+grau|Nom:embouchure,estuaire,bouche,entrée,delta,lagune,liman,moere,étang,lagon
+gravas|Verbe:plâtras,ruine,débris,décombres
+gravats|Nom:décombres
+grave|Adverbe Adjectif Nom Verbe:climatérique,dangereux,délicat,difficile,crucial,indécis,décisif,digne,honnête,méritant,respectable,sérieux,noble,juste,louable,honorable,vertueux,méritoire,distant,fier,important,austère,caverneux,considérable,principal,notable,essentiel,capital,fondamental,grand,utile,majeur,dominant,imposant,majestueux,magistral,auguste,solennel,superbe,monumental
+gravé|Verbe:tracé,buriné,ciselé,incrusté,empreint
+graveleuse|Adjectif:obscène,grivoise,grossière,croustillante,crue,égrillarde,grasse,licencieuse,lubrique,ordurière,osée,scabreuse,scatologique,libidineuse,libertine,indécente,inconvenante,impudique,débauchée,dévergondée,salée,légère
+graveleux|Adjectif:gras,épais,gros,dodu,bouffi,corpulent,charnu,étoffé,fort,obèse,plantureux,replet,rond,ventru,huileux,visqueux,poisseux,gluant,fertile,fécond,obscène,licencieux,graisse,grivois,grossier,croustillant,cru,égrillard,lubrique,ordurier,osé,scabreux,scatologique,libidineux,libertin,indécent,inconvenant,impudique,débauché,dévergondé
+gravelle|Nom Verbe:calculs,lithiase,pierre
+gravement|Adverbe:dignement,honnêtement,honorablement,noblement,justement,solennellement,sérieusement,grièvement,majestueusement,splendidement,magnifiquement,superbement
+graver|Verbe:buriner,champlever,marquer,souligner,empreindre,imprimer,estamper,estampiller,frapper,enregistrer,écrire,tracer,ciseler,incruster,lithographier,impressionner,apposer,gaufrer,nieller,sculpter,façonner,figurer,former,modeler,tailler
+graves|Adjectif Nom Verbe:bordeaux,amarante,grenat,pourpre,médoc,saint-émilion,pomerol
+graveur|Adjectif Nom:aquafortiste,ciseleur,guillocheur,lithographe,sculpteur,illustrateur,dessinateur,caricaturiste
+graveuse|?:ciseleuse,guillocheuse,lithographe,sculpteur,sculptrice,illustratrice,dessinatrice,caricaturiste
+gravide|Adjectif:enceinte,prégnante,pleine,entourée,gestant
+gravidité|Nom:gestation,grossesse
+gravier|Nom:gravillon,calcul,arène,sable,caillou,limon,grève,plage,dune,sablon,erg,désert,décape
+gravière|?:sablière,carrière,sablonnière
+gravillon|Nom:gravier,calcul,arène,sable,caillou
+gravir|Verbe:ascensionner,escalader,monter,franchir,passer,sauter,grimper
+gravissime|?:alarmant,catastrophique,dramatique
+gravitation|Nom:attraction,force,gravité,pesanteur
+gravité|Nom Verbe:gravitation,attraction,force,sérieux,austérité,majesté,dignité,solennité,componction,importance,portée,étendue,rôle,effet,efficacité,conséquence,poids,intérêt,influence,valeur,crédit,nocivité,nocuité,nuisance,dangerosité,préjudice,pesanteur,posé,raisonnable,valable,froideur,cérémonie
+graviter|Verbe:orbiter,tourner,tournicoter,tournoyer,virevolter,pivoter,virer,pirouetter,toupiller
+gravure|Nom Verbe:bas-relief,sculpture,ciselure,glyphe,eau-forte,acide nitrique,image,grignotis,représentation,reproduction,effigie,dessin,portrait,photographie,cliché,illustration,caricature,icône,estampe,tableau,lithogravure,décoration,moulure,ornement,buste,monument,statue,vignette,frontispice,timbre
+gré|Nom:gratitude,obligation,reconnaissance,volonté,aise,guise,façon,fantaisie,goût,manière
+gréage|?:agrès,gréement,voilure
+grec|Adjectif Nom:hellénique,hellène,romaïque
+gréciser|Verbe:helléniser
+grécité|Nom:hellénisme
+grecque|Adjectif Nom Verbe:crénelure,dentelure,hellénique
+gredin|Nom:chenapan,vaurien,garnement,sacripant,canaille,crapule,galopin,coquin,bandit,faquin,fripon,bélître,maraud,pendard,gueux,scélérat,voleur,filou,escroc,dévoyé,nervi,brigand,larron,aigrefin
+gredinerie|Nom:malhonnêteté
+gréé|Verbe:armé,fortifié,équipé,protégé
+gréement|Nom:agrès,portique,gréage,voilure,mature,précoce,avancé,adulte,raisonnable,voilage
+green|Nom:pelouse,vert
+gréer|Verbe:armer,équiper
+greffe|Nom Verbe:bouture,marcotte,mailleton,crossette,plançon,ente,greffon,scion,transplant
+greffé|Nom Verbe:transplanté,repiqué,replanté,transporté
+greffer|Verbe:bouturer,enter,drageonner,écussonner,ajouter,marcotter,transplanter,repiquer,replanter,transporter
+greffier|Nom:scribe,copiste,écrivain,bureaucrate
+greffoir|Nom:entoir
+greffon|Nom:ente,greffe,bouture,scion,transplant
+grégaire|Adjectif:conformiste,docile,moutonnier,suiviste
+grégarisme|Nom:panurgisme
+grège|Adjectif Nom:brut,écru,nature,kaki,brun,chamois,fauve,marron,verdâtre,plaquemine,soie,organsin,brocard,pékin,satin,taffetas
+grégorien|Adjectif Nom:julien
+grègues|Nom:culottes,hauts-de-chausses
+grêle|Adjectif Nom Verbe:filiforme,allongé,délié,effilé,filant,fin,longiligne,maigre,mince,fluet,menu,délicat,gracile,élancé,fragile,sec,grêlon,frêle,ténu
+grêlé|Adjectif Verbe:marqué,picoté,pénétré,pointé,montré,remarqué
+grêler|Verbe:grésiller,crépiter
+grelin|Nom:cordage,corde,câble,filin,lusin,ralingue,trélingage,merlin
+grêlon|Nom:grêle
+grelot|Nom:cloche,beffroi,bourdon,carillon,clochette,sonnaille,sonnette,clarine,bélière,timbre,sonnerie,appel,avertisseur
+grelottant|Adjectif:frissonnant,frémissant,gelé,glacé,morfondu,transi,tremblant,tremblotant,tintinnabulant,engourdi,refroidi
+grelottement|Nom:frissonnement,tremblement,tremblote,chevrotement,ébranlement
+grelotter|Verbe:trembler,trembloter,frissonner
+grémil|Nom:herbe aux perles
+grenache|Nom:muscat
+grenadière|Nom:giberne,gibecière
+grenadille|Nom:fruit de la passion
+grenadin|Adjectif Nom:œillet,boutonnière
+grenaille|Nom Verbe:mitraille,cendrée
+grenat|Adjectif Nom:bordeaux,amarante,pourpre,médoc,graves,saint-émilion,pomerol,almandin,escarboucle,rouge,vermeil,écarlate,vermillon,rougeaud,bolchevik
+grené|Adjectif Verbe:granulaire,granulé,granuleux,grenu
+grènetis|Nom:crénelage
+grenier|Nom:fenil,grange,bâtiment,hangar,magasin,pailler,remise,resserre,silo,comble,mansarde,galetas,pigeonnier,colombier,volière,fuie,fosse,réservoir,soupente,combles
+grenouillage|Nom:fricotage,magouille,tripotage
+grenouille|Nom:rainette,roussette,raine
+grenouille mugissante|?:ouaouaron,grenouille-taureau
+grenouiller|Verbe:fricoter
+grenouille-taureau|?:ouaouaron,grenouille mugissante
+grenouillette|Nom:renoncule,ficaire
+grenu|Adjectif Nom:granulaire,granulé,granuleux,grené
+grésage|Nom:polissage
+gréser|Verbe:polir
+grésil|Nom:frimas,brouillard,verglas
+grésillement|Nom:crépitement,crachotement,craquement,crépitation,friture,poisson,bruissement,parasite
+grésiller|Verbe:crépiter,crachouiller,pétiller,grêler
+gressin|Nom:longuet,grand,élancé,longiligne,oblong,longitudinal,interminable,allongé,étendu,éternel,infini,biscotte
+greubons|?:fritons,grattons,rillons
+grève|Nom Verbe:rive,débrayage,sable,gravier,arène,limon,plage,dune,sablon,erg,désert,décape
+grever|Verbe:charger,accabler,imposer,écraser,couvrir,exiger,impressionner,obérer,endetter
+gribouillage|Nom:barbouillage,croûte,graffiti,griffonnage,gribouillis,écriture
+gribouille|Nom Verbe:brouillon,ébauche
+gribouiller|Verbe:barbouiller
+gribouilleur|Adjectif Nom:barbouilleur,badigeonneur,griffonneur
+gribouilleuse|Adjectif Nom:barbouilleuse
+gribouillis|Nom:gribouillage,barbouillage,griffonnage,écriture
+grief|Nom:blâme,reproche,désapprobation,réprimande,critique,anathème,condamnation,répréhension,remontrance,admonestation,objurgation,plainte,tollé,doléance,récrimination,rancune
+grièvement|Adverbe:gravement,sérieusement
+griffade|Nom:griffure
+griffe|Nom Verbe:crampon,agrafe,attache,croc,crochet,grappin,harpon,piton,empreinte,marque,trace,stigmate,impression,signature,estampille,cachet,seing,sceau,ongle,serre,ergot,éperon,sabot,corne,timbre,poinçon,label,paraphe,émargement,contreseing,engagement,garantie,tenaille,pince,pincette,morailles,tricoises
+griffer|Verbe:égratigner,érafler,écorcher,gratter,effleurer,piquer,blesser,abîmer,balafrer,déchirer,entailler,érailler,hachurer,rayer,sillonner,strier
+griffon|Nom:hippogriffe,vautour,charognard,condor,gypaète
+griffonnage|Nom:barbouillage,croûte,gribouillage,graffiti,gribouillis,écriture
+griffonnée|Verbe:écrite,consignée,rédigée,transcrite,notée,inscrite,marquée,calligraphiée,exprimée,exposée,composée,libellée
+griffonner|Verbe:écrire,consigner,correspondre,rédiger,transcrire,noter,inscrire,marquer,calligraphier,exprimer,exposer,composer,libeller,barbouiller
+griffonneur|Nom:barbouilleur,badigeonneur,gribouilleur
+griffonneuse|Nom:barbouilleuse
+griffure|Nom:blessure,plaie,mal,lésion,coup,fracture,cassure,meurtrissure,contusion,écorchure,égratignure,entaille,entorse,excoriation,éraflure,éraillure,griffade,rayure,raie,sillon,strie,striure,hachure,marbrure,zébrure,ligne,trait,bande
+grignant|Verbe:grimaçant,antipathique,contorsionné,simiesque,désagréable
+grigne|Nom Verbe:grimace,contorsion,singerie,mimique,rictus,lippe,simagrée,moue
+grigner|Verbe:goder,plisser,froncer,godailler,grimacer,bouder
+grignotage|Nom:grignotement,érosion
+grignotement|Nom:grignotage,érosion
+grignoter|Verbe:chipoter,chicaner,croûter,avaler,dévorer,déguster,croquer,ronger,ingurgiter,absorber,mâcher,mastiquer,déjeuner,dîner,souper,collationner,nourrir,sustenter,goinfrer,empiffrer,restaurer,rég
+grignoteur|Adjectif Nom:chipoteur,rongeur
+grignoteuse|Adjectif Nom:chipoteuse,rongeuse
+grignotis|Nom:gravure
+grigou|Nom:avare,avaricieux,cupide,avide,regardant,mesquin,grippe-sou,pingre,harpagon,pleure-misère,serré,rapace,ladre,sordide,intéressé
+grigri|Nom:fétiche,amulette,gris-gris
+gri-gri|Nom:amulette,fétiche,mascotte,porte-bonheur,talisman,idole,sacré,tabou
+gril|Nom:rôtissoire,barbecue,brasero,grilloir
+grill|Nom:barbecue,fourneau,rôtissoire,tournebroche,grill-room,rôtisserie
+grillade|Nom:bifteck,filet,chateaubriand,rumsteck,carbonade,steak
+grillage|Nom Verbe:clôture,barrière,enceinte,fermeture,palissade,grille,haie,porte,chaîne,barbelé,claire-voie,moucharabieh,treillis,treillage
+grillager|Verbe:fermer,clore,enclore,clôturer,barrer,barricader,murer,boucher,calfeutrer,bloquer,aveugler,cadenasser,verrouiller,griller,brûler
+grille|Nom Verbe:barrière,clôture,fermeture,barrage,palissade,haie,borne,obstacle,mur,fossé,séparation,parapet,balustrade,enceinte,grillage,porte,chaîne,barbelé,crible,batée,calibreur,claie,passoire,sas,tamis,trieur,transperce,tamise,barreaux,programmation,brûle
+grille-pain|Nom:toasteur
+griller|Verbe:brûler,calciner,carboniser,incinérer,incendier,embraser,consumer,rôtir,torréfier,roussir,cautériser,allumer,cuire,cramer,cuisiner,bouillir,chauffer,rissoler,mijoter,mitonner,sécher,fricasser,grillager,saisir,bronzer,rougir
+grillerie|?:rôtisserie
+grilloir|Nom:gril
+grill-room|Nom:grill,rôtisserie
+grimaçant|Adjectif Verbe:antipathique,contorsionné,simiesque,désagréable,grignant
+grimace|Nom:froncement,pli,contorsion,singerie,mimique,rictus,lippe,simagrée,moue,grigne,lèvre,rire,minauderie,mine,façon,hypocrisie,comédie,tic,automatisme,habitude,manie
+grimacer|Verbe:contorsionner,grigner,bouder
+grimacier|Adjectif:affecté,hypocrite,sournois,fourbe,judas,comédien,imposteur,dissimulé,perfide,traître,double,artificieux,menteur,mielleux
+grimacière|Adjectif:affectée,composée,guindée
+grimage|Nom:maquillage,fard
+grimaud|Nom:cuistre,écrivaillon,pédant,prétentieux
+grimé|Verbe:fardé,maquillé
+grimer|Verbe:farder,maquiller,déguiser,tricher,falsifier,camoufler,truquer,fausser
+grimoire|Nom:écriture,graphisme,manuscrit,autographe,écrit,calligraphie,caractères,idéogramme,cryptogramme,hiéroglyphe,sténographie,charabia
+grimpant|Adjectif Nom Verbe:falzar,futal,pantalon
+grimpe|Verbe:alpinisme,escalade,varappe,randonnée,ascension,montagne,grimpée,grimpette,montée
+grimpée|Nom Verbe:ascension,grimpe,grimpette,montée,raidillon,pente,côte
+grimper|Nom Verbe:escalader,monter,franchir,passer,sauter,gravir,élever,assembler,organiser
+grimpereau|Nom:échelette,sittelle
+grimpereaux|Nom:échelettes,sittelles
+grimpette|Nom:grimpe,grimpée,montée
+grimpeur|Adjectif Nom:alpiniste,varappeur,montagnard,ascensionniste,pyrénéiste
+grimpeuse|Adjectif Nom:varappeuse,alpiniste
+grinçant|Adjectif Verbe:discordant,dissonant
+grincement|Nom:bruissement,bourdonnement,chuchotement,chuintement,fredonnement,frémissement,gémissement,murmure,sifflement,crissement,bruit
+grincer|Verbe:crisser,craquer,crier
+grincheuse|Adjectif Nom:grognonne,acariâtre,acrimonieuse,hargneuse,bougonne,critiqueuse,geignarde,mécontente,ronchonne,rouspéteuse
+grincheux|Adjectif Nom:acariâtre,abrupt,acrimonieux,atrabilaire,bougon,bourru,désagréable,revêche,rogue,rébarbatif,rude,brusque,rustre,rustaud,hirsute,grognon,grossier,cavalier,gringe,hargneux,critiqueur,geignard,mécontent,ronchon,rouspéteur,renfrogné,maussade,morose
+gringalet|Adjectif Nom:faible,chétif,fragile,déficient,délicat,frêle,fluet,freluquet,criquet,désarmé,impuissant,fatigué,avorton,demi-portion,mauviette,efflanqué
+gringe|Adjectif:acariâtre,acrimonieux,grincheux,hargneux
+griotte|Nom:cerise,musicienne,marbre,albâtre,stuc,jaspe
+grippage|Nom:coinçage,blocage,ralentissement
+grippe|Nom Verbe:crève,refroidissement,mort,mal,éclate,perce,meurt,coryza,courbature,influenza,réfrigération,rhume,rhinite
+grippé|Adjectif Nom Verbe:enchifrené,enrhumé,tousseur
+gripper|Verbe:enrhumer,prendre,dérober
+grippe-sou|Nom:avare,avaricieux,cupide,avide,regardant,mesquin,pingre,grigou,harpagon,pleure-misère,avaricieuse,mesquine,serrée,rapace,ladre,sordide,intéressée,serré,intéressé
+gris|Adjectif Nom:beige,bis,jaunâtre,marron clair,sable,bistre,bistré,brun,brunâtre,éméché,soûl,parti,aviné,émoustillé,plein,terne,ivre,grisâtre,cendré,grisé,tabac,pétun,nicotine,havane,caporal,cigarette,cigare,pipe,chique,prise
+grisaille|Nom Verbe:tristesse,chagrin
+grisailler|Verbe:assombrir,griser
+grisant|Adjectif Verbe:émoustillant,étourdissant,enivrant,capiteux,entêtant,fort,excitant,grisonnant,poivre et sel
+grisard|Nom:peuplier,tremble,ypréau,liard
+grisâtre|Adjectif:cendré,grisé,gris
+grisé|Nom Verbe:grisâtre,cendré,gris,pompette,éméché,pinté,ivre,gai,rond,soûl,enivré,repu,plein
+griser|Verbe:charmer,enchanter,ensorceler,fasciner,attirer,ravir,séduire,captiver,plaire,enivrer,cuiter,alcooliser,arsouiller,beurrer,noircir,soûler,grisailler,assombrir,étourdir,entêter,exciter,grisonner
+griserie|Nom:enivrement,étourdissement,exaltation,excitation,ivresse
+grisette|Nom:coucoumelle,amanite ovoïde,oronge blanche,petite main,midinette,lorette
+gris-gris|Nom:grigri
+grison|Adjectif Nom:baudet,âne,bourricot,bourrique,bardot,romanche
+grisonnant|Adjectif Verbe:poivre et sel,grisant,poivre,pili-pili,paprika,saveur,pimente
+grisonne|Adjectif Nom Verbe:romanche
+grisonner|Verbe:griser
+grisou|Nom:gaz,vapeur,fluide,atmosphère,air
+grive|Nom:draine,jocasse,mauvis,litorne
+grive dorée|?:loriot
+grivelé|Adjectif Verbe:tacheté
+griveler|Verbe:escroquer
+grivèlerie|Nom:escroquerie,vol
+griveton|Nom:bidasse,soldat,troufion
+grivois|Adjectif:croustilleux,croustillant,cru,égrillard,leste,trivial,coquin,fripon,gaillard,érotique,libertin,osé,gaulois,léger,licencieux,graveleux,obscène,grossier,gras,lubrique,ordurier,scabreux,scatologique,agile,rapide,libidineux,indécent,inconvenant,impudique,débauché,dévergondé,paillard,salé,polisson,canaille
+grivoise|Adjectif Nom Verbe:croustilleuse,croustillante,crue,égrillarde,leste,triviale,graveleuse,obscène,grossière,grasse,licencieuse,lubrique,ordurière,osée,scabreuse,scatologique,libidineuse,libertine,indécente,inconvenante,impudique,débauchée,dévergondée,salée,légère
+grivoiserie|Nom:gaillardise,gauloiserie,plaisanterie,gaudriole,rigolade,grossièreté,vulgarité,trivialité,obscénité,goujaterie,insolence,rusticité,insulte,injure,saleté,ordure,cochonnerie
+grizzli|Nom:ours
+grizzly|Nom:ours
+grocerie|?:alimentation,coopérative,magasin,épicerie
+groggy|Adjectif:sonné,ko,knock-out,assommé,évanoui,K.O.
+grognant|Verbe:grondant,sermonnant,réprimandant
+grognard|Nom:grognon,râleur
+grognasser|Verbe:grogner,bougonner,grognonner,gronder,grommeler,marmonner,maugréer,ronchonner,rouspéter,protester,semoncer,critiquer,pester
+grogne|Nom Verbe:récrimination,mécontentement,hargne,colère,humeur
+grognement|Nom:aboi,jappement,glapissement,hurlement,bougonnement,grommellement,grondement,marmonnement,bruit
+grogner|Verbe:bougonner,grognasser,grognonner,gronder,grommeler,marmonner,maugréer,ronchonner,rouspéter,protester,semoncer,critiquer,pester,réprimander,fulminer,fumer,rager,jurer,maudire,invectiver,rognonner
+grogneur|Adjectif Nom:grognon
+grogneuse|Adjectif Nom:grognonne
+grognon|Adjectif Nom:boudeur,renfrogné,chagrin,morose,maussade,revêche,buté,bougon,acariâtre,bourru,ronchon,rude,brusque,rustre,rustaud,hirsute,grincheux,rébarbatif,grossier,cavalier,grognard,râleur,grogneur,critiqueur,geignard,mécontent,rouspéteur,grondeur,ennuyeux,terne,triste,contrarié,fâché,insatisfait
+grognonne|Adjectif Verbe:bougonne,acariâtre,boudeuse,bourrue,ronchonne,grincheuse,acrimonieuse,hargneuse,grogneuse,critiqueuse,geignarde,mécontente,rouspéteuse,grondeuse
+grognonner|Verbe:grogner,bougonner,grognasser,gronder,grommeler,marmonner,maugréer,ronchonner,rouspéter,protester,semoncer,critiquer,pester
+groin|Nom:museau,hure,fromage de tête,truffe,visage,minois
+groisil|Nom:calcin
+grommeler|Verbe:chuchoter,murmurer,susurrer,marmonner,grogner,bougonner,grognasser,grognonner,gronder,maugréer,ronchonner,rouspéter,protester,semoncer,critiquer,pester
+grommellement|Nom:grognement,bougonnement,grondement,marmonnement
+grondant|Adjectif Verbe:fulminant,foudroyant,tonitruant,vociférant,furibond,menaçant,sermonnant,réprimandant,grognant,agressif,dangereux,comminatoire,inquiétant,imminent,rugissant,bruyant
+grondement|Nom:grognement,bougonnement,grommellement,marmonnement,bruit,roulement,tonnerre
+gronder|Verbe:admonester,réprimander,blâmer,tancer,semoncer,sermonner,moraliser,chapitrer,remontrer,raisonner,attraper,prendre,abuser,gourmander,grogner,bougonner,grognasser,grognonner,grommeler,marmonner,maugréer,ronchonner,rouspéter,protester,critiquer,pester,morigéner,quereller,disputer,houspiller,chamailler,batailler,chicaner,rabrouer,rembarrer,rouler,berner,tourner,enrouler,remuer
+gronderie|Nom:admonestation,réprimande,remontrance,semonce,avertissement,leçon,critique,blâme,objurgation,désapprobation
+grondeur|Adjectif:grognon,sermonneur,débatteur,orateur,moralisateur
+grondeuse|Adjectif:grognonne
+grondin|Nom:trigle,perlon,polyamide
+groom|Nom:chasseur,portier,serviteur,domestique,valet,laquais,ordonnance
+gros|Adjectif Nom:corpulent,énorme,démesuré,épais,dense,fort,solide,consistant,pâteux,gluant,visqueux,grossier,lourd,pesant,ramassé,dru,gras,dodu,bouffi,charnu,étoffé,obèse,plantureux,replet,rond,ventru,huileux,poisseux,fertile,fécond,obscène,licencieux,graveleux,graisse,grassouillet,potelé,abondant,imposant,majestueux,magistral
+gros-grain|Nom:ottoman
+gros intestin|?:côlon
+gros lot|?:jackpot,pactole
+gros-porteur|Nom:jumbo-jet,liner,paquebot
+grosse|Adjectif Nom:épaisse,dense,forte,solide,consistante,pâteuse,gluante,visqueuse,grossière,lourde,pesante,ramassée,drue,grasse,dodue,bouffie,corpulente,charnue,étoffée,obèse,plantureuse,replète,ronde,ventrue,grassouillette,potelée,abondante
+grossesse|Nom:conception,création,fécondation,génération,gestation,gravidité
+grosseur|Nom:boursouflure,ballonnement,bouffissure,boursouflement,bubon,bulle,cloque,enflure,gonflement,œdème,tumeur,turgescence,corpulence,embonpoint,empâtement,épaississement,obésité,rondeur,dimension,grandeur,proportion,mesure,mensuration,largeur,longueur,hauteur,profondeur,épaisseur,importance,taille,format,rotondité,recouvrement,dilatation,tuméfaction,bosse,consistance,étendue,abondance,compacité
+grossi|Verbe:gonflé,dilaté,enflé,bouffi,boursouflé,augmenté,cloqué
+grossier|Adjectif:animal,bestial,brutal,instinctif,bête,bestiole,créature,bétail,gibier,faune,balourd,lourdaud,fruste,gauche,maladroit,malappris,rustaud,stupide,obtus,rustre,butor,sot,béotien,profane,sauvage,cruel,inhumain,bourru,bougon,acariâtre,rude,brusque,hirsute,grincheux,grognon,revêche,rébarbatif,cavalier,brut,nature
+grossière|Adjectif:balourde,fruste,gauche,maladroite,stupide,obtuse,rustre,sotte,bête,béotienne,profane,brute,nature,disgracieuse,déplaisante,désagréable,discourtoise,fâcheuse,épaisse,dense,grosse,forte,solide,consistante,pâteuse,gluante,visqueuse,lourde,pesante,ramassée,drue,graveleuse,obscène,grivoise,croustillante,crue,égrillarde,grasse,licencieuse,lubrique
+grossièrement|Adverbe:bestialement,brutalement,environ,approximativement,presque,alentour,entour,voisinage,maladroitement,lourdement,impoliment,bêtement,gauchement,schématiquement,en gros
+grossièreté|Nom:bestialité,animalité,brutalité,barbarie,brusquerie,cruauté,férocité,inhumanité,sauvagerie,violence,gauloiserie,grivoiserie,vulgarité,trivialité,obscénité,goujaterie,insolence,rusticité,insulte,injure,saleté,ordure,cochonnerie,impolitesse,discourtoisie,impertinence,incivilité,inconvenance,incorrection,irrévérence,irrespect,muflerie,incongruité,cynisme,impudicité,indécence,licence,effronterie,morgue,mépris
+grossir|Verbe:additionner,ajouter,augmenter,majorer,adjoindre,joindre,compléter,allonger,intercaler,insérer,étendre,enrichir,amplifier,développer,agrandir,embellir,enjoliver,broder,bedonner,gonfler,boursoufler,bouffir,cloquer,enfler,dilater,élargir,engraisser,épaissir,exagérer,forcer,bluffer,pousser,surestimer,abuser,outrer,surcharger,forcir,ballonner,distendre,congestionner
+grossissant|Adjectif Verbe:dilatateur,écarteur,épaississant,alourdissant,conglomérant
+grossissante|Adjectif:dilatatrice
+grossissement|Nom:agrandissement,accroissement,gonflement,dilatation,bouffissure,ballonnement,bombement,enflure,intumescence,fluxion,distension,météorisme,turgescence,tuméfaction,redoublement,recrudescence,répétition,augmentation,amplification,développement,intensification,croissance,renchérissement,hausse,surenchérissement
+grossiste|Nom:commerçant,négociant,marchand,détaillant,fournisseur,représentant,importateur,concessionnaire,revendeur,distributeur,transitaire,consignataire,commissionnaire,vendeur,boutiquier
+grossoyer|Verbe:copier,expédier
+grotesque|Adjectif Nom:burlesque,bouffon,cocasse,comique,caricatural,saugrenu,loufoque,vaudevillesque,parodique,abracadabrant,absurde,clownesque,ridicule,risible
+grotesquement|Adverbe:absurdement,ridiculement,honteusement
+grotte|Nom:crypte,caveau,chapelle,excavation,antre,aven,caverne,cavité,concavité,vide,trou,fente,évidement,puits,souterrain,fosse,tunnel,galerie,cave,terrier,catacombe
+grouillant|Adjectif Verbe:fourmillant,abondant,foisonnant,populeux,peuplé,nombreux,dense,surpeuplé
+grouillante|Adjectif:populeuse,peuplée,nombreuse,dense
+grouillement|Nom:fourmillement,picotement
+grouiller|Verbe:abonder,fourmiller,regorger,pulluler,foisonner,remuer,manier,manipuler,courir
+grouillot|Nom:apprenti,commissionnaire
+groupage|Nom:allotissement
+groupe|Nom Verbe:association,collaboration,rapprochement,bande,bandage,pellicule,gîte,tend,serre,brigade,équipe,escouade,formation,peloton,quart,troupe,communauté,confrérie,collectivité,corporation,congrégation,ordre,corps,société,église,couvent,monastère,cloître,constellation,pléiade,atelier,espèce,catégorie,genre,sorte,variété,type,race,essence,nature
+groupé|Verbe:bloqué,réuni,massé,regroupé,empêché,cerné,assemblé,lié,uni,totalisé,additionné,rassemblé
+groupe de pression|?:lobby
+groupée|Verbe:rangée,alignée,classée,ordonnée,classifiée,casée,placée,triée,aménagée,arrangée,agencée,organisée
+groupement|Nom:collection,recueil,assortiment,rassemblement,assemblage,amas,tas,accumulation,ensemble,réunion,foule,quantité,concentration,concours,centralisation,groupe,phalange,parti,formation,section,troupe
+grouper|Verbe:accoupler,apparier,marier,unir,appareiller,assembler,réunir,joindre,relier,rassembler,agglutiner,agglomérer,masser,attrouper,bloquer,regrouper,empêcher,cerner,botteler,attacher,gerber,lier,classer,arranger,assigner,attribuer,cataloguer,classifier,diviser,ordonner,placer,ranger,répartir,répertorier,trier,coaliser,liguer,associer,collectionner,accumuler
+groupes|Nom Verbe:noyaux,centres,cœurs,origines
+groupes de pression|?:lobbies
+groupie|Nom:fan,admirateur
+groupuscule|Nom:chapelle,groupe
+grouse|Nom:gélinotte,ganga,lagopède,tétras
+grue|Nom Verbe:bigue,chèvre,échassier,palan
+gruger|Verbe:égruger,voler
+grumeau|Nom:caillot,flocon
+grumeaux|Nom:caillots,flocons
+grumeler|Verbe:coaguler,cailler,figer,solidifier,congeler
+grumeleuse|Adjectif:rugueuse,rude
+grumeleux|Adjectif:rugueux,rude
+gruyère|Nom:beaufort,comté,emmenthal
+gryphée|Nom:huître portugaise,huître,belon,marennes,perlot
+guadeloupéen|Adjectif Nom:antillais,caraïbe,martiniquais
+guanaco|Nom:lama,alpaga,vigogne
+guano|Nom:engrais,amendement,apport,compost,fertilisant,fertilisation,fumier,fumure,limon,marne,poudrette,purin,terreau,colombin,lisier
+gué|Interjection Nom:passage
+guéable|Adjectif:franchissable,traversable
+guèbre|Adjectif Nom:zoroastrien,parsi,zoroastrienne,parsie
+guède|Nom:pastel
+guelte|Nom:bonus,commission,gratification
+guenille|Nom:accoutrement,affublement,déguisement,harnachement,attifement,défroque,oripeau,nippe,fripe,ajustement,chiffon,haillon,serpillière,loque,charpie,chiffe,fagotage,harde,lambeau
+guenilles|Nom:oripeaux,loques,haillons,lambeaux
+guêpier|Nom:piège
+guêpière|Nom:gaine
+guère|Adverbe:peu,brin,soupçon,nuage,doigt,larme,miette,à peine,modérément,rarement,prou,légèrement,vaguement,quelquefois,exceptionnellement
+guéret|Nom:jachère
+guéri|Adjectif Verbe:remis,rétabli
+guéridon|Nom:table
+guérilla|Nom:guerre,belligérance,hostilité,conflagration,conflit,campagne,combat,expédition,lutte,bataille,opération,engagement,incursion,harcèlement
+guérillero|Nom:franc-tireur,maquisard,partisan,résistant,sniper
+guérir|Verbe:apaiser,adoucir,attendrir,calmer,modérer,tranquilliser,rasséréner,amadouer,consoler,soulager,cicatriser,soigner,sauver,désintoxiquer,relever,dépendre,remplacer,lever,assaisonner,refaire,trousser,hausser,rétablir,remédier,pallier,corriger,parer,obvier,suppléer,pourvoir,réparer,arranger,raccommoder,remettre,mettre,rapporter,abolir,reconnaître,retarder,différer
+guérison|Nom:apaisement,soulagement,consolation,tranquillité,cicatrisation,réparation,convalescence,rétablissement,salut,relèvement,relevailles,résurrection,renaissance,ressuscitation,recouvrement,restauration
+guérissable|Adjectif:curable,soignable,amendable
+guérissant|Verbe:relevant,dépendant,remplaçant,levant,assaisonnant,refaisant
+guérisseur|Adjectif:rebouteux,charlatan,hypnotiseur,sorcier,rhabilleur,habilleur
+guérisseuse|Adjectif Nom:rebouteuse,hypnotiseuse,sorcière
+guérite|Nom:échauguette,bretèche,poivrière,poste,guitoune,tente,bastion,poivrier
+guerre|Nom:belligérance,affrontement,conflit,conflagration,incendie,antagonisme,désaccord,opposition,lutte,rivalité,dispute,discorde,combat,guérilla,hostilité,campagne,expédition,bataille,opération,engagement,incursion
+guerre-éclair|Nom:blitz,blitzkrieg,invasion,raz-de-marée
+guerrier|Adjectif Nom:baroudeur,aventurier,bagarreur,batailleur,fonceur,belliciste,va-t-en-guerre,belliqueux,agressif,martial,combatif,querelleur,conquérant,vainqueur,envahisseur,conquistador,combattant,soldat,militaire,samouraï,recrue,conscrit,engagé,volontaire,vétéran,bleu,troupier
+guerrière|Adjectif Nom:belliqueuse,agressive,martiale,combative,bagarreuse,querelleuse
+guerroyer|Verbe:barouder,bagarrer,batailler,combattre,foncer,lutter,escrimer,jouter,rivaliser,défendre,résister,disputer,découdre,attaquer,battre,affronter,mesurer,colleter,acharner
+guet|Nom:surveillance,patrouille,ronde,reconnaissance,garde,détachement,pistage,filature,espionnage,noria,danse,sentinelle,factionnaire,guetteur,vedette,vigie,gardien,surveillant
+guet-apens|Nom:embuscade,embûche,attaque,attentat,piège,traquenard
+guêtre|Nom Verbe:jambière,molletière,houseau,cnémide,leggins
+guêtres|Nom Verbe:houseaux,jambières
+guets-apens|Nom:attaques,attentats,embûches,embuscades,pièges,traquenards
+guetter|Verbe:embusquer,épier,espionner,surveiller,pister,filer,patienter,endurer,attendre,accepter,suivre
+guetteur|Nom:factionnaire,veilleur,pisteur,suiveur,fileur,surveillant,sentinelle,garde,vedette,vigie,guet,gardien,épieur,vigile
+gueulante|Nom:protestation,clameur,cris,tollé,hurlements
+gueulard|Adjectif:criard,piaillard,pleurard,pleurnichard
+gueularde|Adjectif Nom:brailleuse,crieuse,piailleuse,pleurnicharde
+gueule|Nom:ouverture,bouche,mâchoires,crocs|Nom:visage (familier),allure
+gueule de lion|?:linaire,cymbalaire,lin sauvage
+gueule-de-loup|Nom:muflier,bec-de-lièvre
+gueulement|Nom:hurlement
+gueuler|Verbe:aboyer,crier,hurler,glapir,brailler,rugir,vociférer,bramer,beugler,japper,appeler,meugler,mugir,braire,tempêter,tonitruer
+gueules-de-loup|Nom:mufliers,becs-de-lièvre
+gueuleton|Nom:mariage,fête,repas
+gueuletonner|Verbe:bambocher,banqueter,nocer,ripailler,régaler,festoyer
+gueuse|Adjectif Nom Verbe:clocharde,indigente,mendiante,quémandeuse
+gueuserie|Nom:misère,brigandage
+gueux|Nom:bélître,mendiant,maraud,coquin,gredin,faquin,fripon,vaurien,pendard,garnement,canaille,scélérat,voleur,filou,escroc,quémandeur,chemineau,clochard,indigent,pauvre
+gugusse|Nom:auguste,clown
+guibole|Nom:membre,pilon,jambe
+guibolle|Nom:gambette,jambe,quille
+guiche|Nom:accroche-cœur,frisette,boucle,bouclette,frison,frisottis
+guichet|Nom:fenêtre,jour,ouverture,baie,croisée,lucarne,vasistas,tabatière,lunette,soupirail,judas,hublot,sabord,hygiaphone
+guichetier|Nom:gardien,surveillant,conservateur,vigile,dépositaire,consignataire,geôlier,sentinelle,prétorien,cerbère,concierge,portier,veilleur
+guichetière|Nom:gardienne,surveillante,conservatrice,dépositaire,consignataire,geôlière,sentinelle,concierge,portière,veilleuse
+guidage|Nom:balisage,radioguidage,signalétique,signalisation,pilotage,conduite,navigation,direction,téléguidage
+guide|Nom Verbe:accompagnateur,accompagnatrice,cicérone,compagne,cavalière,duègne,bride,assemblage,pilote,conducteur,conductible,chauffeur,conseiller,gérer,gouverner,guider,recommander,préconiser,prôner,inspirer,inspirateur,instigateur,mentor,gourou,conseillère,inspiratrice,instigatrice,égérie,cornac,glissière,coulisse,fermeture,livre,horaire,emploi du temps,indicateur,planning,programme,lanière,courroie
+guidé|Verbe:dirigé,conduit,gouverné,administré,géré,régi,régenté,réglé,commandé,présidé,mené,dominé,organisé,acheminé
+guide-âne|Nom:pense-bête,rappel,indication,mémento
+guider|Verbe:axer,orienter,diriger,aiguiller,gouverner,conduire,braquer,viser,mener,emmener,piloter,promener,accompagner,reconduire,raccompagner,conseiller,gérer,recommander,préconiser,prôner,inspirer,inspirateur,instigateur,mentor,guide,gourou,administrer,régir,régenter,régler,commander,présider,dominer,organiser,acheminer,éduquer,cultiver,élever,enseigner,former
+guidon|Nom:bannière,banderole,couleurs,drapeau,enseigne,étendard,fanion,flamme,gonfanon,oriflamme,appui
+guigne|Nom Verbe:malheur,lorgne,convoite,guignon,malchance,poisse,adversité,déveine
+guigner|Verbe:regarder,lorgner
+guignette|Nom:littorine,vigneau
+guignier|Nom:cerisier
+guignol|Nom:girouette,clown,marionnette,polichinelle,pantin,poupée,automate,pupazzo
+guignon|Nom:malchance,guigne,poisse
+guilde|Nom:corporation,association,hanse
+guillaume|Nom:rabot,varlope,bouvet,guimbarde,doucine,riflard
+guillemot|Nom:pingouin,manchot
+guilleret|Adjectif:gai,content,allègre,enjoué,réjoui,rieur,ravi,rayonnant,radieux,joyeux,jovial,riant,badin,gaillard,alerte,dispos,fringant,vigoureux,vif,valide,ingambe,vert,costaud,lascar,compère,drille,dunette,roof,vibord,folâtre
+guillerette|Adjectif:folâtre,fringante,gaie,joyeuse
+guillocheur|Nom:graveur,ciseleur,lithographe,sculpteur
+guillocheuse|?:graveuse,ciseleuse,lithographe,sculpteur,sculptrice
+guillotine|Nom:échafaud,supplice
+guillotiner|Verbe:couper,décapiter,décoller,exécuter,supplicier
+guillotineur|?:bourreau,exécuteur
+guillotineurs|?:bourreaux,exécuteurs
+guimauve|Nom:marshmallow
+guimbarde|Nom:tacot,voiture,rabot,varlope,bouvet,guillaume,doucine,riflard
+guincher|Verbe:valser,gigoter,dansotter,sauter,sautiller,agiter
+guindé|Adjectif Verbe:boursouflé,bouffi,enflé,gonflé,cloqué,soufflé,ampoulé,emphatique,pompier,déclamatoire,constipé,anxieux,embarrassé,froid,solennel,coincé,crispé,engoncé,contraint,raide,rigide,étudié,calculé,soigné,recherché,apprêté,compassé,affecté,concerté,empesé,maniéré,forcé,gourmé,prétentieux,emprunté,précieux,pompeux,mièvre,pédant,minaudier
+guindée|Adjectif Verbe:grimacière,affectée,composée
+guinder|Verbe:corseter,raidir,enserrer,hisser,arborer,envoyer,lever
+guingois|?:obliquement,de travers
+guinguette|Nom:auberge,taverne,hôtel,restaurant,pension,palace,hôtellerie,cabaret,bal,dancing,boîte,bastringue,musette,gargote,boui-boui,tripot,bouge
+guiper|Verbe:gainer,envelopper
+guipure|Nom:broderie,damas,dentelle,feston,filet,orfroi,passement,dragonne,chamarrure,garniture,cordon,ruban,tresse,ganse
+guirlande|Nom Verbe:couronne,diadème,tiare,nimbe,bandeau,auréole,feston,bordure,frange,garniture,ornement,passementerie,torsade,girandole,gerbe,enroulement,enlacement,rinceau,décor
+guise|Nom:façon,fantaisie,goût,gré,manière
+guitare|Nom:banjo,luth,mandoline,cistre,mandore,théorbe
+guitoune|Nom:guérite,tente
+guivre|?:vipère,aspic,péliade,céraste,vouivre,serpent
+gunite|Nom:enduit,apprêt,couche,crépi,dépôt,galipot,incrustation,mastic,peinture,protection,revêtement,vernis
+guru|Nom:gourou
+gustation|Nom:goût
+gutta-percha|Nom:balata,chatterton,sparadrap
+guttural|Adjectif:rauque,éraillé,enroué,âpre,rude,sourd
+gutturaux|Adjectif:rauques,vélaires
+gymnase|Nom:école,collège,université,institution,internat,externat,pension,conservatoire,prytanée,séminaire,C.E.G.,lycée,palestre,stade,académie,préau,cour,abri
+gymnaste|Nom:acrobate,virtuose,équilibriste,funambule,voltigeur,trapéziste,casse-cou,cascadeur,athlète,sportif,champion,culturiste
+gymnastique|Adjectif Nom Verbe:aérobic,culture physique,athlétisme,acrobatie,agrès,éducation physique
+gymnique|Adjectif Nom:fitness
+gymnosophiste|Nom:ascète,anachorète,stylite,cénobite,ermite,fakir,yogi,flagellant
+gymnote|Nom:anguille,pibale,congre,leptocéphale,civelle
+gynécée|Nom:harem,sérail
+gynécologie|Nom:obstétrique
+gynécologue|Nom:accoucheur,obstétricien
+gypaète|Nom:vautour des agneaux,aigle,vautour,charognard,condor,griffon
+gypse|Nom Verbe:albâtre,alabastrite,calcite,plâtre,stuc,staff
+gyrocompas|Nom:gyroscope,gyromètre,gyropilote,gyrostat
+gyromètre|Nom:gyroscope,gyrocompas,gyropilote,gyrostat
+gyropilote|Nom:gyroscope,gyrocompas,gyromètre,gyrostat
+gyroscope|Nom:gyrocompas,gyropilote,gyromètre,gyrostat
+gyrostat|Nom:gyroscope,gyrocompas,gyromètre,gyropilote
