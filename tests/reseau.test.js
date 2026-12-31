@@ -40,6 +40,12 @@ const { preparer, assert } = require('./commun.js');
   // Un personnage créé dans l'onglet Personnages arrive tout seul ; changer d'onglet pendant une demande ne casse rien
   await p.evaluate(() => Atelier.M.mettre('Pzz', { kind: 'perso', livre: Atelier.livre, cree: Date.now(), nom: 'Hugo' })); await p.tap('#relier'); await p.tap('#etages [data-e=fils]'); await p.waitForTimeout(100); await p.tap('#etages [data-e=idees]');
   assert.ok((await noms()).includes('Hugo'));
+  // Conversation collée : triée d'abord, chaque idée garde son auteur
+  await p.fill('#idee', 'Moi : Hugo est gardien de phare. Claude : et si le phare était éteint ? '.repeat(30)); await p.tap('#ranger'); await p.waitForFunction(() => /2 idées|Mes idées \(4\)/.test(document.getElementById('mesIdees').textContent) && window.__demandes.at(-1).includes('<idees>'));
+  assert.match(await p.textContent('#mesIdees'), /De Claude\. /); assert.match(await p.evaluate(() => window.__demandes.at(-1)), /\[0\] Hugo est gardien de phare\n\[1\] Et si/); await p.waitForTimeout(100);
+  // Idée déposée de l'extérieur, page ouverte sur le texte : on prévient, puis on range
+  await p.tap('#dlgStruct [data-ferme]'); await p.evaluate(() => window.__distant('Dvoix1', { kind: 'idee', texte: 'Le train déraille', source: 'voix' })); assert.match(await p.textContent('#toast'), /1 idée arrivée/); await p.tap('#toast button');
+  await p.waitForFunction(() => window.__demandes.at(-1).includes('Le train déraille')); assert.ok(await p.isVisible('#idees')); await p.waitForTimeout(100);
   // Beaucoup de cartes : aucune ne se chevauche
   await p.evaluate(() => { const A = Atelier; for (let i = 0; i < 40; i++) A.M.mettre('Xt' + i, { kind: 'noeud', livre: A.livre, cree: i, type: ['lieu', 'objet', 'evenement', 'fil'][i % 4], nom: 'Carte ' + i, note: '', branche: null, ref: null }); for (let i = 1; i < 40; i++) A.M.mettre('Yt' + i, { kind: 'lien', livre: A.livre, cree: i, de: 'Xt' + i, vers: 'Xt' + (i >> 2), texte: 'mène à', branche: null }); });
   await p.tap('#etages [data-e=fils]'); await p.tap('#etages [data-e=idees]'); await p.waitForTimeout(100);

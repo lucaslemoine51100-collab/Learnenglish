@@ -22,6 +22,7 @@ function faux() {
       { idee: 0, titre: 'Ou bien Marie a écrit la lettre', pourquoi: 'Tu hésitais.', noeuds: [{ nom: 'La lettre', type: 'objet', note: 'Anonyme' }], liens: [{ de: 'Marie', vers: 'La lettre', texte: 'a écrit' }, { de: 'Fantôme', vers: 'Paul', texte: 'x' }], retire: [] },
       { idee: null, titre: 'La fuite répond à la lettre', pourquoi: 'Cela relie tout.', noeuds: [{ nom: 'La fuite', type: 'evenement', note: 'Paul prend le train' }], liens: [{ de: 'La lettre', vers: 'La fuite', texte: 'provoque' }, { de: 'Paul', vers: 'La fuite', texte: 'décide' }], retire: [] },
       { idee: null, titre: '', noeuds: [], liens: [] }] : [{ idee: null, titre: 'Marie n’est plus sa sœur', pourquoi: 'Contredit le lien.', noeuds: [], liens: [{ de: 'Marie', vers: 'Paul', texte: 'se fait passer pour la sœur de' }], retire: ['L0', 'L99'] }]; }
+    if (p.includes('conversation avec Claude')) return [{ idee: 'Hugo est gardien de phare', de: 'auteur' }, { idee: 'Et si le phare était éteint ?', de: 'claude' }];
     if (p.includes('hésite entre plusieurs hypothèses')) return [{ n: 0, ouvre: 'Un mensonge.', complique: 'Le retour.', question: 'Pourquoi maintenant ?' }];
     if (p.includes('exactement 3 questions')) return ['Que craint Marie ?', 'Où est la lettre ?', 'Qui ment ?'];
     if (p.includes('un lecteur francophone')) return { moments: [{ extrait: "Marie rentre et demande", effet: 'accroche', ressenti: 'Je veux savoir.' }, { extrait: 'jamais écrit', effet: 'lent', ressenti: 'x' }], retenu: 'Paul cache une lettre.', attente: 'Que Marie la trouve.' };
