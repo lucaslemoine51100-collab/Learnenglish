@@ -166,7 +166,7 @@
 
   /* ---------- Claude ---------- */
   const claude = window.claude?.use ? window.claude.use('sample').catch(() => null) : Promise.resolve(null);
-  claude.then(s => { dispo = !!s; document.body.classList.toggle('sansia', !s); if (!s) for (const m of ['msgRelire', 'msgStyle']) $(m).textContent = 'Claude n’est pas disponible dans cette fenêtre. Ouvre la page dans Claude, connecté à ton compte.'; });
+  claude.then(s => { dispo = !!s; document.body.classList.toggle('sansia', !s); if (!s) for (const m of ['msgIA', 'msgRelire', 'msgStyle']) $(m).textContent = 'Claude n’est pas disponible dans cette fenêtre. Ouvre la page dans Claude, connecté à ton compte.'; });
   const PANNES = {
     not_granted: 'Tu n’as pas autorisé la page à utiliser Claude. Recharge la page pour qu’elle te le redemande.',
     rate_limited: 'Claude a été trop sollicité, ou ton quota est atteint. Réessaie plus tard.',
@@ -261,9 +261,8 @@
   /* ---------- relecture ---------- */
   const TYPES = { repetition: 'Répétition', tic: 'Tic d’écriture', lourdeur: 'Lourdeur', dialogue: 'Dialogue', coherence: 'Cohérence', langue: 'Langue', rythme: 'Rythme' };
   const plat = s => s.replace(/[\u00A0\u202F]/g, ' ').replace(/['’]/g, '’');
-  function trouver(extrait) {
+  function trouver(extrait, P = E.lire()) {
     const x = plat(extrait).trim(); if (!x) return null;
-    const P = E.lire();
     for (let p = 0; p < P.length; p++) { const a = plat(Typo.nu(P[p])).indexOf(x); if (a >= 0) return { p, a, b: a + x.length }; }
     return null;
   }
@@ -418,7 +417,7 @@
 
   window.Atelier = {
     $, el, M, E, ui, large, crochets, garderUi, toast, pl, claude, cadre, panne, modifier, chapitres, sauver, ouvrirChapitre,
-    ouvrirBulle, fermerBulle, texteDevant, seul, nouveauChapitre, peindreListe, compte,
+    ouvrirBulle, fermerBulle, texteDevant, trouver, plat, persos, peindrePersos, seul, nouveauChapitre, peindreListe, compte,
     get livre() { return livre; }, get chap() { return chap; },
   };
 

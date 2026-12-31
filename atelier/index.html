@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Atelier de roman</title>
-<meta name="claude:search" content="Atelier d’écriture en français pour romans et nouvelles. On y écrit par chapitres, les tirets de dialogue, guillemets et espaces se placent tout seuls, un mot touché donne ses synonymes, et Claude relit selon une fiche de style. Export Word en mise en page roman ou manuscrit. Page blanche au centre, chapitres à gauche et outils à droite qui se rangent, dictée, pense-bête en marge, plan en cartes, structure de l’histoire, aperçu livre. Traitement de texte, logiciel d’écriture façon Scrivener.">
+<meta name="claude:search" content="Atelier d’écriture en français pour romans et nouvelles. On y écrit par chapitres, les tirets de dialogue, guillemets et espaces se placent tout seuls, un mot touché donne ses synonymes, et Claude relit selon une fiche de style, joue le lecteur test, retient les détails du roman et cherche les contradictions. Écoute à voix haute. Export Word en mise en page roman ou manuscrit. Page blanche au centre, chapitres à gauche et outils à droite qui se rangent, dictée, pense-bête en marge, plan en cartes, structure de l’histoire, aperçu livre. Traitement de texte, logiciel d’écriture façon Scrivener.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Instrument+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
@@ -14,7 +14,7 @@
   <button id="bChap" type="button" aria-controls="v-chapitres" title="Montrer ou ranger les chapitres">Chapitres</button>
   <button id="livreBtn" type="button"><span id="livreNom">Atelier de roman</span> <span aria-hidden="true">▾</span></button>
   <nav id="onglets" aria-label="Outils à droite">
-    <button type="button" data-v="relire">Relecture</button>
+    <button type="button" data-v="relire">Claude</button>
     <button type="button" data-v="persos">Personnages</button>
     <button type="button" data-v="notes">Notes</button>
     <button type="button" data-v="style">Style</button>
@@ -52,6 +52,7 @@
       <button type="button" id="affichage" title="Taille, police, fond, ligne fixe" aria-label="Affichage">Aa</button>
       <button type="button" data-o="italique" title="Italique"><i>Italique</i></button>
       <button type="button" data-o="scene" title="Changement de scène">Scène</button>
+      <button type="button" id="ecouter" title="Écouter le texte à partir du curseur">Écouter</button>
       <button type="button" data-o="nettoyer" title="Corriger tirets, guillemets et espaces dans tout le chapitre">Nettoyer</button>
     </div>
     <div id="reprise" hidden></div>
@@ -63,20 +64,38 @@
         <div id="marge"></div>
       </div>
     </div>
+    <div id="ecoute" role="group" aria-label="Écoute" hidden>
+      <button type="button" id="eDebut" title="Reprendre au début du chapitre">Du début</button><button type="button" id="ePrec" aria-label="Paragraphe précédent" title="Paragraphe précédent">‹</button><button type="button" id="ePause" class="plein">Pause</button><button type="button" id="eSuiv" aria-label="Paragraphe suivant" title="Paragraphe suivant">›</button><button type="button" id="eStop">Arrêter</button>
+      <select id="eVitesse" aria-label="Vitesse"><option value="0.8">Lent</option><option value="1">Normal</option><option value="1.2">Rapide</option><option value="1.4">Très rapide</option></select><select id="eVoix" aria-label="Voix" hidden></select>
+      <p id="eMsg" class="note" role="status"></p>
+    </div>
     <p id="pied"><span id="etat" role="status"></span><span id="compte"></span></p>
   </section>
 
   <div id="panneau">
     <div class="haut"><nav id="onglets2" aria-label="Outils">
-      <button type="button" data-v="relire">Relecture</button><button type="button" data-v="persos">Personnages</button><button type="button" data-v="notes">Notes</button>
+      <button type="button" data-v="relire">Claude</button><button type="button" data-v="persos">Personnages</button><button type="button" data-v="notes">Notes</button>
     <button type="button" data-v="style">Style</button>
     </nav><button type="button" data-range="droite">Ranger</button></div>
-    <section id="v-relire" aria-label="Relecture">
-      <h2>Relecture</h2>
+    <section id="v-relire" aria-label="Claude">
+     <div id="menuIA">
+      <h2>Claude</h2>
+      <p id="msgIA">Rien ne change dans ton texte sans ton accord.</p>
+      <button type="button" data-ia="bloc" class="outil"><b>Je bloque</b><small>Des questions pour repartir</small></button>
+      <button type="button" data-ia="langue" class="outil"><b>Relire la langue</b><small>Répétitions, tics, lourdeurs, fautes</small></button>
+      <button type="button" data-ia="test" class="outil"><b>Lecteur test</b><small>Ce que ressent quelqu’un qui découvre le chapitre</small></button>
+      <button type="button" data-ia="voix" class="outil"><b>Voix des personnages</b><small>Qui parle comme qui, et les répliques qui détonnent</small></button>
+      <button type="button" data-ia="memoire" class="outil"><b>Mémoire du roman</b><small>Retrouver un détail, chercher les contradictions</small></button>
+     </div>
+     <div id="ia-bloc" hidden></div><div id="ia-test" hidden></div><div id="ia-voix" hidden></div><div id="ia-memoire" hidden></div>
+     <div id="ia-langue" hidden>
+      <button type="button" data-ia="" class="retour">‹ Tous les outils</button>
+      <h2>Relire la langue</h2>
       <p>Claude relit le chapitre ouvert en tenant compte de ta fiche de style. Rien ne change sans ton accord.</p>
       <div class="ligne"><button id="relire" type="button" class="plein ia">Relire ce chapitre</button><button id="stopRelire" type="button" hidden>Arrêter</button></div>
       <p id="msgRelire" class="note" role="status"></p>
       <div id="remarques"></div>
+     </div>
     </section>
 
     <section id="v-persos" aria-label="Personnages">
@@ -163,7 +182,7 @@
 
 <dialog id="dlgStruct" class="grand" aria-label="Structure de l’histoire">
   <div class="haut"><h2>Structure</h2><button type="button" id="avis" class="ia">Avis de Claude</button><button type="button" data-ferme>Fermer</button></div>
-  <nav id="etages" aria-label="Étages"><button type="button" data-e="coeur">Le cœur</button><button type="button" data-e="charpente">La charpente</button><button type="button" data-e="scenes">Les scènes</button><button type="button" data-e="fils">Les fils</button></nav>
+  <nav id="etages" aria-label="Étages"><button type="button" data-e="coeur">Le cœur</button><button type="button" data-e="charpente">La charpente</button><button type="button" data-e="scenes">Les scènes</button><button type="button" data-e="fils">Les fils</button><button type="button" data-e="rythme">Le rythme</button></nav>
   <div id="avisClaude" hidden></div>
   <p id="msgStruct" class="note" role="status"></p>
   <div id="etage"></div></dialog>
@@ -176,5 +195,7 @@
 <script src="app.js"></script>
 <script src="confort.js"></script>
 <script src="structure.js"></script>
+<script src="lecture.js"></script>
+<script src="ecoute.js"></script>
 </body>
 </html>

@@ -17,6 +17,11 @@ function faux() {
     if (p.includes('pose 3 questions')) return [{ question: 'Pourquoi Paul cache-t-il la lettre ?' }];
     if (p.includes('bon dramaturge')) return [{ ou: 'Chapitre 1', constat: 'Au salon, rien ne bouge.', question: 'Que perd Paul ?' }];
     if (p.includes('la tension ressentie')) return [0, 1, 2, 3].map(n => ({ n, resume: n ? 'Scène ' + n : 'Paul cache une lettre', objectif: 'Se taire', obstacle: null, change: n ? 'Marie sait' : null, tension: n + 1 }));
+    if (p.includes('exactement 3 questions')) return ['Que craint Marie ?', 'Où est la lettre ?', 'Qui ment ?'];
+    if (p.includes('un lecteur francophone')) return { moments: [{ extrait: "Marie rentre et demande", effet: 'accroche', ressenti: 'Je veux savoir.' }, { extrait: 'jamais écrit', effet: 'lent', ressenti: 'x' }], retenu: 'Paul cache une lettre.', attente: 'Que Marie la trouve.' };
+    if (p.includes('Voici les dialogues du livre')) return { voix: [{ nom: 'Marie', portrait: 'Des ordres brefs.', ecarts: [{ extrait: 'Je te prie de bien vouloir', pourquoi: 'Trop poli pour elle.' }] }], semblables: [{ noms: ['Paul', 'Marie'], constat: 'Même longueur de phrase.' }] };
+    if (p.includes('mémoire d’un roman')) return p.split('<chapitre>')[1].includes('yeux bleus') ? [{ sujet: 'Marie', genre: 'personne', fait: 'a les yeux bleus', extrait: 'yeux bleus' }, { sujet: 'Marie', genre: 'personne', fait: 'invention', extrait: 'pas dans le texte' }] : [{ sujet: 'Marie', genre: 'personne', fait: 'a les yeux verts', extrait: 'yeux verts' }];
+    if (p.includes('continuité d’un roman')) return [{ faits: [0, 1, 99], probleme: 'Marie change de couleur d’yeux.' }];
     if (p.includes('fils narratifs')) return [{ nom: 'La lettre', genre: 'Mystère', pourquoi: 'On attend de la lire.', scenes: [{ n: 0, role: 'pose' }, { n: 3, role: 'resout' }, { n: 99, role: 'suit' }] }];
     if (p.includes('Résume chaque scène')) return [{ n: 0, resume: 'Paul attend le train.' }];
     if (p.includes('trois façons')) return ['Il pleuvait à verse.', 'La pluie tombait.', '<b>Pluie</b>'];
@@ -24,7 +29,13 @@ function faux() {
     return [{ type: 'repetition', extrait: 'Il pleuvait encore', remarque: 'Tu répètes la pluie.', proposition: "L'averse durait" }, { type: 'tic', extrait: 'introuvable', remarque: 'x' }]; };
   const D = {}; window.__micro = D;
   const dictation = localStorage.getItem('sansMicro') ? null : { async start() { D.state({ state: 'listening' }); }, async stop() { D.state({ state: 'idle', reason: 'stopped' }); }, onPartial(f) { D.partial = f; }, onFinal(f) { D.final = f; }, onState(f) { D.state = f; } };
-  const caps = { dictation, db: { collection: () => col }, user: { id: async () => 'u1' }, sample, downloads: { async save(r) { const b = new Uint8Array(await r.data.arrayBuffer()); window.__fichiers.push([r.filename, Array.from(b)]); return { status: 'saved' }; } } };
+  // Voix de l'appareil et voix de Claude : retiennent ce qui est dit.
+  window.__dit = []; let enCours = null;
+  Object.defineProperty(window, 'speechSynthesis', { value: { getVoices: () => [{ name: 'Thomas', lang: 'fr-FR', voiceURI: 't' }, { name: 'Amélie (premium)', lang: 'fr-CA', voiceURI: 'a' }], get speaking() { return !!enCours; }, pending: false, cancel() { const u = enCours; enCours = null; u?.onerror?.({}); },
+    speak(u) { if (localStorage.getItem('muet')) return; enCours = u; window.__dit.push(u.text); setTimeout(() => u.onstart?.(), 5); window.__finir = () => { enCours = null; u.onend?.({}); }; } } });
+  window.SpeechSynthesisUtterance = function (t) { this.text = t; };
+  let surLigne; const tts = localStorage.getItem('avecTts') ? { onLine(f) { surLigne = f; }, async stop() { window.__dit.push('STOP'); }, async pause() { window.__dit.push('PAUSE'); }, async resume() { window.__dit.push('SUITE'); }, setRate() {}, speak(L) { window.__dit.push(...L.map(x => x.text)); surLigne({ line: 0, id: L[0].id }); return new Promise((ok, non) => { window.__finir = ok; window.__casser = () => non({ code: 'rate_limited' }); }); } } : null;
+  const caps = { tts, dictation, db: { collection: () => col }, user: { id: async () => 'u1' }, sample, downloads: { async save(r) { const b = new Uint8Array(await r.data.arrayBuffer()); window.__fichiers.push([r.filename, Array.from(b)]); return { status: 'saved' }; } } };
   window.claude = { use: async n => caps[n] || null };
 }
 

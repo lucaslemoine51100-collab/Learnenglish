@@ -39,7 +39,7 @@ const LONG = ' Personne ne regardait les vitres, ni les pigeons, ni la grosse ho
   assert.ok(!await p.isVisible('#barre')); await p.keyboard.press('Escape'); assert.ok(await p.isVisible('#barre')); await p.click('#bChap');
 
   // Relecture
-  await p.click('#onglets [data-v=relire]');
+  await p.click('#onglets [data-v=relire]'); await photo(p, 'claude'); await p.click('[data-ia=langue]');
   await p.click('#relire'); await p.waitForSelector('.rem'); assert.strictEqual(await p.locator('.rem').count(), 1, 'remarque inventée écartée');
   await photo(p, 'ordinateur'); await p.click('.rem button:has-text("Remplacer")');
   assert.ok((await paras(p))[0].startsWith('L’averse durait.'));

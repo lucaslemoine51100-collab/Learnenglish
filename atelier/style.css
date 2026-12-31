@@ -85,6 +85,7 @@ summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-size
 #bulle .mots button{min-height:40px;padding:0 12px}
 #bulle .phrase{display:block;width:100%;height:auto;text-align:left;padding:10px 12px;margin-bottom:8px;font:18px/1.4 "EB Garamond",Garamond,serif;white-space:pre-wrap}
 #toast{position:fixed;z-index:40;left:50%;top:max(4px,env(safe-area-inset-top,0px));transform:translateX(-50%);width:max-content;max-width:calc(100vw - 32px);display:flex;align-items:center;gap:8px;padding:2px 6px 2px 16px;border-radius:10px;background:var(--encre);color:var(--feuille)}
+body>#toast{top:114px}.seul>#toast,body:has(#dictee:not([hidden]))>#toast{top:max(4px,env(safe-area-inset-top,0px))}
 #toast span{padding:6px 8px 6px 0}#toast button{background:none;text-decoration:underline;font-weight:600}
 
 #accueil{display:none;position:fixed;inset:0;z-index:10;place-items:center;overflow-y:auto;padding:20px 16px;background:var(--bureau)}
@@ -173,6 +174,22 @@ dialog.grand[open]{display:flex;flex-direction:column}
 .fils .c[data-r=resout] button::before{border-radius:4px}
 @media(max-width:600px){.fils th.nom,.fils td.nom{width:120px;min-width:120px;max-width:120px}}
 
+.outil{display:block;width:100%;text-align:left;margin-bottom:8px;padding:10px 14px;line-height:1.3}.outil b{display:block;font-weight:600}.outil small{color:var(--doux);font-size:14px}
+.retour{background:none;padding:0;color:var(--bleu);font-size:15px}
+.question{font-size:16px;line-height:1.4;margin-bottom:8px}
+.rem h3{font-size:17px;margin:0 0 4px}.ecart{margin-top:12px;padding-left:12px;border-left:3px solid var(--trait)}
+.fait{display:block;width:100%;text-align:left;margin-bottom:6px;padding:8px 12px;line-height:1.35;font-size:15px}.fait small{display:block;color:var(--doux);font-size:13px}.fait q{margin:0}
+#faits summary{color:var(--encre);font-size:16px}#faits summary small{color:var(--doux)}
+#ecoute{flex:none;display:flex;flex-wrap:wrap;justify-content:center;gap:6px;width:100%;max-width:680px;margin:0 auto;padding:8px 12px;background:var(--feuille);border-top:1px solid var(--trait)}
+#ecoute select{width:auto;max-width:130px;margin:0}#ecoute p{flex-basis:100%;margin:0;text-align:center}#ecoute button{font-size:15px}
+#ed p[data-lu]{background:light-dark(#fff3c4,#453a14);border-radius:4px;opacity:1!important}
+.cadreR{overflow-x:auto;overscroll-behavior-x:contain}.rythme{display:block;font-size:13px;fill:var(--doux)}.rythme .titre{fill:var(--encre);font-weight:600;font-size:14px}
+.rythme .grille{stroke:var(--trait)}.rythme .base{stroke:var(--doux)}.rythme .barreR,.rythme .pointT{fill:var(--bleu)}.rythme .ligneT{fill:none;stroke:var(--bleu);stroke-width:2;stroke-linejoin:round}.rythme .pointT{stroke:var(--feuille);stroke-width:2}
+.rythme .zone{fill:transparent;cursor:pointer;outline-offset:-3px}.rythme .zone[aria-pressed=true]{fill:var(--bleu);fill-opacity:.12}
+@media(hover:hover){.rythme .zone:hover{fill:var(--bleu);fill-opacity:.07}}
+.detailR{margin:12px 0;padding:12px 14px;border-radius:10px;background:var(--champ);max-width:760px}.detailR p{margin:0 0 8px}.detailR .ligne{align-items:center;margin:0}.detailR .ligne button{background:var(--feuille);min-width:44px}.detailR .ligne button[aria-pressed=true]{background:var(--bleu);color:var(--surbleu)}
+.constats{margin:12px 0;padding-left:20px;max-width:760px}.tabR{border-collapse:collapse;font-size:15px}.tabR th,.tabR td{text-align:left;padding:6px 14px 6px 0;border-bottom:1px solid var(--trait)}.tabR td:not(:first-child){font-variant-numeric:tabular-nums}
+
 /* Texte seul : tout le reste disparaît */
 .seul #barre,.seul #outils,.seul #pied,.seul #v-chapitres,.seul #panneau,.seul #voile,.seul #reprise{display:none!important}
 .seul{background:var(--feuille)}
@@ -188,7 +205,8 @@ dialog.grand[open]{display:flex;flex-direction:column}
   [data-gauche] #voile,[data-droite] #voile{display:block;position:absolute;inset:0;z-index:6;background:#0006}
 }
 @media(max-width:759px){#onglets,#bSeul,#exporter{display:none}#bOutils{display:block}}
-@media(min-width:760px){#exporter2,#seul2{display:none}#livreBtn{flex:0 1 auto}#onglets{margin-left:auto}#outils{justify-content:center}}
+@media(min-width:760px){#exporter2,#seul2{display:none}#livreBtn{flex:0 1 auto}#onglets{margin-left:auto}#outils{justify-content:safe center}}
+@media(min-width:1040px) and (max-width:1320px){[data-gauche][data-droite] #outils{gap:0;padding:4px}[data-gauche][data-droite] #outils button{padding:0 6px;font-size:14px}}
 @media(min-width:1040px){
   #panneau>.haut{float:right;min-height:0;margin:-10px 0 0 8px}
   #bulle{left:auto;right:auto;bottom:auto;width:380px;max-height:420px;border-radius:12px;box-shadow:0 8px 40px #0005}

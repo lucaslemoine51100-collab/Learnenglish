@@ -36,14 +36,17 @@ const { preparer, assert } = require('./commun.js');
   await p.tap('#chercherFils'); await p.waitForSelector('#etage .note-l'); await p.tap('#etage .note-l .plein');
   assert.match(await p.textContent('.fils tbody tr:nth-child(2)'), /La lettre.*résolu/s); await photo(p, 'st-fils');
   await p.tap('#avis'); await p.waitForFunction(() => /rien ne bouge/.test(document.getElementById('avisClaude').textContent)); await photo(p, 'st-avis');
-  await p.tap('#dlgStruct [data-ferme]');
+  // Rythme : une colonne par scène, la tension se change au doigt
+  await p.tap('#etages [data-e=rythme]'); assert.strictEqual(await p.locator('.zone').count(), 4); assert.strictEqual(await p.locator('.pointT').count(), 4);
+  await p.locator('.zone').nth(1).tap(); await p.tap('.detailR button:has-text("5")'); assert.match(await p.locator('.zone').nth(1).getAttribute('aria-label'), /tension 5 sur 5/);
+  await photo(p, 'st-rythme'); await p.tap('#etages [data-e=fils]'); await p.tap('#dlgStruct [data-ferme]');
 
   // Une scène déplacée garde ses informations
   await p.tap('#ouvrirPlan'); await p.locator('.poignee').first().focus(); await p.keyboard.press('ArrowRight'); await p.tap('#dlgPlan [data-ferme]');
   await p.tap('#ouvrirStruct'); assert.match(await p.textContent('.fils tbody tr:nth-child(2)'), /résolu/);
   assert.deepStrictEqual(await p.$$eval('.fils tbody tr:nth-child(2) .c', L => L.map(x => x.dataset.r || '')), ['', 'pose', '', 'resout']);
   await p.setViewportSize({ width: 820, height: 1180 }); await photo(p, 'st-portrait'); await p.setViewportSize({ width: 390, height: 780 });
-  for (const e of ['coeur', 'charpente', 'scenes', 'fils']) { await p.tap(`#etages [data-e=${e}]`); assert.ok(await p.evaluate(() => { const d = document.getElementById('dlgStruct'); return d.scrollWidth <= d.clientWidth + 1; }), 'débordement ' + e); }
+  for (const e of ['coeur', 'charpente', 'scenes', 'fils', 'rythme']) { await p.tap(`#etages [data-e=${e}]`); assert.ok(await p.evaluate(() => { const d = document.getElementById('dlgStruct'); return d.scrollWidth <= d.clientWidth + 1; }), 'débordement ' + e); }
   await photo(p, 'st-tel');
   assert.deepStrictEqual(erreurs, []);
   await nav.close(); serveur.close(); console.log('structure : ok');

@@ -77,7 +77,8 @@
 
   /* ---------- étages ---------- */
   let etage = 'coeur';
-  const PEINDRE = { coeur, charpente, scenes: listeScenes, fils: tableFils };
+  const LUES = ['scenes', 'rythme'];           // étages qui montrent ce que Claude lit dans les scènes
+  const PEINDRE = { coeur, charpente, scenes: listeScenes, fils: tableFils, rythme };
   function peindre() {
     relire(); const z = $('etage'), [x, y] = [z.scrollLeft, z.scrollTop];
     for (const b of $('etages').children) b.setAttribute('aria-current', b.dataset.e === etage);
@@ -203,6 +204,55 @@
     z.hidden = false; nom.focus();
   }
 
+  /* ---------- rythme : deux graphiques alignés, une colonne par scène ---------- */
+  let choisie = null;
+  const svg = (t, a, ...e) => { const n = document.createElementNS('http://www.w3.org/2000/svg', t); for (const k in a) n.setAttribute(k, a[k]); n.append(...e); return n; };
+  function constats() {
+    const V = S.filter(x => x.mots), out = [];
+    for (let i = 0; i < V.length;) {
+      const t = d(V[i]).tension; let j = i; while (j + 1 < V.length && d(V[j + 1]).tension === t) j++;
+      if (t && j - i >= 2) out.push(`Tension égale (${t} sur 5) pendant ${j - i + 1} scènes, de « ${ou(V[i])} » à « ${ou(V[j])} ».`);
+      i = j + 1;
+    }
+    const m = V.map(x => x.mots).sort((a, b) => a - b)[V.length >> 1];
+    if (V.length > 3) for (const x of V) if (x.mots > m * 2.5) out.push(`${ou(x)} est bien plus longue que les autres : ${pl(x.mots, 'mot')}, contre ${m} pour une scène moyenne.`);
+    return out.slice(0, 5);
+  }
+  function rythme() {
+    const tete = el('div', { className: 'barreE' }, el('button', { type: 'button', className: 'ia', id: 'lireScenes', textContent: 'Estimer la tension avec Claude', onclick: lireScenes }), el('button', { type: 'button', id: 'stopStruct', textContent: 'Arrêter', hidden: true, onclick: () => ctl?.abort() }),
+      el('span', { className: 'note', textContent: 'Touche une scène pour la voir ou changer sa tension. Une scène calme n’est pas un défaut : regarde surtout si ça varie.' }));
+    if (!S.some(x => x.mots)) return [tete, el('p', { className: 'note', textContent: 'La courbe apparaîtra quand tu auras écrit quelques scènes.' })];
+    const G = 44, w = Math.max(32, Math.min(90, ($('etage').clientWidth - G - 12) / S.length)), W = G + w * S.length + 8;
+    const T0 = 34, TH = 120, L0 = T0 + TH + 50, LH = 120, H = L0 + LH + 30, max = Math.max(...S.map(x => x.mots));
+    const cx = x => G + w * (x.i + .5), yt = t => T0 + TH - (t - 1) / 4 * TH, g = svg('svg', { width: W, height: H, class: 'rythme', role: 'group', 'aria-label': 'Tension et longueur de chaque scène' });
+    const txt = (x, y, t, a = {}) => g.append(svg('text', { x, y, ...a }, String(t))), trait = (y, c = 'grille') => g.append(svg('line', { x1: G, x2: W, y1: y, y2: y, class: c }));
+    txt(0, 14, 'Tension, de 1 à 5', { class: 'titre' }); txt(0, L0 - 18, 'Longueur, en mots', { class: 'titre' });
+    for (const t of [1, 3, 5]) { trait(yt(t)); txt(G - 10, yt(t) + 4, t, { 'text-anchor': 'end' }); }
+    trait(L0); trait(L0 + LH, 'base'); txt(G - 6, L0 + 4, max.toLocaleString('fr-FR'), { 'text-anchor': 'end' }); txt(G - 6, L0 + LH + 4, 0, { 'text-anchor': 'end' });
+    let av = null;
+    for (const x of S) if (x.c.id !== av) { av = x.c.id; const X = G + w * x.i; if (x.i) g.append(svg('line', { x1: X, x2: X, y1: T0 - 8, y2: L0 + LH + 22, class: 'grille' })); txt(X + 5, L0 + LH + 20, 'Ch. ' + (A.chapitres().findIndex(c => c.id === av) + 1)); }
+    let bout = []; const tracer = () => { if (bout.length > 1) g.append(svg('polyline', { points: bout.join(' '), class: 'ligneT' })); bout = []; };
+    for (const x of S) { const t = d(x).tension; if (t) bout.push(cx(x) + ',' + yt(t)); else tracer(); } tracer();
+    for (const x of S) {
+      const t = d(x).tension, b = Math.min(24, w - 8), h = x.mots ? Math.max(3, x.mots / max * LH) : 0, y = L0 + LH - h, r = Math.min(4, h);
+      if (h) g.append(svg('path', { d: `M${cx(x) - b / 2},${L0 + LH}V${y + r}q0,${-r} ${r},${-r}h${b - 2 * r}q${r},0 ${r},${r}V${L0 + LH}z`, class: 'barreR' }));
+      if (t) g.append(svg('circle', { cx: cx(x), cy: yt(t), r: 5, class: 'pointT' }));
+      const dire = `${ou(x)}, ${nomScene(x)} : ${pl(x.mots, 'mot')}, ${t ? `tension ${t} sur 5` : 'tension à estimer'}`;
+      const z = svg('rect', { x: G + w * x.i, y: T0 - 10, width: w, height: L0 + LH - T0 + 34, class: 'zone', tabindex: 0, role: 'button', 'aria-label': dire, 'aria-pressed': choisie === x.i }, svg('title', {}, dire));
+      z.onclick = () => { choisie = x.i; peindre(); $('etage').querySelectorAll('.zone')[x.i]?.focus({ preventScroll: true }); };
+      z.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); z.onclick(); } };
+      g.append(z);
+    }
+    const x = S[choisie], out = [tete, el('div', { className: 'cadreR' }, g)];
+    if (x) out.push(el('div', { className: 'detailR' }, el('b', { textContent: nomScene(x) }), el('p', { className: 'note', textContent: `${ou(x)}, ${pl(x.mots, 'mot')}` }),
+      el('div', { className: 'ligne' }, el('span', { textContent: 'Tension' }), ...[1, 2, 3, 4, 5].map(n => { const b = el('button', { type: 'button', textContent: n, onclick: () => { A.ecrireScene(x.s, { tension: n }); peindre(); } }); b.setAttribute('aria-pressed', d(x).tension === n); return b; }),
+        el('button', { type: 'button', textContent: 'Aller au texte', onclick: () => { $('dlgStruct').close(); A.texteDevant(); A.allerA(x.c.id, x.s.de); } }))));
+    const C = constats(); if (C.length) out.push(el('ul', { className: 'constats' }, ...C.map(t => el('li', { textContent: t }))));
+    out.push(el('details', {}, el('summary', { textContent: 'Voir en tableau' }), el('table', { className: 'tabR' }, el('thead', {}, el('tr', {}, ...['Scène', 'Mots', 'Tension'].map(t => el('th', { textContent: t })))),
+      el('tbody', {}, ...S.map(x => el('tr', {}, el('td', { textContent: `${ou(x)} : ${nomScene(x)}` }), el('td', { textContent: x.mots.toLocaleString('fr-FR') }), el('td', { textContent: d(x).tension || '–' })))))));
+    return out;
+  }
+
   /* ---------- Claude ---------- */
   let ctl = null;
   const couper = (t, n) => t.length <= n ? t : t.slice(0, n * 0.6) + '\n[…]\n' + t.slice(-n * 0.4);
@@ -238,8 +288,9 @@
     montrer(L.length ? 'Ce que Claude a vu' : 'Claude ne voit rien à signaler', L); return '';
   });
   function lireScenes(e) {
-    const V = S.filter(x => x.mots > 40 && (!d(x).resume || !d(x).objectif || !d(x).obstacle || (!d(x).change && !d(x).rienNeChange) || !d(x).tension));
-    if (!V.length) { $('msgStruct').textContent = 'Toutes les scènes écrites sont déjà remplies.'; return; }
+    const seulT = etage === 'rythme';
+    const V = S.filter(x => x.mots > 40 && (seulT ? !d(x).tension : !d(x).resume || !d(x).objectif || !d(x).obstacle || (!d(x).change && !d(x).rienNeChange) || !d(x).tension));
+    if (!V.length) { $('msgStruct').textContent = seulT ? 'Toutes les scènes écrites ont déjà une tension.' : 'Toutes les scènes écrites sont déjà remplies.'; return; }
     appel(e.target, `Claude lit ${pl(V.length, 'scène')}…`, async (s, signal) => {
       let k = 0;
       for (let i = 0; i < V.length; i += 8) {
@@ -252,9 +303,9 @@
           if (o.tension >= 1 && o.tension <= 5) c.tension = Math.round(o.tension);
           A.ecrireScene(x.s, c); k++;
         }
-        if (etage === 'scenes') { peindre(); $('stopStruct').hidden = false; $('lireScenes').disabled = true; }
+        if (LUES.includes(etage)) { peindre(); $('stopStruct').hidden = false; $('lireScenes').disabled = true; }
       }
-      if (etage === 'scenes') $('lireScenes').disabled = false;
+      if (LUES.includes(etage)) $('lireScenes').disabled = false;
       return `${pl(k, 'scène')} lue${k > 1 ? 's' : ''}. Corrige ce qui n’est pas juste.`;
     }).then(() => { const b = $('lireScenes'); if (b) b.disabled = false; const t = $('stopStruct'); if (t) t.hidden = true; });
   }
