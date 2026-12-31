@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Atelier de roman</title>
-<meta name="claude:search" content="Atelier d’écriture en français pour romans et nouvelles. On y écrit par chapitres, les tirets de dialogue, guillemets et espaces se placent tout seuls, un mot touché donne ses synonymes, et Claude relit selon une fiche de style, joue le lecteur test, retient les détails du roman et cherche les contradictions. Écoute à voix haute. Export Word en mise en page roman ou manuscrit. Page blanche au centre, chapitres à gauche et outils à droite qui se rangent, dictée, pense-bête en marge, plan en cartes, structure de l’histoire en pleine page, réseau d’idées et de personnages avec hypothèses, aperçu livre. Traitement de texte, logiciel d’écriture façon Scrivener.">
+<meta name="claude:search" content="Atelier d’écriture en français pour romans et nouvelles. On y écrit par chapitres, les tirets de dialogue, guillemets et espaces se placent tout seuls, un mot touché donne ses synonymes, et Claude relit selon une fiche de style, joue le lecteur test, retient les détails du roman et cherche les contradictions. Écoute à voix haute. Import Word et PDF. Export Word en mise en page roman ou manuscrit. Page blanche au centre, chapitres à gauche et outils à droite qui se rangent, dictée, pense-bête en marge, plan en cartes, structure de l’histoire en pleine page, réseau d’idées et de personnages avec hypothèses, aperçu livre. Traitement de texte, logiciel d’écriture façon Scrivener.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Instrument+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
@@ -34,8 +34,8 @@
     <button id="ouvrirStruct" type="button">Structure de l’histoire</button>
     <button id="ouvrirPlan" type="button">Plan en cartes</button>
     <button id="ouvrirApercu" type="button">Aperçu livre</button>
-    <button id="importer" type="button">Importer un fichier Word</button>
-    <input id="fichier" type="file" accept=".docx" hidden>
+    <button id="importer" type="button">Importer un Word ou un PDF</button>
+    <input id="fichier" type="file" accept=".docx,.pdf,application/pdf" hidden>
     <button id="seul2" type="button">Texte seul</button>
     <button id="exporter2" type="button">Exporter vers Word</button>
     <p id="total" class="note"></p>
@@ -189,6 +189,7 @@
 
 <script src="typo.js"></script>
 <script src="docx.js"></script>
+<script src="pdf.js"></script>
 <script src="synonymes.js"></script>
 <script src="magasin.js"></script>
 <script src="editeur.js"></script>

@@ -136,11 +136,21 @@
   }
   $('ajoutCh').onclick = () => { ouvrirChapitre(nouveauChapitre()); texteDevant(); E.el.focus(); };
 
+  // Un chapitre énorme (livre sans titres reconnus) est coupé en parties, sinon il ne pourrait pas être enregistré.
+  function couper(c) {
+    const R = [[]]; let n = 0;
+    for (const p of c.paras) { if (n + p.length > 120000 && R.at(-1).length) { R.push([]); n = 0; } R.at(-1).push(p); n += p.length; }
+    return R.length < 2 ? [c] : R.map((paras, i) => ({ titre: `${c.titre || 'Texte importé'}, partie ${i + 1}`, paras }));
+  }
   $('importer').onclick = () => $('fichier').click();
   $('fichier').onchange = async e => {
     const f = e.target.files[0]; e.target.value = ''; if (!f) return;
+    const pdf = /\.pdf$/i.test(f.name) || f.type === 'application/pdf', ou = livre;
     try {
-      const L = await Docx.lire(await f.arrayBuffer(), await zip());
+      if (pdf) toast('Lecture du PDF…');
+      const brut = pdf ? await Pdf.lire(await f.arrayBuffer(), (n, t) => toast(`Lecture du PDF, page ${n} sur ${t}…`)) : await Docx.lire(await f.arrayBuffer(), await zip());
+      if (livre !== ou) return toast('Tu as changé de livre pendant la lecture : rien n’a été importé.');
+      const L = brut.flatMap(couper);
       if (!L.length) return toast('Ce fichier ne contient pas de texte.');
       let premier;
       for (const c of L) {
@@ -148,8 +158,8 @@
         premier ??= id;
       }
       ouvrirChapitre(premier); texteDevant();
-      toast(`${pl(L.length, 'chapitre')} ajouté${L.length > 1 ? 's' : ''}, tirets et espaces corrigés.`);
-    } catch { toast('Impossible de lire ce fichier. Il faut un document Word en .docx.'); }
+      toast(`${pl(L.length, 'chapitre')} ajouté${L.length > 1 ? 's' : ''}, tirets et espaces corrigés.${brut.pageDeTitre ? ' La page de titre n’est pas reprise.' : ''}${pdf ? ' Vérifie les débuts de chapitre et de paragraphe.' : ''}`);
+    } catch (e) { toast({ image: 'Ce PDF est fait d’images de pages : il ne contient pas de texte à importer.', protege: 'Ce PDF est protégé par un mot de passe.' }[e?.code] || (pdf ? 'Impossible de lire ce PDF.' : 'Impossible de lire ce fichier. Il faut un document Word en .docx, ou un PDF.')); }
   };
 
   /* ---------- outils ---------- */
