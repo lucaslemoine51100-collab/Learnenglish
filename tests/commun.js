@@ -17,6 +17,12 @@ function faux() {
     if (p.includes('pose 3 questions')) return [{ question: 'Pourquoi Paul cache-t-il la lettre ?' }];
     if (p.includes('bon dramaturge')) return [{ ou: 'Chapitre 1', constat: 'Au salon, rien ne bouge.', question: 'Que perd Paul ?' }];
     if (p.includes('la tension ressentie')) return [0, 1, 2, 3].map(n => ({ n, resume: n ? 'Scène ' + n : 'Paul cache une lettre', objectif: 'Se taire', obstacle: null, change: n ? 'Marie sait' : null, tension: n + 1 }));
+    if (p.includes('réseau de son histoire')) { if (window.__sourd) throw { code: 'rate_limited' }; return p.includes('<idees>') ? [
+      { idee: 0, titre: 'Marie est la sœur de Paul', pourquoi: '', noeuds: [{ nom: 'Marie', type: 'personnage', note: 'Sœur cadette' }, { nom: 'Paul', type: 'personnage', note: '' }], liens: [{ de: 'Marie', vers: 'Paul', texte: 'est la sœur de' }], retire: [] },
+      { idee: 0, titre: 'Ou bien Marie a écrit la lettre', pourquoi: 'Tu hésitais.', noeuds: [{ nom: 'La lettre', type: 'objet', note: 'Anonyme' }], liens: [{ de: 'Marie', vers: 'La lettre', texte: 'a écrit' }, { de: 'Fantôme', vers: 'Paul', texte: 'x' }], retire: [] },
+      { idee: null, titre: 'La fuite répond à la lettre', pourquoi: 'Cela relie tout.', noeuds: [{ nom: 'La fuite', type: 'evenement', note: 'Paul prend le train' }], liens: [{ de: 'La lettre', vers: 'La fuite', texte: 'provoque' }, { de: 'Paul', vers: 'La fuite', texte: 'décide' }], retire: [] },
+      { idee: null, titre: '', noeuds: [], liens: [] }] : [{ idee: null, titre: 'Marie n’est plus sa sœur', pourquoi: 'Contredit le lien.', noeuds: [], liens: [{ de: 'Marie', vers: 'Paul', texte: 'se fait passer pour la sœur de' }], retire: ['L0', 'L99'] }]; }
+    if (p.includes('hésite entre plusieurs hypothèses')) return [{ n: 0, ouvre: 'Un mensonge.', complique: 'Le retour.', question: 'Pourquoi maintenant ?' }];
     if (p.includes('exactement 3 questions')) return ['Que craint Marie ?', 'Où est la lettre ?', 'Qui ment ?'];
     if (p.includes('un lecteur francophone')) return { moments: [{ extrait: "Marie rentre et demande", effet: 'accroche', ressenti: 'Je veux savoir.' }, { extrait: 'jamais écrit', effet: 'lent', ressenti: 'x' }], retenu: 'Paul cache une lettre.', attente: 'Que Marie la trouve.' };
     if (p.includes('Voici les dialogues du livre')) return { voix: [{ nom: 'Marie', portrait: 'Des ordres brefs.', ecarts: [{ extrait: 'Je te prie de bien vouloir', pourquoi: 'Trop poli pour elle.' }] }], semblables: [{ noms: ['Paul', 'Marie'], constat: 'Même longueur de phrase.' }] };

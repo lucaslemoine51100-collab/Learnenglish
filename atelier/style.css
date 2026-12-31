@@ -190,6 +190,36 @@ dialog.grand[open]{display:flex;flex-direction:column}
 .detailR{margin:12px 0;padding:12px 14px;border-radius:10px;background:var(--champ);max-width:760px}.detailR p{margin:0 0 8px}.detailR .ligne{align-items:center;margin:0}.detailR .ligne button{background:var(--feuille);min-width:44px}.detailR .ligne button[aria-pressed=true]{background:var(--bleu);color:var(--surbleu)}
 .constats{margin:12px 0;padding-left:20px;max-width:760px}.tabR{border-collapse:collapse;font-size:15px}.tabR th,.tabR td{text-align:left;padding:6px 14px 6px 0;border-bottom:1px solid var(--trait)}.tabR td:not(:first-child){font-variant-numeric:tabular-nums}
 
+/* Structure en pleine page, réseau d'idées */
+#dlgStruct{width:100vw;max-width:none;height:100vh;height:100dvh;max-height:none;margin:0;border-radius:0;padding:max(6px,env(safe-area-inset-top,0px)) max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px))}
+#etage:has(#idees){overflow:hidden;padding:0}
+#idees{--t1:light-dark(#257de0,#338ced);--t2:light-dark(#f47230,#e76624);--t3:light-dark(#00b894,#00a888);--t4:light-dark(#f2a600,#d28e05);--t5:light-dark(#ee7fac,#e24d8b);display:grid;grid-template-columns:minmax(290px,360px) 1fr;height:100%}
+#colIdees{overflow-y:auto;overscroll-behavior:contain;padding:4px 16px 40px 0}#colIdees .intro{font-size:15px}#idee{font-size:17px;min-height:96px;margin-bottom:8px}
+#colIdees h3,#compare h3{font-size:17px;margin:8px 0}
+.prop{padding:12px 14px;margin-bottom:10px;border:1px solid var(--trait);border-radius:12px}.prop small{display:block;color:var(--doux);font-size:13px}.prop b{display:block;font-weight:600;line-height:1.35}.prop p{margin:4px 0;font-size:15px}
+.prop summary{min-height:36px}.prop ul,#compare ul{margin:0 0 10px;padding-left:18px;font-size:14px}.reponses{display:grid;grid-template-columns:1fr 1.3fr 1fr;gap:6px;margin-top:6px}.reponses button{padding:0 6px}
+#colReseau{position:relative;display:flex;flex-direction:column;overflow:hidden;border-left:1px solid var(--trait)}
+#branches{flex:none;padding:0 0 0 12px}.choixB{display:flex;gap:6px;overflow-x:auto;padding:4px 0 8px}.choixB button{flex:none;max-width:230px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:14px}.choixB button[aria-pressed=true]{background:var(--choisi);font-weight:600}
+.choixB .lienB{background:none;text-decoration:underline;text-underline-offset:3px}
+.ligneH{display:flex;gap:6px;margin-bottom:4px}.ligneH input{margin:0;flex:1}.ligneH button{flex:none;font-size:14px}#branches .note{margin:0 0 6px}
+#toile{flex:1;position:relative;overflow:hidden;touch-action:none;cursor:grab;background:var(--bureau);-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+#toile.rien::after{content:"Ton réseau se dessinera ici, à mesure que tu dis oui.";position:absolute;inset:0;display:grid;place-items:center;padding:30px;text-align:center;color:var(--doux)}
+#monde{position:absolute;left:0;top:0;transform-origin:0 0}#monde svg{position:absolute;overflow:visible;pointer-events:none}
+#monde line{stroke:var(--doux);stroke-width:1.5}#monde line.hypo{stroke-dasharray:6 5}#monde line.mien{stroke:var(--bleu);stroke-width:2.5}#monde line.loin{opacity:.25}
+.noeud{position:absolute;transform:translate(-50%,-50%);width:150px;min-height:54px;padding:6px 10px 7px;text-align:left;line-height:1.2;background:var(--feuille);border:1.5px solid var(--trait);border-left:7px solid var(--t);border-radius:10px;touch-action:none}
+.noeud small{display:block;font-size:12px;color:var(--doux)}.noeud b{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden;font-size:15px;font-weight:600}
+.noeud[data-t=personnage]{--t:var(--t1)}.noeud[data-t=evenement]{--t:var(--t2)}.noeud[data-t=lieu]{--t:var(--t3)}.noeud[data-t=objet]{--t:var(--t4)}.noeud[data-t=fil]{--t:var(--t5)}
+.noeud.hypo{border-top-style:dashed;border-right-style:dashed;border-bottom-style:dashed;border-color:var(--doux);border-left-color:var(--t)}.noeud[aria-pressed=true]{outline:3px solid var(--bleu)}.noeud.loin{opacity:.4}
+.etq{position:absolute;width:max-content;transform:translate(-50%,-50%);max-width:150px;padding:1px 6px;border-radius:6px;background:var(--bureau);font-size:13px;line-height:1.2;text-align:center;pointer-events:none}
+#zoom{position:absolute;left:12px;bottom:max(12px,env(safe-area-inset-bottom,0px));display:flex;gap:6px}#zoom button{background:var(--feuille);border:1px solid var(--trait);font-size:14px}
+#detailN{position:absolute;right:12px;bottom:max(12px,env(safe-area-inset-bottom,0px));width:min(330px,calc(100% - 24px));max-height:calc(100% - 24px);overflow-y:auto;padding:10px 14px;background:var(--feuille);border-radius:14px;box-shadow:0 6px 30px #0004;z-index:2}
+#detailN input,#detailN select,#detailN textarea{margin-bottom:6px}#detailN .haut input{margin:0;font-weight:600}#detailN .ligne{margin:8px 0 0}
+.lienL{display:flex;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid var(--trait);font-size:15px;line-height:1.3}.lienL button{background:none;flex:none;color:var(--doux)}
+.ajoutL{display:grid;grid-template-columns:1fr auto;gap:0 6px;padding-top:8px;border-top:1px solid var(--trait)}.ajoutL select{grid-column:1/-1}
+#compare{position:absolute;inset:0;z-index:3;overflow-y:auto;padding:4px 16px 30px;background:var(--feuille)}#compare .haut h3{margin-right:auto}
+.colsH{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(250px,100%),1fr));gap:12px}.colsH article{padding:12px 14px;border:1px dashed var(--doux);border-radius:12px}.colsH h4{margin:0 0 6px;font-size:16px}.colsH small{color:var(--doux);display:block;margin-bottom:6px}.colsH p{font-size:15px}
+@media(max-width:759px){#idees{grid-template-columns:1fr;grid-template-rows:auto;height:auto}#etage:has(#idees){overflow:auto}#colIdees{padding-right:0;overflow:visible}#colReseau{height:78vh;border-left:0;border-top:1px solid var(--trait)}.ligneH{flex-wrap:wrap}.ligneH input{flex-basis:100%}}
+
 /* Texte seul : tout le reste disparaît */
 .seul #barre,.seul #outils,.seul #pied,.seul #v-chapitres,.seul #panneau,.seul #voile,.seul #reprise{display:none!important}
 .seul{background:var(--feuille)}

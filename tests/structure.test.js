@@ -10,7 +10,7 @@ const { preparer, assert } = require('./commun.js');
     A.nouveauChapitre({ paras: [t('Le train part sans eux dans le matin gris.'), '* * *', t('Paul avoue tout et rend la lettre.')] });
     A.ouvrirChapitre(A.chap);
   });
-  await p.tap('#ouvrirStruct'); await p.fill('#h-heros', 'Paul'); await p.fill('#h-veut', 'Garder la lettre secrète'); await photo(p, 'st-coeur');
+  await p.tap('#ouvrirStruct'); await p.tap('#etages [data-e=coeur]'); await p.fill('#h-heros', 'Paul'); await p.fill('#h-veut', 'Garder la lettre secrète'); await photo(p, 'st-coeur');
   await p.tap('#etage .ia'); await p.waitForSelector('#avisClaude:visible'); assert.match(await p.textContent('#avisClaude'), /Pourquoi Paul/); await p.tap('#avisClaude .haut button');
 
   await p.tap('#etages [data-e=scenes]'); assert.strictEqual(await p.locator('.sc-l').count(), 4);

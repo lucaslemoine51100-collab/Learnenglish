@@ -417,7 +417,8 @@
 
   window.Atelier = {
     $, el, M, E, ui, large, crochets, garderUi, toast, pl, claude, cadre, panne, modifier, chapitres, sauver, ouvrirChapitre,
-    ouvrirBulle, fermerBulle, texteDevant, trouver, plat, persos, peindrePersos, seul, nouveauChapitre, peindreListe, compte,
+    ouvrirBulle, fermerBulle, texteDevant, trouver, plat, persos, peindrePersos,
+    fichePerso(id) { ouvrirD('persos'); fichePerso(id); }, seul, nouveauChapitre, peindreListe, compte,
     get livre() { return livre; }, get chap() { return chap; },
   };
 

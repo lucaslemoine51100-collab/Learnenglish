@@ -257,9 +257,9 @@
   let ctl = null;
   const couper = (t, n) => t.length <= n ? t : t.slice(0, n * 0.6) + '\n[…]\n' + t.slice(-n * 0.4);
   const texteS = (x, n) => couper(A.vraiTexte(x.s).join('\n'), n);
-  function dossier() {
+  function dossier(avecReseau) {
     const h = hist(), m = h.modele, F = fils(), E = etapes(h);
-    return `<coeur>\n${COEUR.map(([k, q]) => `${q} ${h.coeur[k] || '(vide)'}`).join('\n')}\n</coeur>\n<charpente modele="${MODELES[m].nom}">\n${E.map(e => `${e.nom} : ${e.note || '(vide)'}`).join('\n')}\n</charpente>\n<fils>\n${F.map(f => `${f.nom} (${f.genre}) : ${etatFil(f).t}${f.note ? '. ' + f.note : ''}`).join('\n') || '(aucun)'}\n</fils>\n<scenes>\n${S.map(x => { const i = d(x); return `[${x.i}] ${ou(x)}, ${x.mots} mots. Résumé : ${i.resume || '(vide)'}. Objectif : ${i.objectif || '(vide)'}. Obstacle : ${i.obstacle || '(vide)'}. Changement : ${i.change || (i.rienNeChange ? 'rien' : '(vide)')}. Étape : ${E.find(e => e.id === i.etapes?.[m])?.nom || '(aucune)'}`; }).join('\n').slice(0, 60000)}\n</scenes>`;
+    return `${avecReseau ? Structure.plus?.() + '\n' : ''}<coeur>\n${COEUR.map(([k, q]) => `${q} ${h.coeur[k] || '(vide)'}`).join('\n')}\n</coeur>\n<charpente modele="${MODELES[m].nom}">\n${E.map(e => `${e.nom} : ${e.note || '(vide)'}`).join('\n')}\n</charpente>\n<fils>\n${F.map(f => `${f.nom} (${f.genre}) : ${etatFil(f).t}${f.note ? '. ' + f.note : ''}`).join('\n') || '(aucun)'}\n</fils>\n<scenes>\n${S.map(x => { const i = d(x); return `[${x.i}] ${ou(x)}, ${x.mots} mots. Résumé : ${i.resume || '(vide)'}. Objectif : ${i.objectif || '(vide)'}. Obstacle : ${i.obstacle || '(vide)'}. Changement : ${i.change || (i.rienNeChange ? 'rien' : '(vide)')}. Étape : ${E.find(e => e.id === i.etapes?.[m])?.nom || '(aucune)'}`; }).join('\n').slice(0, 60000)}\n</scenes>`;
   }
   async function appel(bouton, message, faire) {
     if (ctl) return;
@@ -277,13 +277,13 @@
   const liste = r => (Array.isArray(r) ? r : []).filter(x => x && typeof x === 'object');
   function questionner(e) {
     appel(e.target, 'Claude réfléchit à tes réponses…', async (s, signal) => {
-      const r = await s.json(`${A.cadre()}\nTu aides à trouver le cœur d’une histoire en posant des questions, sans jamais inventer l’histoire à la place de l’auteur. À partir de ce qui est écrit, pose 3 questions courtes et précises, en tutoyant, qui touchent aux points encore vides, vagues ou contradictoires. Commence par le plus important.\n${dossier()}\nRéponds seulement par un tableau JSON : [{"question":"…"}]`, { signal, cache: false });
+      const r = await s.json(`${A.cadre()}\nTu aides à trouver le cœur d’une histoire en posant des questions, sans jamais inventer l’histoire à la place de l’auteur. À partir de ce qui est écrit, pose 3 questions courtes et précises, en tutoyant, qui touchent aux points encore vides, vagues ou contradictoires. Commence par le plus important.\n${dossier(true)}\nRéponds seulement par un tableau JSON : [{"question":"…"}]`, { signal, cache: false });
       const L = liste(r).filter(x => typeof x.question === 'string').slice(0, 4); if (L.length) montrer('Trois questions', L); return L.length ? '' : 'Claude n’a pas de question.';
     });
   }
   $('avis').onclick = e => appel(e.target, 'Claude lit ton plan et le compare à ton texte…', async (s, signal) => {
     relire(); const ecrites = S.filter(x => x.mots), n = Math.max(600, Math.min(5000, Math.floor(90000 / Math.max(1, ecrites.length))));
-    const r = await s.json(`${A.cadre()}\nTu relis la structure d’une histoire comme un bon dramaturge. Le modèle choisi est un repère, pas une obligation : n’exige jamais une étape pour elle-même. Relève au plus 7 points, du plus important au moins important : questions du cœur sans réponse, scènes où rien ne change, fils posés jamais résolus ou résolus sans avoir été posés, longueurs, écarts entre le plan et le texte écrit. Une histoire en cours a le droit d’être incomplète : distingue ce qui manque encore de ce qui pose problème. Ne propose pas de suite, pose une question qui aide à décider. Tutoie.\n${dossier()}\n<texte_ecrit>\n${ecrites.map(x => `[${x.i}]\n${texteS(x, n)}`).join('\n\n').slice(0, 100000)}\n</texte_ecrit>\nRéponds seulement par un tableau JSON : [{"ou":"endroit concerné, en clair, sans numéro entre crochets","constat":"une ou deux phrases","question":"une question"}]`, { signal, cache: false });
+    const r = await s.json(`${A.cadre()}\nTu relis la structure d’une histoire comme un bon dramaturge. Le modèle choisi est un repère, pas une obligation : n’exige jamais une étape pour elle-même. Relève au plus 7 points, du plus important au moins important : questions du cœur sans réponse, scènes où rien ne change, fils posés jamais résolus ou résolus sans avoir été posés, longueurs, écarts entre le plan et le texte écrit. Une histoire en cours a le droit d’être incomplète : distingue ce qui manque encore de ce qui pose problème. Ne propose pas de suite, pose une question qui aide à décider. Tutoie.\n${dossier(true)}\n<texte_ecrit>\n${ecrites.map(x => `[${x.i}]\n${texteS(x, n)}`).join('\n\n').slice(0, 100000)}\n</texte_ecrit>\nRéponds seulement par un tableau JSON : [{"ou":"endroit concerné, en clair, sans numéro entre crochets","constat":"une ou deux phrases","question":"une question"}]`, { signal, cache: false });
     const L = liste(r).map(x => ({ ou: String(x.ou || ''), constat: String(x.constat || ''), question: String(x.question || '') })).slice(0, 8);
     montrer(L.length ? 'Ce que Claude a vu' : 'Claude ne voit rien à signaler', L); return '';
   });
@@ -319,5 +319,5 @@
       return (propositions.length ? `${pl(propositions.length, 'fil')} trouvé${propositions.length > 1 ? 's' : ''} : garde ceux qui comptent.` : 'Claude n’a pas trouvé d’autre fil.') + (coupe ? ' Les longues scènes ont été lues en partie.' : '');
     });
   }
-  window.Structure = { relire: () => { relire(); return S; }, d, nomScene, ou, dossier, fils, etatFil };
+  window.Structure = { etages: PEINDRE, aller: e => { etage = e; }, plus: null, creerFil, relire: () => { relire(); return S; }, d, nomScene, ou, dossier, fils, etatFil };
 }

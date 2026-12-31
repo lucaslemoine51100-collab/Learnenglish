@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Atelier de roman</title>
-<meta name="claude:search" content="Atelier d’écriture en français pour romans et nouvelles. On y écrit par chapitres, les tirets de dialogue, guillemets et espaces se placent tout seuls, un mot touché donne ses synonymes, et Claude relit selon une fiche de style, joue le lecteur test, retient les détails du roman et cherche les contradictions. Écoute à voix haute. Export Word en mise en page roman ou manuscrit. Page blanche au centre, chapitres à gauche et outils à droite qui se rangent, dictée, pense-bête en marge, plan en cartes, structure de l’histoire, aperçu livre. Traitement de texte, logiciel d’écriture façon Scrivener.">
+<meta name="claude:search" content="Atelier d’écriture en français pour romans et nouvelles. On y écrit par chapitres, les tirets de dialogue, guillemets et espaces se placent tout seuls, un mot touché donne ses synonymes, et Claude relit selon une fiche de style, joue le lecteur test, retient les détails du roman et cherche les contradictions. Écoute à voix haute. Export Word en mise en page roman ou manuscrit. Page blanche au centre, chapitres à gauche et outils à droite qui se rangent, dictée, pense-bête en marge, plan en cartes, structure de l’histoire en pleine page, réseau d’idées et de personnages avec hypothèses, aperçu livre. Traitement de texte, logiciel d’écriture façon Scrivener.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Instrument+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
@@ -182,7 +182,7 @@
 
 <dialog id="dlgStruct" class="grand" aria-label="Structure de l’histoire">
   <div class="haut"><h2>Structure</h2><button type="button" id="avis" class="ia">Avis de Claude</button><button type="button" data-ferme>Fermer</button></div>
-  <nav id="etages" aria-label="Étages"><button type="button" data-e="coeur">Le cœur</button><button type="button" data-e="charpente">La charpente</button><button type="button" data-e="scenes">Les scènes</button><button type="button" data-e="fils">Les fils</button><button type="button" data-e="rythme">Le rythme</button></nav>
+  <nav id="etages" aria-label="Étages"><button type="button" data-e="idees">Les idées</button><button type="button" data-e="coeur">Le cœur</button><button type="button" data-e="charpente">La charpente</button><button type="button" data-e="scenes">Les scènes</button><button type="button" data-e="fils">Les fils</button><button type="button" data-e="rythme">Le rythme</button></nav>
   <div id="avisClaude" hidden></div>
   <p id="msgStruct" class="note" role="status"></p>
   <div id="etage"></div></dialog>
@@ -197,5 +197,6 @@
 <script src="structure.js"></script>
 <script src="lecture.js"></script>
 <script src="ecoute.js"></script>
+<script src="reseau.js"></script>
 </body>
 </html>
