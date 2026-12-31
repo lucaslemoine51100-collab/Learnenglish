@@ -52,11 +52,13 @@
     const typeCh = !ms && opt.droite ? 'oddPage' : 'nextPage';
     livre.chapitres.forEach((c, k) => {
       if (c.titre) corpsDoc += par('Heading1', run(c.titre));
-      let premier = true;
+      let premier = true, sep = false, texte = false;
       for (const p of c.paras) {
         const t = Typo.nu(p).trim();
         if (!t) continue;
-        if (Typo.estScene(t)) { corpsDoc += par('Scene', run('* * *')); premier = true; continue; }
+        if (Typo.estScene(t)) { sep = texte; continue; }
+        if (sep) { corpsDoc += par('Scene', run('* * *')); premier = true; sep = false; }
+        texte = true;
         const rep = Typo.estReplique(t);
         corpsDoc += par(premier && !rep ? 'Premier' : 'Texte', runs(p));
         premier = false;

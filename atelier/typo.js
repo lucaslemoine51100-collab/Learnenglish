@@ -72,6 +72,26 @@
     return s;
   }
 
+  /* Texte dicté : les consignes parlées deviennent de la mise en page. Rend des lignes. */
+  function dicter(s) {
+    const D = '(?<!\\p{L})', F = '(?!\\p{L})';
+    const r = (m, par) => { s = s.replace(new RegExp(D + '(?:' + m + ')' + F + '[ ]*[.,]?', 'giu'), par); };
+    s = s.replace(/[\u2019]/g, "'").replace(/\r/g, '');
+    r("point (?:à|a) la ligne", '.\n');
+    r("(?:retour )?(?:à|a) la ligne|nouvelle ligne|nouveau paragraphe", '\n');
+    r("nouvelle réplique|tiret de dialogue", '\n— ');
+    r("(?:nouvelle scène|changement de scène)", '\n* * *\n');
+    r("(?:ouvrir|ouvre|ouvrez) les guillemets", ' «');
+    r("(?:fermer|ferme|fermez) les guillemets", '» ');
+    r("point d'interrogation", '?'); r("point d'exclamation", '!');
+    r("(?:trois petits points|points de suspension)", '…'); r("point[ -]virgule", ';');
+    // « tiret » seulement en début de phrase : ailleurs, c'est peut-être le mot.
+    s = s.replace(/(^|[.!?…»\n])[ ]*tiret(?!\p{L})[ ]*[,.]?[ ]*/giu, '$1\n— ');
+    s = s.replace(/ +([.,?!;…])/g, '$1').replace(/([.!?])\.(?=\s|$)/g, '$1');
+    return s.split('\n').map(l => nettoyer(l)).filter(l => l && l.trim() !== '—' && l !== '.')
+      .map((l, i) => !i && !estReplique(l) ? l : l.replace(/^((?:—\u00A0)?(?:«\u00A0)?)(\p{Ll})/u, (m, a, c) => a + c.toUpperCase()));
+  }
+
   // Stockage : « <i> » pour l'italique, le reste échappé.
   const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
   const versHtml = s => {
@@ -90,5 +110,5 @@
 
   const mots = t => (t.match(/[\p{L}\p{N}]+(?:[-][\p{L}\p{N}]+)*/gu) || []).length;
 
-  root.Typo = { NB, FINE, TIRET, I1, I2, LETTRE, frappe, nettoyer, nettoyerHtml, versHtml, versInterne, nu, esc, mots, estReplique, estScene };
+  root.Typo = { NB, FINE, TIRET, I1, I2, LETTRE, frappe, nettoyer, dicter, nettoyerHtml, versHtml, versInterne, nu, esc, mots, estReplique, estScene };
 })(typeof window === 'undefined' ? globalThis : window);

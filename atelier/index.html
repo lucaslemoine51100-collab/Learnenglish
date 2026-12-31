@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Atelier de roman</title>
-<meta name="claude:search" content="Atelier d’écriture en français pour romans et nouvelles. On y écrit par chapitres, les tirets de dialogue, guillemets et espaces se placent tout seuls, un mot touché donne ses synonymes, et Claude relit selon une fiche de style. Export Word en mise en page roman ou manuscrit. Page blanche au centre, chapitres à gauche et outils à droite qui se rangent, mode texte seul. Traitement de texte, logiciel d’écriture façon Scrivener.">
+<meta name="claude:search" content="Atelier d’écriture en français pour romans et nouvelles. On y écrit par chapitres, les tirets de dialogue, guillemets et espaces se placent tout seuls, un mot touché donne ses synonymes, et Claude relit selon une fiche de style. Export Word en mise en page roman ou manuscrit. Page blanche au centre, chapitres à gauche et outils à droite qui se rangent, dictée, pense-bête en marge, plan en cartes par scène, aperçu livre. Traitement de texte, logiciel d’écriture façon Scrivener.">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Instrument+Sans:wght@400;500;600&display=swap">
 <link rel="stylesheet" href="style.css">
@@ -16,13 +16,14 @@
   <nav id="onglets" aria-label="Outils à droite">
     <button type="button" data-v="relire">Relecture</button>
     <button type="button" data-v="persos">Personnages</button>
+    <button type="button" data-v="notes">Notes</button>
     <button type="button" data-v="style">Style</button>
   </nav>
   <button id="bOutils" type="button">Outils</button>
   <button id="bSeul" type="button" title="Ne garder que le texte à l’écran">Texte seul</button>
   <button id="exporter" type="button" class="plein">Exporter</button>
 </header>
-<button id="quitterSeul" type="button">Réafficher les outils</button>
+<div id="barreSeul"><button id="dicterSeul" type="button">Dicter</button><button id="quitterSeul" type="button">Réafficher les outils</button></div>
 
 <main>
   <div id="voile"></div>
@@ -30,6 +31,8 @@
     <div class="haut"><h2>Chapitres</h2><button type="button" data-range="gauche">Ranger</button></div>
     <ol id="listeCh"></ol>
     <button id="ajoutCh" type="button" class="plein">Ajouter un chapitre</button>
+    <button id="ouvrirPlan" type="button">Plan en cartes</button>
+    <button id="ouvrirApercu" type="button">Aperçu livre</button>
     <button id="importer" type="button">Importer un fichier Word</button>
     <input id="fichier" type="file" accept=".docx" hidden>
     <button id="seul2" type="button">Texte seul</button>
@@ -42,16 +45,21 @@
     <div id="outils" role="toolbar" aria-label="Mise en forme">
       <button type="button" data-o="annuler" title="Annuler" aria-label="Annuler">↶</button>
       <button type="button" data-o="retablir" title="Rétablir" aria-label="Rétablir">↷</button>
+      <button type="button" id="dicter" title="Dicter du texte (Cmd ou Ctrl + K)">Dicter</button>
       <button type="button" data-o="dialogue" title="Mettre ou retirer le tiret de dialogue">— Dialogue</button>
+      <button type="button" id="noter" title="Noter une idée dans la marge (Cmd ou Ctrl + J)">Note</button>
+      <button type="button" id="affichage" title="Taille, police, fond, ligne fixe" aria-label="Affichage">Aa</button>
       <button type="button" data-o="italique" title="Italique"><i>Italique</i></button>
       <button type="button" data-o="scene" title="Changement de scène">Scène</button>
       <button type="button" data-o="nettoyer" title="Corriger tirets, guillemets et espaces dans tout le chapitre">Nettoyer</button>
     </div>
+    <div id="reprise" hidden></div>
     <div id="defile">
       <div id="feuille">
         <input id="titreCh" type="text" aria-label="Titre du chapitre" placeholder="Titre du chapitre" autocomplete="off">
         <div id="ed" contenteditable="true" role="textbox" aria-multiline="true" aria-label="Texte du chapitre" lang="fr" spellcheck="true" autocapitalize="sentences"></div>
         <div id="puce" hidden></div>
+        <div id="marge"></div>
       </div>
     </div>
     <p id="pied"><span id="etat" role="status"></span><span id="compte"></span></p>
@@ -59,7 +67,8 @@
 
   <div id="panneau">
     <div class="haut"><nav id="onglets2" aria-label="Outils">
-      <button type="button" data-v="relire">Relecture</button><button type="button" data-v="persos">Personnages</button><button type="button" data-v="style">Style</button>
+      <button type="button" data-v="relire">Relecture</button><button type="button" data-v="persos">Personnages</button><button type="button" data-v="notes">Notes</button>
+    <button type="button" data-v="style">Style</button>
     </nav><button type="button" data-range="droite">Ranger</button></div>
     <section id="v-relire" aria-label="Relecture">
       <h2>Relecture</h2>
@@ -74,6 +83,12 @@
       <div id="listeP"></div>
       <button id="ajoutP" type="button" class="plein">Ajouter un personnage</button>
       <form id="ficheP" hidden></form>
+    </section>
+
+    <section id="v-notes" aria-label="Pense-bête">
+      <h2>Pense-bête</h2>
+      <p>Tes notes restent dans la marge et ne partent jamais à l’export. Pour en ajouter une, place-toi dans le texte et touche « Note ».</p>
+      <div id="listeN"></div>
     </section>
 
     <section id="v-style" aria-label="Fiche de style">
@@ -120,11 +135,37 @@
   <p id="msgExport" class="note" role="status"></p>
   <div class="ligne"><button type="button" data-ferme>Fermer</button><button id="lancerExport" type="button" class="plein">Créer le fichier Word</button></div></dialog>
 
+<div id="dictee" role="dialog" aria-label="Dictée" hidden>
+  <div class="haut"><h2>Dicter</h2><button type="button" id="fermerDictee">Fermer</button></div>
+  <p id="aideDictee" class="note"></p>
+  <textarea id="texteDicte" rows="5" lang="fr" aria-label="Texte dicté" placeholder="Tes paroles s’écrivent ici."></textarea>
+  <p id="partiel" class="note" aria-live="off"></p>
+  <div class="ligne"><button type="button" id="parler" hidden>Parler</button><button type="button" id="formeIA" class="ia">Mettre en forme avec Claude</button><button type="button" id="avantIA" hidden>Reprendre mes paroles</button><button type="button" id="insererDictee" class="plein">Mettre dans le texte</button></div>
+</div>
+
+<dialog id="dlgAff" aria-label="Affichage"><h2>Affichage</h2>
+  <label for="aTaille">Taille du texte : <output id="aTailleV"></output></label><input id="aTaille" type="range" min="15" max="32" step="1">
+  <label for="aPolice">Police à l’écran</label><select id="aPolice"><option value="garamond">Garamond, comme un livre</option><option value="georgia">Georgia, plus large</option><option value="sans">Sans empattement, très lisible</option></select>
+  <label for="aFond">Fond</label><select id="aFond"><option value="auto">Comme l’appareil</option><option value="clair">Clair</option><option value="sepia">Sépia</option><option value="nuit">Nuit</option></select>
+  <label class="coche"><input type="checkbox" id="aFixe"> Ligne fixe : la ligne que j’écris reste au milieu</label>
+  <label class="coche"><input type="checkbox" id="aFocus"> Focus : estomper les autres paragraphes</label>
+  <p class="note">Rien de tout cela ne change l’export Word.</p>
+  <div class="ligne"><button type="button" class="plein" data-ferme>Fermer</button></div></dialog>
+
+<dialog id="dlgApercu" class="grand" aria-label="Aperçu livre"><div class="haut"><h2>Aperçu livre</h2><select id="pFormat" aria-label="Format"></select><button type="button" data-ferme>Fermer</button></div>
+  <div id="pages" tabindex="0"><div id="feuillets"></div></div>
+  <div class="ligne centre"><button type="button" id="pPrec">Page précédente</button><button type="button" id="pSuiv">Page suivante</button></div></dialog>
+
+<dialog id="dlgPlan" class="grand" aria-label="Plan en cartes"><div class="haut"><h2>Plan en cartes</h2><button type="button" id="resumer" class="ia">Résumer avec Claude</button><button type="button" data-ferme>Fermer</button></div>
+  <p id="msgPlan" class="note" role="status">Une carte par scène. Attrape une carte par sa poignée pour la déplacer : le texte suit.</p>
+  <div id="cartes"></div></dialog>
+
 <script src="typo.js"></script>
 <script src="docx.js"></script>
 <script src="synonymes.js"></script>
 <script src="magasin.js"></script>
 <script src="editeur.js"></script>
 <script src="app.js"></script>
+<script src="confort.js"></script>
 </body>
 </html>

@@ -257,6 +257,7 @@
       if (n) { retenir(); afficher(ap); surChange(); }
       return n;
     },
+    inserer: (s, L) => remplacer(s.a, s.b, L),
     remplacer: (p, a, b, texte) => remplacer({ p, o: a }, { p, o: b }, [texte]),
   };
 }

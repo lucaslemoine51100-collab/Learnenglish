@@ -4,6 +4,7 @@
     const e = Object.assign(document.createElement(tag), props);
     e.append(...enfants.filter(x => x != null)); return e;
   };
+  const crochets = {};          // rempli par confort.js
   const M = Magasin, E = Editeur;
   const nf = n => n.toLocaleString('fr-FR');
   let ui = {}; try { ui = JSON.parse(localStorage.getItem('ui-atelier')) || {}; } catch {}
@@ -15,6 +16,7 @@
   function toast(texte, action, faire) {
     const t = $('toast'); t.replaceChildren(el('span', { textContent: texte }));
     if (action) t.append(el('button', { type: 'button', textContent: action, onclick: () => { t.hidden = true; faire(); } }));
+    (document.querySelector('dialog[open]') || document.body).append(t);   // une boîte ouverte passe devant tout le reste
     t.hidden = false; clearTimeout(minToast); minToast = setTimeout(() => t.hidden = true, action ? 8000 : 3500);
   }
   for (const b of document.querySelectorAll('[data-ferme]')) b.onclick = () => b.closest('dialog').close();
@@ -41,9 +43,9 @@
     if (!sale || !chap) return;
     sale = false;
     modifier(chap, { titre: $('titreCh').value, paras: E.lire() });
-    compte(); peindreListe();
+    compte(); peindreListe(); crochets.sauve?.();
   }
-  function change() { cacherPuce(); sale = true; clearTimeout(minSauve); minSauve = setTimeout(sauver, 350); }
+  function change() { cacherPuce(); sale = true; crochets.change?.(); clearTimeout(minSauve); minSauve = setTimeout(sauver, 350); }
   E.brancher({ surChange: change, surMot: montrerPuce });
   $('titreCh').oninput = change;
   $('titreCh').onkeydown = e => { if (e.key === 'Enter') { e.preventDefault(); E.el.focus(); E.choisir({ p: 0, o: 0 }); } };
@@ -72,6 +74,7 @@
     for (const b of $('onglets2').children) b.setAttribute('aria-current', b.dataset.v === ui.droite);
     if (ui.droite) ui.outil = ui.droite;
     if (ui.droite === 'persos') peindrePersos();
+    crochets.cotes?.();
     fermerBulle(); cacherPuce();
   }
   const texteDevant = () => { if (!large.matches) cotes({ gauche: false, droite: null }); };
@@ -91,18 +94,20 @@
   $('bSeul').onclick = $('seul2').onclick = () => { seul(true); E.el.focus({ preventScroll: true }); };
   $('quitterSeul').onclick = () => seul(false);
 
-  function ouvrirChapitre(id) {
+  function ouvrirChapitre(id, pos) {
     sauver(); chap = id; ui.chap = id; garderUi();
     const d = M.lire(id);
     $('titreCh').value = d.titre; E.ouvrir(d.paras); $('defile').scrollTop = 0;
-    cacherPuce(); fermerBulle(); compte(); peindreListe(); peindreRemarques();
+    cacherPuce(); fermerBulle(); compte(); peindreListe(); peindreRemarques(); crochets.chapitre?.(pos);
   }
   function ouvrirLivre(id) {
     sauver(); livre = id; ui.livre = id; chap = null; garderUi();
     const l = M.lire(id);
     $('livreNom').textContent = l.titre; document.body.classList.remove('vide');
     const L = chapitres();
-    ouvrirChapitre(L.find(c => c.id === ui.chap)?.id || L[0]?.id || nouveauChapitre());
+    const r = l.reprise;
+    ouvrirChapitre(L.find(c => c.id === (r?.chap || ui.chap))?.id || L[0]?.id || nouveauChapitre(), r?.chap && L.some(c => c.id === r.chap) ? r : null);
+    crochets.livre?.(l);
     $('ficheP').hidden = true; peindrePersos();
   }
 
@@ -150,7 +155,7 @@
   /* ---------- outils ---------- */
   $('outils').onpointerdown = e => e.preventDefault();
   $('outils').onclick = e => {
-    const o = e.target.closest('button')?.dataset.o; if (!o) return;
+    const o = e.target.closest('button')?.dataset.o; if (!o || !livre) return;
     if (o === 'nettoyer') {
       const n = E.nettoyer();
       return n ? toast(`${pl(n, 'paragraphe')} corrigé${n > 1 ? 's' : ''}`, 'Annuler', E.annuler) : toast('Rien à corriger dans ce chapitre.');
@@ -191,16 +196,16 @@
     p.style.top = c.rect.bottom - f.top + 6 + 'px';
   }
   $('puce').onpointerdown = e => e.preventDefault();
-  $('defile').addEventListener('scroll', () => { if (large.matches) fermerBulle(); }, { passive: true });
+  $('defile').addEventListener('scroll', () => { if (large.matches && !$('bulle').querySelector('textarea')) fermerBulle(); }, { passive: true });
   function fermerBulle() { ctlBulle?.abort(); ctlBulle = null; $('bulle').hidden = true; }
-  function ouvrirBulle(titre) {
+  function ouvrirBulle(titre, rect = cible.rect) {
     fermerBulle(); cacherPuce(); sauver();
     const b = $('bulle'), corps = el('div');
     b.replaceChildren(el('header', {}, el('b', { textContent: titre }), el('button', { type: 'button', textContent: 'Fermer', onclick: fermerBulle })), corps);
     b.hidden = false; b.style.left = b.style.top = '';
     if (large.matches) {
-      b.style.left = Math.min(cible.rect.left, innerWidth - 400) + 'px';
-      b.style.top = Math.max(8, Math.min(cible.rect.bottom + 8, innerHeight - 430)) + 'px';
+      b.style.left = Math.min(rect.left, innerWidth - 400) + 'px';
+      b.style.top = Math.max(8, Math.min(rect.bottom + 8, innerHeight - 430)) + 'px';
     } else E.el.blur();
     return corps;
   }
@@ -226,7 +231,7 @@
         b.disabled = true; info.textContent = 'Claude cherche…';
         const s = await claude; const ctl = ctlBulle = new AbortController();
         try {
-          const r = await s.json(`${cadre()}\nDans le paragraphe ci-dessous, propose 8 remplacements pour « ${c.texte} » (repéré par [[ ]]). Chacun doit être accordé ou conjugué pour s’insérer tel quel à la place exacte du mot, sans changer le reste. Varie les nuances, du plus proche au plus inattendu. N’en donne moins que si le mot est déjà le meilleur.\n<paragraphe>\n${c.phrase.slice(Math.max(0, c.a - 1200), c.a)}[[${c.texte}]]${c.phrase.slice(c.b, c.b + 600)}\n</paragraphe>\nRéponds seulement par un tableau JSON : [{"mot":"…","nuance":"cinq mots au plus"}]`, { signal: ctl.signal });
+          const r = await s.json(`${cadre()}\nDans le paragraphe ci-dessous, propose 8 remplacements pour « ${c.texte} » (repéré par [[ ]]). Chacun doit être accordé ou conjugué pour s’insérer tel quel à la place exacte du mot, sans changer le reste. Varie les nuances, du plus proche au plus inattendu. N’en donne moins que si le mot est déjà le meilleur.\n<paragraphe>\n${c.phrase.slice(Math.max(0, c.a - 1200), c.a)}[[${c.texte}]]${c.phrase.slice(c.b, c.b + 600)}\n</paragraphe>\nRéponds seulement par un tableau JSON : [{"mot":"…","nuance":"cinq mots au plus"}]`, { signal: ctl.signal });
           const L = (Array.isArray(r) ? r : []).filter(x => x && typeof x.mot === 'string' && x.mot.trim()).slice(0, 10);
           ia.replaceChildren(el('div', { className: 'mots' }, ...L.map(x => { const k = bouton(x.mot.trim()); if (x.nuance) k.append(el('small', { className: 'note', textContent: ' ' + String(x.nuance) })); return k; })));
           if (!L.length) ia.append(el('p', { className: 'note', textContent: 'Claude garderait ton mot.' }));
@@ -236,7 +241,7 @@
     try {
       const R = await Synonymes.chercher(c.texte);
       dico.replaceChildren(...R.flatMap(g => [
-        el('p', { className: 'note', textContent: `${g.cat.toLowerCase()}${g.exact ? '' : `, forme de base « ${g.base} » : pense à accorder`}` }),
+        el('p', { className: 'note', textContent: `${g.cat.toLowerCase()}${g.exact ? '' : `, forme de base « ${g.base} » : pense à accorder`}` }),
         el('div', { className: 'mots' }, ...g.syn.slice(0, 24).map(bouton))]));
       if (!R.length) dico.append(el('p', { className: 'note', textContent: 'Pas dans le dictionnaire.' }));
     } catch { dico.replaceChildren(el('p', { className: 'note', textContent: 'Le dictionnaire ne se charge pas. Vérifie ta connexion.' })); }
@@ -411,6 +416,14 @@
     b.disabled = false;
   };
 
+  window.Atelier = {
+    $, el, M, E, ui, large, crochets, garderUi, toast, pl, claude, cadre, panne, modifier, chapitres, sauver, ouvrirChapitre,
+    ouvrirBulle, fermerBulle, texteDevant, seul, nouveauChapitre, peindreListe, compte,
+    get livre() { return livre; }, get chap() { return chap; },
+  };
+
+  // Le démarrage attend confort.js, chargé juste après.
+  addEventListener('DOMContentLoaded', () => {
   /* ---------- démarrage ---------- */
   function demarrer(raison) {
     const L = livres();
@@ -443,6 +456,8 @@
       }
       peindreListe(); compte(); peindreFiche(); if (ids.includes(cleR())) peindreRemarques();
       if (ui.droite === 'persos') peindrePersos();
+      crochets.donnees?.(ids);
     },
+  });
   });
 }
